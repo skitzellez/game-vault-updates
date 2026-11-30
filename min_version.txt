@@ -1,6 +1,6 @@
 Game Vault reads this file when it starts. First number: the lowest version that still starts (raised only for a serious problem). Second number: the newest release (shows a notice only, blocks nothing). Then the newest xemu, RetroArch and XBSX2 builds (offered on the RT update screen). latest_android: the newest Game Vault for Android, latest_retroarch_android: the newest RetroArch for Game Vault for Android, latest_xbox_android: the newest X1 BOX for Game Vault, latest_ios: the newest Game Vault for iPhone (notices only; the player taps to install). major= / major_<emulator>=: the newest BIG release (Game Vault 0.16.1.141+ pops up a notice only when this is newer than what is installed; smaller releases show only the RT badge). major_note= (major_note_pt/es/fr/de/it=): one line in that notice about what the big release brings. top= / top_url= / top_size= / top_sha256= / top_sig= / top_base=: the newest Game Vault top layer (0.16.1.844+ download it by themselves and start it the next time they open; signed, see layers in the source).
 min=0.16.1.169
-latest=0.16.1.1911
+latest=0.16.1.1922
 latest_xemu=0.9.1018.65
 latest_retroarch=1.22.2.155
 latest_xbsx2=2.0.9.23
@@ -55,9 +55,9 @@ xemu_top_url=https://github.com/skitzellez/xemu-uwp/releases/download/uwp-top-0.
 xemu_top_size=20355072
 xemu_top_sha256=746b4db973ca8799ef70cb1d9ec30cec10c411eec2470ee2ef03671a04a7ada7
 xemu_top_sig=7e7dad85d0aacc09f6deaee2cf34be88ce038a757e214f52c46ac0c19981607f4dbd7e384064e5ec9ba4aee636eb808564f08bbf09514d651d3fea71b8cb931d
-top=0.16.1.1911
+top=0.16.1.1922
 top_base=2
-top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.1911/GameVaultTop-0.16.1.1911.bin
-top_size=13873152
-top_sha256=bd5cf2e35f02ff8c34fed5815536d67983429a7a6610febb92dfef4e25f558b6
-top_sig=9006a97db206996a22e978391baff517f818bd9d541857bc5ada8824f98a94f50a5bd2701d7a09d556361aaf455a1bbe3068999ac73d3ed7125aad01ba6fd0f2
+top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.1922/GameVaultTop-0.16.1.1922.bin
+top_size=13900288
+top_sha256=562f0624a62003605a59b8b7ae177b429cc91ce6da5b54873da0764636681325
+top_sig=68c79fe9a0f5d74e3579ddadc6b2afc47ee45903c1cea82b0c532dd99b99cdb5a1eac89a0cbc577761b76af7af82e099b40cf5fbcffc4c747a6d6a18550c4cf8
