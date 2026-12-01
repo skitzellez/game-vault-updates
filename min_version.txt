@@ -1,6 +1,6 @@
 Game Vault reads this file when it starts. First number: the lowest version that still starts (raised only for a serious problem). Second number: the newest release (shows a notice only, blocks nothing). Then the newest xemu, RetroArch and XBSX2 builds (offered on the RT update screen). latest_android: the newest Game Vault for Android, latest_retroarch_android: the newest RetroArch for Game Vault for Android, latest_xbox_android: the newest X1 BOX for Game Vault, latest_ios: the newest Game Vault for iPhone (notices only; the player taps to install). major= / major_<emulator>=: the newest BIG release (Game Vault 0.16.1.141+ pops up a notice only when this is newer than what is installed; smaller releases show only the RT badge). major_note= (major_note_pt/es/fr/de/it=): one line in that notice about what the big release brings. top= / top_url= / top_size= / top_sha256= / top_sig= / top_base=: the newest Game Vault top layer (0.16.1.844+ download it by themselves and start it the next time they open; signed, see layers in the source).
 min=0.16.1.169
-latest=0.16.1.1950
+latest=0.16.1.1961
 latest_xemu=0.9.1018.65
 latest_retroarch=1.22.2.155
 latest_xbsx2=2.0.9.23
@@ -55,9 +55,9 @@ xemu_top_url=https://github.com/skitzellez/xemu-uwp/releases/download/uwp-top-0.
 xemu_top_size=20355072
 xemu_top_sha256=746b4db973ca8799ef70cb1d9ec30cec10c411eec2470ee2ef03671a04a7ada7
 xemu_top_sig=7e7dad85d0aacc09f6deaee2cf34be88ce038a757e214f52c46ac0c19981607f4dbd7e384064e5ec9ba4aee636eb808564f08bbf09514d651d3fea71b8cb931d
-top=0.16.1.1950
+top=0.16.1.1961
 top_base=2
-top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.1950/GameVaultTop-0.16.1.1950.bin
-top_size=13903360
-top_sha256=fb9e9cdd46293ebaec5e625136113ca95d84233224daf2e310acf7e4c1e03dc6
-top_sig=f084a9cd8b85b4ffce7ee57190fdc19cb07214bc88eaae2e5eeb6c8ae3bf716c18912a7b4e1d9a3e563690da76cb75902d5eeb2c3fbfc12f5794081e428c214f
+top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.1961/GameVaultTop-0.16.1.1961.bin
+top_size=13911552
+top_sha256=104cd66fbb0b889a0d2e17080981f33b2a4541dc262c6712b12beab969a4eca4
+top_sig=21184aebcfd801878b3ae7d88ac4981dd26d950e77d7e1f22b20d1c957b7dc1575c46a7eecf2f6f41e83baa25fc09b39f5267c102ce9031873b1163856d2c4df
