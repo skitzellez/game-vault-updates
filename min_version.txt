@@ -1,6 +1,6 @@
 Game Vault reads this file when it starts. First number: the lowest version that still starts (raised only for a serious problem). Second number: the newest release (shows a notice only, blocks nothing). Then the newest xemu, RetroArch and XBSX2 builds (offered on the RT update screen). latest_android: the newest Game Vault for Android, latest_retroarch_android: the newest RetroArch for Game Vault for Android, latest_xbox_android: the newest X1 BOX for Game Vault, latest_ios: the newest Game Vault for iPhone (notices only; the player taps to install). major= / major_<emulator>=: the newest BIG release (Game Vault 0.16.1.141+ pops up a notice only when this is newer than what is installed; smaller releases show only the RT badge). major_note= (major_note_pt/es/fr/de/it=): one line in that notice about what the big release brings. top= / top_url= / top_size= / top_sha256= / top_sig= / top_base=: the newest Game Vault top layer (0.16.1.844+ download it by themselves and start it the next time they open; signed, see layers in the source).
 min=0.16.1.169
-latest=0.16.1.1970
+latest=0.16.1.1981
 latest_xemu=0.9.1018.65
 latest_retroarch=1.22.2.155
 latest_xbsx2=2.0.9.23
@@ -55,9 +55,9 @@ dolphin_top_url=https://github.com/skitzellez/Dolphin-GameVault/releases/downloa
 dolphin_top_size=14432768
 dolphin_top_sha256=e7af69d73f538f6fddeb973ed06269072380335e3268c43ab5c3f72d5fe03646
 dolphin_top_sig=fc8b532fdc33062046ff0a04868c83eedb056f8418be900b9f864de211fc62631b61c3fb246aa3b45f378377600038b69bce441cb3982f9236fdcd45257257ec
-top=0.16.1.1970
+top=0.16.1.1981
 top_base=2
-top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.1970/GameVaultTop-0.16.1.1970.bin
-top_size=13972480
-top_sha256=359e89b80c44045e1aab5b8090be553a90e64690eb9e1b3489ec289561faf8cf
-top_sig=1f19307ce646a0e77102a58a6a58ed74511065d918c3c015f7f7bbd74f200dfdadb423debbe0a7e79c25c16d0ccbc65e36df9b3b7b6309b0723c38e554663163
+top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.1981/GameVaultTop-0.16.1.1981.bin
+top_size=13983744
+top_sha256=d2a12c55112c413156f0522bf51e8f4977c11bfa4e30698faeb19ec4a7c1f4b4
+top_sig=1eda33c4562bd752b0d0c86f07c737e5598693709ed1ea431e5ff2a1e376e3123a8d2f1003ec321d50c5dde03476d273b83c6252a2f3b731c2937cb1fa3c4a61
