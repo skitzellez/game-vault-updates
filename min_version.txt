@@ -1,6 +1,6 @@
 Game Vault reads this file when it starts. First number: the lowest version that still starts (raised only for a serious problem). Second number: the newest release (shows a notice only, blocks nothing). Then the newest xemu, RetroArch and XBSX2 builds (offered on the RT update screen). latest_android: the newest Game Vault for Android, latest_retroarch_android: the newest RetroArch for Game Vault for Android, latest_xbox_android: the newest X1 BOX for Game Vault, latest_ios: the newest Game Vault for iPhone (notices only; the player taps to install). major= / major_<emulator>=: the newest BIG release (Game Vault 0.16.1.141+ pops up a notice only when this is newer than what is installed; smaller releases show only the RT badge). major_note= (major_note_pt/es/fr/de/it=): one line in that notice about what the big release brings. top= / top_url= / top_size= / top_sha256= / top_sig= / top_base=: the newest Game Vault top layer (0.16.1.844+ download it by themselves and start it the next time they open; signed, see layers in the source).
 min=0.16.1.169
-latest=0.16.1.2039
+latest=0.16.1.2050
 latest_xemu=0.9.1018.65
 latest_retroarch=1.22.2.156
 latest_xbsx2=2.0.9.23
@@ -55,9 +55,9 @@ xemu_top_url=https://github.com/skitzellez/xemu-uwp/releases/download/uwp-top-0.
 xemu_top_size=20399616
 xemu_top_sha256=a62e4d2a8f17e66963cdfd4f0c6a922886c426b215c4c4a1e712401817faefa7
 xemu_top_sig=e6ea9fe44c5b08d21bf07a16a519087d13183b1e41df68aa54f13477fbc1c9bc83dbce40d032010c2d3d169a78639ab74a63a6d81a8517f57b439b9c571541b1
-top=0.16.1.2039
+top=0.16.1.2050
 top_base=2
-top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.2039/GameVaultTop-0.16.1.2039.bin
-top_size=14095360
-top_sha256=69f4525ec6d6415f5366233f38020b80a6fa43d92ac461881231b3b1464d59c9
-top_sig=72e702e5e468e62c1f382558afffd9d9b70562ae3801f2e096feb1faf7c0ccb99471a784081770431d18bea458a350afbbdcf4d57d4311e0e183df1d751ff2f0
+top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.2050/GameVaultTop-0.16.1.2050.bin
+top_size=14102528
+top_sha256=2b51edfed1b00c8d0ffb06dda762d39331f1fa081c7ba2fea23c4249708544a7
+top_sig=5fb6598c505a5d41d1a132d44a8cc8ac0c6547dd9bdba097ecc0e88c22d0d61300ee88a9dc228b27af2549cd0dcb698c2da1cd0f23147295e1b08d8924e4b5ca
