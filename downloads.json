@@ -37,7 +37,7 @@
   "skitzellez/Dolphin-GameVault gv-top-1.1.9.147": 0,
   "skitzellez/Dolphin-GameVault test-1.1.9.140": 2,
   "skitzellez/Flash-GameVault gv-0.1.0.8": 13,
-  "skitzellez/Flash-GameVault gv-0.1.0.9": 483,
+  "skitzellez/Flash-GameVault gv-0.1.0.9": 484,
   "skitzellez/OpenBOR-GameVault gv-0.1.0.15": 388,
   "skitzellez/OpenBOR-GameVault gv-0.1.0.17": 135,
   "skitzellez/OpenBOR-GameVault test-0.1.0.16": 5,
@@ -164,6 +164,7 @@
   "skitzellez/Xenia-GameVault gv-1.1.8.564": 70,
   "skitzellez/Xenia-GameVault gv-1.1.8.569": 39,
   "skitzellez/Xenia-GameVault gv-1.1.8.570": 198,
+  "skitzellez/Xenia-GameVault gv-1.1.8.571": 0,
   "skitzellez/Xenia-GameVault gv-1.1.8.66": 16,
   "skitzellez/Xenia-GameVault test-1.1.8.235": 4,
   "skitzellez/Xenia-GameVault test-1.1.8.240": 4,
@@ -187,7 +188,7 @@
   "skitzellez/game-vault-android android-0.5.1": 0,
   "skitzellez/game-vault-android test-ps2-0.4.1": 0,
   "skitzellez/xbox-game-vault mac-setup-beta-1": 30,
-  "skitzellez/xbox-game-vault runtime-vclibs": 1178,
+  "skitzellez/xbox-game-vault runtime-vclibs": 1181,
   "skitzellez/xbox-game-vault test-0.16.1.347": 3,
   "skitzellez/xbox-game-vault test-0.16.1.416": 4,
   "skitzellez/xbox-game-vault test-0.16.1.419": 4,
@@ -485,8 +486,8 @@
   "skitzellez/xemu-uwp uwp-top-0.9.1018.96": 0
  },
  "totals": {
-  "all": 16375,
-  "emulators": 10178,
-  "gamevault": 6197
+  "all": 16379,
+  "emulators": 10179,
+  "gamevault": 6200
  }
 }
