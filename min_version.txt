@@ -1,6 +1,6 @@
 Game Vault reads this file when it starts. First number: the lowest version that still starts (raised only for a serious problem). Second number: the newest release (shows a notice only, blocks nothing). Then the newest xemu, RetroArch and XBSX2 builds (offered on the RT update screen). latest_android: the newest Game Vault for Android, latest_retroarch_android: the newest RetroArch for Game Vault for Android, latest_xbox_android: the newest X1 BOX for Game Vault, latest_ios: the newest Game Vault for iPhone (notices only; the player taps to install). major= / major_<emulator>=: the newest BIG release (Game Vault 0.16.1.141+ pops up a notice only when this is newer than what is installed; smaller releases show only the RT badge). major_note= (major_note_pt/es/fr/de/it=): one line in that notice about what the big release brings. top= / top_url= / top_size= / top_sha256= / top_sig= / top_base=: the newest Game Vault top layer (0.16.1.844+ download it by themselves and start it the next time they open; signed, see layers in the source).
 min=0.16.1.169
-latest=0.16.1.2071
+latest=0.16.1.2085
 latest_xemu=0.9.1018.65
 latest_retroarch=1.22.2.156
 latest_xbsx2=2.0.9.23
@@ -56,9 +56,9 @@ xemu_top_url=https://github.com/skitzellez/xemu-uwp/releases/download/uwp-top-0.
 xemu_top_size=20399616
 xemu_top_sha256=a62e4d2a8f17e66963cdfd4f0c6a922886c426b215c4c4a1e712401817faefa7
 xemu_top_sig=e6ea9fe44c5b08d21bf07a16a519087d13183b1e41df68aa54f13477fbc1c9bc83dbce40d032010c2d3d169a78639ab74a63a6d81a8517f57b439b9c571541b1
-top=0.16.1.2071
+top=0.16.1.2085
 top_base=2
-top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.2071/GameVaultTop-0.16.1.2071.bin
-top_size=14136832
-top_sha256=7630d72366693e09b2cf146089960f6a1094eb877d4341d1df40887ca6de7760
-top_sig=5e956caf1d3b44746c1a6d4d63355d72819c5a3527220e0b502db22d2c97d5730b7a5a73b04115d9a5c716477f0685bebd7e8ad956d0bde43eccb2073dab0a36
+top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.2085/GameVaultTop-0.16.1.2085.bin
+top_size=14149632
+top_sha256=4c0b59a23535aaff17960d5d599c118698e01186efbaa8b765c169e8421b44b9
+top_sig=afa9978144224eeb4be427c675bc10b91253337f679ec79f12d34d7d3728a67abdbb8ba3b81ccfcd800c607d6cf45f7f958bbc36a82a0e4c2be18c62d60b11cd
