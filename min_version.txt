@@ -1,6 +1,6 @@
 Game Vault reads this file when it starts. First number: the lowest version that still starts (raised only for a serious problem). Second number: the newest release (shows a notice only, blocks nothing). Then the newest xemu, RetroArch and XBSX2 builds (offered on the RT update screen). latest_android: the newest Game Vault for Android, latest_retroarch_android: the newest RetroArch for Game Vault for Android, latest_xbox_android: the newest X1 BOX for Game Vault, latest_ios: the newest Game Vault for iPhone (notices only; the player taps to install). major= / major_<emulator>=: the newest BIG release (Game Vault 0.16.1.141+ pops up a notice only when this is newer than what is installed; smaller releases show only the RT badge). major_note= (major_note_pt/es/fr/de/it=): one line in that notice about what the big release brings. top= / top_url= / top_size= / top_sha256= / top_sig= / top_base=: the newest Game Vault top layer (0.16.1.844+ download it by themselves and start it the next time they open; signed, see layers in the source).
 min=0.16.1.169
-latest=0.16.1.2152
+latest=0.16.1.2158
 latest_xemu=0.9.1018.65
 latest_retroarch=1.22.2.156
 latest_xbsx2=2.0.9.23
@@ -56,9 +56,9 @@ dolphin_top_url=https://github.com/skitzellez/Dolphin-GameVault/releases/downloa
 dolphin_top_size=14774784
 dolphin_top_sha256=be8796126978b02821f603eeedd18e13bb85ede98005f4b65386d95e08a1f889
 dolphin_top_sig=2559486c71d706694955dcdc71b75f00a4de4ce9403b28248ad8435d76cce64c8a188d496cedf2b32b735e1fbbb18dd0974d59cdf74ce6f23d38a41f3a83c5c5
-top=0.16.1.2152
+top=0.16.1.2158
 top_base=2
-top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.2152/GameVaultTop-0.16.1.2152.bin
-top_size=14731776
-top_sha256=f9468c431c07dcee16b5d1a87897842300dbcf7bc259c8c7b1bfc1ef6eea01b6
-top_sig=fe90d41ae047fed526cb705b82190958312694a42c9d40196918f4a2c117c7b4a0d5597e214e949ec7e50c542521f41b8610ec8743f4ce2a557df2cea274d5ed
+top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.2158/GameVaultTop-0.16.1.2158.bin
+top_size=14748160
+top_sha256=eb548d938517581cbf74cddffdd08e32ef424c7be6978549a29f4a6c7ef81166
+top_sig=ded8313d6214ac442dfd52d2ecc42e9b8e15899a4afa176bbcb84875901c3668275cdc5af99e0d5eb85a23817c5b04c939d961b3bbad013a7f1ec52815e48c7a
