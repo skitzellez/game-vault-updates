@@ -172,7 +172,7 @@
   "skitzellez/Xenia-GameVault gv-1.1.8.569": 39,
   "skitzellez/Xenia-GameVault gv-1.1.8.570": 199,
   "skitzellez/Xenia-GameVault gv-1.1.8.571": 67,
-  "skitzellez/Xenia-GameVault gv-1.1.8.572": 98,
+  "skitzellez/Xenia-GameVault gv-1.1.8.572": 99,
   "skitzellez/Xenia-GameVault gv-1.1.8.66": 16,
   "skitzellez/Xenia-GameVault test-1.1.8.235": 4,
   "skitzellez/Xenia-GameVault test-1.1.8.240": 4,
@@ -506,8 +506,8 @@
   "skitzellez/xemu-uwp uwp-top-0.9.1018.96": 0
  },
  "totals": {
-  "all": 17484,
-  "emulators": 10823,
+  "all": 17485,
+  "emulators": 10824,
   "gamevault": 6661
  }
 }
