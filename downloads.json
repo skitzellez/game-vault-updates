@@ -341,7 +341,8 @@
   "skitzellez/xbox-game-vault v0.16.1.2160": 17,
   "skitzellez/xbox-game-vault v0.16.1.2170": 7,
   "skitzellez/xbox-game-vault v0.16.1.2181": 158,
-  "skitzellez/xbox-game-vault v0.16.1.2206": 5,
+  "skitzellez/xbox-game-vault v0.16.1.2206": 6,
+  "skitzellez/xbox-game-vault v0.16.1.2212": 0,
   "skitzellez/xbox-game-vault v0.16.1.231": 43,
   "skitzellez/xbox-game-vault v0.16.1.238": 36,
   "skitzellez/xbox-game-vault v0.16.1.246": 23,
@@ -515,8 +516,8 @@
   "skitzellez/xemu-uwp uwp-top-0.9.1018.96": 0
  },
  "totals": {
-  "all": 17926,
+  "all": 17927,
   "emulators": 11100,
-  "gamevault": 6826
+  "gamevault": 6827
  }
 }
