@@ -1,6 +1,6 @@
 Game Vault reads this file when it starts. First number: the lowest version that still starts (raised only for a serious problem). Second number: the newest release (shows a notice only, blocks nothing). Then the newest xemu, RetroArch and XBSX2 builds (offered on the RT update screen). latest_android: the newest Game Vault for Android, latest_retroarch_android: the newest RetroArch for Game Vault for Android, latest_xbox_android: the newest X1 BOX for Game Vault, latest_ios: the newest Game Vault for iPhone (notices only; the player taps to install). major= / major_<emulator>=: the newest BIG release (Game Vault 0.16.1.141+ pops up a notice only when this is newer than what is installed; smaller releases show only the RT badge). major_note= (major_note_pt/es/fr/de/it=): one line in that notice about what the big release brings. top= / top_url= / top_size= / top_sha256= / top_sig= / top_base=: the newest Game Vault top layer (0.16.1.844+ download it by themselves and start it the next time they open; signed, see layers in the source).
 min=0.16.1.169
-latest=0.16.1.2297
+latest=0.16.1.2298
 latest_xemu=0.9.1018.194
 latest_retroarch=1.22.2.162
 latest_xbsx2=2.0.9.23
@@ -75,9 +75,9 @@ retroarch_top_url=https://github.com/skitzellez/RetroArch-GameVault/releases/dow
 retroarch_top_size=13995008
 retroarch_top_sha256=5aebc4f882321da9c044d1f4c036d93f240a4c13491d9a8dad75a0824128ac3b
 retroarch_top_sig=9882652d363d005c72788f82d095e2ce9233f463fb82e862ccc7ee13bbae0eedc6c764f8b9d76c572c178dbe028f40f388dad5e118c1233d0c16b4875ac9564c
-top=0.16.1.2297
+top=0.16.1.2298
 top_base=2
-top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.2297/GameVaultTop-0.16.1.2297.bin
-top_size=15728128
-top_sha256=fb45636761e8aa47ad4de33644c20c427b4b7a873c376e7cc018af4330030023
-top_sig=0cc733869c427a11c88bf220a7dcae1db29f73ddd84d85a4409169ca27e067eeba4899002c4c59c0cd89d7f04ca6abe9dc55980f912ac1e33421d628fef9b129
+top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.2298/GameVaultTop-0.16.1.2298.bin
+top_size=15737856
+top_sha256=843405168d61b8652127e83f4941b115f01e0e3d07c6d228f6aeddcbe160e90b
+top_sig=ca73ae82869f5b034a4f16055c73f4a12fe8ae22c6a7d7175cc44f948f55b94d544843fa38597c5d24a1f1ae25aa8e89f215edac07edba2b8aedd60143364599
