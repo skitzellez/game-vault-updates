@@ -1,6 +1,6 @@
 Game Vault reads this file when it starts. First number: the lowest version that still starts (raised only for a serious problem). Second number: the newest release (shows a notice only, blocks nothing). Then the newest xemu, RetroArch and XBSX2 builds (offered on the RT update screen). latest_android: the newest Game Vault for Android, latest_retroarch_android: the newest RetroArch for Game Vault for Android, latest_xbox_android: the newest X1 BOX for Game Vault, latest_ios: the newest Game Vault for iPhone (notices only; the player taps to install). major= / major_<emulator>=: the newest BIG release (Game Vault 0.16.1.141+ pops up a notice only when this is newer than what is installed; smaller releases show only the RT badge). major_note= (major_note_pt/es/fr/de/it=): one line in that notice about what the big release brings. top= / top_url= / top_size= / top_sha256= / top_sig= / top_base=: the newest Game Vault top layer (0.16.1.844+ download it by themselves and start it the next time they open; signed, see layers in the source).
 min=0.16.1.169
-latest=0.16.1.2303
+latest=0.16.1.2304
 latest_xemu=0.9.1018.194
 latest_retroarch=1.22.2.162
 latest_retroarch_s=1.22.2.171
@@ -82,9 +82,9 @@ retroarch_top_url=https://github.com/skitzellez/RetroArch-GameVault/releases/dow
 retroarch_top_size=14001152
 retroarch_top_sha256=9f0c7f63acb216bc758caee3ffc23fefa9339c08e62ae28e1acb2008dc8132cf
 retroarch_top_sig=a0105b01a1e659efc0f9b036a765aa394a063af11e37e9739866138f460a1e7b40bffe0abea980cc2f7c757bbb4fe62e581ee6232db74ad8c5d0e9eacaf5a547
-top=0.16.1.2303
+top=0.16.1.2304
 top_base=2
-top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.2303/GameVaultTop-0.16.1.2303.bin
+top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.2304/GameVaultTop-0.16.1.2304.bin
 top_size=16046080
-top_sha256=75608ccd4c02fb41f49bce7591792248647bb25a4e6649f0a5acc04b9ceab66c
-top_sig=2bceb0d768d9dc27bbd6943eeea33ebe037eb104968675aeef145ff5b8748300f2ee1d29beda56eae1e66117f61bff3c09695932dbcfd10a31abe4b6c038c26a
+top_sha256=c6faec514b3ac13f0b013852f744a9f519ce68e2ed064037dd2347486e868780
+top_sig=84e04eb44c0c35be4c03913c8b4a51431d4badb13dd71f5c98effcfb1a59c0c03e2c4e1858ff421411876b284a3d91905876b5806781e98d74f3f13a1a8b6953
