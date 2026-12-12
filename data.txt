@@ -1,2 +1,12 @@
 # Game Vault data fixes (see main.cpp VaultData). One fix per line.
 name X360:SE-2124 Cyber Troopers Virtual-On Force
+# Recommended Settings (Game Settings, first row): tested on a Series X
+tune XBOX:MS-100 xbox_emu=1 xemu_gfx=2
+tune X360:4D5307D5 draw_resolution_scale_x=2
+tune X360:4D5307D2 draw_resolution_scale_x=2
+tune X360:4E4D07FC draw_resolution_scale_x=2
+tune X360:454108E6 draw_resolution_scale_x=2
+tune X360:584112C7 draw_resolution_scale_x=2
+tune X360:58410A25 draw_resolution_scale_x=2
+tune X360:58410968 draw_resolution_scale_x=2
+tune X360:584109FF draw_resolution_scale_x=2
