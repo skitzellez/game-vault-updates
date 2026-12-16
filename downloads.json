@@ -11,7 +11,7 @@
   "skitzellez/Cemu-GameVault gv-0.2.6.120": 135,
   "skitzellez/Cemu-GameVault gv-0.2.6.121": 59,
   "skitzellez/Cemu-GameVault gv-0.2.6.125": 318,
-  "skitzellez/Cemu-GameVault gv-0.2.7.147": 13,
+  "skitzellez/Cemu-GameVault gv-0.2.7.147": 18,
   "skitzellez/Dolphin-GameVault gv-1.1.9.103": 27,
   "skitzellez/Dolphin-GameVault gv-1.1.9.105": 32,
   "skitzellez/Dolphin-GameVault gv-1.1.9.107": 32,
@@ -104,7 +104,7 @@
   "skitzellez/RetroArch-GameVault gv-1.22.2.97": 21,
   "skitzellez/RetroArch-GameVault gv-1.22.2.98": 12,
   "skitzellez/RetroArch-GameVault gv-1.22.2.99": 20,
-  "skitzellez/RetroArch-GameVault gv-cheats-1": 258,
+  "skitzellez/RetroArch-GameVault gv-cheats-1": 268,
   "skitzellez/RetroArch-GameVault gv-cores-1": 0,
   "skitzellez/RetroArch-GameVault gv-top-1.22.2.166": 0,
   "skitzellez/RetroArch-GameVault gv-top-1.22.2.167": 0,
@@ -233,7 +233,7 @@
   "skitzellez/game-vault-android android-0.7.1": 0,
   "skitzellez/game-vault-android test-ps2-0.4.1": 0,
   "skitzellez/xbox-game-vault mac-setup-beta-1": 30,
-  "skitzellez/xbox-game-vault runtime-vclibs": 1723,
+  "skitzellez/xbox-game-vault runtime-vclibs": 1724,
   "skitzellez/xbox-game-vault test-0.16.1.347": 3,
   "skitzellez/xbox-game-vault test-0.16.1.416": 4,
   "skitzellez/xbox-game-vault test-0.16.1.419": 4,
@@ -410,8 +410,9 @@
   "skitzellez/xbox-game-vault v0.16.1.3042": 155,
   "skitzellez/xbox-game-vault v0.16.1.3102": 39,
   "skitzellez/xbox-game-vault v0.16.1.3107": 24,
-  "skitzellez/xbox-game-vault v0.16.1.3109": 194,
-  "skitzellez/xbox-game-vault v0.16.1.3203": 0,
+  "skitzellez/xbox-game-vault v0.16.1.3109": 197,
+  "skitzellez/xbox-game-vault v0.16.1.3203": 9,
+  "skitzellez/xbox-game-vault v0.16.1.3209": 0,
   "skitzellez/xbox-game-vault v0.16.1.323": 9,
   "skitzellez/xbox-game-vault v0.16.1.326": 31,
   "skitzellez/xbox-game-vault v0.16.1.328": 15,
@@ -577,8 +578,8 @@
   "skitzellez/xemu-uwp uwp-top-0.9.1018.96": 0
  },
  "totals": {
-  "all": 22841,
-  "emulators": 14109,
-  "gamevault": 8732
+  "all": 22869,
+  "emulators": 14124,
+  "gamevault": 8745
  }
 }
