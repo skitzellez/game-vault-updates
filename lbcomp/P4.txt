@@ -1,0 +1,587 @@
+0 and x		Robtek
+100 line maze	Roe Pipi	
+1010	Csabo	Legion of Doom
+1048 mini	Barry Flowers	
+10maze	Haegar	
+15 er puzzle	Eckhard Schultz	Tronic Verlag
+17 4	Peter Schwilk	Computer-Aktiv-Verlags
+2048	Csabo	Legion of Doom
+2048 9l	Csabo	Legion of Doom
+2048 octaluxe	Luca	Fantastic Italian Research Enterprise
+21	Unisoft	Unisoft
+21 es	Unisoft	Unisoft
+2d maze		Melbourne House
+3 d glooper	Supersoft	Audiogenic Software
+3 d oxo	Alpha Software	Alpha Software
+3 d pool	Pigmy	Pigmy
+3 d quasars	Solar Software	Solar Software
+3 d sakk	Fay Zsolt	Deltasoft
+3 d wanderer	Klaus Barri	DTB
+3 dimenzios sakk	Fay Zsolt	Deltasoft
+3 vet let		Deltasoft
+3d car race		Visiogame
+3d chess	Robot Software	Robot Software
+3d color maze	Angelo Motto	Gruppo Editoriale Jackson
+3d ghost chase		Tynesoft Computer Software
+3d grand master	Robot Software	Robot Software
+3d grandmaster	Robot Software	Robot Software
+3d maze		Tynesoft Computer Software
+3d time trek	David R. Gamon	Anirog Software
+3x16	HSO Software	
+4 4 sarok	Octasoft	Novotrade Magyarország
+4 gewinnt		Roth Software
+5g	Mad	Puls4r
+7up spot	Assassins	Assassins
+a 07	Bohdan R. Rau	Braintron Software
+a centenary of wimbledon	Gremlin Graphics	Gremlin Graphics
+a f ra s rja	Eberhardt Software	Eberhardt Software
+a ket zsivany	Janos Es Matyas Kalandja	
+a match	George Macrane	
+a voros baron		e v. - software bemutatja
+aardvark	Stephen R. Kellett	Bug-Byte Software
+abc puzzle	Erich	
+abilene killerkidd		Softwell
+abilitene killerkidd		Softwell
+ace 2	Cascade Games	Cascade Games
+ace air combat emulator	Cascade Games	Cascade Games
+aces up	BushRat	Thunderbirds
+acid flipper	M.C	Electronic Disaster Crew
+acidball	Gods of the Universe	Gods of the Universe
+acidflipper	M.C	Electronic Disaster Crew
+ack ack	Ian Davison	Microvalue
+ack ack attack	Ian Davison	Microvalue
+action blob	Permjot Valia	Sunshine Books
+adder hunting in the stone age	Litwr	
+adventure park	Assassins	
+adventures in time	Assassins	Psytronik Software
+adventures of buckaroo banzai across the 8th dimension	Adventure International	Adventure International
+aerial	Inufuto	Inufuto
+aeroblitz		Visiogame
+affen wurf	Andreas Polefka	Compute MIT
+affenwurf	Andreas Polefka	Compute MIT
+africa safari	Jason Hale	
+air attack	spotlessmind1975	spotlessmind1975
+air fire	A.W.-Soft	A.W-Soft
+air wolf		Angel-Soft
+airwolf	Elite Systems	Encore
+airwolf 2	Elite Systems	Encore
+airwolf basic		Angel-Soft
+airwolf ii	Elite Systems	Encore
+aknamez		Topy Soft
+aknamezo	Charlemagne	
+aladin	Markus Spohr	Computer-Aktiv-Verlags
+alex	DELTAsoft	Novotrade Magyarország
+alfred	Bernd Wielde	Tronic Verlag
+alien	Gameworx Software	Gameworx Software
+alien 8	A.C.G	
+alien attack	John P. Shay	Solar Software
+alien invasion		Kingsoft
+alien storm	spotlessmind1975	
+aliens the computer game	Mr. Micro	Electric Dreams Software
+alkimista	Charlemagne	Charlemagne
+alle negen		Courbois Software
+alligator moeras		Courbois Software
+alm cska	Lang Attila David	
+almacska	Lang Attila David	
+almat ra	Octasoft	Novotrade Magyarország
+almatura	Octasoft	Novotrade Magyarország
+alpha moonbase	Zoltán Kosa	
+alpha shuffle	Frank Bingley	
+alpharay	Plus4r	Psytronik Software
+apollo mission	Derek Reynolds	Tynesoft Computer Software
+apollo rescue	Derek Reynolds	Tynesoft Computer Software
+arena 3000	Rita Jay	Microdeal
+arkanoid	Assassins	
+arrow of death	Brian Howarth	Paxman Promotions
+arrow of death part 1	Brian Howarth	Paxman Promotions
+arthur noid	Mr Chip Software	Alternative Software
+astro plumber	Wayne Maw	Blue Ribbon Software
+atlantis		Anirog Software
+atomic mission	Scott Adams	Commodore Business Machines
+auf wiedersehen monty	Gremlin Graphics	U.S. Gold
+auriga	Keith Harvey	Players Software
+auto zone		Players Software
+autobahn		Tynesoft Computer Software
+axis	Anystone	Anystone
+baby berks	Jon Williams	Alpha Omega Software
+backgammon	Oasis Software	Oasis Software
+baker	BushRat	BushRat
+bandits at zero	Mr. Chip Software	Mastertronic
+battle	Ken Smith	Mastertronic
+battle star	Ian Davison	Tynesoft Computer Software
+battlestar	Ian Davison	Tynesoft Computer Software
+beach head	Anirog Software	U.S. Gold
+berks		CRL Group
+berks 3	Jon Williams	CRL Group
+berks 3 they re angry	Jon Williams	CRL Group
+berks iii	Jon Williams	CRL Group
+big mac	Tony Kelly	Mastertronic
+blagger	Alligata Software	Alligata Software
+blaze	Craig Douglas	Romik Software
+blip	Icon Design	Silverbird Software
+blitz 16		Visiogame
+blockbusters	Macsen Software	Macsen Software
+blockbusters gold run	Macsen Software	Macsen Software
+blockbusters goldrun	Macsen Software	Macsen Software
+bmx racer		Mastertronic
+bmx racers		Mastertronic
+bmx simulator	Codemasters	Codemasters
+bomb jack	The Conversion Company	Elite Systems
+bomb jack ii	Elite Systems	Encore
+bongo	Udo Gertz	Kingsoft
+booty	Kevin A. Moughtin	Firebird
+boss	Peaksoft	Alternative Software
+bounder and planet search	Gremlin Graphics	Gremlin Graphics
+brian clough s football fortunes	Cirrus Software	CDS Software
+bridge 4 0	Anco Software	Anco Software
+bridgehead	Jörg Dierks	Kingsoft
+bridgehead legionnaire 2	Jörg Dierks	Kingsoft
+bubble trouble	Richard Paul Jones	Players Software
+c16 compilation	Mr. Chip Software	Mastertronic
+c16 golf	Yes! Software	Yes! Software
+canoe slalom	Tynesoft Computer Software	Tynesoft Computer Software
+castle dracula adventure 5	Microdeal	Microdeal
+catacombs	Anirog Software	Anirog Software
+cave fighter		Bubble Bus Software
+central command	Paxman Promotions	Paxman Promotions
+championship wrestling	Octasoft	U.S. Gold
+chess	Andromeda Software	Armati
+chip factory	Supersoft	Audiogenic Software
+chipx	MCS	Kingsoft
+chipy	MCS	Kingsoft
+chopper war	Illusion Software	Illusion Software
+circus	Brian Howarth	Channel 8 Software
+classic adventure	Abersoft	Melbourne House
+classic bridge	Anco Software	Anco Software
+classic snooker	Anco Software	Anco Software
+climb it	Tynesoft Computer Software	Tynesoft Computer Software
+commando	Elite Systems	Elite Systems
+commodore 16 showcase		Commodore Business Machines (UK)
+commodore 16 starter pack		Commodore Business Machines (UK)
+control command	Paxman Promotions	Paxman Promotions
+cops n robbers		Atlantis Software
+corman	Commodore Business Machines (UK)	Commodore Business Machines (UK)
+crazy golf	Mr. Micro	Commodore Business Machines (UK)
+crillion	Oliver Kirwa	Kingsoft
+cruncher	Solar Software	Solar Software
+curse of rabenstein	Stefan Vogt	poly.play
+cuthbert enters the tombs of doom		Microdeal
+cuthbert in space		Microdeal
+cuthbert in the cooler		Microdeal
+cutthroats	Infocom	Infocom
+cyborg	Stephen Kellett	Rino Marketing
+daley thompson s star events		Ocean Software
+danger zone		Codemasters
+dark tower	Melbourne House	Melbourne House
+death or glory	Wise Owl Software	CRL Group
+death race 16	Atlantis Software	Atlantis Software
+death race c16	Atlantis Software	Atlantis Software
+death river	Optyx Software	Optyx Software
+dedalus 3d		Visiogame
+defence 16	Probe Software	Probe Software
+delta 16	AmerSoft	AmerSoft
+demolition	Kingsoft	Anco Software
+denis through the drinking glass	KiCHY	
+diagon	Bug-Byte Software	Bug-Byte Software
+diamond mine		Blue Ribbon Software
+diamond mine ii	Wise Owl Software	Blue Ribbon Software
+ding bat	Mr Chip Software	Mastertronic
+dingbat	Mr Chip Software	Mastertronic
+dirty den	Probe Software	Probe Software
+dizasterblaster	Mr. Chip Software	Americana Software
+dizzy dice		Players Software
+dork s dilemma	Micro Projects	Gremlin Graphics
+dr margo	Csabo	
+driller	Pigmy	
+droid one	Bug-Byte Software	Bug-Byte Software
+emerald mine	Jörg Dierks	Kingsoft
+emerald mine ii	Kingsoft	Kingsoft
+enigma	Commodore Business Machines (UK)	Commodore Business Machines (UK)
+escape from pulsar 7	Paxman Promotions	Adventure Soft
+european games	Tynesoft Computer Software	Tynesoft Computer Software
+exorcist	Mr. Micro	Commodore Business Machines (UK)
+exploits of fingers malone	British Software	Mastertronic
+fiends	Magnificent Seven	Alternative Software
+fighting warrior	Beam Software	Melbourne House
+finders keepers		Mastertronic
+fingers malone	British Software	Mastertronic
+fire ant	Commodore Business Machines (UK)	Commodore Business Machines (UK)
+fire galaxy	Kingsoft	Kingsoft
+firelab	New Multisoft	Tronic-Verlag
+flight path 737	Anirog Software	Anirog Software
+flight simulator zero 15	AVS	AVS
+flight zero 15	AVS	AVS
+flight zero one five	AVS	AVS
+football manager	Addictive Games	Addictive Games
+footballer of the year	Gremlin Graphics	Gremlin Graphics
+formula 1 simulator	Spirit Software	Mastertronic
+fortress underground	Jörg Dierks	Kingsoft
+frank bruno s boxing	Elite Systems	Encore
+frank bruno s world championship boxing	Elite Systems	Encore
+frenesis		Mastertronic
+fury	Kevin A. Moughtin	Firebird
+future knight	Gremlin Graphics	Gremlin Graphics
+future shock	The Art Crew	Tynesoft Computer Software
+g man		Codemasters
+galaxions	John P. Shay	Solar Software
+galaxy	Thomas Landgraf	Kingsoft
+ghost town	Udo Gertz	Kingsoft
+ghost town plus	Udo Gertz	
+ghosts n goblins	Elite Systems	Encore
+gnasher		Yes! Software
+gold run	Macsen Software	Macsen Software
+golden baton	Paxman Promotions	Adventuresoft
+goldrush		Firebird
+golf	Yes! Software	Yes! Software
+golf 16k	Yes! Software	Yes! Software
+grand master	Kingsoft	Audiogenic Software
+grand master chess	Kingsoft	Audiogenic Software
+grandmaster	Kingsoft	Audiogenic Software
+green beret	Imagine Software	Imagine Software
+gremlins	Adventure International	Adventure International
+gremlins the adventure	Adventure International	Adventure International
+grid trap	LiveWire Software UK	LiveWire Software UK
+gridrunner	Mucsi	
+gridtrap	LiveWire Software UK	LiveWire Software UK
+gullwing falcon		Gremlin Graphics
+gun law		Mastertronic
+gunlaw		Mastertronic
+gunslinger	Ian Davison	Tynesoft Computer Software
+guzzler	Andrew Challis	Players Software
+guzzler c16	Andrew Challis	Players Software
+gwnn		Mastertronic
+harbour attack	Mr. Micro	Commodore Business Machines (UK)
+harvey headbanger		Firebird
+heebie jeebies	Stuart Hall	LiveWire Software UK
+hektik		Mastertronic
+hercules	Wise Owl Software	The Power House
+hibernated 1 this place is death	Puddle Software	Puddle Software
+hide and seek	Applied Systems Knowledge	Commodore
+hitchhiker s guide to the galaxy	Infocom	Infocom
+hollywood poker	Golden Games	Players Software
+hopp it	Tynesoft Computer Software	Tynesoft Computer Software
+hoppit	Tynesoft Computer Software	Tynesoft Computer Software
+hulk	Adventure International	Americana Software
+hustler		Bubble Bus Software
+hyperforce		Ariolasoft
+icicle works	Doug Turner	Commodore Business Machines (UK)
+ifr	Academy Software	Academy Software
+ikari warriors	Elite Systems	Encore
+incredible hulk	Adventure International	Americana Software
+indoor soccer	Magnificent 7	Alternative Software
+indoor sports	DesignStar Consultants	Tynesoft Computer Software
+international karate	System 3 Software	Endurance Games
+into the deep	Probe Software	Firebird
+invaders	Arcadia Software	Arcadia Software
+invasion 2000 a d	Solar Software	Solar Software
+jack attack	Kevin Kieller	Commodore Business Machines
+jail break	Bug-Byte Software	Bug-Byte Software
+jerusalem	Microdeal	Microdeal
+jerusalem adventure 2	Microdeal	Microdeal
+jet set willy		Tynesoft Computer Software
+jet set willy ii		Tynesoft Computer Software
+jetbrix	Mr Chip Software	Gremlin Graphics
+joe blade 2	Players Software	Players Software
+joe blade ii	Players Software	Players Software
+joey	Wise Owl Software	Blue Ribbon Software
+jump jet	Anirog Software	Anirog Software
+jumper	BKP	BKP
+kaktus	Supersoft	Audiogenic Software
+kane		Mastertronic
+karate king	Kingsoft	Kingsoft
+karting grand prix	Kingsoft	Kingsoft
+kikstart	Mr Chip Software	Mastertronic
+kikstart off road simulator	Mr Chip Software	Mastertronic
+killapede	Players Software	Players Software
+king size		Robtek
+king size 50 games		Robtek
+knock out		Solar Software
+kung fu kid		Gremlin Graphics
+land it	Mocce	
+las vegas		Anirog Software
+las vegas video poker		Entertainment USA
+lawn tennis		Tynesoft Computer Software
+lazer 900	Yes! Software	Yes! Software
+league challenge	Hypa Hypa Designs	Atlantis Software
+leaper	Bug-Byte Software	Bug-Byte Software
+leapin louie	Commodore Computer (New Zealand)	Audiogenic Software
+legionnaire		Kingsoft
+lemmings	Csabo	
+letter match more or less	Midwest Software	Commodore
+letter sequences long and short	Midwest Software	Commodore
+liberator	Magnificent 7	Alternative Software
+loco co co	Illusion Software	Illusion Software
+loco coco	Illusion Software	Illusion Software
+locomotion	Commodore Business Machines (UK)	Commodore Business Machines (UK)
+lone survivor wacky painter	Tynesoft Computer Software	Tynesoft Computer Software
+lunar docking	Tynesoft Computer Software	Tynesoft Computer Software
+lunar landing	Tynesoft Computer Software	Tynesoft Computer Software
+magician s curse	Gremlin Graphics	Gremlin Graphics
+magicians curse	Gremlin Graphics	Gremlin Graphics
+mail trail	Razorsoft	RazorSoft
+major blink		CRL Group
+major blink berks 2		CRL Group
+maniax	Kingsoft	Kingsoft
+manic death chase		KnightSoft
+manic miner		Software Projects
+mansion adventure 1	Microdeal	Microdeal
+master chess	Phase Two Games	Mastertronic
+math games and word problems	Commodore Business Machines	Commodore Business Machines
+matrix and laserzone	LLamasoft	Ariolasoft
+mayhem	Mr. Micro	Commodore Business Machines (UK)
+mega zap	Razorsoft	RazorSoft
+megabolts	Mr Chip Software	Mastertronic
+megazap	Razorsoft	RazorSoft
+mercenary	Novagen Software	Novagen Software
+mercenary compendium edition	Paul Woakes	Novagen Software
+mercenary escape from targ the second city	Novagen Software	Novagen Software
+mercenary the second city	Novagen Software	Novagen Software
+meteorite	Solar Software	Solar Software
+mind benders	Commodore Electronics	Commodore Electronics
+mindbenders	Commodore Electronics	Commodore Electronics
+minipedes	Anthony Horwood	Anirog Software
+mission mars	Solar Software	Solar Software
+molecule man		Mastertronic
+monkey magic	Solar Software	Solar Software
+monty on the run	Gremlin Graphics	Gremlin Graphics
+moon buggy	Anirog Software	Anirog Software
+more adventures of big mac the mad maintenance man	Tony Kelly	Mastertronic
+mount vesuvius	Tynesoft Computer Software	Tynesoft Computer Software
+mr puniverse	Mr Chip Software	Mastertronic
+munch it	Tynesoft Computer Software	Tynesoft Computer Software
+mushroom mania	Arcadia Software	Arcadia Software
+my little pet	Roberto Ferro	
+myriad	Atlantis Software	Atlantis Software
+myriad 16	Atlantis Software	Atlantis Software
+netrun 2000	Justice Rampage	Firebird
+ninja	Gameworx Software	Dotsoft
+ninja master	Tron Software	Firebird
+ninja the quest for the statue	Gameworx Software	Dotsoft
+number builder	Applied Systems Knowledge	Commodore Business Machines (UK)
+number chaser	Applied Systems Knowledge	Commodore Business Machines (UK)
+oblido	Probe Software	Mastertronic
+olympiad	Tynesoft Computer Software	Tynesoft Computer Software
+olympic skier	Mr. Chip Software	Mr. Chip Software
+on cue		Mastertronic
+one man and his droid		Mastertronic
+operation hawaii	Golden Games	Golden Games
+operation red moon	Yes! Software	Yes! Software
+out on a limb	Anirog Software	Anirog Software
+p o d proof of destruction	Mr Chip Software	Mastertronic
+pacmania	Mr. Chip Software	Mr. Chip Software
+pancho	Commodore Business Machines (UK)	Commodore Business Machines (UK)
+panic penguin	Colosoftware	Tequila Sunrise Software
+panik	Atlantis Software	Atlantis Software
+panik 16	Atlantis Software	Atlantis Software
+paper boy	Kingsoft	Encore
+paperboy	Kingsoft	Encore
+pasta blasta	Arcadia Software	Arcadia Software
+petals of doom	Micro Projects	Gremlin Graphics
+petch	Colosoftware	Tequila Sunrise Software
+pets rescue	Psytronik Software	Psytronik Software
+phantom	Tynesoft Computer Software	Tynesoft Computer Software
+pharaoh s tomb	Magnificent 7	Magnificent 7
+pheenix	Ultra Soft	Alternative Software
+phil s adventure	Epy	
+pin point	Anco Software	Anco Software
+pirate adventure	Scott Adams	Commodore Business Machines
+pit	Doug Turner	
+pit arcade		Proky
+pixie pack	Commodore Business Machines (UK)	Commodore Business Machines (UK)
+pizza pete	Dog Rigby	Illusion Software
+planetfall	Infocom	Infocom
+pogo pete	Tynesoft Computer Software	Tynesoft Computer Software
+pottit	H.M.C.N	Romik Software
+powerball		Mastertronic
+project nova	Gremlin Graphics	Gremlin Graphics
+prospector pete	British Software	Mastertronic
+punchy	Mr. Micro	Commodore Business Machines (UK)
+purple turtles	Richard Moore	Commodore Business Machines (UK)
+questprobe featuring spider man		Adventure International
+questprobe featuring the hulk	Adventure International	Americana Software
+quick draw	Solar Software	Solar Software
+raffles	Tynesoft Computer Software	Tynesoft Computer Software
+raider	Razorsoft	RazorSoft
+rambo	Paolo Aimetti	Visiogame
+rambo 16	Paolo Aimetti	Visiogame
+reach for the sky	Micro Projects	Gremlin Graphics
+real stunt experts	Enigma Variations	Alternative Software
+real stuntman experts	Enigma Variations	Alternative Software
+reflex	Players Software	Players Software
+rescue from zylon		Gremlin Graphics
+return of rockman		Mastertronic
+rig attack	Tynesoft Computer Software	Tynesoft Computer Software
+robin to the rescue	Solar Software	Solar Software
+robo knight	U.S. Gold	Americana Software
+rock alley	Steven Fox	Street Games
+rockman		Mastertronic
+roller kong		Melbourne House
+roni 21	Unisoft	Unisoft
+room ten	CRL Group	CRL Group
+rooms of peril	Micro Projects	Gremlin Graphics
+rug rider	Gamesman	Pacific Tri Micro
+runner		Firebird
+rush n attack	Imagine Software	Imagine Software
+saboteur	Durell Software	Durell Software
+salvage	LiveWire Software UK	LiveWire Software UK
+sand stormer	RoePipi	BASIC 10Liner
+sandcastles and paramaths	Commodore Business Machines (UK)	Commodore Business Machines (UK)
+sandris	Rachy	Methabolix
+savage island	Adventure International	Tynesoft Computer Software
+savage island one	Adventure International	Tynesoft Computer Software
+savage island part one	Adventure International	Tynesoft Computer Software
+savage island part two	Adventure International	Tynesoft Computer Software
+savage island two	Adventure International	Tynesoft Computer Software
+scooby doo	Elite Systems	Elite Systems
+scott adams scoops	Adventure International	Master Games
+scramble	Csabo	
+scramble arcade	Csabo	
+sea strike		RazorSoft
+sgt helmet zero	Assassins	Assassins
+shapes and patterns group it	Midwest Software	Commodore
+shark	Mr. Micro	Firebird
+shark attack	Mr. Micro	Firebird
+shoot it	Tynesoft Computer Software	Tynesoft Computer Software
+sir knight	Tynesoft Computer Software	Tynesoft Computer Software
+skelby	Yes! Software	Yes! Software
+skramble	Anirog Software	Anirog Software
+skull island	Softgold	Dotsoft
+sky hawk	Bitterne Software	Bug-Byte Software
+skyhawk	Bitterne Software	Bug-Byte Software
+slippery sid	Citisoft	Citisoft
+snooker and pool	Gremlin Graphics	Gremlin Graphics
+soccer boss	Peaksoft	Alternative Software
+solo	Bug-Byte Software	Bug-Byte Software
+sorcerer of claymorgue castle	Adventure International	Adventure International
+space escort	Atlantis Software	Atlantis Software
+space fiends	Magnificent Seven	Alternative Software
+space freeks	Solar Software	Solar Software
+space invaders	Arcadia Software	Arcadia Software
+space mission	Probe Software	Firebird
+space pilot	Kingsoft	Kingsoft
+space sweep and invaders		Commodore Business Machines (UK)
+spectipede		Mastertronic
+speed king		Mastertronic
+spider man		Adventure International
+spiky harold	Simon Sorsbie	Firebird
+split personalities	Ernieware	Domark
+splitz	Alpha Omega Software	The Power House
+spore		Bulldog Software
+sprungbereit	Tynesoft Computer Software	Tynesoft Computer Software
+spy vs spy	First Star Software	Tynesoft Computer Software
+sqij	The Power House	The Power House
+squirm	Tony Kelly	Mastertronic
+star commander	Anirog Software	Anirog Software
+star force nova		Mastertronic
+starburst	Tony Takoushi	Ariolasoft UK
+starburst a walk on the wild side	Tony Takoushi	Ariolasoft UK
+starcross	Infocom	Infocom
+starforce nova		Mastertronic
+starlite 1	Yes! Software	Yes! Software
+starter chess	Andromeda Software	Armati
+stellar wars and blitz	Commodore Business Machines (UK)	Commodore Business Machines (UK)
+steve davis snooker		CDS Software
+storm	Binary Design	Mastertronic
+strange odyssey	Scott Adams	Commodore Business Machines
+strawberry fields	Frank Bingley	EMAP
+street olympics		Mastertronic
+strip poker a sizzling game of chance	Artworx Software Company	Anco Software
+strip poker ii plus	Anco Software	Anco Software
+suicide run	John P. Shay	Solar Software
+summer events	Udo Gertz	Kingsoft
+sun star	CRL Group	CRL Group
+super gran	Tynesoft Computer Software	Tynesoft Computer Software
+super gran the adventure	Adventure International	Tynesoft Computer Software
+superman the game	First Star Software	Prism Leisure
+survivors		Atlantis Software
+suspect	Infocom	Infocom
+suspended	Infocom	Infocom
+suspended a cryogenic nightmare	Infocom	Infocom
+sword of destiny	Micro Projects	Gremlin Graphics
+tablets of hippocrates	Fawkes Computing	Fawkes Computing
+tank attack	Solar Software	Solar Software
+task force	Players Software	Players Premier
+taskforce	Players Software	Players Premier
+tazz	Bubble Bus Software	Bubble Bus Software
+ten little indians	Adventure Soft	Paxman Promotions
+terra cognita	Richard Darling	Codemasters
+terra nova	Anco Software	Anco Software
+thai boxing	Anco Software	Anco Software
+thermo nuclear war games	Gameworx Software	Dotsoft
+thrust	Lynsoft UK	Firebird
+time machine	Adventure Soft	Paxman Promotions
+timeslip	Jon Williams	Byte Back
+tom thumb	Udo Gertz	Kingsoft
+tomb of tarrabash	Commodore Computer (New Zealand)	Audiogenic Software
+tomcat	David M. Broad	Players Software
+topo dracula	Time Traveler 79	Time Traveler 79
+torpedo alley		Firebird
+torpedo run	Citisoft	Citisoft
+torpedorun	Citisoft	Citisoft
+tower of evil	Thorn EMI	Alternative Software
+trailblazer	Mr Chip Software	Gremlin Graphics
+treasure hunter		Solar Software
+treasure island	Mr. Micro	Commodore Business Machines (UK)
+trivia u k	Anirog Software	Anirog Software
+trizons	Bubble Bus Software	Bubble Bus Software
+tube runner		Gremlin Graphics
+tutti frutti	Mr Chip Software	Mastertronic
+twin kingdom valley	Trevor Hall	Bug-Byte Software
+tycoon tex	Micro Projects	Gremlin Graphics
+typing professor	Commodore Educational Software	Commodore Educational Software
+ultimate adventure 4	Microdeal	Microdeal
+uxb	Commodore	Commodore
+varmit	Howlin MAD	Players Software
+vegas jackpot	Mr Chip Software	Mastertronic
+video classics	Icon Design	Silverbird Software
+video meanies		Mastertronic
+video poker		Entertainment USA
+viduzzles	Camelot	Commodore Electronics
+vigy zz alex	DELTAsoft	Novotrade Magyarország
+voidrunner hellgate	LLamasoft	Ariolasoft UK
+vox	Tynesoft Computer Software	Tynesoft Computer Software
+waffenslinger	Ian Davison	Tynesoft Computer Software
+water grand prix	Tynesoft Computer Software	Tynesoft Computer Software
+water grandprix	Tynesoft Computer Software	Tynesoft Computer Software
+waxworks	Adventure Soft	Paxman Promotions
+way of the exploding fist	Beam Software	Melbourne House
+way of the tiger	Gremlin Graphics	Gremlin Graphics
+what s next letters and numbers	Midwest Software	Commodore
+what s next letters what s next numbers	Midwest Software	Commodore
+who dares wins ii	Tynesoft Computer Software	Alternative Software
+williamsburg adventure 3	Microdeal	Microdeal
+wimbledon	Gremlin Graphics	Gremlin Graphics
+winter events	Udo Gertz	Kingsoft
+winter olympiade	Udo Gertz	Kingsoft
+winter olympics	Tynesoft Computer Software	Tynesoft Computer Software
+witness	Infocom	Infocom
+wizard and the princess	Melbourne House	Melbourne House
+wizard of wor	Csabo	
+wizard of wor classic	Csabo	
+wolf pack	Illusion Software	Illusion Software
+world cup	Arctic Computing	Artic Computing
+world cup carnival	Artic Computing	U.S. Gold
+world series baseball	Ocean Software	Imagine Software
+wu lung	Andreas Petrausch	Computer Soft Jonigk
+xadium	Mr Chip Software	Mastertronic
+xargon s revenge	Micro Projects	Gremlin Graphics
+xargon wars		Gremlin Graphics
+xcellor 8	Patrick Strassen	Gremlin Graphics
+xcellor8	Patrick Strassen	Gremlin Graphics
+xplode man	Assassins	Assassins
+xzap	Commodore Business Machines (UK)	Commodore Business Machines (UK)
+yie ar kung fu	Imagine Software	Imagine Software
+zagan warrior	Bug-Byte Software	Bug-Byte Software
+zap em	Tynesoft Computer Software	Tynesoft Computer Software
+zapp em	Tynesoft Computer Software	Tynesoft Computer Software
+zip		Bug-Byte Software
+zodiac		Anirog Software
+zolyx	Firebird	Firebird
+zonal control	Paxman Promotions	Paxman Promotions
+zone control	Paxman Promotions	Paxman Promotions
+zork i	Infocom	Infocom
+zork i the great underground empire	Infocom	Infocom
+zork ii	Infocom	Infocom
+zork ii the wizard of frobozz	Infocom	Infocom
+zork iii	Infocom	Infocom
+zork iii the dungeon master	Infocom	Infocom

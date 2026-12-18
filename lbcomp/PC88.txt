@@ -1,0 +1,1368 @@
+1000	LOG	LOG
+1000 nen koku	LOG	LOG
+1000nen oukoku	LOG	LOG
+177	Macadamia Soft	dB-Soft
+1942	Capcom	ASCII
+3 d golf simulation	T&E Soft	T&E Soft
+4th unit	Data West	Data West
+4th unit 2	Data West	Data West
+4th unit 3 dual targets	Data West	Data West
+4th unit 4 zero	Data West	Data West
+4th unit act 3 dual targets	Data West	Data West
+4th unit act 4 zero	Data West	Data West
+7 narabe	Sailsoft	
+88		System Soft
+a e	Programmers-3	Comptiq
+a i r anti intruder rangers	Quasar Soft	Quasar Soft
+a ressha de ikou	Artdink	Artdink
+abunai josei shinrigaku nyuumon	FairyTale	FairyTale
+abunai tengu densetsu	Alice Soft	Alice Soft
+abyss	Humming Bird Soft	Humming Bird Soft
+abyss ii tears of emperor	Humming Bird Soft	Humming Bird Soft
+abyss ii teiou no namida	Humming Bird Soft	Humming Bird Soft
+acrojet	MicroProse	SystemSoft
+ad and d heroes of the lance	Opera House	Pony Canyon
+adrenalin connection	Amorphous	Victor Interactive
+advanced dungeons and dragons heroes of the lance	Opera House	Pony Canyon
+advanced fantasian quest for lost sanctuary	Xtalsoft	XTALSOFT
+adventure in incognito house	Enix	Enix
+adventure land	Starcraft	StarCraft
+again	Enix	Enix
+aggress	Riverhill Soft	Riverhill Soft
+agni no ishi	Humming Bird Soft	Humming Bird Soft
+aguni no ishi	Humming Bird Soft	Humming Bird Soft
+air	Quasar Soft	Quasar Soft
+aki to tsukasa no fushigi no kabe	New System House Oh!	New System House Oh!
+akujo densetsu ii sailor fuku rhapsody	Dott Kikaku	Dott Kikaku
+akujo kamakiri	CSK Research Institute	CSK Research Institute
+albatross	Telenet Japan	Telenet Japan
+alfaim	Zainsoft	Zainsoft
+algeese no tsubasa	Kogado Studio	Kogado Studio
+ali baba	Quality Software	StarCraft
+alice	PSK	PSK
+alice adventures in wonderland	PSK	PSK
+alice tachi no gogo vol 1	System House Oh!	System House Oh!
+all cast star trek	M. Kasuya	Compac
+alley cat	Synapse Software	Kemco
+alpha	Square	Square
+alphos	Random House	Enix
+amanxas	Soft Plan	Soft Plan
+amazon gakujutsu tanken	Penguin Software	StarCraft
+amazones no hihou	Studio Lime	Studio Lime
+amazoness no hihou	Studio Lime	Studio Lime
+american truck	Telenet Japan	Telenet Japan
+ancient art of war	Evryware	Brøderbund
+ancient ys vanished	Nihon Falcom	Nihon Falcom
+angel hearts	Elf	elf
+angelus		Enix
+angelus akuma no fukuin		Enix
+ankokujo	Random House	Enix
+aoi uchuu no bouken	Leben Pro	Leben Pro
+aoki ookami to shiroki mejika	Koei	Koei
+aoki ookami to shiroki mejika genchou hishi	Koei	Koei
+aoki ookami to shiroki mejika genghis khan	Koei	Koei
+aploon	TOSE	Phoenix
+apple club 1	FairyTale	FairyTale
+apple club 2	FairyTale	FairyTale
+apploon	TOSE	Phoenix
+archon	Intertex	Bullet-Proof Software
+archon the light and the dark	Intertex	Bullet-Proof Software
+arcshu kagerou no jidai o koete	Telenet Japan	Telenet Japan
+arctic	Artdink	Artdink
+arctic active rail playing game	Artdink	Artdink
+arcus	Telenet Japan	Telenet Japan
+arcus ii silent symphony	Telenet Japan	Telenet Japan
+arcush kagerou no jidai o koe te	Telenet Japan	Telenet Japan
+arfgaldt	ASCII	ASCII
+argo	Kure Software Koubou	Kure Software Koubou
+arguice no tsubasa youka ankoku hen	Kogado Studio	Kogado Studio
+arion	ASCII	ASCII
+arkanoid	Taito	Taito
+arks road	Winky Soft	Winky Soft
+arrange ball	Pony Canyon	Pony Canyon
+ascend	Inufuto	Inufuto
+ashe	Quasar Soft	Quasar Soft
+ashe legend of toma	Quasar Soft	Quasar Soft
+assorted friendship	UII Software	UII Software
+asteka	Nihon Falcom	Nihon Falcom
+asteka ii taiyou no shinden	Nihon Falcom	Nihon Falcom
+asteroid belt	Takanari Suzuki	Compac
+attack hiroko chan	Champion Soft	Champion Soft
+axiom	Koei	Koei
+ay 1 fortress solomon		ASCII
+ay 2 orion 80	Akira Takeuchi	ASCII
+ayumi	Game Technopolis	Game Technopolis
+az 1 flight simulator		ASCII
+aztec	Datamost	Comptiq
+babylon	Xtalsoft	XTALSOFT
+back to the future adventure	Data West	Pony Canyon
+backgammon	Tecno Soft	Technosoft
+balance of power	Naota Ishikawa	ASCII
+ball panicker		Pony Canyon
+balloon fight	Nintendo	Hudson Soft
+baltic kantai o oe	CSK Research Institute	CSK Research Institute
+baltic kantai wo oe	CSK Research Institute	CSK Research Institute
+bandit kings of ancient china	Koei	Koei
+barbatus no majo	Artec	Artec
+bastard special	XAIN	XAIN
+batten tanuki no daibouken	Tecno Soft	Tecno Soft
+battle bunny girl		Tsukka
+battle bunnygirl		Tsukka
+battle entry	Studio K2	Studio K2
+battle mecha xabungle blue gale part 1	Pony Canyon	Pony Canyon
+battle skin panic	Gainax	TAKERU
+battle skin panic zenra senshi	Gainax	TAKERU
+belloncho series 1 body inspection in belloncho girl s high school version	HARD	HARD
+belloncho shintai kensa	HARD	HARD
+berserkers front gaiden 3	Turning Point Software	Turning Point Software
+big oil king	Brain Media	Brain Media
+bishoujo baseball gakuen	Pasoket	Pasoket
+bishoujo noriko	New System House Oh!	New System House Oh!
+bishoujo noriko part 1	New System House Oh!	New System House Oh!
+bishoujo shashinkan bangai hen outside story	HARD	HARD
+bishoujo shashinkan iii photo club	HARD	HARD
+bishoujo shashinkan moving school	HARD	HARD
+bishoujo shashinkan out side story	HARD	HARD
+bishoujo shashinkan series part iii photo club kyoufu no yakatahen	HARD	HARD
+bishoujo shashinkan studio cut	HARD	HARD
+bishoujo shasinkan kyoufu no yakata hen	HARD	HARD
+bishoujo shasinkan moving school	HARD	HARD
+bishoujo shasinkan outside story	HARD	HARD
+bishoujo shasinkan studio cut	HARD	HARD
+black bass	Another	Hot-B
+black onyx	Bullet-Proof Software	Bullet-Proof Software
+blackpool no tsurugi		StarCraft
+blackpoole no tsurugi		StarCraft
+blade of blackpoole		StarCraft
+blue mint	Caramel Ribbon	Caramel Ribbon
+blue moon story		Dod Kikaku
+blue moon story part i		Dod Kikaku
+bokosuka wars	Y. Takahashi	ASCII
+bomb jack	Welcomecat	Softbank
+bomber man	Hudson Soft	Hudson Soft
+bouken roman		SystemSoft
+boukenshatachi kenja no yuigon	ASCII	ASCII
+boulder dash		Comptiq
+bra bra	CSK Research Institute	CSK Research Institute
+breeze	ASCII	ASCII
+bruce lee	Comptiq	Comptiq
+bu u ma	Pax Softnica	Pax Softnica
+bubblegam crisis		Cross Media Soft
+bubblegum crisis crime wave		Cross Media Soft
+burai joukan	Riverhill Soft	Riverhill Soft
+burning point	Enix	Enix
+byakuya monogatari	East Cube	East Cube
+byouin	PSK	PSK
+cabala no himitsu	Zenryuutsuu	Zenryuutsuu
+can can bunny	Cocktail Soft	Cocktail Soft
+can can bunny superior	Cocktail Soft	Cocktail Soft
+cannon ball	Hudson Soft	Hudson Soft
+cannon ball 2	Pony Canyon	Pony Canyon
+cannon ball run ii	Pony Canyon	Pony Canyon
+cannonball 2	Pony Canyon	Pony Canyon
+carbo		Compac
+carigraph construction		SystemSoft
+carmine	Micro Cabin	Micro Cabin
+casablanca ni ai o	Thinking Rabbit	Thinking Rabbit
+casablanca ni ai wo	Thinking Rabbit	Thinking Rabbit
+castle	ASCII	ASCII
+castle excellent	ASCII	ASCII
+cd takarabako	NEC	NEC
+ch tty	System Sacom	System Sacom
+chack n pop	Carry Lab	Nidecom Soft
+champion prowres special	Micronet	Micronet
+championship lode runner	SystemSoft	SystemSoft
+chaos angels	ASCII	ASCII
+chatty	System Sacom	System Sacom
+checker flag		Enix
+chiky senshi rayieza	Enix	Enix
+chikyuu senshi rayieza	Enix	Enix
+chitei tanken	Koei	Koei
+choplifter	Coleco	SystemSoft
+choro q holiday puzzle	Kogado Studio	Takara
+choroq holidays puzzle	Kogado Studio	Takara
+chotto meitantei	Champion Soft	Champion Soft
+chotto meitantei misa chan monogatari series	Champion Soft	Champion Soft
+chou bishoujo densetsu croquis	Pinky Soft	Pinky Soft
+choujikuu yousai macross countdown	AlexBros	Bothtec
+choujin locke		Pony Canyon
+chousenshi zaider	Cosmos Computer	Cosmos Computer
+christine	PSK	PSK
+cinderella perudue	Studio Angel	Zenryuutsuu
+city fight	Pony Canyon	Pony Canyon
+cluju	Xainsoft	Xainsoft
+cockpit	Compac	Compac
+columns	SystemSoft	SystemSoft
+combat		Koei
+combat simulator battle gorilla	Xtalsoft	XTALSOFT
+commando	Capcom	ASCII
+computer city zenon	Dempa Shimbunsha	Dempa Shimbunsha
+computer the golf	Nihon Falcom	Nihon Falcom
+comsight	Tecno Soft	Tecno Soft
+coron		ASCII
+corridor	Koei	Koei
+cosmic psycho	Cocktail Soft	Kirara
+cosmic psyco	Cocktail Soft	Kirara
+cosmic soldier	Kogado Software Products	Kogado Software Products
+cosmic soldier 2 psychic war	Kogado Software Products	Kogado Software Products
+cosmic soldier psychic war	Kogado Software Products	Kogado Software Products
+cosmo angel	PSK	PSK
+cosmo cross	Xtalsoft	XTALSOFT
+cosmo mutar	T&E Soft	T&E Soft
+cosmo saint leaza		TAKERU
+cosmos club	JAST	Jast
+courageous perseus	Cosmos Computer	Cosmos Computer
+cranston manor	Sierra	StarCraft
+craze	Heart Soft	Heart Soft
+crazy climber		Compac
+crazy land		Pax Softnica
+cream lemon star trap	JAST	Fairy Dust
+crimson	Xtalsoft	XTALSOFT
+crimson ii	Xtalsoft	XTALSOFT
+crimson iii	Xtalsoft	XTALSOFT
+crisis		Jast
+crisis mountain	Programmers-3	Comptiq
+cruise chaser blassty	Square	Square
+crux		Compac
+crystal dream	Striker	Striker
+crystal dream ii ma no gen ei	Striker	Striker
+crystal dream ii maou no genei	Striker	Striker
+crystal prison	Bothtec	Bothtec
+cuby panic	Game Arts	ASCII
+cuby pannic	Game Arts	ASCII
+cyberblock metal orange	Cybertech Custom	Cybertech Custom
+cybernetic hi school	Gainax	Gainax
+cybernetic hi school 3	Gainax	Gainax
+cybernetic hi school part 2 highway buster	Gainax	Gainax
+cybernetic hi school part 3 gunbuster	Gainax	Gainax
+cyclopes crusher and waterman		Pony Canyon
+cygnus	HARD	HARD
+d	TechnoSoft	Technosoft
+d p s dream program system	Alice Soft	Alice Soft
+dagger of kamui		Comptiq
+dai sekiyuou the big oil king	Brain Media	Brain Media
+daidassou	Carry Lab	Carry Lab
+daikoukai jidai	Koei	Koei
+daisenryaku 88	SystemSoft	SystemSoft
+daisenryaku ii campaign version	SystemSoft	SystemSoft
+daiva story 1 flames of vlitra	T&E Soft	T&E Soft
+danchi zuma no yuuwaku	Koei	Koei
+dark crystal	Sierra	StarCraft
+dark shrine	Ramble Dots	Ramble Dots
+das boot	Koei	Koei
+dasshutsu y ki no jukai nehan no mori	CSK Research Institute	CSK Research Institute
+dasshutsu youki no jukai nehan no mori	CSK Research Institute	CSK Research Institute
+datenshi kyouko	New System House Oh!	New System House Oh!
+datenshi kyouko part 1	New System House Oh!	New System House Oh!
+david s midnight magic	SystemSoft	SystemSoft
+day dream	Cross Media Soft	Victor Interactive
+de ja	Elf	elf
+death trap	Square	Square
+death trap ii will	Square	Square
+demon crystal	YMCAT	Dempa Shimbunsha
+demon crystal 2 knither	YMCAT	Dempa Shimbunsha
+demon roulette		Takara
+demons ring	Nihon Falcom	Nihon Falcom
+denno gakuen iii top o nerae	Gainax	Gainax
+dennou gakuen	Gainax	Gainax
+dennou gakuen 2 cybernetic hi school part 2 highway buster	Gainax	Gainax
+dennou gakuen cybernetic hi school	Gainax	Gainax
+dennou gakuen ii highway buster	Gainax	Gainax
+dennou suikoden	Gamu	Hot-B
+derringer	Clest	Jast
+dessert	Queen Soft	Queen Soft
+destruction gekan	Soft Studio Wing	Soft Studio Wing
+destruction joukan	Soft Studio Wing	Soft Studio Wing
+dezeni land	Hudson Soft	Hudson Soft
+dezeni world	Hudson Soft	Hudson Soft
+diable de laplace	Humming Bird Soft	Humming Bird Soft
+dig dug	Dempa Shimbunsha	Dempa Shimbunsha
+digan no maseki	Artec	Artec
+digital devil monogatari megami tensei	Telenet Japan	Telenet Japan
+digital devil story megami tensei	Telenet Japan	Telenet Japan
+dimensional fighter epsilon 3	Bullet-Proof Software	Bullet-Proof Software
+dinosaur	Nihon Falcom	Nihon Falcom
+dione	Hudson Soft	Hudson Soft
+dios	Zainsoft	Zainsoft
+director monogatari	Cross Media Soft	Victor Interactive
+disk bunko 1 motoko hime adventure	Tatsumi Publishing	Tatsumi Publishing
+dna	Himitsu Kessha KID	Gray
+doki doki card league	Great	Great
+doki doki shutter chance	Elf	elf
+doki doki shutter chance betsu uri data shuu	Elf	elf
+dokkin minako sensei	Tect House	Tect House
+dokuron no yakata	Enix	Enix
+doll paragon sexa doll	Heart Soft	Heart Soft
+dome	System Sacom	System Sacom
+don juan	dB-SOFT	dB-Soft
+donkey gollira	Tsukumo Denki	Tsukumo Denki
+donkey gorilla	Tsukumo Denki	Tsukumo Denki
+donkey kong 3 dai gyakushuu	Hudson Soft	Hudson Soft
+donkey kong 3 the great counterattack	Hudson Soft	Hudson Soft
+door door	Koichi Nakamura	Enix
+door door mk2	Chunsoft	Enix
+door door mkii	Chunsoft	Enix
+door maze	Policy	Policy
+dororo jigoku emaki no shou	Quasar Soft	Quasar Soft
+doukeshi satsujin jiken	Thinking Rabbit	Thinking Rabbit
+doukyou kaisou densetsu	CSK Research Institute	CSK Research Institute
+dr masuikai	Champion Soft	Champion Soft
+dragon and princess	Koei	Koei
+dragon buster	Namco	Enix
+dragon city x shitei	Fairytale X-Shitei	Kirara
+dragon eyes	Game Technopolis	Game Technopolis
+dragon eyes the space opera dragon eyes	Game Technopolis	Game Technopolis
+dragon knight	Elf	elf
+dragon knight ii	Elf	elf
+dragon lair		Fugen Electronics
+dragon princess meikyuu no madoushi	View Tech Soft	Pasoket
+dragon slayer	Nihon Falcom	Nihon Falcom
+dragon slayer eiy densetsu ii	Nihon Falcom	Nihon Falcom
+dragon slayer the legend of heroes	Nihon Falcom	Nihon Falcom
+dragon slayer the legend of heroes ii	Nihon Falcom	Nihon Falcom
+dragoon armor for adult	FairyTale	FairyTale
+dream girl sayaka	Bond Soft	Pascal II
+dream land	Harrow Software	Micro Cabin
+dreamy town majo sandra	Great	Great
+drol	Soft Pro	Soft Pro
+dual targets the 4th unit act 3	Data West	Data West
+duel	Kure Software Koubou	Kure Software Koubou
+dungeon	Koei	Koei
+dungeon buster ex plores	Great	Great
+dwelling	Cross Media Soft	Victor Interactive
+dynamite bowl	Softvision	Toshiba-EMI
+earth defense force	Artdink	Artdink
+eggy	Bothtec	Bothtec
+eidolon	P.A.W. Software	Pony Canyon
+eiyuu densetsu saga	Micro Cabin	Micro Cabin
+eiyuu yamato takeru	Login Soft	ASCII
+el dorado denki		Enix
+elevator action	Carry Lab	Nidecom Soft
+elthlead	NCS	NCS
+emerald densetsu	New System House Oh!	New System House Oh!
+emerald dragon	Glodia	Basho House
+emmy	Kogado Studio	ASCII
+emmy ii	Kogado Studio	ASCII
+endan genpei souranki irohanihoheto	Studio Angel	Zenryuutsuu
+erika	JAST	Jast
+escape from rungistan	Sirius Software	StarCraft
+europe sensen	Koei	Koei
+europe taisen		ASCII
+ever green	Lotus Roots	Lotus Roots
+evil stone	Studio Angel	Zenryuutsuu
+excitebike	Hudson Soft	Hudson Soft
+exective he no michi	Champion Soft	Champion Soft
+executive e no michi	Champion Soft	Champion Soft
+exile hakai no guuzou	Renovation Game	Telenet Japan
+exterlien	D.O	D.O
+f 15 strike eagle	MicroProse	SystemSoft
+f2 grand prix	Carry Lab	Carry Soft
+faara no jikekkai	Heart Soft	Heart Soft
+fairie s residence	Champion Soft	Champion Soft
+fala no jikekkai	Heart Soft	Heart Soft
+fan fun		Enix
+fangs the saga of wolf blood	Enix	Enix
+fantasian	Xtalsoft	XTALSOFT
+fathoms 40		Comptiq
+feirie s residence	Champion Soft	Champion Soft
+final crisis	Techno Grard	Techno Grard
+final crisis terrestrial defense police	Techno Grard	Techno Grard
+final lolita	PSK	PSK
+final lolita darkside of software	PSK	PSK
+final zone wolf	Telenet Japan	Telenet Japan
+fire crystal	Bullet-Proof Software	Bullet-Proof Software
+fire hawk thexder the second contact	Game Arts	Game Arts
+fire house	Tsukumo	Tsukumo
+five sweet dream	Great	Great
+flappy	dB-SOFT	dB-Soft
+flicky	Micronet	Micronet
+flight simulator		ASCII
+flight simulator with torpedo attack	Sublogic	Sublogic
+floppy bunko 14 sadistic gamers syndrome episode 1	Sixteens	Arkham Products
+floppy bunko 24 sadistic gamers syndrome episode 2	Sixteens	Arkham Products
+flying ace	Kiya Overseas Industry	CSK Research Institute
+formation z	Jaleco	Nippon Dexter
+forsice	Brain Computer	Brain Computer
+foxy	Elf	elf
+front line	Carry Lab	Nidecom Soft
+fruit cocktail	Cocktail Soft	Kirara
+fruit panic	Pony Canyon	Pony Canyon
+fruits fields	Compac	Compac
+fukashigi denshou kabara no himitsu	Zenryuutsuu	Zenryuutsuu
+funhouse mystery	Starcraft	StarCraft
+funky monkey	Policy	Policy
+g senryaku	K2 Staff	Great
+g senryaku sf adult slg	K2 Staff	Great
+gaia no monshou	NCS	NCS
+gaiflame	Masaya	NCS
+gakuen monogatari	Great	Great
+gal force eternal story	Scaptrust	Scaptrust
+gal wars kyapi kyapi run	Technopolis Soft	Technopolis Soft
+galactic wars	Nihon Falcom	Nihon Falcom
+galactron	Brain Media	Brain Media
+galaxian	Dempa Shimbunsha	Dempa Shimbunsha
+galaxy wars		Tsukumo Soft
+galf stream	XAIN	XAIN
+galf streem	XAIN	XAIN
+gall force	Scaptrust	Scaptrust
+gall force sousei no jokyoku	Scaptrust	Scaptrust
+galppo club	Micro Cabin	Micro Cabin
+gals wars kyapikyapirun	Technopolis Soft	Technopolis Soft
+gambler jiko chuushin ha 2 jishou kyougou janshi hen	Yellow Horn	Game Arts
+gambler jiko chuushinha	Game Arts	Game Arts
+gambler jiko chuushinha 2	Yellow Horn	Game Arts
+gambler jiko chuushinha 3	Yellow Horn	Game Arts
+gambler jiko chuushinha mahjong puzzle collection	Game Arts	Game Arts
+gamma 5	Kure	Denpa Shinbunsha
+gandhara	Enix	Enix
+gandhara buddha no seisen	Enix	Enix
+gaudi barcelona no kaze	Telenet Japan	Telenet Japan
+gegege no kitarou	Bandai	Bandai
+gekisen minami taiheiyou		Enix
+gemstone warrior	Paradigm Creators	StarCraft
+genesis	Square	Square
+genesis beyond the revelation	Square	Square
+genji	Gamu	Hot-B
+genma taisen	Pony Canyon	Pony Canyon
+genmu no shiro	Champion Soft	Champion Soft
+giant gorg		ASCII
+ginga eiyuu densetsu	Microvision	Bothtec
+ginga eiyuu densetsu ii	Bothtec	Bothtec
+ginga eiyuu densetsu ii dx kit	Bothtec	Bothtec
+ginga eiyuu densetsu powerup and scenario shuu	Quest	Bothtec
+ginga eiyuu densetsu powerup and scenarios	Quest	Bothtec
+ginga o sukue	Raven Soft	Telenet Japan
+girls paradise rakuen no tenshitachi	Great	Great
+godzilla	Toho	Toho
+gokudou jintori	Micronet	Micronet
+gokuraku tengoku omemie no maki	Shanbara	Shanbara
+golf	Hudson Soft	Hudson Soft
+golf kiyapi kiyapi run	Technopolis Soft	Technopolis Soft
+golf kyou	Hudson Soft	Hudson Soft
+golgo 13	Pony Canyon	Pony Canyon
+golgo 13 moretti ichizoku zansatsu jiken	Pony Canyon	Pony Canyon
+golques	DataWest	DataWest
+goonies	Konami	Konami
+gradius	Konami	Konami
+gram cats	Dott Kikaku	Dott Kikaku
+graphic mahjong		Compac
+grobda	Dempa Shimbunsha	Dempa Shimbunsha
+gruppe	SPS	SPS
+gucchan bank	Softbank	Softbank
+guin saga hyoutou no kamen	JAST	Victor Interactive
+gumball		Enix
+gunship	MicroProse	MicroProse
+gunship the helicopter simulation	MicroProse	MicroProse
+gutchan bank	Softbank	Softbank
+gyaruppo club	Micro Cabin	Micro Cabin
+gyrodine	Crux	Nidecom Soft
+hacchake ayayo san	HARD	HARD
+hacchake ayayo san 2 ikenai holiday	HARD	HARD
+hacker	Activision	Pony Canyon
+hadou no hyouteki	Soft Studio Wing	Soft Studio Wing
+haja no fuuin	Kogado Software Products	Kogado Software Products
+haja taisei dangai	Technopolis Soft	Technopolis Soft
+haja taisei dangaioh	Technopolis Soft	Technopolis Soft
+haja taisei dangaiou	Technopolis Soft	Technopolis Soft
+hammer break	J&P	Apollo Technica
+hana sangen	Studio Offside	Studio Offside
+hanafuda kyou	Hudson Soft	Hudson Soft
+hang on	Pax Softnica	Pax Softnica
+hanseimei senki andorogynus	Telenet Japan	Telenet Japan
+harajuku after dark	Kogado Studio	Kogado Studio
+harakiri	Game Arts	Game Arts
+hard graphics soushuu hen	HARD	HARD
+hard rank		NOP Software
+hare nochi oosawagi	Cocktail Soft	Kirara
+harvest		Micronet
+hashire 7th skyline	Compac	Compac
+hashire skyline	Compac	Compac
+haunted cave	Carmate	Carmate
+hayakawa manami no snake camp	Uchuu Kikaku	Uchyuu Kikaku
+hayato	Takeru	TAKERU
+heavy metal l gaim		Bandai
+heiankyo alien		Compac
+heist	Programmers-3	Comptiq
+helicoid	Micronet	Micronet
+hercules	KGD Soft	KGD Soft
+herlesh	XAIN	XAIN
+heroes of the lance	Opera House	Pony Canyon
+herzog	Tecno Soft	Tecno Soft
+hiatari ryoukou	Toho	Toho
+hibernia	Heart Soft	Heart Soft
+hideger	Zainsoft	Zainsoft
+highrise	Comptiq	Comptiq
+hilanipla	Hudson Soft	Hudson Soft
+hiroton wars	Carry Lab	Carry Soft
+hisha	Carry Lab	Carry Lab
+hitsuji ya i	Hudson Soft	Hudson Soft
+hokkaid rensa satsujin okhotsk ni kiyu	Armor Project	Login Soft
+hokkaido rensa satsujin jiken okhotsk ni kiyu	Armor Project	Login Soft
+hokkaidou rensa satsujin ohotsuku ni kiyu	Armor Project	Login Soft
+hokkaidou rensa satsujin okhotsk ni kiyu	Armor Project	Login Soft
+hokuto no ken	Enix	Enix
+hokuto no ken violence gekiga adventure	Enix	Enix
+hole chaser	Sensui Software	Birdy Soft
+hole in one	HAL Laboratory	HAL Laboratory
+holland tsuma wa denki unagi no yume wo miruka	Koei	Koei
+holy grail	Sein-Soft	Sein-Soft
+holy sword	Xtalsoft	XTALSOFT
+honoo no yakata	Tsukumo	Tsukumo
+hopman	Inufuto	
+horror house	Nihon Falcom	Nihon Falcom
+horror house part ii	Nihon Falcom	Nihon Falcom
+hoshi no suna monogatari	D.O	D.O
+hot milk	FairyTale	Kirara
+hotdog	Bothtec	Bothtec
+hotel wars	Bothtec	Bothtec
+hover attack		Compac
+how many robot	Artdink	Artdink
+hurry fox	Micro Cabin	Micro Cabin
+hurry fox yuki no maou hen	Micro Cabin	Micro Cabin
+hydlide	T&E Soft	T&E Soft
+hydlide 3 the space memories	T&E Soft	T&E Soft
+hydlide 3 yami kara no houmonsha	T&E Soft	T&E Soft
+hydlide ii shine of darkness	T&E Soft	T&E Soft
+ice climber	Hudson Soft	Hudson Soft
+idaten ikase otoko mugiko ni aitai	Family Soft	Family Soft
+igo hyakka ii sakata keppuroku	Cross Media Soft	Victor Interactive
+ikenie no machi	Adult Inn	Studio Panther
+illumina	Cocktail Soft	Cocktail Soft
+imitation city	DataWest	DataWest
+imitation ha aisenai	Great	Great
+imitation wa aisenai	Great	Great
+impossible mission	Comptiq	Comptiq
+in the psychic city	Hot-B	Hot-B
+inindou datou nobunaga	Koei	Koei
+internal trouble	PSK	PSK
+intruder sakura yashiki no tansaku	Alice Soft	Alice Soft
+ishido the way of stones	Software Resources International	ASCII
+ishin no arashi	Koei	Koei
+isseki ni kakeru seishun	LOG	LOG
+j b harold 3 d c connection	Riverhill Soft	Riverhill Soft
+j b harold no jikenbo kiss of murder	Riverhill Soft	Riverhill Soft
+jack las vegas renzoku satsujin	Thinking Rabbit	TAKERU
+jack las vegas renzoku satsujin jiken	Thinking Rabbit	TAKERU
+jack nicklaus championship golf	Cross Media Soft	Victor Interactive
+jack nicklaus greatest 18 holes of major championship golf	Cross Media Soft	Victor Interactive
+jackie chan no project a	Pony Canyon	Pony Canyon
+jackie chan no spartan x	Pony Canyon	Pony Canyon
+jagey	MIA	MIA
+jan borg suzume	Ponytail Soft	Ponytail Soft
+jankyou	Hudson Soft	Hudson Soft
+jehard	Xtalsoft	XTALSOFT
+jelda	Carry Lab	Carry Soft
+jelda ii	Carry Lab	Carry Soft
+jesus	Enix	Enix
+jesus ii	Enix	Enix
+jigoku no renshuu mondai	Humming Bird Soft	Humming Bird Soft
+jikuu no hanayome	Kogado Studio	Kogado Studio
+jong borg suzume	Ponytail Soft	Ponytail Soft
+joshidaisei kousai zukan	Cross Media Soft	Victor Interactive
+joshidaisei private	Nihon Falcom	Nihon Falcom
+joshiry panic		Enix
+joshiryou panic		Enix
+jotunn	XAIN	XAIN
+juggler stone	Riverhill Soft	Union Planning
+kabul spy	Starcraft	StarCraft
+kaettekita tanteidan x	Heart Soft	Heart Soft
+kagiana satsujin jiken	Thinking Rabbit	Thinking Rabbit
+kaleidoscope	Hot-B	Hot-B
+kami no machi	Studio Panther	Studio Panther
+karakuri ninpou	Enix	Enix
+karakuri ninpou adventure in incognito house	Enix	Enix
+karei naru erochikku memor	Dot Kikaku	Dot Kikaku
+karei naru erotic memory	Dot Kikaku	Dot Kikaku
+karuizawa y kai annai		Enix
+karuizawa yuukai annai		Enix
+kawai satomi no nakayoku shite ne	Eichi Shuppan	Eichi Shuppan
+kawaisou monogatari	System Software	System Software
+kawanakajima no kassen	Koei	Koei
+kaze no tani no naushika		Technopolis Soft
+kaze no tani no nausicaa		Technopolis Soft
+keiko chan no himitsu	Champion Soft	Champion Soft
+ken to mah	Koei	Koei
+ken to mahou	Koei	Koei
+kibun ha pastel touch	Great	Great
+kibun wa pastel touch	Great	Great
+kidou senshi gundam part 1 gundam daishi ni tatsu	Rapport	Rapport
+kidou senshi gundam part 1 gundam taichi ni tatsu	Rapport	Rapport
+kidou senshi gundam part 2 tobe gundam	Rapport	Rapport
+kidousenshi gundam ms field	Family Soft	Family Soft
+kidousenshi gundam tactical operation	Family Soft	Family Soft
+kimagure orange road natsu no mirage	Micro Cabin	Micro Cabin
+kindan no paradise	Studio Angel	Zenryuutsuu
+king breeder		Artec
+king flappy	dB-SOFT	dB-Soft
+king knight special	Square	Square
+king s knight special	Square	Square
+king salmon	Hot-B	Apros
+kinnikuman	Bandai	Bandai
+kishuu okehazama	CSK Research Institute	Kiya Overseas Industry
+kiss of murder	Riverhill Soft	Riverhill Soft
+kitahei	SPS	SPS
+kitaihei	SPS	SPS
+klax	Atari Games	Hudson Soft
+knither demon crystal ii	YMCAT	Dempa Shimbunsha
+kohakuiro no yuigon	Riverhill Soft	Riverhill Soft
+kohakuiro no yuigon seiyou karuta renzoku satsujin jiken	Riverhill Soft	Riverhill Soft
+koi koi		Tsukumo
+kokuren uchuu gun shikan gakkou saotome gakuen nyuugaku annai	Studio Angel	Zenryuutuu
+komori ai no doki doki rally		Uchuu Kikaku
+konya mo asa made powerful 2	dB-SOFT	dB-Soft
+konya mo asa made powerful mahjong	dB-SOFT	dB-Soft
+konya mo asa made powerful mahjong 2	dB-SOFT	dB-Soft
+kore ga uwasa no golinpic	FairyTale	FairyTale
+koroshi no dress	FairyTale	Kirara
+koroshi no dress 2	FairyTale	Kirara
+kouu to ryuuhou	Soft Plan	Soft Plan
+ku gyoku den	Tecno Soft	Tecno Soft
+kudokikata oshiemasu	HARD	HARD
+kudokikata oshiemasu 2 kind gal s	HARD	HARD
+kudokikata oshiemasu part ii kind gal s	HARD	HARD
+kugyokuden	Tecno Soft	Tecno Soft
+kurayami no shiten	Hudson Soft	Hudson Soft
+kuronekosou souzoku satsujin jiken	Riverhill Soft	Union Planning
+kuuchuu sen	Koei	Koei
+kyan kyan collection	I-cell	I-cell
+kyouki no yakata	Nihon Falcom	Nihon Falcom
+kyu ryu tou	Starcraft	StarCraft
+l empereur	Koei	Koei
+labyrinth	Pack-In Video	Pack-In-Video
+labyrinth the computer game	Pack-In Video	Pack-In-Video
+lagrange l 2	Vehicle Soft	Easy Pack
+lagrange l 2 part ii d side	Vehicle Soft	Easy Pack
+lamia 1999	Hudson Soft	Hudson Soft
+laptick	dB-SOFT	dB-Soft
+las vegas		StarCraft
+last armageddon	BrainGrey	BrainGrey
+last target	Seed Software	Seed Software
+law of the west	Fun Project	Pony Canyon
+lefty mouse	Starcraft	StarCraft
+legend	Quasar Soft	Quasar Soft
+legend of galactic heroes	Microvision	Bothtec
+lemonade soukangou	Champion Soft	Champion Soft
+leningrad	Pony Canyon	Pony Canyon
+liberty	Cocktail Soft	TAKERU
+light flipper		Enix
+lightning bacchus	NCS	NCS
+lightning vaccus the knight of iron	NCS	NCS
+lightning vaccuse the knight of iron	NCS	NCS
+lip stick adv 2	FairyTale	FairyTale
+lipstick	FairyTale	FairyTale
+lipstick adventure	FairyTale	FairyTale
+lipstick adventure 2	FairyTale	FairyTale
+little computer people	Pony Canyon	Pony Canyon
+little vampire	Champion Soft	Champion Soft
+lizard	Xtalsoft	Riverhill Soft
+lock on	Hypa Soft	Hypa Soft
+lode runner	SystemSoft	SystemSoft
+login game book		ASCII
+lolita	PSK	PSK
+lolita 2	PSK	PSK
+lolita hime no densetsu	Bond Soft	Pascal II
+lolita hime no enikki	Bond Soft	Pascal II
+lolita syndrome		Enix
+lolita yakyuuken	PSK	PSK
+lord over	ASCII	ASCII
+lost power	Winky Soft	Winky Soft
+lot lot	Tokuma Shoten	Technopolis Soft
+love adventure play boy	T&E Soft	T&E Soft
+love chaser	Champion Soft	Champion Soft
+love story in kobe	Zainsoft	Zainsoft
+lovely gal	Champion Soft	Champion Soft
+lovely horror ochame na yuurei	Studio Angel	Zenryuutsuu
+luna city satsujin jiken	Bond Soft	Pascal II
+lunar ball	Compile	Pony Canyon
+lunar city sos		Compac
+lupin sansei babylon no ougon densetsu	Toho Company	Toho Company
+lupin sansei cagliostro no shiro	Toho Company	Toho Company
+lupin the 3rd babylon no ougon densetsu	Toho Company	Toho Company
+lupin the 3rd cagliostro no shiro	Toho Company	Toho Company
+lupin the third cagliostro no shiro	Toho Company	Toho Company
+luxsor nights over egypt	Telenet Japan	Telenet Japan
+lyrane	Glodia	Bullet-Proof Software
+m rchen paradise	Great	Great
+m rchen veil i	System Sacom	System Sacom
+m u l e	Ozark Softscape	Bullet-Proof Software
+mabel s mansion		Comptiq
+macadam futariyogari	Macadamia Soft	Macadamia Soft
+maerchen paradise	Great	Great
+maerchen veil	System Sacom	System Sacom
+magic garden	Enix	Enix
+magical box	Technopolis Soft	Technopolis Soft
+magical house	Striker	Striker
+magnet girl	Lotus Roots	Lotus Roots
+magnet world 2	Lotus Roots	Lotus Roots
+magnet world final	Lotus Roots	Lotus Roots
+mahjong clinic z kang	Home Data	Home Data
+mahjong clinic zoukangou	Home Data	Home Data
+mahjong kyou jidai special	Micronet	Micronet
+mahjong kyou jidai special ii	Micronet	Micronet
+mahjong kyou jidai special part ii	Micronet	Micronet
+mahjoventure 2 zenkoku onsen mahjong	Technopolis Soft	Technopolis Soft
+mahjoventure negi mahjong	Onion Software	Technopolis Soft
+mahou no izumi	Fuji Onkyo RAM	Fuji Onkyo RAM
+mahoutsukai no deshi	Teikoku Soft	Tsukumo Denki
+mahoutsukai no deshi ii tougoku no sisha	Teikoku Soft	Tsukumo Denki
+maidon	ASCII	ASCII
+maidum	NCS	NCS
+maildog muku		Compac
+maison ikkoku kanketsu hen	Micro Cabin	Micro Cabin
+maison ikkoku kanketsuhen	Micro Cabin	Micro Cabin
+maison ikkoku omoide no photograph	Micro Cabin	Micro Cabin
+majaventure 2 zenkoku onsen mahjong	Technopolis Soft	Technopolis Soft
+majaventure negi mahjong	Onion Software	Technopolis Soft
+majo moheka no yakata		Compac
+majoriko	Natsume	Natsume
+majoriko inbikai	Natsume	Natsume
+majoriko inbizone	Natsume	Natsume
+majuu senki guardian	Pack-In-Video	Pack-In-Video
+makai fukkatsu	Soft Studio Wing	Soft Studio Wing
+makaimura	Capcom	ASCII
+makakara	Magical Zoo	Magical Zoo
+makenshi kumiko	System House Oh!	System House Oh!
+man i love	Thinking Rabbit	Thinking Rabbit
+manami hayakawa s snake camp	Uchuu Kikaku	Uchyuu Kikaku
+manhattan requiem	Riverhill Soft	Riverhill Soft
+mappy	Dempa Shimbunsha	Dempa Shimbunsha
+marchen paradise	Great	Great
+marchen veil	System Sacom	System Sacom
+mari chan kiki ippatsu		Enix
+mariko no heya	Palcom Software	Palcom Software
+marine alien	芸夢狂人	I/O
+mario bros special	Hudson Soft	Westside Soft House
+mario brothers special	Hudson Soft	Westside Soft House
+marvelous	Data West	Data West
+mash denki la valeur	Kogado Studio	Kogado Studio
+mashou denki la valeur	Kogado Studio	Kogado Studio
+masquerade		StarCraft
+master of monsters	SystemSoft	SystemSoft
+max 01g	Sein-Soft	Sein-Soft
+max series 5 pure my doll	Agumix	Agumix
+mayonaka no love call	Studio Angel	Zenryuutsuu
+maze	Tracers Soft	Tracers Soft
+maze kun	Telenet Japan	Telenet Japan
+maze panic	Kogado Studio	ASCII
+maze peep show vol 2	Tracers Soft	Tracers Soft
+meitantei toujou	Xtalsoft	XTALSOFT
+melon soda sexy pet	Bond Soft	Pascal II
+meo no mystery adventure	SystemSoft	SystemSoft
+meo s mystery adventure	SystemSoft	SystemSoft
+mephist	Striker	Striker
+mid garts	Telenet Japan	Telenet Japan
+might and magic book 2	New World Computing	StarCraft
+might and magic book one secret of the inner sanctum	New World Computing	StarCraft
+might and magic book two gates to another world	New World Computing	StarCraft
+miko to akemi ni jungle adventure	SystemSoft	SystemSoft
+miko to akemi no jungle adventure	SystemSoft	SystemSoft
+milky way	Micronet	Micronet
+minami aoyama adventure		ASCII
+minami taiheiyou adventure	dB-SOFT	dB-Soft
+miner 2049er	Bear's	Comptiq
+minky momo no panic ball	Technopolis Soft	Tokuma Shoten Intermedia
+minor 2049er	Bear's	Comptiq
+mio no mystery adventure	SystemSoft	SystemSoft
+mirai	Sein-Soft	Sein-Soft
+mirrors	Soft Studio Wing	Soft Studio Wing
+missile command		Tsukumo Denki
+mission asteroid	Starcraft	StarCraft
+mission impossible	Starcraft	StarCraft
+misty	Data West	Data West
+misty 5	Data West	Data West
+misty blue		Enix
+misty vol 1	Data West	Data West
+misty vol 5	Data West	Data West
+mj 05	Hudson Soft	Hudson Soft
+mobile suit gundam luna 2 no tatakai	Bandai	Bandai
+mobile suit gundam luna ts no tatakai	Bandai	Bandai
+mobile suit gundam luna tsu no tatakai	Bandai	Bandai
+mobile suit gundam tactical operation	Family Soft	Family Soft
+mobile suit z gundam		Bandai
+mobile suit zeta gundam		Bandai
+mole mole		Cross Media Soft
+mole mole 2	Cross Media Soft	Victor Interactive
+monster house		Computer
+monster land	Policy	Policy
+moon child	Hot-B	Game Arts
+morita kazuo no shougi	Random House	Enix
+morita kazurou no shogi	Random House	Enix
+morita kazurou no shougi	Random House	Enix
+morita no battle field		Enix
+motoko hime adventure	Tatsumi Publishing	Tatsumi Publishing
+mr bump	NCS	NCS
+mr pro yakyuu	Xtalsoft	XTALSOFT
+mr robot and his robot factory	Programmers-3	Comptiq
+ms field kidou senshi gundam	Family Soft	Family Soft
+mugen no shinzou	Xtalsoft	XTALSOFT
+mugen no shinzou ii	Xtalsoft	XTALSOFT
+mugen no shinzou iii	Xtalsoft	XTALSOFT
+mugen senshi valis	Telenet Japan	Telenet Japan
+mugen senshi valis ii	Renovation Game	Telenet Japan
+muku no yuubinyasan		Compac
+murder club	Riverhill Soft	Riverhill Soft
+muteki keiji daidageki shij saidai no hanzai	Family Soft	Family Soft
+muteki keiji daidageki shijou saidai no hanzai	Family Soft	Family Soft
+mystery house	Micro Cabin	Micro Cabin
+nanako sos	Technopolis Soft	Tokuma Shoten Intermedia
+nankai no hyouteki	Bares	Bares
+narutomaki hichou tsuukai gag aventure	Zenryuutsuu	Zenryuutsuu
+nausica of the valley of the wind		Technopolis Soft
+navitune		Kogado Studio
+necropolice	Natsume	Natsume
+necropolis	Natsume	Natsume
+necropolis maisou toshi	Natsume	Natsume
+new best nine baseball	ASCII	ASCII
+new godzilla	Toho	Toho
+new rally x	Compac	Compac
+newtron	Chunsoft	Enix
+night life	Koei	Koei
+niko 2	Telenet Japan	Telenet Japan
+niko niko	Telenet Japan	Telenet Japan
+nile no namida	Cross Media Soft	Victor Interactive
+ninja kun	M.Tsunekawa	Micro Cabin
+ninja kun majou no bouken	UPL	Nippon Dexter
+nintendo no golf	Hudson Soft	Hudson Soft
+nintendo no tennis	Hudson Soft	Hudson Soft
+nobunaga no yabou	Koei	Koei
+nobunaga no yabou bushou fuuunroku	Koei	Koei
+nobunaga no yabou sengoku gunyuuden	Koei	Koei
+nobunaga no yabou zenkokuban	Koei	Koei
+normandy jouriku sakusen	Koei	Koei
+nukenin densetsu	Brain Grey	Brain Grey
+nukenin densetsu bangai hen	Brain Grey	Brain Grey
+nuts and milk	Hudson Soft	Hudson Soft
+office love no tehodoki lunch time hen	CSK Research Institute	CSK Research Institute
+ogre	Origin Systems	SystemSoft
+ohsho	Carry Lab	Carry Soft
+oji bin bin story	East Cube	East Cube
+ojousam club	DTB Software	Technopolis Soft
+ojousama club	DTB Software	Technopolis Soft
+oku maruhi monogatari	CSK Research Institute	CSK Research Institute
+okuman chouja	Cosmos Computer	Cosmos Computer
+old village story		Enix
+omotesandou adventure	Hideki Akiyama	ASCII
+one way trap	Hot-B	Hot-B
+onna no ko keisatsutai	Onion Software	Technopolis Soft
+onnanoko keesatsutai	Onion Software	Technopolis Soft
+onryou senki	Soft Studio Wing	Soft Studio Wing
+onsen mimizu geisha	CSK Research Institute	CSK Research Institute
+ooi kaguya hime	Pony Canyon	Pony Canyon
+ookami otoko satsujin jiken		Riverhill Soft
+oooku maruhi monogatari	CSK Research Institute	CSK Research Institute
+oranda tsuma wa denki unagi no yume o miru ka	Koei	Koei
+orbit 3	Tecno Soft	Tecno Soft
+orion planetarium part ii		Champion Soft
+orrbit iii	Tecno Soft	Tecno Soft
+otome party	Technopolis Soft	Technopolis Soft
+ougon no haka	MagicalZoo	MagicalZoo
+ouhsho	Carry Lab	Carry Soft
+ouji bin bin monogatari	East Cube	East Cube
+oushou	Carry Lab	Carry Soft
+outer land	Zat Soft	Zat Soft
+outlanders	Cross Media Soft	Victor Interactive
+pac land	Namco	Enix
+pac man	Dempa Shimbunsha	Dempa Shimbunsha
+pachicom	Bear's	Toshiba-EMI
+pachicon	Bear's	Toshiba-EMI
+pack n boy		PSK
+pai panic	Yellow Horn	ASCII
+paladin	Bothtec	Bothtec
+panga	Soft Plan	Soft Plan
+panorama toh	Nihon Falcom	Nihon Falcom
+panorama tou	Nihon Falcom	Nihon Falcom
+paragon sex a doll	Heart Soft	Heart Soft
+paragon sex a doll doll	Heart Soft	Heart Soft
+parallel world		Enix
+paranoia 88	T&E Soft	T&E Soft
+pascon tower	MIA	MIA
+payon poyoyon	Carry Lab	Carry Soft
+payoon poyoyoon	Carry Lab	Carry Soft
+pazrun	Yorozuya	Yorozuya
+pc 88 game book		ASCII
+pc hanafuda	Fuji Onkyo RAM	Fuji Onkyo RAM
+peeping	Studio Angel	Zenryutsu
+peeping scandal	Bothtec	Bothtec
+peeping scandals	Bothtec	Bothtec
+penguin in bondage	Tatsumi Publishing	Tatsumi Publishing
+penguin kun wars	UPL	ASCII
+penguin village	Pony Canyon	Pony Canyon
+penki ya you chan	Ample Software	Pony Canyon
+pennant race	Koei	Koei
+pension story hana no kiyosato	Adult Inn	Studio Panther
+perfect soko ban	Thinking Rabbit	Thinking Rabbit
+phantasie		StarCraft
+phantasie ii		StarCraft
+phantasie iii the wrath of nikademus		StarCraft
+phantasie iv the birth of heroes	Starcraft	StarCraft
+pias	Birdy Soft	Birdy Soft
+pias hikisakareta seishun	Birdy Soft	Birdy Soft
+pinball construction set		Comptiq
+pinball land	Pony Canyon	Pony Canyon
+pinky ponky 2 twilight games	Elf	elf
+pinky ponky 3 battle lovers	Elf	elf
+pinky ponky beautiful dream	Elf	elf
+pio pio		Zec Soft
+pipe dream	The Assembly Line	Bullet-Proof Software
+pirate adventure		StarCraft
+plazma line	TechnoSoft	Technosoft
+pocky	Ponytail Soft	Ponytail Soft
+pocky 2	Ponytail Soft	Ponytail Soft
+pokky	Ponytail Soft	Ponytail Soft
+pokky 2	Ponytail Soft	Ponytail Soft
+polar star iii	Zero Soft	Carry Lab
+ponkotsu sen survival		Dempa Shimbunsha
+pop lemon	Champion Soft	Champion Soft
+popcom 1985 05	I.M	Shogakukan Productions
+popful mail	Nihon Falcom	Nihon Falcom
+popful mail magical fantasy adventure	Nihon Falcom	Nihon Falcom
+portopia renzoku satsujin jiken		Enix
+prajator image ranger	Fireball Systems	Enix
+princess wa street girl	Lucifer Soft	Zenryuutsuu
+private school	Elf	elf
+pro yakyuu fan		Telenet Japan
+pro yakyuu fan power up kit yousei gips		Telenet Japan
+produce	dB-SOFT	dB-Soft
+professional mahjong	Chatnoir	ASCII
+professional mahjong gokuu	Chatnoir	ASCII
+project a ko		Tatsumi Shuppan
+project a ko 2		Tatsumi Shuppan
+prontis	Cross Media Soft	Cross Media Soft
+proserpia	Amorphous	TAKERU
+providence	System Sacom	System Sacom
+psy o blade	T&E Soft	T&E Soft
+psychic war cosmic soldier 2	Kogado Software Products	Kogado Software Products
+punch ball mario bros	Hudson Soft	Hudson Soft
+puppet show	Artist Soft	Great
+puppet show part 1	Artist Soft	Great
+pure	Queen Soft	Queen Soft
+pure ii	Queen Soft	Queen Soft
+pure my dool	Agumix	Agumix
+puzzle kana	Studio 4989	Studio 4989
+quest		StarCraft
+racer and galaxy fighter		Pony Canyon
+rader scope		Compac
+rakuen no shoutaijou	Striker	CreamSoft
+rance hikari wo motomete	Alice Soft	Alice Soft
+rance ii hangyaku no shoujotachi	Alice Soft	Alice Soft
+ray gun	Elf	elf
+re birth	SPS	SPS
+rebel maneuver linus	Family Soft	Family Soft
+rebirth	SPS	SPS
+red stack	Cosmos Computer	Cosmos Computer
+reina	FairyTale	FairyTale
+relics	Bothtec	Bothtec
+rengo kantai no eiko kurita kantai rei de wan totsunyuu	CSG	CSK
+replicart	Taito	Taito
+return of ishtar	SPS	SPS
+review jashin fukkatsu	Orange House	Orange House
+reviver	Arsys Software	Arsys Software
+revolter	ASC Group	ASC Group
+riglas	Random House	Random House
+ring quest	Starcraft	StarCraft
+river patrol		Fujionkyo Microcomputer Center
+roadwar 2000	Strategic Simulations	StarCraft
+robo wres 2001	Micronet	Micronet
+rogue	A.I. Design	ASCII
+rogue alliance	Starcraft	StarCraft
+rollerball	HAL Laboratory	HAL Laboratory
+romancia	Nihon Falcom	Nihon Falcom
+rose potion koushou no nazo	Island Software	Island Software
+rouge	Birdy Soft	Birdy Soft
+rouge shinku no kuchibeni	Birdy Soft	Birdy Soft
+royal blood	Koei	Koei
+ruin	Winky Soft	Winky Soft
+rukteu dark castle	Random House	Enix
+rukteu dark castle dragon angel s miracle voyage	Random House	Enix
+run run kyousoukyoku	Elf	elf
+rune worth kokui no kikoushi	T&E Soft	T&E Soft
+s f 3 d original operation thanksgiving	Cross Media Soft	Victor Interactive
+s f 3 d original operation v	Cross Media Soft	Victor Interactive
+s f 3 d point x senryou sakusen operation thanksgiving	Cross Media Soft	Victor Interactive
+sacchan no daibouken	Agumix	Agumix
+saga 3 mission impossible	Starcraft	StarCraft
+sailor fuku senshi felis	Cocktail Soft	Kirara
+sailor fuku senshi ferris	Cocktail Soft	Kirara
+saito yuki no tokimeki data bank	NEC	NEC
+saitou yuki no tokimeki databunk	NEC	NEC
+saku saku dai goutou	Tanaka Brothers	A-Inn
+salad no kuni no tomato hime	Hudson Soft	Hudson Soft
+sammy lightfoot	Sierra	Comptiq
+sangokushi	Koei	Koei
+sangokushi ii	Koei	Koei
+saotome gakuen nyuugaku annai	Studio Angel	Zenryuutuu
+saotome military academy of u n space force	Studio Angel	Zenryuutuu
+satsujin ha tegami ni notte	Twin Soft	Twin Soft
+satsujin wa tegami ni notte	Twin Soft	Twin Soft
+save the galaxy	Raven Soft	Telenet Japan
+sayonara jupiter	Pony Canyon	Pony Canyon
+saziri	Nippon Telenet	Nippon Telenet
+scheme	Bothtec	Bothtec
+school wars	CreamSoft	CreamSoft
+schwarzschild	Kogado Studio	Kogado Studio
+schwarzschild ii	Kogado Studio	Kogado Studio
+scramble	Koichi Nakamura	Compac
+screamer	MagicalZoo	MagicalZoo
+seena	SystemSoft	SystemSoft
+seena widescreen	SystemSoft	SystemSoft
+seibu no nariagari	Game Arts	Hot-B
+seijo densetsu	Studio Blue	Cosmos Computer
+seijo densetsu tokubetsu hen seijo panic	Studio Blue	Cosmos Computer
+seiken densetsu	Compac	Compac
+seiko chan part ii	Cosmic Soft	
+seiko chan sos	Cosmic Soft	
+seiko no adventure		Enix
+seiko s adventure		Enix
+seilane	Arrow Soft	Micro Cabin
+sekai de ichiban kimi ga suki	Cocktail Soft	Kirara
+sekai yaruhodo so much	Peacock	Peacock
+sematte mitai	HARD	HARD
+senjou no hoshi	Soft Plan	Soft Plan
+senjou no ookami	Capcom	ASCII
+sentou densetsu erf	Cosmos Computer	Cosmos Computer
+shadow hunter	Champion Soft	Champion Soft
+shampoo	KOB Soft	KOB Soft
+shanghai	Activision	SystemSoft
+shanghai ii	Sun Electronics	SystemSoft
+shenan dragon	Onion Software	Technopolis Soft
+sherwood forest		StarCraft
+shiken ni deru urusei yatsura		Kitty Enterprises
+shikinjou	Scap Trust	Scap Trust
+shikoutei	dB-SOFT	dB-Soft
+shin best nine pro yakyuu	ASCII	ASCII
+shin kugyokuden	Tecno Soft	Tecno Soft
+shin taketori monogatari	Cross Media Soft	Victor Interactive
+shin tamatori monogatari	Cross Media Soft	Victor Interactive
+shiritsu tantei max sennyuu nazo no joshikou	Agumix	Agumix
+shiro densetsu	Xtalsoft	XTALSOFT
+shiro to kuro no densetsu series gekan destruction	Soft Studio Wing	Soft Studio Wing
+shiro to kuro no densetsu series joukan destruction	Soft Studio Wing	Soft Studio Wing
+shirobara renzoku satsujin jiken	Riverhill Soft	Union Planning
+shiryou sensen 2 war of the dead part 2	Fun Project	Victor Interactive
+shiryou sensen war of the dead browning no fukkatsu	Fun Factory	Victor Interactive
+shiryou sensen war of the dead part 2	Fun Project	Victor Interactive
+shitai okiba de yuushoku o	Heart Denshi	Tokuma Shoten
+shitaiokiba de yuushoku wo	Heart Denshi	Tokuma Shoten
+shocking cross word	Winky Soft	Winky Soft
+shocking crossword	Winky Soft	Winky Soft
+shogi	Alpha Denshi	ASCII
+shogi 88		System Soft
+shogi taisho 88		Showa Sangyo
+shogi trainer	Naomi Koshiko	Pony Canyon
+shonan densetsu akai hoshi densetsu	Cross Media Soft	Victor Interactive
+shougi taikyoku v2	Compac	Compac
+shoujo sentai angel	Policy	Policy
+shoumakyou no densetsu	Starcraft	StarCraft
+shuten d ji	Enix	Enix
+shuten douji	Enix	Enix
+shutendoji	Enix	Enix
+shutter and shutter	Champion Soft	KCS
+sid meier s pirates	MicroProse	MicroProse
+silpheed super dogfighter	Game Arts	Game Arts
+silver ghost	Kure Software Koubou	Kure Software Koubou
+sisty lier the adventure of salia	Outlaw	Pasoket
+skapon taikentai the enchanted hunters	PSK	PSK
+skapon tankentai	PSK	PSK
+sky tactics	Koei	Koei
+skyfox	M.I.S.I	Electronic Arts
+skyscraper	Bear's	Bear's
+skyscrayper	Bear's	Bear's
+sleepy sheriff	Pony Canyon	Pony Canyon
+slime master	Slime Soft	Slime Soft
+slope	Queen Soft	Queen Soft
+slot crazy	Kogado Studio	Takara
+snatcher	Konami	Konami
+soapland story	HARD	HARD
+soapland story ii memory	HARD	HARD
+soko ban	Thinking Rabbit	Thinking Rabbit
+soko ban 2	Thinking Rabbit	Thinking Rabbit
+soko ban perfect	Thinking Rabbit	Thinking Rabbit
+solitaire royale	Software Resources International	Game Arts
+solitare	Software Resources International	Game Arts
+sorcerian	Nihon Falcom	Nihon Falcom
+sorcerian new scenario uchuu kara no houmonsha		TAKERU
+sorcerian system new scenario uchuu kara no houmonsha		TAKERU
+sorcerian system scenario vol 1	Nihon Falcom	Nihon Falcom
+sorcerian system scenario vol 2	Nihon Falcom	Nihon Falcom
+sorcerian system scenario vol 3 pyramid sorcerian	Nihon Falcom	Nihon Falcom
+sorcerian tsuika scenario vol 1	Nihon Falcom	Nihon Falcom
+sorcerian tsuika scenario vol 2 sengoku sorcerian	Nihon Falcom	Nihon Falcom
+sorcerian tsuika scenario vol 3 pyramid sorcerian	Nihon Falcom	Nihon Falcom
+soukoban	Thinking Rabbit	Thinking Rabbit
+soukoban 2	Thinking Rabbit	Thinking Rabbit
+soukoban 2 with editor	Thinking Rabbit	Thinking Rabbit
+soukoban perfect	Thinking Rabbit	Thinking Rabbit
+southern cross	Bandai	Bandai
+space ameba 88	Tsukumo Denki	Tsukumo Denki
+space amoeba	Tsukumo Denki	Tsukumo Denki
+space cruiser	Carry Lab	Nidecom
+space diamond	Bothtec	Bothtec
+space harrier	Kure Software Koubou	Dempa Shimbunsha
+space war	Tsukumo	Tsukumo
+spy daisakusen	Pony Canyon	Pony Canyon
+spy vs spy	First Star Software	Hot-B
+star arthur densetsu i wakusei mephius	T&E Soft	T&E Soft
+star arthur densetsu ii ankoku seiun	T&E Soft	T&E Soft
+star cruiser	Arsys Software	Arsys Software
+star fire		Compac
+star fleet		Tecno Soft
+star making story	Cross Media Soft	Victor Interactive
+star quest	Riverhill Soft	Union Planning
+star ship rendezvous	ARKLIGHT	Scap Trust
+star symphony	Cross Media Soft	Victor Interactive
+star trader	Nihon Falcom	Nihon Falcom
+star trek the computer game	M. Kasuya	Compac
+starlight adventure ii	Carry Lab	Carry Soft
+starlight adventure part 1	Carry Lab	Carry Soft
+starlight adventure part 2	Carry Lab	Carry Soft
+starship rendezvous	ARKLIGHT	Scap Trust
+still sword	FairyTale	FairyTale
+still sword for adult	FairyTale	FairyTale
+stone of agni	Humming Bird Soft	Humming Bird Soft
+storm neo strategic simulation	Micronet	Micronet
+story of melroon	dB-SOFT	dB-Soft
+story of prince spring	Fuji Onkyo RAM	Fuji Onkyo RAM
+stray story	Riverhill Soft	Union Planning
+suikoden tenmei no chikai	Koei	Koei
+suiryuushi	Shanbara	Shanbara
+suiryuushi bangaihen mediflora no izumi	Shambalah	Shambalah
+suiryuushi ii	Shanbara	Shanbara
+summer games	Epyx	Pony Canyon
+super baseball	Tinysoft	Tinysoft
+super daisenryaku	SystemSoft	SystemSoft
+super dimension fortress macross countdown	AlexBros	Bothtec
+super golf	Hudson Soft	Hudson Soft
+super horoscope	Nihon Falcom	Nihon Falcom
+super jack		G_Club Software
+super mario bros special	Hudson Soft	Hudson Soft
+super mario brothers special	Hudson Soft	Hudson Soft
+super pinball		ASCII
+super pitfall	Pony Canyon	Pony Canyon
+super rambo		Pack-In-Video
+surabaya oki kaisen		Pony Canyon
+swashbuckler	Datamost	Comptiq
+t d f	Data West	Data West
+t d f kaijuu daisensou	Data West	Data West
+t n t bomb bomb	Thinking Rabbit	Thinking Rabbit
+tag of war	Zainsoft	Zainsoft
+taiy no shinden	Nihon Falcom	Nihon Falcom
+tanba	Micronet	Micronet
+tank bata bata		Magical Zoo
+tank batabata		Magical Zoo
+tear of nile	Cross Media Soft	Victor Interactive
+tei no yab	Pussy CAT	Pussy CAT
+teio no yabo	Pussy CAT	Pussy CAT
+teiou no yabou	Pussy CAT	Pussy CAT
+teitoku no ketsudan	Koei	Koei
+teki ha kaizoku kaizokuban		Victor Interactive
+teki wa kaizoku kaizoku ban		Victor Interactive
+teki wa kaizoku kaizokuban		Victor Interactive
+telenet music box	Nippon Telenet	Nippon Telenet
+telephone club story	Wilduck	Computer Brain
+templo del sol asteka ii	Nihon Falcom	Nihon Falcom
+ten to chi to	Kogado Studio	Konami
+tenboudai	Victor Interactive	Victor Interactive
+tenboudai murder on the top	Victor Interactive	Victor Interactive
+tenchi o kurau	Winky Soft	Winky Soft
+tenchi wo kurau	Winky Soft	Winky Soft
+tennis	Hudson Soft	Hudson Soft
+tennis freak	Winky Soft	Winky Soft
+tennyo densetsu	Champion Soft	Champion Soft
+tenshitachi no gogo	JAST	Jast
+tenshitachi no gogo ii bangai hen	JAST	Jast
+tenshitachi no gogo ii minako	JAST	Jast
+tenshitachi no gogo iii bangai hen	JAST	Jast
+tenshitachi no gogo iii ribbon	JAST	Jast
+testament	Glodia	Basho House
+tetras	NOP Software	NOP Software
+tetris	Bullet-Proof Software	Bullet-Proof Software
+thexder	Game Arts	Game Arts
+thunder force	Tecno Soft	Tecno Soft
+time empire	Arc	Koei
+time tunnel	Bond Soft	Bond Soft
+time tunnel time secret 2	Bond Soft	Bond Soft
+time zone	Sierra	StarCraft
+timeparadox	Data West	Hudson Soft
+tiny troubadour dark shrine	Ramble Dots	Ramble Dots
+tir nan g the forbidden tower	SystemSoft	SystemSoft
+tir nan og	SystemSoft	SystemSoft
+tir nan og the forbidden tower	SystemSoft	SystemSoft
+tnt bomb bomb	Thinking Rabbit	Thinking Rabbit
+to ky o		StarCraft
+tobira o akete	Kitty Enterprise	Kitty Enterprise
+tobira wo akete	Kitty Enterprise	Kitty Enterprise
+tokimaki cecil	Interlink	Technopolis Soft
+tokimaki sesil	Interlink	Technopolis Soft
+tokimeki sesil	Interlink	Technopolis Soft
+tokimeki sports gal	Adult Inn	Adult Inn
+tokimeki sports gal 1	Adult Inn	Adult Inn
+tokimeki sports gal ii	Adult Inn	Adult Inn
+tokimeki sports gal iii	Adult Inn	Adult Inn
+tokyo joshikou seifuku o nuida zukan part 1	New System House Oh!	New System House Oh!
+tokyo joshikou seifuku o nuida zukan part 2	New System House Oh!	New System House Oh!
+tokyo joshikou seifuku o nuida zukan part 3	New System House Oh!	New System House Oh!
+tokyo nampa street	Enix	Enix
+tokyo nanpa street	Enix	Enix
+tombs and treasures	Nihon Falcom	Nihon Falcom
+tonari no onee san	Pony Canyon	Pony Canyon
+tonari no oneesan	Pony Canyon	Pony Canyon
+tonky	SPS	SPS
+topple zip	Microvision	Bothtec
+toraware penguin	Tatsumi Publishing	Tatsumi Publishing
+touch	Toho	Toho
+touch down	Winky Soft	Winky Soft
+touchdown	Winky Soft	Winky Soft
+tower of dragon	Dream Soft	Dot Plan
+transylvania		StarCraft
+transylvania ii	Starcraft	StarCraft
+triangle jungle	Kogado	ASCII
+trilogy kuki youka shinden	HARD	HARD
+tritorn	Sein-Soft	Sein-Soft
+tritorn ii road of darkness	XAIN	XAIN
+trivia q	Cross Media Soft	Cross Media Soft
+tropical boy		Enix
+trump kyou	Hudson Soft	Hudson Soft
+tsume shogi		Tsukumo Denki
+tsumego 120	Champion Soft	Champion Soft
+tsumeshougi		Tsukumo Denki
+tsuukai gag aventure narutomaki hichou	Zenryuutsuu	Zenryuutsuu
+tug of war	Zainsoft	Zainsoft
+tunnels and torolls	Starcraft	StarCraft
+tunnels and trolls crusaders of khazan	Starcraft	StarCraft
+twilight zone	Great	Great
+twilight zone 4 tokubetsu hen	Great	Great
+twilight zone ii nagisa no yakata	Great	Great
+twilight zone iii nagakute amai yoru	Great	Great
+twilight zone tokubetsu hen	Great	Great
+uchuu no senshi	Enix	Enix
+ultima 1	Origin Systems	Pony Canyon
+ultima i	Origin Systems	Pony Canyon
+ultima ii the revenge of the enchantress		StarCraft
+ultima iii exodus	Thinking Rabbit	Pony Canyon
+ultima iv quest of the avatar	Origin Systems	Pony Canyon
+ultima v warriors of destiny	Origin Systems	Pony Canyon
+ultra monogatari	Winky Soft	Winky Soft
+ulysses and the golden fleece	Starcraft	StarCraft
+underground monster	Osamu Hasegawa	Enix
+uootoy	Compac	Compac
+uooty	Compac	Compac
+urotsuki douji	FairyTale	FairyTale
+urusei yatsura himitsu no hanazono	I.M	Shogakukan Productions
+urusei yatsura koi no survival birthday	Micro Cabin	Micro Cabin
+urusei yatsura lovely chaser		Popcom Soft
+urusei yatsura rouge magic	I.M	Shogakukan Productions
+utan jr	ASCII	ASCII
+utsukushiki emono tachi	Great	Great
+utsukushiki emono tachi part iii	Great	Great Bear
+utsukushiki emono tachi part iv	Great	Great
+utsukushiki emono tachi part v	Great	Great
+utsukushiki emono tachi part vi	Great	Great
+utsukushiki emonotachi part ii	Great	Great
+vain dream	Glodia	Glodia
+val trad	Riverhill Soft	Union Planning
+valis	Telenet Japan	Telenet Japan
+valis the fantasm soldier ii	Renovation Game	Telenet Japan
+valna	System Sacom	System Sacom
+various		Compac
+vaxol	Heart Soft	Heart Soft
+veigues tactical gladiator	Game Arts	Game Arts
+venus fire	Cross Media Soft	Victor Interactive
+vermilion	Great	Great
+victorious nine	Carry Lab	Nidecom
+volguard	dB-SOFT	dB-Soft
+voodoo castle		StarCraft
+votoms black unicorn	Family Soft	Family Soft
+waga seishun no youkai yashiki	Dott Kikaku	Dott Kikaku
+war of the dead part 2	Fun Project	Victor Interactive
+war of the dead resurrection of browning	Fun Factory	Victor Interactive
+warning	Cosmos Computer	Cosmos Computer
+watashi o golf ni tsuretette	FairyTale	FairyTale
+watashi wo golf ni tsuretette	FairyTale	FairyTale
+water worker	ASCII	ASCII
+waterfront adventure	HARD	HARD
+way to executive	Champion Soft	Champion Soft
+wedding rhapsody	Queen Soft	Queen Soft
+werdragon	Arsys Software	Arsys Software
+what s michael	Micro Cabin	Micro Cabin
+white christmas	Striker	Striker
+wibarm	Arsys Software	Arsys Software
+will the death trap ii	Square	Square
+wingman	TamTam	Enix
+wingman 2	TamTam	Enix
+wingman 2 kitakura no fukkastu	TamTam	Enix
+wingman special		Enix
+winter games	Action Graphics	Pony Canyon
+witches of barbatus	Artec	Artec
+wizard and princess	Sierra	StarCraft
+wizard and the princess	Sierra	StarCraft
+wizardry ii	Sir-Tech Software	ASCII
+wizardry iii	Sir-Tech Software	ASCII
+wizardry iv	Sir-Tech Software	ASCII
+wizardry knight of diamonds	Sir-Tech Software	ASCII
+wizardry legacy of llylgamyn	Sir-Tech Software	ASCII
+wizardry proving grouads of the mad overlord	Sir-Tech Software	ASCII
+wizardry proving grounds of the mad overlord	Sir-Tech Software	ASCII
+wizardry scenario 2 the knight of diamonds	Sir-Tech Software	ASCII
+wizardry scenario 3 the legacy of llylgamyn	Sir-Tech Software	ASCII
+wizardry the return of werdna	Sir-Tech Software	ASCII
+wizardry the return of werdna the forth wizardey scenario	Sir-Tech Software	ASCII
+wizardry v heart of the maelstrom	Sir-Tech Software	ASCII
+woody poco	dB-SOFT	dB-Soft
+world golf		Enix
+world golf ii	Enix	Enix
+world golf iii		Enix
+x na	FairyTale	FairyTale
+xak ii rising of the redmoon	Micro Cabin	Micro Cabin
+xak the art of visual stage	Micro Cabin	Micro Cabin
+xak the tower of gazzel	Micro Cabin	Micro Cabin
+xanadu	Nihon Falcom	Nihon Falcom
+xanadu dragon slayer ii	Nihon Falcom	Nihon Falcom
+xanadu scenario ii	Nihon Falcom	Nihon Falcom
+xevious	Namco	Enix
+xylos	Sunkyo Music	ASCII
+xzr hakai no guuzou	Renovation Game	Telenet Japan
+xzr ii	Renovation Game	Telenet Japan
+yajiuma pennant race	Cross Media Soft	Victor Interactive
+yajiuma pennant race 2	Cross Media Soft	Victor Interactive
+yaksa	Telenet Japan	Telenet Japan
+yakyuu dou ii	Nihon Create	TAKERU
+yakyuu dou the way to gloria	Nihon Create	TAKERU
+yakyuu kyou	Hudson Soft	Hudson Soft
+yami no iyo densetsu joouzuka satsujin jiken	Hot-B	Hot-B
+yanpara adventure hiranya no nazo	Pony Canyon	Pony Canyon
+yellow lemon	PSK	PSK
+yesterday	New System House Oh!	New System House Oh!
+yj gal o sagase	Shueisha	Young Jump
+yj gal wo sagase	Shueisha	Young Jump
+yojigen sh jo lydia	Champion Soft	Champion Soft
+yojigen shoujo lydia	Champion Soft	Champion Soft
+yojigenshoujo lidia	Champion Soft	Champion Soft
+yokai tantei chima chima	Alex Bros	Bothtec
+yoru no tenshi tachi shitetsu ensen satsujiin jiken	Clest	Jast
+yoru no tenshitachi shitetsu ensen satsujin jiken	Clest	Jast
+youjuu kikouhei werdragon	Arsys Software	Arsys Software
+youkai tantei chimachima	Alex Bros	Bothtec
+youkiden	Gamu	Hot-B
+ys	Nihon Falcom	Nihon Falcom
+ys ancient ys vanished	Nihon Falcom	Nihon Falcom
+ys ii	Nihon Falcom	Nihon Falcom
+ys ii ancient ys vanished the final chapter	Nihon Falcom	Nihon Falcom
+ys iii	Nihon Falcom	Nihon Falcom
+ys iii wanderers from ys	Nihon Falcom	Nihon Falcom
+yume shoujo sayaka	Bond Soft	Pascal II
+yuunagi no horizon	Cross Media Soft	Victor Interactive
+yuureisen		Shin Kigensha
+zan yaksa enbukyoku	Telenet Japan	Telenet Japan
+zan yasha enbukyoku	Telenet Japan	Telenet Japan
+zarth	Studio Jandora	Enix
+zatsugaku olympics watanabe wataru hen	HARD	HARD
+zavas	Glodia	Popcom Soft
+zaxus	Miyata Soft	Enix
+zeliard	Game Arts	Game Arts
+zenkoku nanpa shugyou tasogare no kyoto hen	Studio Angel	Zenryuutsuu
+zenkoku nanpa shugyou tasogare no kyouto hen	Studio Angel	Zenryuutsuu
+zenkoku nanpa shuugyou	Studio Angel	Zenryuutsuu
+zenon	Dempa Shimbunsha	Dempa Shimbunsha
+zer the 4th unit act 4	Data West	Data West
+zexas	dB-SOFT	dB-Soft
+zoom in space	Riverhill Soft	Riverhill Soft

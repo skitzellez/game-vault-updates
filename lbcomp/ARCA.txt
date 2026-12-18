@@ -1,0 +1,68 @@
+3d attack	UA	Emerson Radio
+3d bowling	Emerson Radio	Emerson Radio
+3d soccer	Emerson Radio	Emerson Radio
+alien invaders	Emerson Radio	Emerson Radio
+american football	Emerson Radio	Emerson Radio
+astro invader	UA	Bandai
+auto race	Emerson Radio	Emerson Radio
+baseball	UA	Emerson Radio
+basketball	Emerson Radio	Emerson Radio
+battle los angeles	Emerson Radio	Emerson Radio
+black jack and poker	Emerson Radio	Emerson Radio
+boxing	Emerson Radio	Emerson Radio
+brain quiz	Emerson Radio	Emerson Radio
+breakaway	Emerson Radio	Emerson Radio
+capture	Emerson Radio	Emerson Radio
+cat trax	Emerson Radio	Emerson Radio
+ch jik y sai macross	Bandai	Bandai
+choujikuu yousai macross	Bandai	Bandai
+circus	Emerson Radio	Emerson Radio
+combat	Emerson Radio	Emerson Radio
+crazy climber	UA	Grandstand Leisure
+crazy gobbler	Emerson Radio	Emerson Radio
+doraemon	Bandai	Bandai
+dr slump	Bandai	Bandai
+end	UA	Bandai
+escape	Emerson Radio	Emerson Radio
+frogger	James Jacobs	Amigan Software
+funky fish	UA	Emerson Radio
+galaxian	Emerson Radio	Emerson Radio
+geometrydash	rob top games	
+golf	Emerson Radio	Emerson Radio
+grand slam tennis	Emerson Radio	Emerson Radio
+hobo	Emerson Radio	Emerson Radio
+horse racing	Emerson Radio	Emerson Radio
+jtron	Amigan Software	Amigan Software
+jump bug	UA	Emerson Radio
+jungler	UA	Emerson Radio
+kamikaze	UA	Bandai
+math logic	Emerson Radio	Emerson Radio
+missile war	UA	Emerson Radio
+mobile soldier gundam	Bandai	Bandai
+monaco grand prix	Emerson Radio	Emerson Radio
+nibblemen	Emerson Radio	Emerson Radio
+ocean battle	Emerson Radio	Emerson Radio
+panzerspiel	Palladium	Palladium
+parashooter	Emerson Radio	Emerson Radio
+pleiades	UA	Emerson Radio
+r2d tank	UA	Bandai
+red clash	Emerson Radio	Emerson Radio
+robot killer	Emerson Radio	Emerson Radio
+route 16	UA	Centuri
+soccer	Emerson Radio	Emerson Radio
+space attack	UA	Emerson Radio
+space chess	Dalton, Viewing & Whitsey	Emerson Radio
+space mission	Emerson Radio	Emerson Radio
+space raiders	UA	Emerson Radio
+space squadron	Emerson Radio	Emerson Radio
+space vultures	Emerson Radio	Emerson Radio
+spiders	UA	Emerson Radio
+star chess	Dalton, Viewing & Whitsey	Emerson Radio
+super bug	Emerson Radio	Emerson Radio
+super dimension fortress macross	Bandai	Bandai
+super gobbler	Emerson Radio	Emerson Radio
+tanks a lot	UA	Emerson Radio
+tetris	Peter Trauner	
+turpin	UA	Hanimex
+turtles	UA	Hanimex
+video panzerspiel	Palladium	Palladium

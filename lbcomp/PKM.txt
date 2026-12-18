@@ -1,0 +1,66 @@
+2048	zoranc	zoranc
+bat trip	MGNS8M	MGNS8M
+cortex	PlayerOne	
+deathtrap	gameblabla	
+flappy bird	Jhynjhiruu	Jhynjhiruu
+flappy bird mini	Jhynjhiruu	Jhynjhiruu
+frank the fruit fly	VirtualChris	
+franky the fruit fly	VirtualChris	
+galactix	Lupin	
+gjpg	Jhynjhiruu	
+hamburger in space	Chris Read	Chris Read
+homebrew pokemon psychic seeds	JustBurn	
+lightsout	Lupin	
+loopover	Jhynjhiruu	
+lunch time	Ambrella	
+mini cookie	Sebastian Mihai	
+mini running ant	Dr. Ludos	
+p type	Lupib	
+pac it	gameblabla	
+pazuru	zoranc	
+petals around the rose	zoranc	
+pichu bros mini	Denyusha	Nintendo
+pok mon anime card daisakusen	Denyusha	Nintendo
+pok mon breeder mini	Jupiter	Nintendo
+pok mon mini ambulation	Inkbox	
+pok mon mini eleveur	Jupiter	Nintendo
+pok mon orange	YasaSheep	
+pok mon party mini	Denyusha	Nintendo
+pok mon party mini 2	Chris Read	Chris Read
+pok mon pinball mini	Jupiter	Nintendo
+pok mon psychic seeds	JustBurn	
+pok mon puzzle collection	Jupiter	Nintendo
+pok mon puzzle collection vol 2	Jupiter	Nintendo
+pok mon race mini	Jupiter	Nintendo
+pok mon shock tetris	Nintendo	Nintendo
+pok mon sodateyasan mini	Jupiter	Nintendo
+pok mon tetris	Nintendo	Nintendo
+pok mon zany cards	Denyusha	Nintendo
+pok snake	Lupin	
+pokemaze	DarkFader	DarkFader
+pokemon anime card daisakusen	Denyusha	Nintendo
+pokemon breeder mini	Jupiter	Nintendo
+pokemon orange	YasaSheep	
+pokemon party mini	Denyusha	Nintendo
+pokemon pinball mini	Jupiter	Nintendo
+pokemon puzzle collection	Jupiter	Nintendo
+pokemon puzzle collection vol 2	Jupiter	Nintendo
+pokemon race mini	Jupiter	Nintendo
+pokemon shock tetris	Nintendo	Nintendo
+pokemon sodateyasan mini	Jupiter	Nintendo
+pokemon tetris	Nintendo	Nintendo
+pokemon zany cards	Denyusha	Nintendo
+pokesnake	Lupin	
+pokesonic	Orion_	
+silver falls mini	sungrandstudios	
+silver falls monsters in north island	sungrandstudios	
+snorlax s lunch time	Ambrella	
+sokofun	DaveX	
+sokomini	DaveX	
+sonic arena	blabla	
+sonikku ar na	blabla	
+togepi no dai bouken	Jupiter	Nintendo
+togepi no daibouken	Jupiter	Nintendo
+togepi s great adventure	Jupiter	Nintendo
+wooloo s run away	YasaSheep	
+zelda mini	Lupin, p0p	Lupin, p0p

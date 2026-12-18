@@ -1,0 +1,143 @@
+1 karat	Johan Koelman	YRS
+10	Dr BEEP	
+10 games	J.K. Greye Software	J.K. Greye Software
+110m hurdles	Dr BEEP	
+1k games		Sinclair Research
+1k mastermind	Paolo Forlani	
+1k outlaw		ICT Software
+1k ski run		ICT Software
+1k zx chess	David R. Horne	Artic Computing
+2d cube	Johan Koelman	YRS
+2d labyrinth	bbock	bbock
+2d monster maze	Johan Koelman	YRS
+31		International Publishing & Software
+3d 3d	Jeff Minter	dk'tronics
+3d defender	M.E. Evans	New Generation Software
+3d formule 1	Marc Lachevrie	Ere Informatique
+3d grand prix	M.E. Wright	dk'tronics
+3d highway race	Thomas A. Runkler	Tarusoft
+3d labyrinth	H. Stamm	
+3d monster labyrinth	Frank Beer	
+3d monster maze	Malcolm E. Evans	New Generation Software
+3d oxo	A.J. Heathcote	
+3d star raid	Bukster Games	Bukster Games
+3d tic tac toe		M. Orwin
+81 invaders	Gary Shields	
+81 tris		Salvacam
+a storm	ICT Software	ICT Software
+aahku al rescate	Baron Ashler	Kabuto Factory
+admiral graf spee	Temptation Software	Temptation Software
+advanced 3d maze simulator	Andy Rea	
+advanced horseshoe magnet simulator 2	Jim Waterman	
+adventure	Simon Wadsworth	Bug-Byte Software
+adventure a planet of death	Artic Computing	Artic Computing
+adventure b inca curse	Arctic Computing	Artic Computing
+adventure c the ship of doom	Arctic Computing	Artic Computing
+adventure d espionage island	Arctic Computing	Artic Computing
+adventure one		Abersoft
+aeroporto	Renato Degiovani	Micro Sistemas
+against the elements	Paul Farrow	Lightning Software
+air pipes	Dr BEEP	YRS
+air sea attack	M. Thurston	
+air traffic control		Hama Systems
+airline		Cases Computer Simulations
+alien		Personal Software Services
+alien dropout	Silversoft	Silversoft
+alien invaders		Realtime Games Software
+asteroid	Silversoft	Silversoft
+asteroids	The Software Farm	The Software Farm
+astral convoy	Vortex Software	Vortex Software
+avenger	Kevin Flynn	Abacus Programs
+backgammon	Psion Software	Sinclair Research
+bank robber		Romik Software
+bigflap attack		Timex Computer
+black crystal	Carnell Software	Carnell Software
+black star		Quicksilva
+bomber		Mikro-Gen
+breakout	CDS Micro Systems	CDS Micro Systems
+breakout 3		Axis
+brick stop		CDS Micro Systems
+byter	R. McLaren	Protek Computing
+can of worms	Automata Cartography	Automata Cartography
+centipede	LLamasoft	LLamasoft
+champions		Peaksoft
+chess	Psion Software	Mikro-Gen
+city bomb run		Q Software
+city of xon	PleasanTrees	PleasanTrees
+city patrol	Don Priestley	Sinclair Research
+cosmic guerilla	C.K. Tame	Quicksilva
+croaka crawla	Chris P. Cullen	Personal Software Services
+drop out	Silversoft	Silversoft
+dungeons of doom	Simon R. Mansfield	Temptation Software
+espionage island	Arctic Computing	Artic Computing
+fantasy games	Psion Software	Psion Software
+flight simulation	Psion Software	Sinclair Research
+forty niner	Software Farm	Software Farm
+frogger	Cornsoft	Timex Computer
+froggy	DJL Software	DJL Software
+fun to learn series music 1	ICL	Sinclair Research
+gauntlet	Colourmatic Computing	Colourmatic Computing
+ghost hunt	Chris P. Cullen	Personal Software Services
+gobbleman	Artic Computing	Artic Computing
+gulp 2	Campbell Systems	Micromega
+gulpman	Campbell Systems	Micromega
+gun command	P.E. Cante	P.E. Cante
+hi res	Stefan Heupt	Stefan Heupt
+hopper	Chris P. Cullen	Personal Software Services
+inca curse	Arctic Computing	Artic Computing
+intercepteur cobalt		Ere Informatique
+klingons	J.K. Greye Software	
+kong s revenge	I. R. Kendrick	Stephen Hartley Software
+kongs revenge	I. R. Kendrick	Stephen Hartley Software
+krazy kong	Chris P. Cullen	Personal Software Services
+laby	bbock	bbock
+lunar rescue	Mikro-Gen	Mikro-Gen
+luner	P. du Plessis	P. du Plessis
+marine rescue		International Publishing & Software
+maze death race	Personal Software Services	Personal Software Services
+mazeman	Abersoft	Abersoft
+mazogs	Don Priestley	Softsync
+merchant of venus	Crystal Computing	Crystal Computing
+monster mine	Gem Software	Gem Software
+mr munchee	Greg Brooks	International Publishing & Software
+munchees		Quicksilva
+muncher	Silversoft	Silversoft
+music 1	ICL	Sinclair Research
+oregon trail	Marion Stubbs	Quicksilva
+pengy	Fawkes Computing	Fawkes Computing
+phoenix adventure	CDS Micro Systems	CDS Micro Systems
+pioneer trail	Marion Stubbs	Quicksilva
+planet of death	Artic Computing	Artic Computing
+pleiaden	Solidware	Solidware
+qs asteroids	John Hollis	Quicksilva
+qs defenda	QuickSilva	Quicksilva
+qs invaders	Dave Edwards	Quicksilva
+qs scramble	Dave Edwards	Quicksilva
+qs space invaders	Dave Edwards	Quicksilva
+raider	Artic Computing	Artic Computing
+reversi	Moi	Sinclair Research
+reversi v3 5	Moi	Sinclair Research
+rocket man	Julian Chappell	The Software Farm
+rubik cube	CDS Micro Systems	CDS Micro Systems
+scorpirus		Ere Informatique
+ship of doom	Arctic Computing	Artic Computing
+space invaders	Mikro-Gen	Mikro-Gen
+stock car		informatique service
+super glooper	Psion Software	Sinclair Research
+super glooper also frogs	Psion Software	Sinclair Research
+super wumpus		Silversoft
+tetris	DUH Productions	DUH Productions
+tomb of dracula		Moviedrome Video
+u f o	Protek Computing	Protek Computing
+ufo	Protek Computing	Protek Computing
+venture	Geoff A. Bobker	ZX-Guaranteed
+volcanic dungeon	Carnell Software	Carnell Software
+walk the plank		Novus Software
+warlord	M.C. Lothlorien	M.C. Lothlorien
+z80 48	Charlie Robson	Paul Farrow
+z8048	Charlie Robson	Paul Farrow
+zaraks	Richard M. Taylor	Computer Rentals
+zeddytron 2081	Naranjito Games	Naranjito Games
+zedman		babtech
+zuckman	DJL Software	DJL Software
+zx puyo	DUH Productions	DUH Productions

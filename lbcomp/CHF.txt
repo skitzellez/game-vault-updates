@@ -1,0 +1,93 @@
+2048	Arlasoft	Arlasoft
+2048 f8	Arlasoft	Arlasoft
+3rees	Arlasoft	Arlasoft
+adventures of the stalk of celery	atari2600land	AtariAge
+alien invasion	Fairchild Camera and Instrument	Zircon International
+backgammon acey deucey	Fairchild Semiconductor	Fairchild Semiconductor
+backgammon and acey deucey	Fairchild Semiconductor	Fairchild Semiconductor
+baseball	Fairchild Camera and Instrument	SABA
+bowling	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+boxing	Mikebloke	Mikebloke
+casino poker	Fairchild Camera and Instrument	Zircon International
+centipede	Arlasoft	Arlasoft
+channel f	Fairchild Semiconductor	Fairchild Semiconductor
+checkers	Fairchild Camera and Instrument	Zircon International
+democart	Fairchild Semiconductor	Fairchild Semiconductor
+democart 1	Fairchild Semiconductor	Fairchild Semiconductor
+democart 2	Fairchild Semiconductor	Fairchild Semiconductor
+demonstration cartridge	Fairchild Semiconductor	Fairchild Semiconductor
+demonstration cartridge 2	Fairchild Semiconductor	Fairchild Semiconductor
+desert fox shooting gallery	Fairchild Semiconductor	Fairchild Semiconductor
+dodge it	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+drag race	Fairchild Camera and Instrument	SABA
+drag strip	Fairchild Camera and Instrument	SABA
+fnvader	Arlasoft	Arlasoft
+galactic space wars	Fairchild Camera and Instrument	Zircon International
+galactic space wars lunar lander	Fairchild Camera and Instrument	Zircon International
+galactic space wars lunar landing	Fairchild Camera and Instrument	Zircon International
+hangman	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+hide and seek	Mikebloke	Mikebloke
+hockey and tennis	Fairchild Semiconductor	Fairchild Semiconductor
+lights out	Sean Riddle	Sean Riddle
+magic numbers mind reader nim	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+math quiz i addition subtraction	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+math quiz ii multiplication division	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+maze jailbreak blind man s bluff trailblazer	Fairchild Semiconductor	Fairchild Semiconductor
+memory match 1 and 2	Fairchild Semiconductor	Fairchild Semiconductor
+memory match 1 memory match 2	Fairchild Semiconductor	Fairchild Semiconductor
+mind reader nim	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+muehle tontauben schiessen kreatives malspiel videoscope	Fairchild Semiconductor	Fairchild Semiconductor
+ordtaevling	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+pacman	Blackbird	Blackbird
+pinball challenge	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+pro football	Fairchild Camera and Instrument	Zircon International
+rat mal	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+robot war and torpedo alley	Fairchild Semiconductor	Fairchild Semiconductor
+robot war torpedo alley	Fairchild Semiconductor	Fairchild Semiconductor
+schach	SABA	SABA
+shark	Mikebloke	Mikebloke
+slot machine	Fairchild Camera and Instrument	Zircon International
+sonar search	Fairchild Camera and Instrument	SABA
+space race	Mikebloke	Mikebloke
+space war	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+speed race	Mikebloke	Mikebloke
+spitfire	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+submarine	Mikebloke	Mikebloke
+tents and trees	Arlasoft	Arlasoft
+tic tac toe shooting gallery doodle quadra doodle	Fairchild Semiconductor	Fairchild Semiconductor
+video blackjack	Fairchild Semiconductor	Fairchild Semiconductor
+video whizball	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+videocart 1 m hle tontauben schie en kreatives malspiel videoscope	Fairchild Semiconductor	Fairchild Semiconductor
+videocart 1 tic tac toe and shooting gallery and doodle and quadra doodle	Fairchild Semiconductor	Fairchild Semiconductor
+videocart 10 maze cat and mouse	Fairchild Semiconductor	Fairchild Semiconductor
+videocart 10 maze jailbreak blind man s bluff trailblazer	Fairchild Semiconductor	Fairchild Semiconductor
+videocart 11 backgammon acey deucey	Fairchild Semiconductor	Fairchild Semiconductor
+videocart 12 baseball	Fairchild Camera and Instrument	SABA
+videocart 13 robot war torpedo alley	Fairchild Semiconductor	Fairchild Semiconductor
+videocart 14 sonar search	Fairchild Camera and Instrument	SABA
+videocart 15 memory match	Fairchild Semiconductor	Fairchild Semiconductor
+videocart 16 dodge it	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+videocart 17 pinball challenge	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+videocart 18 hangman	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+videocart 19 checkers	Fairchild Camera and Instrument	Zircon International
+videocart 2 desert fox and shooting gallery	Fairchild Semiconductor	Fairchild Semiconductor
+videocart 20 schach	SABA	SABA
+videocart 20 video whizball	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+videocart 21 bowling	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+videocart 22 slot machine	Fairchild Camera and Instrument	Zircon International
+videocart 23 galactic space wars	Fairchild Camera and Instrument	Zircon International
+videocart 24 pro football	Fairchild Camera and Instrument	Zircon International
+videocart 25 casino poker	Fairchild Camera and Instrument	Zircon International
+videocart 26 alien invasion	Fairchild Camera and Instrument	Zircon International
+videocart 27 pac man	Blackbird	Blackbird
+videocart 28 tetris	Peter Trauner	Peter Trauner
+videocart 3 video blackjack	Fairchild Semiconductor	Fairchild Semiconductor
+videocart 4 spitfire	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+videocart 5 space war	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+videocart 6 math quiz i	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+videocart 7 autorennen	Fairchild Camera and Instrument	SABA
+videocart 7 math quiz ii	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+videocart 8 magic numbers	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+videocart 8 mind reader nim	Fairchild Camera and Instrument	Fairchild Camera and Instrument
+videocart 9 drag strip	Fairchild Camera and Instrument	SABA
+wrdl f	Arlasoft	Arlasoft

@@ -1,0 +1,48 @@
+2	Dimps	Sammy
+6	SNK	SNK
+animal basket	Moss	Sammy
+block pong pong	Moss	Sammy
+blokpong	Moss	Sammy
+chase 1929	Sammy	
+demolish fist	Sammy	Sega
+dirty pigskin football	Sammy	Sammy
+dolphin blue	Sammy	Sammy
+extreme hunting	Sammy	Sammy
+extreme hunting 2	Sega	Sega
+extreme hunting 2 tournament edition	Sega	Sega
+faster than speed	Sammy	Sammy
+fist of the north star	Arc System Works	Sega
+force five	Sammy	Sammy
+giruti gia isuka	Arc System Works	Sammy
+guilty gear isuka	Arc System Works	Sammy
+guilty gear x ver 1 5	Arc System Works	Sammy
+hokuto no ken	Arc System Works	Sega
+horse racing victory furlong	Sammy	Sammy
+hustle tamaire kyousou	Moss	Sammy
+kenju	Sammy	
+king of fighters neowave	SNK	Sammy
+king of fighters xi	SNK	Sega
+knights of valour the seven spirits	International Games System	Sammy
+maximum speed	Sammy	Sammy
+metal slug 6	SNK	SNK
+metaru suraggu 6	SNK	SNK
+miracle stadium	Sammy	Sammy
+neogeo battle coliseum	SNK	SNK
+neowave the king of fighters	SNK	Sammy
+net select horse racing victory furlong	Sammy	Sammy
+net select keiba victory furlong	Sammy	Sammy
+net select salaryman kintaro	Sammy	Sammy
+premier eleven	Sammy	Dimps
+ranger mission	Sammy	Sammy
+rumble fish	Dimps	Sammy
+rumble fish 2	Dimps	Sammy
+s ngu zh n j q x ng zhu nsh ng	International Games System	Sammy
+salaryman kintaro	Sammy	Sammy
+samurai shodown vi	SNK	SNK
+samurai spirits tenkaichi kenkakuden	SNK	SNK
+sega bass fishing challenge	Sega	Sega
+sega bass fishing challenge version a	Sega	Sega
+sega clay challenge	Sega	Sega
+sports shooting usa	Sammy	Sammy
+sushi bar	Sammy	Sammy
+waiwai drive	Moss	Sammy

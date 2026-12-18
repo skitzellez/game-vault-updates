@@ -1,0 +1,137 @@
+007 james bond	Tsukuda Original	Parker Brothers
+3 nin mahjong	Tsukuda Original	Tsukuda Original
+909	Sega	Sega
+akalabeth1000	dark	SMS Power!
+arno dash	Under4Mhz	Under4Mhz
+arno dash 2	Arno Weber	Under4Mhz
+bank panic	Sanritsu Denki	Sega
+black onyx	Sega	Sega
+bomb jack	Tehkan	Sega
+bomberman special		DahJee
+borderline	Compile	Sega
+c so	Compile	Sega
+cabbage patch kids	Aaronix	Aaronix
+castle	Sega	Sega
+chack n pop	Taito	Sega
+challenge derby	Tsukuda Original	Tsukuda Original
+champion baseball	Alpha Denshi	Sega
+champion billiards	Compile	Sega
+champion boxing	Sega	Sega
+champion golf	Logitec	Sega
+champion ice hockey	Sega	Sega
+champion kendo	Sega	Sega
+champion kendou	Sega	Sega
+champion pro wrestling	Sega	Sega
+champion soccer	Sega	Sega
+champion tennis	Sega	Sega
+championship lode runner	Compile	Sega
+cheril perils classic	The Mojon Twins	The Mojon Twins
+choplifter	Sega	Sega
+chuugaku hisshuu eibunpou	Stratford Computer Center	Sega
+chuugaku hisshuu eisakubun	Stratford Computer Center	Sega
+chuugaku hisshuu eitango	Stratford Computer Center	Sega
+circus charlie	Aaronix	Aaronix
+congo bongo	Sega	Sega
+d d ch	Namco	DahJee
+doki doki penguin land	Sega	Sega
+dokidoki penguin land	Sega	Sega
+dragon wang	Sega	Sega
+drol	Sega	Sega
+earth attack	Pintus Giuseppe Ettore	
+elevator action	Taito	Sega
+exerion	Sega	Sega
+flicky	Sega	Sega
+foryster	Lucas Siudym	
+g ngfu	Aaronix	Aaronix
+girl s garden	Sega	Sega
+golgo 13	Sega	Sega
+gp world	Sega	Sega
+gulkave	Compile	Sega
+guzzler	Tehkan	Tsukuda Original
+h e r o	Sega	Sega
+h7n9	Paulo Silva	
+hang on ii	Sega	Sega
+home mahjong	Sega	Sega
+hopman	Inufuto	Inufuto
+hustle chumy	Compile	Sega
+hyper sports	Sega	Sega
+hyper sports 2	Aaronix	Aaronix
+i q	Thinking Rabbit	Sega
+james bond 007	Tsukuda Original	Parker Brothers
+jet paco and jet puri	The Mojon Twins	The Mojon Twins
+kagaku	Stratford Computer Center	Sega
+king s valley	Aaronix	DahJee
+klondike solitaire	Under4Mhz	Under4Mhz
+knightmare	Jumbo	Jumbo
+legend of kage	DahJee	DahJee
+lode runner	Compile	Sega
+loretta no sh z sherlock holmes	Sega	Sega
+loretta no shouzou sherlock holmes	Sega	Sega
+magical kid wiz	Sony	Aaronix
+magical tree	Aaronix	Aaronix
+mahjong	Sega	Sega
+mahjong solitaire	Under4Mhz	Under4Mhz
+mikie	Konami	Sega
+monaco gp	Sega	Sega
+motorace usa	Sega	Sega
+music	Mitec	Sega
+n sub	Compile	Sega
+nihonshi nenpyou	Stratford Computer Center	Sega
+ninja princess	Sega	Sega
+okamoto ayako no match play golf	Tsukuda Original	Tsukuda Original
+orguss	Sega	Sega
+othello	Sega	Sega
+pacar	Sega	Sega
+pachinko	Sega	Sega
+pachinko ii	Sega	Sega
+palikat	Harri Helmroos	
+pegged	Under4Mhz	Under4Mhz
+penguin land	Sega	Sega
+ping pong	Aaronix	Aaronix
+pippols		Jumbo
+pitfall ii	Activision	Sega
+pitfall ii the lost caverns	Sega	Sega
+pitman	Under4Mhz	Under4Mhz
+pop flamer	Jaleco	Sega
+q bert	Tsukuda Original	Tsukuda Original
+rally x	Namco	DahJee
+road fighter	Konami	Jumbo
+rock n bolt	Action Graphics	Sega
+safari hunting	Compile	Sega
+safari race	Sega	Sega
+san nin mahjong	Tsukuda Original	Tsukuda Original
+sega flipper	Sega	Sega
+sega galaga	Sega	Sega
+sega mahjong	Sega	Sega
+sega ninja	Sega	Sega
+sekaishi nenpyou	Stratford Computer Center	Sega
+serizawa hachidan no tsumeshougi	Sega	Sega
+shinnyushain tooru kun	Sega	Sega
+shinnyuushain tooru kun	Sega	Sega
+sindbad mystery	Sega	Sega
+snake	Rick Skribna	SMS Power
+soko ban	Thinking Rabbit	Sega
+soukoban	Thinking Rabbit	Sega
+space armor	Tsukuda Original	Tsukuda Original
+space invaders	Sega	Sega
+space mountain	Tsukuda Original	Tsukuda Original
+space slalom	Orca	Sega
+star force	Sega	Astar International
+star jacker	Sega	Sega
+super tank	Sega	Sega
+super uwol	The Mojon Twins	The Mojon Twins
+supertank	Sega	Sega
+swordwork	Inufuto	
+tank battalion	DahJee	DahJee
+tanoshii sansuu	Stratford Computer Center	Sega
+terebi oekaki	Sega	Sega
+twinbee	Konami	Jumbo
+vexed	Under4Mhz	Under4Mhz
+video flipper	Sega	Sega
+wonder boy	Sega	Sega
+yamato	Sega	Sega
+yie ar kung fu	Aaronix	Aaronix
+yie ar kung fu ii	DahJee	DahJee
+zaxxon	Sega	Sega
+zippy race	Sega	Sega
+zoom 909	Sega	Sega

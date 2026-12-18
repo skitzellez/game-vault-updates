@@ -1,0 +1,93 @@
+3 d battlesnake	DogP	Planet Virtual Boy
+3 d tetris	T&E Soft	Nintendo
+3d crosswords	Chris Read	Planet Virtual Boy
+3d tetris	T&E Soft	Nintendo
+advanced pasta cooking simulator	HorvatM	
+bad apple	Guy Perfect	
+ballface	DanB	
+blox	KR155E	KR155E
+blox 2	KR155E	Planet Virtual Boy
+bound high	Japan System Supply	
+capitan sevilla 2	rubengar	
+capitan sevilla 3d	KR155E	
+castle of doom	VirtualChris	
+castle of doom redux	VirtualChris	
+chris s casino	VirtualChris	
+cosmic pinball	Intelligent Systems	
+d hopper	Intelligent Systems	Nintendo
+deathchase	HorvatM	Planet Virtual Boy
+dragon hopper	Intelligent Systems	Nintendo
+elevated speed	PizzaRollsRoyce	
+etch a sketch	DogP	DogP
+faceball	Bullet-Proof Software	
+faceball remastered	ThunderStruck	
+fishbone	ThunderStruck	ThunderStruck
+flappy cheep cheep	DogP	
+formula v	KR155E	
+g zero	Nintendo	Nintendo
+galactic pinball	Intelligent Systems	Nintendo
+game hero	ThunderStruck	
+golf	T&E Soft	Nintendo
+gosub	VirtualChris	
+hamburgers en route to switzerland	VirtualChris	
+hee ho in the maze of jack brothers	Atlus	Atlus
+hyper fighting	MK	
+innsm su no yakata	Betop	I'Max
+innsmouse no yakata	Betop	I'Max
+innsmouth no yakata	Betop	I'Max
+insecticide	VirtualChris	
+jack bros	Atlus	Atlus
+jack bros no meiro de hiihoo	Atlus	Atlus
+jump dragon	Intelligent Systems	Nintendo
+mansion of innsmouth	Betop	I'Max
+mario clash	Nintendo	Nintendo
+mario combat	ThunderStruck	
+mario kart virtual cup	DogP	
+mario land vb	Jorgeche	
+mario s tennis	Nintendo	Nintendo
+mario vb	Jorgeche	
+nester s funky bowling	Saffire	Nintendo
+niko chan battle	Bullet-Proof Software	
+null pointer mockup	KR155E	
+pac man	BoltStarlight	
+panic bomber	Hudson Soft	Nintendo
+pinball vb	Intelligent Systems	
+pineapple 64	VirtualChris	
+red alarm	T&E Soft	Nintendo
+red square	Kresna	
+sd gundam dimension war	Locomotive	Bandai
+snatcher	ThunderStruck	
+snowball wars	Jorgeche	
+soviet union 2010	HorvatM	
+soviet union 2011	HorvatM	
+space invaders virtual collection	Taito	Taito
+space pinball	Intelligent Systems	
+space squash	Tomcat System	Coconuts Japan Entertainment
+spong	KR155E	lorgeche
+starfox	Greg Stevens	
+t and e virtual golf	T&E Soft	Nintendo
+teleroboxer	Nintendo	Nintendo
+test chamber	PizzaRollsRoyce	Platonic Reactor
+tic tac toe	DogP	DogP
+tobidase panibon	Hudson Soft	Nintendo
+tron	Alberto Covarrubias	Planet Virtual Boy
+tron vb	Alberto Covarrubias	Planet Virtual Boy
+v tetris	Locomotive	Bullet-Proof Software
+vb racing	M.K	
+vertical force	Hudson Soft	Nintendo
+virtual bowling	Athena	Athena
+virtual boy wario land	Nintendo	Nintendo
+virtual boy wario land awazon no hiho	Nintendo	Nintendo
+virtual e t	Banda Virtual	
+virtual fishing	Locomotive	Pack-In-Video
+virtual lab	Nacoty	J-Wing
+virtual league baseball	Kemco	Kemco
+virtual picross	Simon Gellis	
+virtual pinball	Intelligent Systems	
+virtual pong	VirtualE	Planet Virtual Boy
+virtual pro yakyuu 95	Kemco	Kemco
+virtual warzone	Jorgeche	
+vue snake	KR155E	
+vuengine platformer	KR155E	
+waterworld	Ocean Software	Ocean Software
+zero racers	Nintendo	Nintendo
