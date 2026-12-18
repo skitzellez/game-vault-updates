@@ -106,7 +106,7 @@
   "skitzellez/RetroArch-GameVault gv-1.22.2.97": 21,
   "skitzellez/RetroArch-GameVault gv-1.22.2.98": 12,
   "skitzellez/RetroArch-GameVault gv-1.22.2.99": 20,
-  "skitzellez/RetroArch-GameVault gv-cheats-1": 547,
+  "skitzellez/RetroArch-GameVault gv-cheats-1": 548,
   "skitzellez/RetroArch-GameVault gv-cores-1": 0,
   "skitzellez/RetroArch-GameVault gv-top-1.22.2.166": 0,
   "skitzellez/RetroArch-GameVault gv-top-1.22.2.167": 0,
@@ -593,8 +593,8 @@
   "skitzellez/xemu-uwp uwp-top-0.9.1018.96": 0
  },
  "totals": {
-  "all": 24659,
-  "emulators": 15088,
+  "all": 24660,
+  "emulators": 15089,
   "gamevault": 9571
  }
 }
