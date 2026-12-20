@@ -41,7 +41,7 @@
   "skitzellez/Dolphin-GameVault gv-1.1.9.147": 171,
   "skitzellez/Dolphin-GameVault gv-1.1.9.151": 146,
   "skitzellez/Dolphin-GameVault gv-1.1.9.162": 80,
-  "skitzellez/Dolphin-GameVault gv-1.1.9.163": 529,
+  "skitzellez/Dolphin-GameVault gv-1.1.9.163": 530,
   "skitzellez/Dolphin-GameVault gv-top-1.1.9.139": 0,
   "skitzellez/Dolphin-GameVault gv-top-1.1.9.140": 0,
   "skitzellez/Dolphin-GameVault gv-top-1.1.9.142": 0,
@@ -245,7 +245,7 @@
   "skitzellez/game-vault-android android-0.7.3": 0,
   "skitzellez/game-vault-android test-ps2-0.4.1": 0,
   "skitzellez/xbox-game-vault mac-setup-beta-1": 30,
-  "skitzellez/xbox-game-vault runtime-vclibs": 1970,
+  "skitzellez/xbox-game-vault runtime-vclibs": 1971,
   "skitzellez/xbox-game-vault test-0.16.1.347": 3,
   "skitzellez/xbox-game-vault test-0.16.1.416": 4,
   "skitzellez/xbox-game-vault test-0.16.1.419": 4,
@@ -440,11 +440,12 @@
   "skitzellez/xbox-game-vault v0.16.1.3362": 84,
   "skitzellez/xbox-game-vault v0.16.1.3371": 128,
   "skitzellez/xbox-game-vault v0.16.1.3383": 75,
-  "skitzellez/xbox-game-vault v0.16.1.3393": 112,
+  "skitzellez/xbox-game-vault v0.16.1.3393": 115,
   "skitzellez/xbox-game-vault v0.16.1.342": 20,
   "skitzellez/xbox-game-vault v0.16.1.344": 30,
   "skitzellez/xbox-game-vault v0.16.1.3460": 12,
-  "skitzellez/xbox-game-vault v0.16.1.3480": 0,
+  "skitzellez/xbox-game-vault v0.16.1.3480": 12,
+  "skitzellez/xbox-game-vault v0.16.1.3490": 0,
   "skitzellez/xbox-game-vault v0.16.1.354": 7,
   "skitzellez/xbox-game-vault v0.16.1.363": 22,
   "skitzellez/xbox-game-vault v0.16.1.364": 16,
@@ -540,7 +541,7 @@
   "skitzellez/xemu-uwp uwp-0.9.1018.0": 16,
   "skitzellez/xemu-uwp uwp-0.9.1018.10": 29,
   "skitzellez/xemu-uwp uwp-0.9.1018.11": 98,
-  "skitzellez/xemu-uwp uwp-0.9.1018.194": 565,
+  "skitzellez/xemu-uwp uwp-0.9.1018.194": 566,
   "skitzellez/xemu-uwp uwp-0.9.1018.45": 8,
   "skitzellez/xemu-uwp uwp-0.9.1018.48": 13,
   "skitzellez/xemu-uwp uwp-0.9.1018.5": 12,
@@ -605,8 +606,8 @@
   "skitzellez/xemu-uwp uwp-top-0.9.1018.96": 0
  },
  "totals": {
-  "all": 25873,
-  "emulators": 15778,
-  "gamevault": 10095
+  "all": 25891,
+  "emulators": 15780,
+  "gamevault": 10111
  }
 }
