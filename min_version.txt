@@ -1,6 +1,6 @@
 Game Vault reads this file when it starts. First number: the lowest version that still starts (raised only for a serious problem). Second number: the newest release (shows a notice only, blocks nothing). Then the newest xemu, RetroArch and XBSX2 builds (offered on the RT update screen). latest_android: the newest Game Vault for Android, latest_retroarch_android: the newest RetroArch for Game Vault for Android, latest_xbox_android: the newest X1 BOX for Game Vault, latest_ios: the newest Game Vault for iPhone (notices only; the player taps to install). major= / major_<emulator>=: the newest BIG release (Game Vault 0.16.1.141+ pops up a notice only when this is newer than what is installed; smaller releases show only the RT badge). major_note= (major_note_pt/es/fr/de/it=): one line in that notice about what the big release brings. top= / top_url= / top_size= / top_sha256= / top_sig= / top_base=: the newest Game Vault top layer (0.16.1.844+ download it by themselves and start it the next time they open; signed, see layers in the source).
 min=0.16.1.169
-latest=0.16.1.3560
+latest=0.16.1.3570
 latest_xemu=0.9.1018.194
 latest_retroarch=1.22.2.162
 latest_retroarch_s=1.22.2.171
@@ -95,9 +95,9 @@ retroarch_top_url=https://github.com/skitzellez/RetroArch-GameVault/releases/dow
 retroarch_top_size=14155776
 retroarch_top_sha256=d88478f83860b5aa0f33d8e45ff0faba89fe5ee9f9ec326d60c537fdc0e4a4a0
 retroarch_top_sig=62ad7fb57e3788b49cf62f2e8ba3331ae5eac3aa7929c72761f3338239bdcd9b852ae6d113da71e77f285f79ea5abb3542d37563c464531e9cfd97d47e3469ab
-top=0.16.1.3560
+top=0.16.1.3570
 top_base=2
-top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3560/GameVaultTop-0.16.1.3560.bin
-top_size=16951808
-top_sha256=7538ba710d3a8d5e0c5b763b24b91bae590013eb96ec585131b261f6326587c4
-top_sig=6a536936489edd1112f5f8df4bec779d605f82150543941d7ec2c037214fc3b4d371ee62ea055c32ad189df44147a7066bf3136807373f3a53861646e435baaa
+top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3570/GameVaultTop-0.16.1.3570.bin
+top_size=16975872
+top_sha256=30dd2c64b0ee82a79dc8a69d6daaf0aa4bbdf3381267703ee51a0e9c8fabdaa4
+top_sig=bc6f49c371ade6f22fc2356d66e61e89495234bc6a3cc040733d2de4df97c2d660b53abcde4dba85dfc6e4c5b39f9f980ef6d60e5b40977854544d5c63aa303b
