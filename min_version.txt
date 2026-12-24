@@ -1,6 +1,6 @@
 Game Vault data by Skitzelles.
 min=0.16.1.169
-latest=0.16.1.3900
+latest=0.16.1.3930
 latest_xemu=0.9.1018.194
 latest_retroarch=1.22.2.162
 latest_retroarch_s=1.22.2.171
@@ -107,9 +107,9 @@ retroarch_top_url=https://github.com/skitzellez/RetroArch-GameVault/releases/dow
 retroarch_top_size=14177792
 retroarch_top_sha256=ce1a3c3a9c65cfa819e2fd9b76e1ebbbdb691e0a0394fceeb2d1716badf84170
 retroarch_top_sig=fff6e390d06bb06c3847bd2b62cfba6a84b2fb239ada76116558e8b326f2864755f2a7c7dade8f2d71a0c7c31e86c4fedfe9227633c29be914254ad16fbf0bf8
-top=0.16.1.3900
+top=0.16.1.3930
 top_base=2
-top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3900/GameVaultTop-0.16.1.3900.bin
-top_size=17248768
-top_sha256=270bf257094b317402af0d6349bf342ee668954092d7c2f3b7c5cef9e79dd9e7
-top_sig=61431f4ac4e7ff95bb10d22cd961f3fb10f3b6d55d17893fa8e5190a25d6ce1fcd5ed505946a66c1976f705b0bbbdebac42e74e289cb6a79c948a9d02b4a5846
+top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3930/GameVaultTop-0.16.1.3930.bin
+top_size=17779200
+top_sha256=074d22b3c0242489004ee93ad4a936bc5a3902482fb2a097f63edc487d8e7a5f
+top_sig=aa2ff1e584dcd55d65b4f924238463c9087b0849c73d5582c79ad11ee097a6ea113ff149b279e801208db0babc1147e8d1ff2f360498f43a4ff34b850f7b0cda
