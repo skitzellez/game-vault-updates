@@ -1,6 +1,6 @@
 Game Vault data by Skitzelles.
 min=0.16.1.169
-latest=0.16.1.3964
+latest=0.16.1.3990
 latest_xemu=0.9.1018.194
 latest_retroarch=1.22.2.162
 latest_retroarch_s=1.22.2.171
@@ -107,9 +107,9 @@ vita_top_url=https://github.com/skitzellez/Vita-GameVault/releases/download/gv-t
 vita_top_size=20481024
 vita_top_sha256=5f26ffe777a367662935bd7aff99f78aaa5e920eddfad416c9ae4d9fe38c46f4
 vita_top_sig=78faac6dee470fe7673d42bb81007178356fb404e56fc7fc2cbc5f2117102b1df4b6f64e241f193e439d7470360816a4d411b4c740ed2983157e6c3d58263310
-top=0.16.1.3964
+top=0.16.1.3990
 top_base=2
-top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3964/GameVaultTop-0.16.1.3964.bin
-top_size=17847808
-top_sha256=147ff6a02a1c7614fb4a6749211ab4d37cd3fd80cd9c2112bc58d176e4d80529
-top_sig=3d85ad88b29a35f903ab31c2eed67c47c4e1b5b0d10625e8f1b1f54a2af1c9e2d672ea3df17c3a30ac1037ae883aea849fcff403aac9e6c02233b6f85541e2b1
+top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.3990/GameVaultTop-0.16.1.3990.bin
+top_size=18006016
+top_sha256=efda62d105cd6bebeb57668fe58a2d761728f2c38eb5125fbe98a3fd79a8354b
+top_sig=2a138bf917d935f5dad4d9bbf297e7524e2354d7cfc8cf1ec15f35e74f0b99ced2481fbfced8f9d82ce8cf2a199302b0e0922f5937b1d46dae5a7240fd213a5b
