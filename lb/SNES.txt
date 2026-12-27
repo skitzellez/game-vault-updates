@@ -5398,3 +5398,6 @@ Zootto Mahjong!	3bbdc8c6-41c0-496b-afc8-a01b94d741ad.png
 魔装机神	04fa00e7-2a20-4403-8030-7b4ecbbcb28b.jpg
 龙珠Z - 超悟空传突激篇	b45e0af8-d77f-4a6f-9e37-0c3f1fbe743c.jpg
 龙珠Z - 超悟空传觉醒篇	54f788b1-1778-4760-ba5f-56a86af8f9ab.png
+Spawn	66402455-a00e-4781-8c13-315e0e7f317e.jpg
+Musya	8b5b7e0e-d192-4616-8742-521158d08e71.jpg
+Bugs Bunny in Rabbit Rampage	d3eef9cf-6d01-4a28-9dd2-5007a378d875.jpg
