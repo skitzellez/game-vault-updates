@@ -1,0 +1,17 @@
+backgammon		5a12e451-930a-48f9-9f53-7b491a820a9a.png	b0957f04-e2f2-40df-bde8-e01f6127c968.png	APF Electronics
+baseball		f5be2142-c49d-4b49-9673-9430064a2eed.png	bced2eb1-4470-4f0f-b502-ada0ca956ab8.png	APF Electronics
+blackjack		ae08678a-235b-46c7-a186-fc2af125e60d.png	84fde8ce-34f8-4d70-8473-e45df6391d2a.png	APF Electronics
+bowling and micro match		r2_35a68f20-3c5d-4a6d-b0ec-27a41fa4f983.png	233c7f2c-228e-4317-80c9-376e72b27a75.png|5f9661cd-2be3-4281-addb-432ebfede2b4.png	APF Electronics
+bowling micro match		r2_35a68f20-3c5d-4a6d-b0ec-27a41fa4f983.png	233c7f2c-228e-4317-80c9-376e72b27a75.png|5f9661cd-2be3-4281-addb-432ebfede2b4.png	APF Electronics
+boxing		3e08c9f9-b2ea-4e1d-bf73-f4b993462d59.png	d89f107a-47bf-4435-8cfb-9909989887a6.png	APF Electronics
+brickdown and shooting gallery		r2_5d9d6573-a755-4e9f-9d30-543a458c4b75.png	8e33cc49-24a7-449c-af94-66973733c0e1.png|b4869d35-275a-42a4-9caa-b7bfcd0d4d69.png	APF Electronics
+brickdown shooting gallery		r2_5d9d6573-a755-4e9f-9d30-543a458c4b75.png	8e33cc49-24a7-449c-af94-66973733c0e1.png|b4869d35-275a-42a4-9caa-b7bfcd0d4d69.png	APF Electronics
+casino 1		r2_fc5dabc7-a565-433c-878e-da5fac6bb981.png	140633ca-d29d-4bee-803d-e6c4ad362380.png|7639c18d-0c31-463f-8ecb-9d9f54f5d396.png|e42b294f-6eae-46c6-a9f7-b701ba8027ce.png	APF Electronics
+casino i roulette keno slots		r2_fc5dabc7-a565-433c-878e-da5fac6bb981.png	140633ca-d29d-4bee-803d-e6c4ad362380.png|7639c18d-0c31-463f-8ecb-9d9f54f5d396.png|e42b294f-6eae-46c6-a9f7-b701ba8027ce.png	APF Electronics
+catena		b6abeef3-c744-4f4f-b5a9-83835a3a46bb.png	bb72ac63-9c1f-4e66-a622-28f6163bbc55.png	APF Electronics
+hangman tic tac toe doodle		92935f4e-33a1-4b7c-abbe-5bf20c300cc4.png	4d29d1aa-b33b-4a9a-947e-5608539a0bf4.png	APF Electronics
+pinball dungeon hunt blockout		r2_b94d76d4-e2f0-45bc-9ad7-ef18baa60203.png	4fa157d2-c7d9-4947-b49a-55605c59e689.png|695ba0f1-a8e7-4444-a97e-d21b432e6015.png|9793753e-a412-49c1-9e6a-0c43d29cbccb.png	APF Electronics
+rocket patrol			49c9f1c8-6f49-4ed8-9e98-65fdade658ce.png	APF Electronics
+space destroyers		508d20dc-92d9-4157-8935-61c53aa932e9.png	ce97ae93-287e-4155-b1ac-191423c51afe.png	APF Electronics
+ufo sea monster break it down rebuild shoot		a7af679c-eabe-4a53-8772-b129cf12c6f6.png	49ee3b34-ac73-4bf4-bdc9-f743c014a3fb.png|96c9ded8-1fe8-493d-b712-06e47f703339.png|b44c0d1d-5ca6-4918-b5db-09e8c0557c7b.png	APF Electronics
+ufo sea monsters break it down rebuild shoot		a7af679c-eabe-4a53-8772-b129cf12c6f6.png	49ee3b34-ac73-4bf4-bdc9-f743c014a3fb.png|96c9ded8-1fe8-493d-b712-06e47f703339.png|b44c0d1d-5ca6-4918-b5db-09e8c0557c7b.png	APF Electronics

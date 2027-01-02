@@ -22,10 +22,12 @@ ballblazer		0c8d43d0-906e-4eab-9eff-aedfc094ed13.png	b2dc8a7a-0411-49b8-b2dd-891
 barnyard blaster		a6d10c77-a42f-442a-b4bf-dfbec7887fe3.png	cb2969b3-635f-4858-9a58-94267c9dda8e.png	Atari
 baseball	2eb41f40-395c-459e-ba32-416ec6c5b6c5.png	21a404fa-b0a9-4df8-9fba-0709391911d0.png	2f719f56-40f0-40dc-a682-939d131b1ae1.jpg|b8da7559-5f8e-4a5e-97a9-01ecf2eeea1b.jpg|bd4a0268-a2ed-454d-9cc0-a0d43885d484.jpg	Absolute Entertainment
 basketbrawl	8e8aa593-25c3-4f6f-9c7e-a06553f2cce8.png	34481bfe-4a26-4352-9504-0d9438489572.png	3fb2269f-c379-4aac-80bb-6095919b95bb.png	Atari
+beef drop		f1d28cfb-8cc8-4e1b-a64d-4c710aa25db0.png	ef849590-6923-4f5f-8745-ac8ddc323bf1.png	AtariAge
 beef drop ve		f1d28cfb-8cc8-4e1b-a64d-4c710aa25db0.png	ef849590-6923-4f5f-8745-ac8ddc323bf1.png	AtariAge
 bentley bear s crystal quest		423a8bef-ddf1-4bb7-9fbf-17e55b2ef717.png	7ba56f96-657d-43bd-a603-156c7564825b.jpg|80ac83a5-9627-4505-87ed-d3e9702fcf48.jpg|f1d3350d-299a-4975-8624-d60ba5dd02b9.jpg	AtariAge
 berzerk		r2_9d8a09f7-a73f-4b61-af4f-ac252819438d.png		Atari Interactive
 block em sock em		r2_b3511a4c-069d-4a8d-9345-a347a508857c.png	d32390d7-0345-469f-9032-04a8b229e7ba.png	John Hancock
+bnq		2bcb42ce-1c0b-434a-a8d1-35ed7f29a5ed.png	85323777-42fb-4a9d-ae7a-e722ca8eeb1e.png	AtariAge
 bounty bob strikes back	54ca747e-5e53-45f6-9a2c-d30b375a9b3c.png	r2_098cf838-4fd7-459a-91b2-fa05c13072cb.png	r2_ffce3719-e447-4e4f-a6ba-cfc178278478.png	Atari Interactive
 cat man galaxian 2		5b0e581a-b6c0-401c-8166-c648417f2dad.png	ed124a3a-22b9-40db-b19b-5fd7b14ceec3.jpg	
 caterpiller		5b0e581a-b6c0-401c-8166-c648417f2dad.png	ed124a3a-22b9-40db-b19b-5fd7b14ceec3.jpg	
@@ -40,6 +42,7 @@ crazy brix			440929eb-c19c-43f8-afc4-e00b915bd9b3.png	AtariAge
 crazy otto		71aba2c9-893d-4ca7-bbdc-4bdea510f5ce.png	1d0292ae-7beb-4898-8bed-9524ee75eed8.png|8d57b16c-a289-445e-be7a-c6d6f072f378.png|dfaad133-b2f3-4e4b-a629-b04afa681b37.png	AtariAge
 crossbow	e01a5e33-fc02-4183-8495-d164283c71f5.png	a39196a8-3195-43f4-890d-7c71d6190fe2.png	82e91799-8949-4b47-abfd-0b4e47c0fcde.png	Atari
 dan kietchen s tomcat the f 14 fighter simulator	fe422215-7077-4357-82d4-76af4630a28c.png	58464c2f-16f6-421b-8edf-b6e737b7c4e2.png	3fc436d4-9297-4b6d-ae5d-8e72aa1dc01e.jpg|463620bc-098b-4bb6-a168-dbdb898df012.jpg|729e58ae-01b7-44d0-9eda-babd360c537f.jpg	Absolute Entertainment
+danger zone		2717a0a4-6290-4d2c-bfef-65c5d5808ec7.png		AtariAge
 dark chambers	071e67b7-eeb9-41f2-82c3-f66fc99e2acf.png	c6818f94-4091-4137-a2ed-88874499fa41.png	a2493ce9-1da2-48d3-a4fa-53dca01a65ba.png|cb715877-15f5-4036-a066-150fb1d138f5.png	Atari
 death merchant		7877b6ad-459d-47c1-8cde-8c7100db909b.png	1cd9b981-6efa-4856-b39f-5886c7241300.png	AtariAge
 delta space arena		2a5d6224-f830-407c-8b6e-7a652e60eda3.png	283f1fe4-9400-465c-be53-2c8d4e8107fe.png	Video 61
@@ -68,6 +71,7 @@ food fight	r2_79141d6d-4708-4c62-b790-2348d12148ee.png	894173b0-bc80-4085-bf77-3
 frenzy		19bd2e4c-c6fc-4f5d-9881-f3c3d47bb52d.png	47a73f20-549b-47a3-8d35-b10dcafd943b.png	AtariAge
 froggie		6963d66c-2ca4-4a65-9fe7-97e8af448ea1.png	4b9d5958-d69c-4a78-90a2-d5c69d11c850.jpg	AtariAge
 galaga	22143336-4b95-46a7-9fae-48e1636ce66d.jpg	42b6d032-7b87-4f27-97c3-355c1b72207b.png	f63adb6a-6efc-4b37-b2b2-ae32f7abdf01.png	Atari
+galaxian		r2_51086d0b-912e-46c7-9b4a-d892ef14d719.png		
 game of the bear 3 polar opposites		r2_5cce4a54-b770-4fba-8587-0fcd9deefc6b.png	r2_0812aa37-281d-47ac-8403-fc72f2dd19f8.png	VHZC Games
 game of the bear polar opposites		r2_5cce4a54-b770-4fba-8587-0fcd9deefc6b.png	r2_0812aa37-281d-47ac-8403-fc72f2dd19f8.png	VHZC Games
 gato		467a3b39-17a8-499e-8801-20a73fac5fa2.png	4d8e7e6d-7c11-4c41-b2f0-9015b040ffb9.png	
@@ -88,6 +92,7 @@ knight guy in low res world castle days		a9967759-bf10-41c0-b8a1-7fc71a7802ca.pn
 kung fu master		0e4b2749-42e1-44b5-87a5-69e0c8e8a9f2.png	cdcc9c0f-5e31-4fa8-980c-1711fd3d0917.png	Absolute Entertainment
 mario bros	715985c2-fdc1-4ca6-a040-fbcd746b984c.jpg	45b75d23-5bf3-4e65-bd73-e12cf3c86e10.png	586785e6-1987-4e9d-a3c1-b9e4f2167055.png|f5ea6599-927e-4b06-a30d-9ca3bef286f5.png	Atari
 mat mania challenge	9f7c7d57-093e-4295-b2c5-0f57ec6de0be.png	fe40b30e-b1e0-477a-9a88-f30952335608.png	0728ce16-e8ed-433f-8156-ae9f48060250.png	Atari
+mattress monkeys		r2_38b74f2c-ccc3-406f-9545-452908a42382.png		AtariAge
 mean 18 ultimate golf	0613da8c-38e3-4a89-9c0e-6ac7ae5b6cfa.jpg	72db30bf-62d3-4a9e-bea8-334352ab2b80.png	e126f3bd-3106-4a6b-a033-79f98da8f6d7.png	Atari
 megaoids		b2937401-3cbe-4df4-9f4f-0447232a57b7.png	5953cecb-d1b6-4857-bde2-6850c505f21b.jpg	Video 61
 meltdown		2c64f2af-c89d-49af-8a88-321e0b73aaa2.png	b40648bc-4cd8-48f2-9bd0-04da79516b74.png	Atari
@@ -137,7 +142,7 @@ serpentine		r2_6eabebce-fd37-465d-a46b-cccf570ea824.png	035c4053-404d-4df0-ab32-
 sirius		50a77e38-1e3c-4c45-b7f8-bdee259b49b3.png	1fc36fbd-0d59-4628-b2da-15bea8c326cb.jpg|2d9d3baa-e80e-41df-8b62-0bfc6b157ca5.jpg|37841ba4-39fe-45b1-bda8-bc4394b89e23.jpg	Tynesoft Computer Software
 snow day		dccdbe1a-a562-4e38-84ec-6ac5ecea6790.png	8118c28a-ab3b-40c5-9060-856a3034151e.png	
 snowday		dccdbe1a-a562-4e38-84ec-6ac5ecea6790.png	8118c28a-ab3b-40c5-9060-856a3034151e.png	
-space duel	07d13acd-4319-4dfb-b128-05ecad86b627.jpg		13f510a2-5d4c-426a-a4ba-60e383a433b7.png	AtariAge
+space duel	07d13acd-4319-4dfb-b128-05ecad86b627.jpg	454e595f-9da2-4e76-a4ad-d42833a4596d.png	13f510a2-5d4c-426a-a4ba-60e383a433b7.png	AtariAge
 space invaders	931b073a-3635-4fcc-a0d3-7291ca86cc00.jpg	11bf240c-67ad-4ae3-9817-36342f7fe62d.png	3eb43d6e-e287-4691-9630-77a75270dc55.png	AtariAge
 spire of the ancients		8429054c-fb6f-465d-a1d5-7f816cfabf36.png	0e273cf9-ce78-49f0-a059-cd9514970b6f.png	
 star wars 7800		672188d2-d1ee-4487-a493-6300567e6e19.png	bb948eb0-2bbe-4d6c-982d-abf22e83e73e.jpg	Pac Nester
@@ -160,7 +165,7 @@ tomcat the f 14 fighter simulator	fe422215-7077-4357-82d4-76af4630a28c.png	58464
 touchdown challenge		r2_aae8952b-63ef-4a05-a52e-be802a0f9090.png	r2_e7840657-a6cf-42f2-b911-55e031ed1768.png	Maximus Games
 touchdown football		0712a4b9-7950-4ba7-b617-73409ee86952.png	dc038ce6-0800-4ed8-a121-db9e24cc2a8a.png	Atari
 tower toppler		3cb4e19e-3895-4e7b-8d1c-61ddadb5ab99.png	56bcbcc4-6424-42ce-ade9-9269651b43b7.png|9150b42a-1e3c-4aed-8360-d6a70fa97daa.png|c5d019ab-09e3-42e2-9395-90a5ccfe23cb.png	Atari
-tubes			8656489a-bcd3-478f-96ee-bed2b5a454a4.jpg	
+tubes		r2_93c019b6-fa8c-4599-8005-b7bf5aa87df4.png	8656489a-bcd3-478f-96ee-bed2b5a454a4.jpg	
 turret turmoil		13fae0e7-cb26-4c48-8ba2-ee006489c58f.png	a053da68-a197-4a12-8ee2-63435c6c7b69.png	Playsoft
 turret turmoil dreadnought assault		13fae0e7-cb26-4c48-8ba2-ee006489c58f.png	a053da68-a197-4a12-8ee2-63435c6c7b69.png	Playsoft
 venture		15bbbc2e-c9b8-446a-8252-a58e68baf0ee.png	fad6b6a0-da9e-452b-9886-df43620f3092.png	Video 61

@@ -1,0 +1,20 @@
+11 puzzle		14ccf216-c14f-43a6-a6f3-756557e4174e.png	262e613c-c7b1-4442-be73-0cf309c31faf.png|9d07db3d-2a2b-4ecf-91cc-c8756f02537e.png	Epoch
+astro bomber		35ccdc9a-90cd-4d00-ba9f-a06ce378fcc6.png	173fdbcd-bdd3-423f-9bca-597d70ab75e5.png|c3c31b0f-79a2-4085-af32-5bc7d0f7e38b.png	Epoch
+asutorobonb		35ccdc9a-90cd-4d00-ba9f-a06ce378fcc6.png	173fdbcd-bdd3-423f-9bca-597d70ab75e5.png|c3c31b0f-79a2-4085-af32-5bc7d0f7e38b.png	Epoch
+block maze		a9fd688b-4552-45f8-acbe-5841132755d6.png	560dee96-16e1-4429-b0d5-7a424bfef21e.png|b3c0edf0-2972-46a0-8b6e-a8cdfcfef2fe.png	Epoch
+burokkumeizu		a9fd688b-4552-45f8-acbe-5841132755d6.png	560dee96-16e1-4429-b0d5-7a424bfef21e.png|b3c0edf0-2972-46a0-8b6e-a8cdfcfef2fe.png	Epoch
+m jan		94243c38-a47a-4a46-ab84-5153bc4f2a01.png	78c7a06d-d9b8-4721-929f-80e02eff2fd3.png|ee33eb6a-0645-486c-af3c-0a68623beec8.png	Epoch
+mahjongg		94243c38-a47a-4a46-ab84-5153bc4f2a01.png	78c7a06d-d9b8-4721-929f-80e02eff2fd3.png|ee33eb6a-0645-486c-af3c-0a68623beec8.png	Epoch
+pazurug mu		14ccf216-c14f-43a6-a6f3-756557e4174e.png	262e613c-c7b1-4442-be73-0cf309c31faf.png|9d07db3d-2a2b-4ecf-91cc-c8756f02537e.png	Epoch
+pocket computer mahjong		94243c38-a47a-4a46-ab84-5153bc4f2a01.png	78c7a06d-d9b8-4721-929f-80e02eff2fd3.png|ee33eb6a-0645-486c-af3c-0a68623beec8.png	Epoch
+pocket computer reversi		75ffcdfa-14d8-4160-b24a-da89dbfae034.png	b369fe63-d7c6-43bc-9b04-4ff95c78b919.png|f06588b6-c705-45bd-8c99-a6d55453c41e.png	Epoch
+pokekonm jan		94243c38-a47a-4a46-ab84-5153bc4f2a01.png	78c7a06d-d9b8-4721-929f-80e02eff2fd3.png|ee33eb6a-0645-486c-af3c-0a68623beec8.png	Epoch
+pokekonrib shi		75ffcdfa-14d8-4160-b24a-da89dbfae034.png	b369fe63-d7c6-43bc-9b04-4ff95c78b919.png|f06588b6-c705-45bd-8c99-a6d55453c41e.png	Epoch
+puzzle game		14ccf216-c14f-43a6-a6f3-756557e4174e.png	262e613c-c7b1-4442-be73-0cf309c31faf.png|9d07db3d-2a2b-4ecf-91cc-c8756f02537e.png	Epoch
+reversi		75ffcdfa-14d8-4160-b24a-da89dbfae034.png	b369fe63-d7c6-43bc-9b04-4ff95c78b919.png|f06588b6-c705-45bd-8c99-a6d55453c41e.png	Epoch
+rib shi		75ffcdfa-14d8-4160-b24a-da89dbfae034.png	b369fe63-d7c6-43bc-9b04-4ff95c78b919.png|f06588b6-c705-45bd-8c99-a6d55453c41e.png	Epoch
+s ko ban		245bcf5b-2fe5-4e83-8e24-03cc02a09064.png	b3781005-9308-4c08-9f86-45d03efcddc6.png|c1810a9d-f4aa-4059-956b-5f9b88b1ecd5.png	Epoch
+soko ban		245bcf5b-2fe5-4e83-8e24-03cc02a09064.png	b3781005-9308-4c08-9f86-45d03efcddc6.png|c1810a9d-f4aa-4059-956b-5f9b88b1ecd5.png	Epoch
+sokoban		245bcf5b-2fe5-4e83-8e24-03cc02a09064.png	b3781005-9308-4c08-9f86-45d03efcddc6.png|c1810a9d-f4aa-4059-956b-5f9b88b1ecd5.png	Epoch
+soukoban		245bcf5b-2fe5-4e83-8e24-03cc02a09064.png	b3781005-9308-4c08-9f86-45d03efcddc6.png|c1810a9d-f4aa-4059-956b-5f9b88b1ecd5.png	Epoch
+warehouse keeper		245bcf5b-2fe5-4e83-8e24-03cc02a09064.png	b3781005-9308-4c08-9f86-45d03efcddc6.png|c1810a9d-f4aa-4059-956b-5f9b88b1ecd5.png	Epoch

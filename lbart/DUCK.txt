@@ -1,11 +1,11 @@
 2nd space		9769e743-9b1a-4b8a-8180-f53a19c17051.png	a5e7e76b-f6a3-4d7c-8462-8214a26c31c7.png	Timlex International
-aerial	r2_b4f95f7c-081e-4f78-bcf8-b32c7313319c.jpg		8e9ffaee-a280-41e5-90f4-9462fc5643b0.png	Inufuto
+aerial	r2_b4f95f7c-081e-4f78-bcf8-b32c7313319c.jpg	r2_7b6c9de8-31d4-40df-96b7-fa180273fe93.png	8e9ffaee-a280-41e5-90f4-9462fc5643b0.png	Inufuto
 ant soldiers		e4b7a102-2530-4da4-bd63-6dd647c3d307.png	a6def729-ff28-4659-bae5-af88ee3f14d8.png	Timlex International
 arctic zone		946d4b68-5bae-48ac-ac53-5c7ae902ca83.png	11df9228-71ea-494a-8711-2895564e549a.png	Timlex International
 armour force		ea3712be-2a64-4748-845d-0b4142e76e21.png	28d22e9a-c43d-447f-9853-025aa2c6f485.png	Timlex International
 artic zone		946d4b68-5bae-48ac-ac53-5c7ae902ca83.png	11df9228-71ea-494a-8711-2895564e549a.png	Timlex International
-battlot	r2_702c8446-f0f9-430b-82c6-fdbb3d8200ab.png		7bc591dd-966b-4937-b181-712b0fff4a3a.png	
-battlot mini			7bc591dd-966b-4937-b181-712b0fff4a3a.png	
+battlot	r2_702c8446-f0f9-430b-82c6-fdbb3d8200ab.png	r2_0676559f-8170-42c0-9dcb-b63684c8f5b3.png	7bc591dd-966b-4937-b181-712b0fff4a3a.png	
+battlot mini		r2_0676559f-8170-42c0-9dcb-b63684c8f5b3.png	7bc591dd-966b-4937-b181-712b0fff4a3a.png	
 beast fighter		910b2769-e5ef-46ba-8b7f-2603211d3015.png	e60dc166-28ac-4b4d-93de-4fe9852ad4e6.png	Timlex International
 black castle		r2_0d61f4b3-1eb1-4739-a8b5-c25b1065ec44.png	18a94d59-e1b1-4869-9329-94ea17ac6fe9.png	
 black forest tale		19fd1dc7-569f-4c5a-bf78-8bf46cc63e11.png	18d02df0-d473-4b0a-a1e8-703eb4e3f4ee.png	Timlex International
@@ -39,7 +39,7 @@ suleiman s treasure		f69f2162-8c72-4564-a1da-46cc9c15e1fc.png	da8681d6-f0cc-4d04
 sushi nights			a511e3b8-619b-42e7-a3fc-f4482c9e5e84.png	
 trap and turn		34a17a78-4b75-4cf5-9715-59eed4964892.png	80ab920a-0291-486e-90bf-c3747b1b4032.png	Timlex International
 vex		809ea59f-d2e3-4cf9-b42d-5a52a4b0a13d.png	a63c1bc6-913a-4670-a681-92e656497823.png	Timlex International
-vexed			3d367c98-c9b4-4406-abee-6fd3c7246ed0.png	
+vexed		3fc0dcf4-07ee-4a08-871c-ede618f758d1.png	3d367c98-c9b4-4406-abee-6fd3c7246ed0.png	
 waternet			r2_4cc11efa-895d-4f11-a03c-ca0b5a21f63f.png	
 wordyl		r2_ae725026-b546-451b-8d1e-b6daaa84a972.png	4ef1805a-d946-4ea7-b20c-ba11ccce2fda.png	
 worm visitor		cc0e9930-c716-4dae-919e-049fe818bab4.png	e9321c5f-3e72-48e1-b3b0-2cb0046cd999.png	Creatronic

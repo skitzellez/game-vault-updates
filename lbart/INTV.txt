@@ -58,12 +58,15 @@ donkey kong	cef78f15-961e-4932-8f89-d65f357452a2.png	8d474f9e-08bd-4938-a731-aa5
 donkey kong arcade		d5e2ec12-cfcb-40c9-bf83-a24e4d0c5927.png	1bb65645-b410-4b25-9df5-3469fc465696.png|b844b6ad-ada6-49a5-84c5-32ee122b7ffc.png	Intelligentvision
 donkey kong jr	f06b59fa-fc44-405d-85b0-7ad53050baf1.jpg	14e832f4-d81f-4617-a697-7b54fbab6ec4.png	088f01c2-b306-461f-a990-1dbaacc8062c.png	CBS Electronics
 donkey kong junior	f06b59fa-fc44-405d-85b0-7ad53050baf1.jpg	14e832f4-d81f-4617-a697-7b54fbab6ec4.png	088f01c2-b306-461f-a990-1dbaacc8062c.png	CBS Electronics
+doom		a740a9ca-01ef-49e7-a814-d60c797202ea.png		
 dracula	r2_08c2f7a0-990d-48ed-90bc-386f0488009b.png	36562530-50f0-41c4-86f1-8c2a19726311.png	r2_ca6d8095-2574-4ad5-bf18-24c9e16961b9.png	Imagic
 dragonfire	r2_fb964cc3-e399-461f-83c1-9e75755c09c6.jpg	e9e98a21-615e-4e39-8548-dfcfa713014f.png	4142ee92-0b81-4e2d-b557-841434fda260.png	Imagic
 dreadnaught factor	r2_414b0ccb-fb60-4dd0-8a97-65ed5871548f.jpg	0d965477-43af-427f-a4e0-4e0c93aaaf1c.png	2498881e-c205-47c8-8794-273c2e8d1f44.png	Activision
 duncan s thin ice	r2_4db72270-ebbd-4838-84c6-9ab1bf30d53b.jpg	20054a0d-1e0d-450d-9c51-204dc95e31fd.png	5365a765-d333-4ce0-a057-6b36b4e4ba9e.png	INTV
 easter eggs		10396b18-7804-439f-be0e-f1fae464e0f9.png	9bffa1eb-eac4-46ad-932a-c5b2a26e8390.png	
 electric company math fun		cc5ebcea-f0ec-4d23-ac63-a081082cbae1.png	4574b37f-00c2-4620-8f7a-38fa02337b2b.png	Mattel Electronics
+electric company the math fun		cc5ebcea-f0ec-4d23-ac63-a081082cbae1.png	4574b37f-00c2-4620-8f7a-38fa02337b2b.png	Mattel Electronics
+electric company the word fun		7d905df2-6572-434a-bdd2-55e1fde93d0d.png	ca718e30-41b3-477e-9866-72f6abb0f8e8.png	Mattel Electronics
 electric company word fun		7d905df2-6572-434a-bdd2-55e1fde93d0d.png	ca718e30-41b3-477e-9866-72f6abb0f8e8.png	Mattel Electronics
 fathom	r2_ca968f98-303a-4928-b68c-3c1e18fa1bcb.jpg	a5d7d843-3518-474f-bddf-cad9b6bf6914.png	555ec418-d180-4ace-a2fd-c4edfe7e5226.png	Imagic
 flapee bird			21df129b-52a9-4d98-b753-f7d18afe78fb.png	Collectorvision Games
@@ -144,9 +147,10 @@ pinball		8b09a6ac-a340-444a-8683-bab93a2c0875.png	51679650-33cc-427a-8865-e632aa
 pitfall	r2_ff64c725-4f5a-49bb-b713-283b0da00192.png	c05f2017-0fd7-46a3-b4a1-4af26cdb4a7a.png	6a0df2cf-4fb2-449d-858c-51020fe344f6.png|6d2e1017-67ca-461b-9ed5-1e434b5d5d25.png|ce403792-2d03-4c8f-bc95-ee34b4dd8584.png	Activision
 pole position	061f76df-de76-4b28-943e-73d64ddf73fb.jpg	e1d1a840-dd08-4008-95fb-a6c62297df81.png	ef8a0890-c28c-4562-a7de-2849d399c790.png	INTV
 popeye	c7434ab4-ee41-4599-8dc0-9b3048eeacc5.jpg	d5b1385e-e85d-4735-b765-e70369f2406a.png	541039c6-c7b4-4b6c-b9d0-37410bf398f9.png	Parker Brothers
-princess quest	r2_a9e3add8-e36f-4a52-a8df-4e3f44ca90a5.jpg		7feb8f01-408a-47f1-a60d-daac379c0cca.png	Collectorvision Games
+princess quest	r2_a9e3add8-e36f-4a52-a8df-4e3f44ca90a5.jpg	f9239b0a-3a74-4103-b4bc-a14cde6c4aee.png	7feb8f01-408a-47f1-a60d-daac379c0cca.png	Collectorvision Games
 pumpkin attack			be2351ea-d5e3-49bf-a91a-dcae89b48672.png	
 q bert	76bfe9bd-873f-495c-848f-ce63582eb3c4.jpg	1906c258-e1ce-4d4e-9c54-2767681ff0ee.png	d2a2f6f4-521d-4efe-97f4-a2466af51df8.png	Parker Brothers
+qbert	76bfe9bd-873f-495c-848f-ce63582eb3c4.jpg	1906c258-e1ce-4d4e-9c54-2767681ff0ee.png	d2a2f6f4-521d-4efe-97f4-a2466af51df8.png	Parker Brothers
 reversi		1d63dc8a-e1ad-4602-9a64-23fb5a06a379.png	57e89e29-a1bc-484b-80b4-82e58ee6234b.png|efa3f384-8a85-4609-bcf2-ba6ebe728b71.png	Mattel Electronics
 river raid	10e3a2c8-7738-40df-9c16-d419bf261385.jpg	a40ba394-a43e-4c1c-b4be-751a528aa1af.png	55583d2c-bd42-47fb-a1e8-df2327867f21.png	Activision
 river raid v1	10e3a2c8-7738-40df-9c16-d419bf261385.jpg	a40ba394-a43e-4c1c-b4be-751a528aa1af.png	55583d2c-bd42-47fb-a1e8-df2327867f21.png	Activision
@@ -168,6 +172,7 @@ skiing		d2e3c2bb-259e-417a-a2ef-75b6cff4bd37.png	303ddc45-c4e5-4adb-9201-6a8b54c
 slam dunk super pro basketball		cd991300-22f9-430d-995b-564e65059dc8.png	7799b52f-b771-45b1-a72f-3daf6a44292a.png	INTV
 slap shot super pro hockey		df86a143-ed1d-4e2e-8436-da458be26fd3.png	ebdc6175-04ee-4749-8140-3927ef7add4d.png	INTV
 snafu	r2_44852252-8741-498e-81b7-6ac32a0c4045.jpg	9d9984bc-f537-44de-9741-cca98419d41d.png	48aafdef-057e-410c-b4d5-36b2f0c0d056.png	Mattel Electronics
+sorrow of gadhlan thur		0822ae7e-2c65-4ec5-8645-efa1f41b1af3.png		Kai Magazine Software
 space armada	r2_718f9c94-ad25-4682-822b-95735b27d56f.jpg	a4741dda-6493-45ac-9320-01491e76d914.png	05c6d1cb-3fa5-4018-8620-35eb115f2773.png	Mattel Electronics
 space battle	r2_a075422a-598c-41e9-a178-649e9efdf4d6.jpg	238ae939-3445-4937-9cf0-fbee53f1391e.png	126f4cec-3080-4f05-9fb7-ac5c708d8d8a.png|d35573d7-2f65-492f-ba2a-db6498d8a56c.png	Mattel Electronics
 space cadet		3c36287d-8f33-4d98-b57a-2d294275faeb.png	265aff2f-ac62-4d89-82e1-a0907ca70200.png	Intellivision Productions

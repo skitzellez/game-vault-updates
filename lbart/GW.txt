@@ -4,14 +4,17 @@
 4 in 1 electronic games		be53069c-0eb8-4962-98eb-6074d0f9c1f1.png		
 addams family	r2_1c36d1b9-2304-4db2-bb7a-a6086e4c24ed.jpg	r2_2ef8a54a-64e5-4e20-b98a-fa7882275385.png	r2_8e1abae0-b7de-4d9b-ab01-0394bff5b50f.png	Tiger Electronics
 adventures of bayou billy	r2_16eb89ef-4f2f-4151-bbbb-f374a005b141.jpg	r2_8c325e62-f7b7-43bc-8d42-7c37e19a2c06.png	r2_bb05b685-27b7-4d26-a63e-db9def70b488.jpg	Konami
-alien attack			r2_c69c00f9-07e1-4e1f-8cec-4cbb1a2fbc5e.png	Coleco Industries
+alien attack		95be999f-e80c-4356-bd4b-36e6a86839c5.png	r2_c69c00f9-07e1-4e1f-8cec-4cbb1a2fbc5e.png	Coleco Industries
+alien chase			d79fddb7-7aa3-4468-9932-86c799f84539.png	Tomy
 altered beast		r2_4f331ae8-6da6-4fae-872f-a6e1fc6223d0.png	1163a6dc-b470-4019-b55c-e9eeb23d29e2.png	Tiger Electronics
 amaze a tron			12d6fc32-b303-44bb-b8eb-27c47bffefbd.png	Coleco Industries
 american football			e8241df8-e81a-4a59-8b35-402ba9b84cba.png	Epoch
+angry beavers beaver fever and same time last night		f8737d9b-9468-4c37-97e2-ca41bd921520.png		Hasbro
 apollo 13		3da34655-df67-4220-be28-24bb0401eb0b.png	r2_69f4b755-869b-4b11-8a44-fa8437f16400.png	Tiger Electronics
 armor battle	r2_378888e3-de5e-455d-9ad7-7a9c57fac492.jpg	27d9f732-97ec-4e65-baa0-73e8372c17ce.png	9d5ac927-cde6-4773-a1db-98c9344867c3.png	Mattel Electronics
 asterix chasse aux sangliers	e1fae286-a25e-4c74-a559-5491bf9ef420.jpg			Ludotronic
 asterix hunt for the boars	e1fae286-a25e-4c74-a559-5491bf9ef420.jpg			Ludotronic
+astro command		9d0b8987-3fcf-4fd4-87ef-0e18fa54da15.png	25806700-70eb-4e74-bae2-b041c3a5773e.png	Epoch
 astro galaxy			24f4fbc3-8eb0-4505-848a-933d900c6df7.jpg	Entex Industries
 astro invader			24f4fbc3-8eb0-4505-848a-933d900c6df7.jpg	Entex Industries
 astro wars		1a1de4b0-fa74-4787-bcf7-19bfda2aacd9.png	r2_6dcea7f0-f968-4339-ba4f-9f11c86cab2a.png	Epoch
@@ -21,15 +24,19 @@ back to the future		r2_8f993aad-4946-4b25-bfeb-549271fff9ba.png	r2_36e32934-780e
 ball		cdfd410e-7ca3-48b3-9397-e452ebb7d504.png	67209324-e7b5-40b9-8a15-467f560ea795.png|6e26b95c-32c9-436b-bc28-d5b622ecbb76.jpg	Nintendo
 balloon fight	20f749e8-d7a3-4546-a074-90c48a25699c.jpg	043a06a4-9996-4184-812e-a51d47e37772.png		Nintendo
 banana		55525016-194f-4a65-9a96-75434ff4043b.png	ee381d06-5c4a-4a7c-99ec-1f945985c736.png	VTech
+bank shot electronic pool			882a2e61-fc39-4c27-aa02-5cc511df3ff3.png	Parker Brothers
 baseball		6221ba82-f8ad-4ffb-9efa-f334f704c079.png	57164b8f-f7ce-473f-9e87-aa9d54eaa19d.png	VTech
+bassmate computer			81273bdb-3fe3-417b-a048-58f17b09a348.png	Telko
 batman		bfebd500-6621-41d6-8d70-e6f3110c62f6.png	b928be73-4800-4383-9f07-cd6a79b83936.png	Tiger Electronics
 batman forever double dose of doom		73ecee50-a6b0-4e84-9a12-258e4e76ce74.png	r2_dc56d054-ebee-4fc9-859a-adde1053735c.png	Tiger Electronics
 batman the animated series	1bb5b86d-0ab1-433e-895c-ee46c45222b3.jpg	f447e538-7936-4a8b-aadc-89b3e1652b94.png	f9d54541-ecbd-493a-acf4-10b64b354c1d.png	Tiger Electronics
 battlestar galactica space alert			bbf1da48-1bc7-4a86-a704-4450959eddb1.png	Mattel Electronics
 battletoads		acbe4a33-58b3-454d-a383-60a4c09d8ace.png	r2_65d7d001-5b3c-40ba-a7b0-d5e37c264eee.png	Tiger Electronics
-bbtime			8b3c0aa5-3dcc-4841-b634-7d5b46f6a5df.jpg	Bandai Electronics
+bbtime		4ddd6a08-3230-4daa-bd0e-d0cdc7161e4d.png	8b3c0aa5-3dcc-4841-b634-7d5b46f6a5df.jpg	Bandai Electronics
+bcclimbr		f2e610cd-a54f-4f94-9c6d-9196a33fbafc.png		Bandai Electronics
 bdoramon	10530b2e-24f8-4de4-b898-159d0012dddf.png	r2_206c7841-6fcb-498c-8027-7590618af31e.png	r2_5e5de77b-d488-4103-95e8-29b1e1345b48.png	Bandai Electronics
 beam galaxian			d8d7f0d5-6e8b-4117-8580-49553c673392.png	Bandai Electronics
+bfriskyt		3d283053-0932-40d0-8525-23bd35424ab7.png		Bandai Electronics
 biathlon		r2_f31a3bf2-a874-4eaf-979f-24cba4dd11c5.png	1ac55cd8-f7fe-4114-b27c-dad7591ea358.png	Elektronika
 bill elliott s nascar racing		c7a54b69-9511-4435-84dc-4445df1dd196.png	r2_27388e1b-4917-41eb-b4e4-c5acf0a8c4dc.png	Konami
 black jack		2a3847e5-2ed6-4a54-ae41-d644ebf1eb97.png	c108ae51-d5ff-4e26-8245-f77e0dbaf8bd.png	Nintendo
@@ -41,27 +48,37 @@ boxing		de7e8e2c-8c20-4ef3-817d-7f3421b6f0cf.png	r2_57263392-1035-486c-b51e-3600
 bpengo			1688dc16-1dfa-4d45-82e8-25178a89d0e6.png	Bandai Electronics
 bucky o hare	3144639b-106b-4e29-815c-084dd7d5220f.jpg	463290f8-2834-464f-b3ac-04d04683a6b3.png	9bf9ded2-cf1f-4d94-a2d7-a4c6abe18ebd.png	Konami
 bultrman	r2_97560b4c-1ea2-4418-84b1-bc3286ad95c4.png		7bc950fa-ddc9-4308-b058-384cf920b146.png	Bandai Electronics
-burger time			8b3c0aa5-3dcc-4841-b634-7d5b46f6a5df.jpg	Bandai Electronics
-burgertime	ff91e719-3b9a-4167-b45b-878aed5f09e8.jpg		8b3c0aa5-3dcc-4841-b634-7d5b46f6a5df.jpg	Bandai Electronics
-bzaxxon			61ad21de-17ce-42f0-b9c1-e97d27959090.png	Bandai Electronics
+burger time		4ddd6a08-3230-4daa-bd0e-d0cdc7161e4d.png	8b3c0aa5-3dcc-4841-b634-7d5b46f6a5df.jpg	Bandai Electronics
+burgertime	ff91e719-3b9a-4167-b45b-878aed5f09e8.jpg	4ddd6a08-3230-4daa-bd0e-d0cdc7161e4d.png	8b3c0aa5-3dcc-4841-b634-7d5b46f6a5df.jpg	Bandai Electronics
+bzaxxon		026c8fdc-07d3-46d4-b916-fa1fb209b65d.png	61ad21de-17ce-42f0-b9c1-e97d27959090.png	Bandai Electronics
 caccial		c71ad3fe-7623-4aaa-81d0-9a17355ae3bb.png	70cea7b0-7c91-4789-91d5-6b5db7592069.png	Polistil
 casper		99258669-7292-48f6-8f66-f457678ecf8a.png	0c270d5b-87ca-496e-afb8-00fd9fbf6b69.png	Tiger Electronics
 castlevania ii simon s quest	553c7a95-a1da-4312-a38f-58d372edf09b.jpg	r2_bb16533c-5cdb-4451-b750-6d1e96f9e314.png	41bfde94-e730-4704-9942-8d8c758d9b49.png|r2_53651726-990d-4a25-b310-92587e74842b.png	Tiger Electronics
 caveman		17ae3af6-a4e1-442c-93c0-9fc171a28857.png	205c8546-5630-4031-8170-184ebf14328d.png	Tomy
 cfrogger	8c08fcc2-bec6-4a16-aba9-4fb1fe562ea9.jpg	0bf21033-4445-4d91-a4bd-88bbf80b941b.png	c68966c1-2095-4a99-967e-13a0ecc3aafb.png	Coleco Industries
+chalkzone hole in the wall terrible 2 1 in the half and super hero snap	d1eca706-3439-4743-8b1c-2689593ce5b7.png	5ca5f237-d277-4620-8e7c-46fce8709300.png		Hasbro
+chalkzone the heist battle of the hand chocolate brunch and oh my my		1c2879c7-504a-42a4-917c-798e5583547c.png		Hasbro
 championship football			47853e1b-cd23-42ba-8eba-d8b40698e7f7.png	Tandy
 chef		1e176d56-4077-4413-a6de-b1a5c7da2caa.png	1da6d93d-c93b-49df-bdde-f18214210515.png|b66da15a-b3db-4a8b-ad49-451af958f154.jpg	Nintendo
+chequered flag		8f3236dc-aa5f-4573-97c6-d0af2f74e36c.png	f75d4f8a-dc68-4267-b8a1-1a3a8e71d2b5.png	Konami
+chess partner 2000		8a83dd1c-0962-4ace-b3e2-32f0ba55d569.png	72cc4e98-51f9-41b8-8edf-6ceb293c86b4.png|c0c3e3c6-c977-4146-9fe1-a94b0bd890ed.png	
 chicky woggy		7aacb904-6d8b-4701-b180-53d649940888.png	r2_2e723d60-c104-463d-a45e-3588f39c0028.png|b577bb36-427a-49ee-b4ed-d10855e22186.png	VTech
 chickywt		8a78c0cc-5995-4580-97fe-061d8a92d4c8.png		VTech
 circus		r2_f4f3dd67-4dec-48ff-81be-56e93882f865.png	881ddcf0-7e2d-4aa1-b230-a5bf29509aa5.png	Elektronika
+clever chicken			8a24a7ff-7ab2-4720-95e6-d06af0381fc2.png	Tronica
 climber		51ee8712-266f-4f2c-a7ab-15a3672519c0.png	56eb7f62-00e3-4a6a-9b71-330931648676.png	Nintendo
-cmspacmn	3b37a7f2-d8dd-4ee7-a98e-4a90fd447381.jpg		7d85f9a2-202f-4bed-b791-479b0175364f.png	Coleco Industries
+cmspacmn	3b37a7f2-d8dd-4ee7-a98e-4a90fd447381.jpg	001821be-8972-4a4e-8bdc-ed7c008c52e3.png	7d85f9a2-202f-4bed-b791-479b0175364f.png	Coleco Industries
+code name sector		r2_bf4959e1-3e2d-4864-a495-4e12aa912a8c.png		Parker Brothers
+codename kids next door operation r o b b e r s and operation u t o p i a		b1fb6bac-6876-4600-9e7f-740b6a5e589e.png		Hasbro
 condor		f6070027-c63e-4f06-8609-19f64da86c68.png	a18cc053-0e26-4a61-9b01-ebea3f027178.png	VTech
 contra	d3ae02e5-8336-4e35-b3fd-ed363767311c.jpg	61ce21b0-2413-49e9-8f9a-f7e7a7ed3626.png	ece4d3f6-acc3-4681-a9d8-015fb79adf84.png	Konami
+corona		c6b27a00-8db2-4690-8cc9-376b509f3de6.png	213cca59-b3c9-4522-8d82-e8fcd0bf8628.png	Saitek
 cosmic 3000 fire away			a8b32bcb-6848-42c3-b16b-3faa5eaa1932.png	Gakken
 cosmic combat			f4981b4f-d191-45a7-b2d7-0c7476f4dc03.png	Tomy
 crab grab		400cea6b-3284-481e-9934-8ca73684fb9b.png	r2_b1897b94-a0d0-42c0-9799-1b28ae274094.jpg|3c1bb80a-e531-4c80-87e4-00c858dad4c9.png	Nintendo
 crazy chewy		b274da53-6828-4d2d-9068-6a92382cd559.png	b799ee6c-9369-4b6e-9920-2a360efad346.png	VTech
+crazy climber		f2e610cd-a54f-4f94-9c6d-9196a33fbafc.png		Bandai Electronics
+crazy climbing		f2e610cd-a54f-4f94-9c6d-9196a33fbafc.png		Bandai Electronics
 crazy kong		r2_e9d7a827-c71f-4d5d-86f2-52606f19970f.png	r2_b6ba9a7f-b827-4d7c-9609-4af2f39841b5.jpg	Grandstand Leisure
 days of thunder		r2_fba8136c-6672-4bdc-b8a3-5b46343ff427.png	r2_19dbcfa7-0a51-47c0-a581-2fb06a7c002c.png	Tiger Electronics
 defendo		cb090abd-3fc1-407a-87dc-9dbe96ee459b.png	29180013-acc4-478c-99ef-c1ba1b1cddd5.png	VTech
@@ -98,8 +115,10 @@ double dragon	47cbffc2-8606-46ef-8b24-d723b1c83fb0.png	60a9f34d-2904-48e5-b6ba-5
 double dragon 3 the rosetta stone	2176960c-702f-4909-ae2d-c2de23b0b745.jpg	45d55572-da58-4ff0-934d-f5e98b8702a1.png	58ba66a1-8950-4093-a461-ea14c5a14351.png	Tiger Electronics
 double dragon ii the revenge	r2_cac17e9b-b353-4f0a-9bc1-37a018f3a4b7.png	r2_68718925-67ff-4f36-a73f-364d0c4c342b.png	917bedfb-9ac1-4913-87e9-58783c95f616.png	Tiger Electronics
 double dribble	r2_3589b779-231b-4520-b261-0b925d304dbd.jpg	667251a6-498e-48a6-a351-556c54f7508f.png	66aa09ef-d400-43e1-bb76-85277c93819b.png	Konami
+doug doug bags a neematoad		f8737d9b-9468-4c37-97e2-ca41bd921520.png		Hasbro
 dracula			208c7986-e73c-4240-9178-e6349d8c1181.png	Epoch
 dracula house			208c7986-e73c-4240-9178-e6349d8c1181.png	Epoch
+drake and josh volume 2 grammy		145619b8-dcc9-46cc-b6e8-18602c9ded09.png		Hasbro
 dungeons and dragons		r2_397b19d8-1506-462f-8503-42b0957c148b.png	7ea4aeac-b7f3-45f6-af13-8a1c29d219e1.png	Mattel Electronics
 dungeons and dragons computer fantasy game		r2_397b19d8-1506-462f-8503-42b0957c148b.png	7ea4aeac-b7f3-45f6-af13-8a1c29d219e1.png	Mattel Electronics
 edracula			208c7986-e73c-4240-9178-e6349d8c1181.png	Epoch
@@ -111,11 +130,28 @@ egg mg33		b57f3430-8dd9-4ebe-b3c0-a1b131b893e4.png	222bdb2e-8e71-460d-b6f4-eecbf
 el condor pasa		f6070027-c63e-4f06-8609-19f64da86c68.png	a18cc053-0e26-4a61-9b01-ebea3f027178.png	VTech
 electronic bowling		44acbaa0-237a-46ab-ab3c-df520d2c875c.png	708be822-bf45-4908-9e41-6cc2f8dbf94d.png	Tiger Electronics
 electronic football			e8241df8-e81a-4a59-8b35-402ba9b84cba.png	Epoch
+elite champion challenger			6905c000-8e8b-4e23-9ce5-75d3550b27e5.png	Fidelity Electronics
 engine room		5782845b-188e-4015-b740-abd43025c241.png	7339d584-75c3-4058-9e0b-3a173eaa5fe4.png	VTech
 engineroom		5782845b-188e-4015-b740-abd43025c241.png	7339d584-75c3-4058-9e0b-3a173eaa5fe4.png	VTech
 escape		1d7f5f0c-37c6-430f-871c-76fe531ba12a.png	fa0a0327-bdce-40be-8455-0cd92f0a4e65.png	VTech
 explorers of space		00cb45d7-f502-4699-b7ee-73175eece808.png	r2_d3d6fd43-cb65-4267-9f11-9a560628d825.jpg|04d9bf04-865f-4172-a701-5e6053925301.png	Elektronika
 exterminator		4f5ae333-55f9-46cc-bc62-e9d64b55f2ae.png	3ee273ce-1635-441d-8425-0212f59309ac.png	Nintendo
+fairly oddparents 3 disc pack		f932c1d5-1e61-4b11-a262-9d120d8c2441.png		Hasbro
+fairly oddparents action packed and smarty pants		f932c1d5-1e61-4b11-a262-9d120d8c2441.png		Hasbro
+fairly oddparents another 3 disc pack		f3b4f917-78cf-40f0-95cc-9beb15c1e409.png		Hasbro
+fairly oddparents boy toy and inspection detection	6a1ad454-f5cc-4ed6-8f79-c8e279e83b76.png	4cab0d14-7f96-4833-b7db-83c8fc7bf7f1.png		Hasbro
+fairly oddparents fairy fairy quite contrary and nectar of the odds		588a9f25-a2fa-4ce7-a886-ad941c3ae67f.png		Hasbro
+fairly oddparents father time and a partnership		632a8ff9-0bfe-4ca7-807e-c4a2b4d9f595.png		Hasbro
+fairly oddparents fool s day out and deja vu	d1eca706-3439-4743-8b1c-2689593ce5b7.png	5ca5f237-d277-4620-8e7c-46fce8709300.png		Hasbro
+fairly oddparents foul balled and the boy who would be queen		f3b4f917-78cf-40f0-95cc-9beb15c1e409.png		Hasbro
+fairly oddparents information stupor highway		f932c1d5-1e61-4b11-a262-9d120d8c2441.png		Hasbro
+fairly oddparents microphony and so totally spaced out		f3b4f917-78cf-40f0-95cc-9beb15c1e409.png		Hasbro
+fairly oddparents mighty mon and dyno dad and knighty knight		f3b4f917-78cf-40f0-95cc-9beb15c1e409.png		Hasbro
+fairly oddparents the big problem and power mad		a44028e5-b816-4505-899f-62c9a2759e19.png		Hasbro
+fairly oddparents volume 1 hard copy and parent hoods		792d4085-6eb2-46c2-b9e5-6f5c2ec05252.png		Hasbro
+fairly oddparents volume 10 chip off the old chip and snowbound		bc56581d-f6be-446e-9046-c4b95463b43a.png		Hasbro
+fairly oddparents volume 3 the same game and dreamgoat		1bcfbfcd-3a6f-476c-a450-769bf1ac616a.png		Hasbro
+fairly oddparents which witch is which and kung timmy		fbf0c94d-faf1-48a5-881c-a71d9fbe37ba.png		Hasbro
 fire		81bcbf10-4de6-4301-8ec2-3cf5f159cedf.png		Nintendo
 fire attack		fc9732ba-9d50-488a-96c3-f37a21012a15.png	f836ec10-f9b1-42b3-9d5e-a51b9da96ecf.png	Nintendo
 fireman fireman		479bf3aa-db31-4286-8b8b-cc30aa1fdb4f.png	r2_931f7767-35fc-4fad-ab7c-5e027e68a649.png|f39d70e7-9e17-48b9-9a24-d928c1b66483.png	Nintendo
@@ -128,6 +164,7 @@ flintstones		0fe3451a-349f-4727-ae78-b99ed7a0ffc1.png	18d17499-b830-4f8a-9fe9-f5
 football 2			r2_d0e6e7e7-86db-4762-b94d-f8d05178949d.png	Mattel Electronics
 football ii			r2_d0e6e7e7-86db-4762-b94d-f8d05178949d.png	Mattel Electronics
 fowling		r2_65575fd5-0399-40dd-9b5e-62efd2ad617b.png	r2_b0ddb978-379f-4f5f-81fc-e3b6303142c0.jpg|7581d453-f794-4f81-ac33-77475a9fb98a.png	Elektronika
+frisky tom		3d283053-0932-40d0-8525-23bd35424ab7.png		Bandai Electronics
 frog boaster		b57f3430-8dd9-4ebe-b3c0-a1b131b893e4.png	222bdb2e-8e71-460d-b6f4-eecbf49b48cf.png	Elektronika
 frogger	8c08fcc2-bec6-4a16-aba9-4fb1fe562ea9.jpg	0bf21033-4445-4d91-a4bd-88bbf80b941b.png	c68966c1-2095-4a99-967e-13a0ecc3aafb.png	Coleco Industries
 g i joe star brigade		9a69e9f2-3096-40b9-a375-136194da2bb5.png	36dc13d2-4441-4371-917f-6c7db801f2c3.png	Tiger Electronics
@@ -136,6 +173,7 @@ galaxian 2			24f4fbc3-8eb0-4505-848a-933d900c6df7.jpg	Entex Industries
 galaxian ii			24f4fbc3-8eb0-4505-848a-933d900c6df7.jpg	Entex Industries
 galaxy 2		1a1de4b0-fa74-4787-bcf7-19bfda2aacd9.png	r2_6dcea7f0-f968-4339-ba4f-9f11c86cab2a.png	Epoch
 galaxy ii		1a1de4b0-fa74-4787-bcf7-19bfda2aacd9.png	r2_6dcea7f0-f968-4339-ba4f-9f11c86cab2a.png	Epoch
+galaxy invader 1000			r2_e49ddb0b-1bcf-49f3-8373-7ab3c9c3b326.png	CGL
 galaxyii		1a1de4b0-fa74-4787-bcf7-19bfda2aacd9.png	r2_6dcea7f0-f968-4339-ba4f-9f11c86cab2a.png	Epoch
 game and watch ball		cdfd410e-7ca3-48b3-9397-e452ebb7d504.png	67209324-e7b5-40b9-8a15-467f560ea795.png|6e26b95c-32c9-436b-bc28-d5b622ecbb76.jpg	Nintendo
 game and watch balloon fight		043a06a4-9996-4184-812e-a51d47e37772.png		Nintendo
@@ -188,6 +226,8 @@ gauntlet	ffa3e882-d4ce-46e6-b36c-a1a044159173.png	e2aea444-5cdf-4369-be16-a2ad0d
 ginv2000			a8b32bcb-6848-42c3-b16b-3faa5eaa1932.png	Gakken
 gjungler			479f48c4-d405-4b66-a950-2f9739db6ea6.png	Gakken
 godzilla		6d5601e4-1e91-40e6-8ce0-3c435de0e783.png	c0b5e332-83e8-428b-aab2-ecf5d956f9bb.png	MGA Entertainment
+gogo			146f195a-1518-4db1-ac0e-4f8886b50dcb.png|46844a13-d86b-4c39-97cd-0f50a22109a3.png|b9c1f3c4-0535-4661-8021-6d5ee2dc8d60.png	Bandai
+gogo dynaman			146f195a-1518-4db1-ac0e-4f8886b50dcb.png|46844a13-d86b-4c39-97cd-0f50a22109a3.png|b9c1f3c4-0535-4661-8021-6d5ee2dc8d60.png	Bandai
 gold cliff		97db3984-f812-4d84-9622-627b8340b1af.png	065cde41-4e0f-4edd-9f8a-da8e122df90e.png	Nintendo
 golden axe	652c4128-e407-4dd5-92a1-1497ca824fb9.jpg	e1a56108-a2be-4c8d-8e26-58bae34419d6.png	dfb5f01f-e362-431a-9426-5cdead7b763f.png	Tiger Electronics
 goofy		2c9240a9-8793-4838-95e4-b86580bc4cfb.png	8685502b-691b-42d8-9a08-877426d17f35.png	Tiger Electronics
@@ -199,7 +239,11 @@ h2hbaseb			5df8bc9a-cd60-4367-bf94-bc53ef4841e4.png	Coleco Industries
 hang on		f1f1ba4c-429e-4733-a5d2-9d8271a05c26.png	773655e8-1c90-491b-8d3b-741bc1bb35f0.png	Tiger Electronics
 head to head electronic baseball			5df8bc9a-cd60-4367-bf94-bc53ef4841e4.png	Coleco Industries
 headache		8eaa369a-8f0e-4ac6-988b-f83016214206.png	74e25507-388f-4cdb-a008-086d8b0e9fce.png	Nintendo
+heiankyo alien		4788b5dd-f9e2-45de-b8c2-b86295838f1f.png	fbb10033-691e-4ff8-81f8-22a9195bb1ae.png	Gakken
 helmet		8eaa369a-8f0e-4ac6-988b-f83016214206.png	74e25507-388f-4cdb-a008-086d8b0e9fce.png	Nintendo
+hey arnold the journal disc 1		89f1ae1d-c8fc-47ea-9822-c1bc572b7843.png		Hasbro
+hey arnold the journal disc 2		89f1ae1d-c8fc-47ea-9822-c1bc572b7843.png		Hasbro
+hey arnold the journal special 2 pack		89f1ae1d-c8fc-47ea-9822-c1bc572b7843.png		Hasbro
 hippo teeth		900dbd43-f2d5-41a0-90b6-b20cc6e80cf4.png	8d567461-ea63-4717-9359-911c6328316d.png	VTech
 hippots		1e62c94f-7dd2-461b-9a66-211e959822db.png	e1c7634b-7d37-4e03-816b-a49997aa9c84.png	VTech
 hockey		r2_6b7f451d-fe0c-412a-b63c-867f001990d7.png	r2_99ba33cb-3db8-4c30-840e-53e53916391b.png|81b48cfc-9fd0-43ae-a2e0-0d7c49f8d6aa.jpg	Mattel Electronics
@@ -213,16 +257,27 @@ independence day		84f9c17d-a08f-4803-9f2d-a162c4a42aef.png	d724fab4-4b71-4e72-b1
 inspector gadget		76b5b980-5d4f-4b6d-9a05-14984a000ca3.png	685a90fe-0f90-4354-ab3b-8c37833e1ef7.png	Tiger Electronics
 invader 2000			a8b32bcb-6848-42c3-b16b-3faa5eaa1932.png	Gakken
 invader from space			a69fe983-0363-4602-a8e9-696b1c10de47.png	Epoch
+invader zim plague of babies and bloaty s pizza hog		f8737d9b-9468-4c37-97e2-ca41bd921520.png		Hasbro
 invspace			a69fe983-0363-4602-a8e9-696b1c10de47.png	Epoch
 isidoro and sonja caccia al ladro		c71ad3fe-7623-4aaa-81d0-9a17355ae3bb.png	70cea7b0-7c91-4789-91d5-6b5db7592069.png	Polistil
 isidoro and sonja cessate il fuoco		b027745b-9edc-4d4f-9c0b-d17f1ce03599.png		VTech
+jackie chan adventures 3 disc pack		03bd31e8-d4e8-4024-a4ac-f0fae3308334.png		Hasbro
+jackie chan adventures queen of the shadowkhan		03bd31e8-d4e8-4024-a4ac-f0fae3308334.png		Hasbro
+jackie chan adventures the dog and piggy show		03bd31e8-d4e8-4024-a4ac-f0fae3308334.png		Hasbro
+jackie chan adventures the mask of el toro fuerte		03bd31e8-d4e8-4024-a4ac-f0fae3308334.png		Hasbro
 jim henson s muppets street surfin		326b3f08-5914-481c-aafe-a2dde47d8c3a.png	aac835a4-0a5c-43ec-8c62-54d7146e9bd9.png	Tiger Electronics
+jimmy neutron i dream of jimmy and raise of the oozy scab		e11012a8-8159-4455-ac15-244ecc898cce.png		Hasbro
+jimmy neutron normal boy and birth of a salesman	d1eca706-3439-4743-8b1c-2689593ce5b7.png	5ca5f237-d277-4620-8e7c-46fce8709300.png		Hasbro
+jimmy neutron raise the oozy scab and i dream of jimmy		a44028e5-b816-4505-899f-62c9a2759e19.png		Hasbro
+jimmy neutron retroville 9 and grumpy young men		1c2879c7-504a-42a4-917c-798e5583547c.png		Hasbro
+jimmy neutron the phantom of retroland and my son the hamster		588a9f25-a2fa-4ce7-a886-ad941c3ae67f.png		Hasbro
 judge		3582e329-6c19-4795-98ee-4c9a7dc24ddd.png	848c75c8-48b9-4f30-944d-b9d02280a3d6.png	Nintendo
 judge dredd	65f60ec8-0cf0-4017-a14d-102adafc46a2.jpg	60316b0b-2038-427e-a973-8c465d011bb5.png	57aa0a52-4d86-4b41-a5d9-83dff9a55c4d.png	Tiger Electronics
 jungler			479f48c4-d405-4b66-a950-2f9739db6ea6.png	Gakken
 jurassic park	dd975674-8d45-48a6-b6c0-c258573f58c0.jpg	c023f652-9fcd-4422-b08f-1271cfc206d4.png	5c3ffcf0-1a48-45d9-af91-c079a151d5e5.png	Tiger Electronics
 karate king		bfdd89b7-e76c-4dd6-ab4e-0082a978a6d7.png	6ac5ba7f-be94-4ff1-9e13-0aacd0674056.png	Tiger Electronics
 karnov		6d595c7b-6f50-4307-81e3-5653c75c4bc9.png	98d07ca8-8b0d-4a97-a43f-acf466a12c76.png	Tiger Electronics
+kasparov corona		c6b27a00-8db2-4690-8cc9-376b509f3de6.png	213cca59-b3c9-4522-8d82-e8fcd0bf8628.png	Saitek
 kazaam	5f6b2ea6-cd71-4502-be57-b56a8f948570.jpg	1fd88232-cf10-4982-a9ab-e4c4abcdbe02.png	599343d5-3c58-4d75-9051-bb4264d2b2a6.png	Tiger Electronics
 kbilly		r2_8c325e62-f7b7-43bc-8d42-7c37e19a2c06.png	r2_bb05b685-27b7-4d26-a63e-db9def70b488.jpg	Konami
 kbucky		463290f8-2834-464f-b3ac-04d04683a6b3.png	9bf9ded2-cf1f-4d94-a2d7-a4c6abe18ebd.png	Konami
@@ -291,12 +346,25 @@ moon alien			d8d7f0d5-6e8b-4117-8580-49553c673392.png	Bandai Electronics
 morskaja ataka		r2_e2aa0c61-891f-4303-aa3a-5e9b9759c7a1.png	4b770f6b-2592-4fa8-a044-11ff17847236.png	Elektronika
 mortal kombat	53f860a4-7a07-4739-a688-b231ad13b05e.jpg	db7ef0ef-c186-4382-8498-bc4c27ef0074.png	f02407c6-6b9e-491b-b89d-2b701c393776.png	Tiger Electronics
 motor cross		910600f4-40ba-4b15-85c1-c7a44df26133.png		
+mr bean the animated series bus stop keyboard capers and birthday bear		a6c32539-1270-4537-bdaa-0da2a15bdb7b.png		Hasbro
+mr meaty buffalo burrito and parkerina		13eea7af-bacb-4335-b68d-d03c73120b92.png		Hasbro
 mrs potato head mr potato head		255769ff-44a6-486c-bb9d-804a62e7ff99.png	69e2ad1e-0e1d-47d5-8af1-fd3d3a31caf2.png	Tiger Electronics
-ms pac man	3b37a7f2-d8dd-4ee7-a98e-4a90fd447381.jpg		7d85f9a2-202f-4bed-b791-479b0175364f.png	Coleco Industries
+ms pac man	3b37a7f2-d8dd-4ee7-a98e-4a90fd447381.jpg	001821be-8972-4a4e-8bdc-ed7c008c52e3.png	7d85f9a2-202f-4bed-b791-479b0175364f.png	Coleco Industries
 munchman		8e0fcd9e-9361-45e9-aa81-562af7abe2ee.png	r2_78b0f76d-1286-4f3f-b6a7-bbd63fcfa728.png	Tomy
+my life as a teenage robot ear no evil and unlicensed flying object	6a1ad454-f5cc-4ed6-8f79-c8e279e83b76.png	4cab0d14-7f96-4833-b7db-83c8fc7bf7f1.png		Hasbro
+my life as a teenage robot see no evil and the great unwashed		fbf0c94d-faf1-48a5-881c-a71d9fbe37ba.png		Hasbro
 mysteries of the deep		9f49a782-de31-40a9-9fba-a7f83a6ebb9c.png	1d8b059d-aceb-41e3-a182-599105bccfb1.jpg|5985dc8d-5d7a-4799-b5f7-f3e387a86584.jpg	Nintendo
 mysteries of the sea		9f49a782-de31-40a9-9fba-a7f83a6ebb9c.png	1d8b059d-aceb-41e3-a182-599105bccfb1.jpg|5985dc8d-5d7a-4799-b5f7-f3e387a86584.jpg	Nintendo
 nfl football		106b0bd4-5309-4ab9-b259-68b2e4882253.png	09390d2d-1079-4df6-8782-c1a8966b8b80.png	Konami
+nick mix black and white volume 1		588a9f25-a2fa-4ce7-a886-ad941c3ae67f.png		Hasbro
+nick mix british copy		a14a6fc7-e5ed-486d-9370-c2d14ee1ab1e.png		Hasbro
+nick mix volume 1		1c2879c7-504a-42a4-917c-798e5583547c.png		Hasbro
+nick mix volume 12	6a1ad454-f5cc-4ed6-8f79-c8e279e83b76.png	4cab0d14-7f96-4833-b7db-83c8fc7bf7f1.png		Hasbro
+nick mix volume 13	d1eca706-3439-4743-8b1c-2689593ce5b7.png	5ca5f237-d277-4620-8e7c-46fce8709300.png		Hasbro
+nick mix volume 2		fbf0c94d-faf1-48a5-881c-a71d9fbe37ba.png		Hasbro
+nick mix volume 4		a44028e5-b816-4505-899f-62c9a2759e19.png		Hasbro
+nick rewind mix volume 1		f8737d9b-9468-4c37-97e2-ca41bd921520.png		Hasbro
+nickelodeon pilots grampa and julie shark hunters and little freaks		9b086033-b45d-45fc-bc55-cd3598421c89.png		Hasbro
 nicktoons plug and play		aaa31ef2-e634-4617-bd41-4ec7593234f7.png	1560a53d-75c0-4009-a87b-f8b4b15b7618.png|504710c2-82c5-41d9-b2c5-7388a0024b64.png|5dd0eda1-6fab-4020-9379-453e62892e79.png	Nickelodeon
 nightmare before christmas		8dd191a5-1bc3-498f-b28f-f124ccbc36a2.png	251232f9-f9e2-4c57-9934-2e391ece236a.png	Tiger Electronics
 ninja gaiden	a77d4a40-0409-48a0-8374-c65efb26f350.jpg	891da837-a562-4c44-b336-efc7f645d279.png	c7ae5b54-a935-4ed5-a836-9b5cbe1098d9.png	Tiger Electronics
@@ -335,15 +403,30 @@ road runner	e91ec410-60a9-4766-8115-21807a7be558.jpg	98b3da24-8b48-4430-bb9a-98f
 robin hood		a0d3b705-7ca8-407a-9f0e-2ad9d08f547c.png	c97a2279-f2a6-4caf-96e3-812ec52aeca7.png	Tiger Electronics
 robocop 2	4402ca97-457f-42cd-8a50-5a7345965d61.jpg	9dfd813e-320b-4c84-98fc-4b204a83de39.png	0dbc92c8-14f9-46ea-8390-4244bcda0133.png	Tiger Electronics
 robocop 3	36a9ccfb-02fa-49d8-9089-e1ed1b6d0976.jpg	e1483bf9-f892-4d63-a9ea-35f591971b69.png	e461dbd8-57cf-44ee-b98c-cb4012648d0a.png	Tiger Electronics
+rocket power otto 3000 and night prowler		57d7aa88-8e74-453c-b17d-8ef4e8bdd4dd.png	r2_67aa104d-2826-4648-a7ca-0d0c49dbbde4.png	Hasbro
+rocket power that old skateboard and follow the leader		fbf0c94d-faf1-48a5-881c-a71d9fbe37ba.png		Hasbro
 rocketeer		e31ccdb6-881e-4872-9470-211a0f0acc59.png	9dcb7092-0ae0-401f-ac78-c8a9a9dc53b5.png	Tiger Electronics
 roller coaster		17096d1e-27bb-4240-991b-09be37010c8f.png	9c245768-b84b-4b03-a3e1-136da59054fe.png	VTech
 rugrats		1ea46e75-c8ba-42a3-87f2-262d2b7e0e0f.png	aafb784a-f7cc-46ff-91a3-fa95a2374c57.png	Tiger Electronics
+rugrats all growed up disc 1		9641964e-9341-4c2f-bc38-9fe74dc61cc6.png		Hasbro
+rugrats all growed up disc 2		9641964e-9341-4c2f-bc38-9fe74dc61cc6.png		Hasbro
+rugrats all growed up special 2 pack		9641964e-9341-4c2f-bc38-9fe74dc61cc6.png		Hasbro
+rugrats daddy s little helpers and hello dilly		a14a6fc7-e5ed-486d-9370-c2d14ee1ab1e.png		Hasbro
+rugrats grandpa s teeth and momma trauma	6a1ad454-f5cc-4ed6-8f79-c8e279e83b76.png	4cab0d14-7f96-4833-b7db-83c8fc7bf7f1.png		Hasbro
 safari		0c63c5a0-55b9-4d36-9303-a9d8bb1ee9cb.png	4a740eff-3ca5-4c0c-bab1-11839ad16dcf.png	VTech
 safe buster		3858c86e-3f65-46fb-82a3-1968cd1946c9.png	40af3c6e-17b6-45d8-8229-b3ed14ea95cd.png	Nintendo
 safebuster		3858c86e-3f65-46fb-82a3-1968cd1946c9.png	40af3c6e-17b6-45d8-8229-b3ed14ea95cd.png	Nintendo
+scooby doo 3 disc pack		bac1f1e2-a372-459e-a51a-d28dd462e44c.png		Hasbro
+scooby doo a clue for scooby doo		bac1f1e2-a372-459e-a51a-d28dd462e44c.png		Hasbro
+scooby doo hassle in the castle		bac1f1e2-a372-459e-a51a-d28dd462e44c.png		Hasbro
+scooby doo jeepers it s the creeper		bac1f1e2-a372-459e-a51a-d28dd462e44c.png		Hasbro
 senso			fb474451-07b0-46f9-8e7b-0a237fe0958d.png	Milton Bradley
 shadow		ef59a8c9-c303-4ad0-aa1f-ac56e0e8fd17.png	4b0d7977-8cf1-49e3-987e-42e9531c88b3.png	Tiger Electronics
 shaq attaq monster jam		fb848836-6e0b-4eae-addd-a0c844f4e5df.png	170f882a-f2dd-462c-8c84-c05e78f32e89.png	Tiger Electronics
+shark week 3 disc pack		121c38e7-2788-4c0d-8069-007f57011f40.png		Hasbro
+shark week air jaws ii even higher		121c38e7-2788-4c0d-8069-007f57011f40.png		Hasbro
+shark week great white attack a true story		121c38e7-2788-4c0d-8069-007f57011f40.png		Hasbro
+shark week prehistoric sharks		121c38e7-2788-4c0d-8069-007f57011f40.png		Hasbro
 shinobi		2ad4e4ba-9bd3-429d-9414-ba748f1ffc41.png	3392cd35-e367-420a-a00d-2b4e6082943c.png	Tiger Electronics
 shuttle voyage		r2_fd789fe4-d33d-42e8-bb0b-62307714bb82.png	84edd7fd-ea96-4d33-8a13-4d14236b152c.png|ed5b940a-6969-4198-a7a0-84d392eddcc0.png	Tronica
 simon			fb474451-07b0-46f9-8e7b-0a237fe0958d.png	Milton Bradley
@@ -374,7 +457,25 @@ space mission		r2_c63c66dc-78e9-4c24-845f-513d80613d2a.png	51564b9c-8c5b-497c-9b
 space rescue		r2_e3102fb2-df2f-41c9-a963-cd15ac3cd6da.png	627d9d85-7ed2-449f-a9f3-67595c33374c.png|1c0ad005-9ec0-4eef-8d80-abaffd163d05.png	Tronica
 spider man	6f7ed47a-3d8e-4c67-808c-8ad93bafe670.jpg	015ca862-0dd3-4fa5-9965-8e19c4008764.png	7bd6e2cc-8099-4b62-ae36-dc4f0973cad6.png	Tiger Electronics
 spitball sparky		72982d5d-cf53-42e0-9ed7-895a2208fb68.png	3dd07519-f711-44f7-8aee-4dc96fe4978e.png|c06e3534-dfc1-4b8d-a04d-ba8ed0cc960a.png	Nintendo
+spongebob squarepants band geeks	r2_a87b5487-276b-4d52-99d4-e98f3cad32d1.png	r2_b06fb835-dda1-417d-8705-d065c102559d.png	r2_305daa1d-159b-42d8-ac75-3440a93751d3.png	Hasbro
+spongebob squarepants band geeks version 2	r2_a87b5487-276b-4d52-99d4-e98f3cad32d1.png	r2_b06fb835-dda1-417d-8705-d065c102559d.png	r2_305daa1d-159b-42d8-ac75-3440a93751d3.png	Hasbro
+spongebob squarepants bubblestand and ripped pants		a44028e5-b816-4505-899f-62c9a2759e19.png		Hasbro
+spongebob squarepants dying for pie and imitation krabs		c106181f-c915-49f5-83a8-a7ce2da65e9d.png		Hasbro
+spongebob squarepants hall monitor and jellyfish jam		a14a6fc7-e5ed-486d-9370-c2d14ee1ab1e.png		Hasbro
+spongebob squarepants hooky and mermaid man and barnacle boy ii		3ad0fd32-0f00-45f7-92c5-8a7155a03d57.png		Hasbro
+spongebob squarepants movie		138f9bb5-8df6-464b-a160-0563d8a16cef.png		Hasbro
+spongebob squarepants movie disc 1		138f9bb5-8df6-464b-a160-0563d8a16cef.png		Hasbro
+spongebob squarepants movie disc 2		138f9bb5-8df6-464b-a160-0563d8a16cef.png		Hasbro
+spongebob squarepants movie disc 3		138f9bb5-8df6-464b-a160-0563d8a16cef.png		Hasbro
+spongebob squarepants nasty patty and idiot box		5c46106d-9671-49c2-a6a7-84e86a0023c3.png		Hasbro
+spongebob squarepants no free rides and i m your biggest fanatic		28aa894e-4264-4b16-9ff1-8cff6f8a9429.png		Hasbro
+spongebob squarepants procrastination and i m with stupid		1c2879c7-504a-42a4-917c-798e5583547c.png		Hasbro
 spongebob squarepants saves the day		e8548dd0-bbcf-469d-b199-57f9d6cd7b82.png	d117f87b-ae3c-46b9-a157-fff04cb3f57c.png	
+spongebob squarepants the great snail race and mid life crustacean		5bf8a303-b956-4a56-abe6-feafc2b312b9.png		Hasbro
+spongebob squarepants volume 1 krab borg and rock a bye bivalve		3beea6d2-1d42-443a-9267-4e2a0c7d84ac.png		Hasbro
+spongebob squarepants volume 10 grammaw s kisses and squidville		254e8b32-0d09-44d9-bbe5-b46bc9e3a344.png		Hasbro
+spongebob squarepants volume 9 hall monitor and jellyfish jam		dc5d3488-809e-4c96-a825-9af6828df598.png		Hasbro
+spongebob squarepants wet painters and krusty krab training video		e5e22007-23e9-4aa3-934f-e3a6719ea5bc.png		Hasbro
 squish		5448c192-8ead-4532-aabd-c48ada058e85.png	707c65b1-8239-480e-a9ff-1f511f40cae9.png|96212916-ab51-4935-b893-1881349e982c.png	Nintendo
 star fox game watch			10b451d0-70ec-449c-93eb-afe79da8a7d2.png	Kellogg's
 star trek 25th anniversary	40688dc6-65b5-4ea4-bfa2-ed67208e5b49.jpg	r2_cc7b91c4-95cc-4a39-8415-778528e6085f.png	cdf84ef1-85e0-4d49-9b46-895e862b975b.png	Konami
@@ -386,7 +487,7 @@ street fighter 2010 the final fight		c1f1298d-c9c5-4f78-b3de-87625a58299f.png	66
 street fighter ii		a7244b10-6080-43b1-90a2-d28f8894e08e.png	1d06b573-7677-4992-a093-a7410306af33.png	Tiger Electronics
 strider		a363be96-37dd-47e7-afb7-27d58d25846c.png	14eaedc1-b0ee-4f38-86fa-7623cd082ab7.png	Tiger Electronics
 sub chase		6c2f39df-aa4d-4b82-8743-fd304426f7af.png		Mattel Electronics
-super cobra			8fd8b28d-21df-4c00-8328-163ae65b9c68.png	Gakken
+super cobra		1dce339e-6ab9-4a0b-b728-1573cd980ee6.png	8fd8b28d-21df-4c00-8328-163ae65b9c68.png	Gakken
 super double dragon	d5958735-a35d-424e-b52e-2b414f48c7b9.png	8cae6da5-fb73-4a11-9619-accf41e25119.png	01b10bcc-6bfc-4557-85a3-6ea4299d4cab.png	Tiger Electronics
 super goal keeper		r2_0236cb96-be28-4817-9342-489bc99737da.png	8dfc1283-a10f-48b7-832d-cb6cdf55d9e1.png	Tronica
 super mario bros	065a9b3f-9e6b-4fe5-9f14-d7da8b66a026.jpg	2771f90d-d66d-4c73-b6af-bac703f03a16.png		Nintendo
@@ -415,13 +516,22 @@ teenage mutant ninja turtles basketball		r2_e9a86cda-0e43-400c-9f76-faa8471eb73f
 teenage mutant ninja turtles dimension x assault		ca83cf6d-d0b1-454b-81c0-16248f123ae6.png	8535eb10-b5ca-4813-8b9b-b4b1759a38ef.png	Tiger Electronics
 teenage mutant ninja turtles ii splinter speaks		r2_15d2363f-b346-4ce8-9996-164ce0b41ee9.png	9eb12702-7262-414f-b34a-e6ec233953e8.png	Konami
 tennis			ecaf0ef4-5671-4f13-8b2f-b59072317b12.png	Tomy
+tennis electronique			ecaf0ef4-5671-4f13-8b2f-b59072317b12.png	Tomy
 tennis menace		831e4e08-90f2-43de-b0d6-fd82e2cb07ef.png	7787d70c-2f92-4803-8671-a1b885c0326f.png	VTech
 tennisms		831e4e08-90f2-43de-b0d6-fd82e2cb07ef.png	7787d70c-2f92-4803-8671-a1b885c0326f.png	VTech
 tgaiden	a77d4a40-0409-48a0-8374-c65efb26f350.jpg	891da837-a562-4c44-b336-efc7f645d279.png	c7ae5b54-a935-4ed5-a836-9b5cbe1098d9.png	Tiger Electronics
 thalone	1a3d97ef-ce5e-4b6b-ae05-9d508f20e6a6.jpg	8ffa8e21-c9be-4178-a9a4-d2bf517a1ae9.png	59a56f8a-e0cb-4dd0-bcd9-ee1ca6c6a724.png	Tiger Electronics
+that s my baby 3 disc pack		c8a9d7f2-3038-4f3d-aedb-4682d4a671fb.png		Hasbro
+that s my baby that s my baby hana		c8a9d7f2-3038-4f3d-aedb-4682d4a671fb.png		Hasbro
+that s my baby that s my baby jill		c8a9d7f2-3038-4f3d-aedb-4682d4a671fb.png		Hasbro
+that s my baby that s my baby maia		c8a9d7f2-3038-4f3d-aedb-4682d4a671fb.png		Hasbro
+that s my baby that s my baby mattie		f82c7f4c-6dc9-4c71-85a6-8b8cf5623070.png		Hasbro
+thunder ball		013f4434-7b98-4d64-b082-6027e0040d0a.png		Tronica
+tim burton s nightmare before christmas		8dd191a5-1bc3-498f-b28f-f124ccbc36a2.png	251232f9-f9e2-4c57-9934-2e391ece236a.png	Tiger Electronics
 tjpopper		2fc56b6b-e036-41d1-a2dd-ef279348548b.png	681a6a1f-4eb7-462b-86e0-eba8acb78e08.png	Gakken
 tom and jerry popper		2fc56b6b-e036-41d1-a2dd-ef279348548b.png	681a6a1f-4eb7-462b-86e0-eba8acb78e08.png	Gakken
 tom and jerry the movie		2f1e5789-7dcd-446d-8c67-4109dfd7165f.png	87df7731-512f-4f84-acd8-f12f70a47a03.png	Tiger Electronics
+tomytronic tron		4d56ea58-2033-4b82-b5ae-70d27aa5f207.png	156da52a-5fa3-43da-99fe-592e209c8e51.png	Tomy
 top gun	78a95cf9-72ca-4c58-bfa7-87dcd0b86651.jpg	21f645e0-99f8-4eaa-a9d4-8f57767f9463.png	c5faaf50-3b3d-4fd9-987f-db49e652dbc7.png	Konami
 top gun the second mission	b456d02f-2aa8-4428-859b-4aa73782cc39.jpg	r2_ac01aa88-3ad8-43ad-a2fc-9ea6b22a796d.png	69cbb7c4-ceff-455d-8965-ac83f8b79cd1.png	Konami
 topaliens		88bfd0cc-3a89-4f38-ba18-7086db7028df.png	f7ebc134-156f-4cd0-ab92-8a7dd140c0b4.png	Tiger Electronics
@@ -429,7 +539,12 @@ toss up		cdfd410e-7ca3-48b3-9397-e452ebb7d504.png	67209324-e7b5-40b9-8a15-467f56
 touch me			b6acad66-eda3-40e8-8029-3ef2cafa9594.png	Atari
 touchme			b6acad66-eda3-40e8-8029-3ef2cafa9594.png	Atari
 towering rescue		93ed6b25-8448-4c70-9651-a90a2301e13d.png	94c8d3e3-250e-4d35-b681-e2950b47ea2a.png	Gakken
+transformers armada 3 disc pack		bbcc0e81-8157-41e3-8684-95aabd3e9d0a.png		Hasbro
+transformers armada decisive battle		bbcc0e81-8157-41e3-8684-95aabd3e9d0a.png		Hasbro
+transformers armada overmatch		bbcc0e81-8157-41e3-8684-95aabd3e9d0a.png		Hasbro
+transformers armada vow		bbcc0e81-8157-41e3-8684-95aabd3e9d0a.png		Hasbro
 transformers generation 2		e3eeaf52-5f44-424e-b34e-fe5be7787a1b.png	86a90674-124c-422a-a6bf-249feafdeaa0.png	Tiger Electronics
+tremblement de terre		93ed6b25-8448-4c70-9651-a90a2301e13d.png	94c8d3e3-250e-4d35-b681-e2950b47ea2a.png	Gakken
 trobocop2	4402ca97-457f-42cd-8a50-5a7345965d61.jpg	9dfd813e-320b-4c84-98fc-4b204a83de39.png	0dbc92c8-14f9-46ea-8390-4244bcda0133.png	Tiger Electronics
 tron		4d56ea58-2033-4b82-b5ae-70d27aa5f207.png	156da52a-5fa3-43da-99fe-592e209c8e51.png	Tomy
 tropical fish		444d329d-52cd-4e4f-9f5b-4f46d7159dca.png	2f48bb35-7a4b-4422-bd1f-4ebf9a7d4e15.png	Nintendo
@@ -440,7 +555,7 @@ tshadow		ef59a8c9-c303-4ad0-aa1f-ac56e0e8fd17.png	4b0d7977-8cf1-49e3-987e-42e953
 tsharr2	5c64a997-7617-42d2-9f21-25dcdd1d1891.jpg	2e3a2890-57d9-40fa-9490-1fe1ee86e44d.png	ce0503d3-d229-4af7-a1e3-ad82fe04f1be.png	Tiger Electronics
 tspidman	6f7ed47a-3d8e-4c67-808c-8ad93bafe670.jpg	015ca862-0dd3-4fa5-9965-8e19c4008764.png	7bd6e2cc-8099-4b62-ae36-dc4f0973cad6.png	Tiger Electronics
 turtle bridge		1b369411-e218-4c3f-b577-a978d62d763c.png	19a337ed-63d9-415f-ba68-748ee3378fa1.png	Nintendo
-turtles	18b4f722-bedd-4075-ba75-4ffd8017a9b2.jpg		656358fa-18fa-4283-abf4-33919c5c97ac.png	Entex Industries
+turtles	18b4f722-bedd-4075-ba75-4ffd8017a9b2.jpg	35cfb5e3-3e3b-4839-ab03-d0f147bbdec0.png	656358fa-18fa-4283-abf4-33919c5c97ac.png	Entex Industries
 tvindictr		c194927b-83ff-4da7-98fa-0d8f6cf4a58a.png	b711ee09-2444-46f4-a2a2-eb1a9dacd22f.png	Tiger Electronics
 txmen		b998f8c3-a05f-42a7-ada3-6a4cc7cfff6f.png	ce2ee49f-e9cd-43c3-9da0-8979340286e1.png	Tiger Electronics
 u boat			eff8cad8-8371-4e91-847a-5fe47f3c2e21.png	Bandai Electronics
@@ -448,16 +563,27 @@ ufo attack			f4981b4f-d191-45a7-b2d7-0c7476f4dc03.png	Tomy
 ultraman monster battle	r2_97560b4c-1ea2-4418-84b1-bc3286ad95c4.png		7bc950fa-ddc9-4308-b058-384cf920b146.png	Bandai Electronics
 vermin		4f5ae333-55f9-46cc-bc62-e9d64b55f2ae.png	3ee273ce-1635-441d-8425-0212f59309ac.png	Nintendo
 vesyolye futbolisty		r2_e82656fe-5f2a-4bef-b775-4496393875de.png	860294b3-dd98-407e-9970-72c06efb4995.png	Elektronika
+videonow demo disc	r2_a87b5487-276b-4d52-99d4-e98f3cad32d1.png	r2_b06fb835-dda1-417d-8705-d065c102559d.png	r2_305daa1d-159b-42d8-ac75-3440a93751d3.png	Hasbro
 vindicators		c194927b-83ff-4da7-98fa-0d8f6cf4a58a.png	b711ee09-2444-46f4-a2a2-eb1a9dacd22f.png	Tiger Electronics
 vinni pukh		r2_cd1bb99e-b640-4195-b0c6-bf81803d3cdc.png	ba9601c0-8ae3-4529-8398-b51b17708313.png	Elektronika
+voice chess challenger			r2_61059989-88b7-49da-ae48-6677b25b14eb.png	Fidelity Electronics
 walt disney s snow white and the seven dwarfs		5cd315b5-f801-4a2c-9078-d1942e2847a1.png	8b4a5018-9e48-4e08-904b-0d4b6194aae9.png	Tiger Electronics
 walt disney s the jungle book		669591a9-4f69-4ddf-a6a3-b9da2da48466.png	edac8152-495f-4403-b0db-adbc3eeaa538.png	Tiger Electronics
 wayne s world		70340076-bedb-4d19-8219-ba4d3ed7d69e.png	a026051b-aef1-4410-b73d-d79b61793e1e.png	Tiger Electronics
+where s wally my left fang		ac08e5d6-728a-4768-8d84-f818f9ad0ff3.png		Hasbro
 wild man jump		320be38c-cd33-4c1a-bc34-9411c1845c0c.png	7ca05a79-75be-4d42-911f-e17b32f65f7e.png	VTech
+wild thornberrys gift of gab		588a9f25-a2fa-4ce7-a886-ad941c3ae67f.png		Hasbro
+wild thornberrys sir nigel disc 1		268f7650-7e4a-4f12-8e72-00c56fa3915e.png		Hasbro
+wild thornberrys sir nigel disc 2		268f7650-7e4a-4f12-8e72-00c56fa3915e.png		Hasbro
+wild thornberrys sir nigel special 2 pack		268f7650-7e4a-4f12-8e72-00c56fa3915e.png		Hasbro
 x men		b998f8c3-a05f-42a7-ada3-6a4cc7cfff6f.png	ce2ee49f-e9cd-43c3-9da0-8979340286e1.png	Tiger Electronics
 x men project x		7d5f9e96-612c-4179-8473-883680b3019e.png	4e02572d-96ee-4987-bbde-b906fa03817c.png	Tiger Electronics
 yo yogi		35221ae7-a6d5-44f9-9684-2a3aa6f4a11a.png	11017990-399b-401f-99e4-86b4f8e3ad9c.png	Tiger Electronics
 zackman			a6a82390-7bce-4bc6-9c71-abe7ce847b7c.png	Bandai Electronics
 zackman the pit			a6a82390-7bce-4bc6-9c71-abe7ce847b7c.png	Bandai Electronics
-zaxxon			61ad21de-17ce-42f0-b9c1-e97d27959090.png	Bandai Electronics
+zaxxon		026c8fdc-07d3-46d4-b916-fa1fb209b65d.png	61ad21de-17ce-42f0-b9c1-e97d27959090.png	Bandai Electronics
 zelda		d16f40d8-d5e8-4053-9c69-18f6ef7bf59a.png	144cadba-20f8-4e19-baa0-bcec2c87c535.png	Nintendo
+zoids 3 disc pack		4f6164db-335c-4d73-8574-8af496354615.png		Hasbro
+zoids festival of brave men		4f6164db-335c-4d73-8574-8af496354615.png		Hasbro
+zoids survival		4f6164db-335c-4d73-8574-8af496354615.png		Hasbro
+zoids track of zero		4f6164db-335c-4d73-8574-8af496354615.png		Hasbro

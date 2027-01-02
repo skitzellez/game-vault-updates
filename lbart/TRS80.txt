@@ -1,0 +1,444 @@
+13 ghosts			3a59c042-6d97-4dc9-8628-ecc83a391f49.png|70c99092-6bae-46f1-a778-1ff3e1b85421.png|d7213dfa-ade9-4499-997f-15cea617d7ea.png	Tandy
+23 matches			4ee5e95f-a449-4049-85df-f9a91bc0f1a4.jpg|52cb23b3-e9c0-4187-b21e-5f8acf29bacf.jpg|e4012d4a-2a94-4294-8272-37ca30d57ec8.jpg	
+3 d tic tac toe		1262862e-cdcc-499d-a54f-b4a6d1674047.png	13625068-e9cb-4ba4-afb3-092b35e87fb3.png|d190ae7a-95f1-495a-a78c-319c7828fa5c.png|eb7a9806-1222-45b6-a79d-18d56edc5b5b.png	Instant Software
+31 dice			70e77630-7960-4aae-8e7e-816456e800f7.png	CLOAD Magazine
+3d tic tac toe		bde5bddf-c31d-4556-a7e1-2e13f55efc27.png	e07468fa-eed4-4e2c-a185-fed2e56ad22a.jpg	Creative Computing
+5 card draw poker		r2_d254ec63-c267-468b-b41e-bf8ff49d6c0b.png	21d14f1b-6915-423f-9756-8962e036fe47.png|6b79f7b4-b400-4358-899b-1514b8ab528a.png|d17c2d2d-6ab8-49c8-abcd-ba32f3367a1b.png	Simutek
+5 speed racer			f71b3b20-f5f8-4202-988b-9e8a55354c39.png	Advanced Graphics
+9 hole miniature golf		e7b96ce3-85ca-4234-9596-7ff2fbb11db8.png	04f565cf-eaf4-41ce-badd-d3f601b498ac.png|6243960b-16aa-45e8-8fa2-736aad50810d.png|9a0d124f-35df-4181-8221-bb18a189d76a.png	SoftSide Magazine
+a backpack adventure			1f1e08ad-cf6c-43bf-a81e-2fe334f1128f.png|51d2bc88-2113-4220-a47f-9d2bc00c4613.png|9c66fbe5-1ccb-436d-b767-6f705f205b70.png	CLOAD Magazine
+a backpacking adventure			1f1e08ad-cf6c-43bf-a81e-2fe334f1128f.png|51d2bc88-2113-4220-a47f-9d2bc00c4613.png|9c66fbe5-1ccb-436d-b767-6f705f205b70.png	CLOAD Magazine
+abm command			298c56f0-6a79-4405-a9d6-30ab79e90fd7.png|9267dd75-d65e-4d04-9854-f494776e3887.png	SoftSide Magazine
+adams computer backgammon			38e19c51-3549-4b55-a2bf-de9df785ee03.jpg	
+adventure dungeon			1d82e17a-7d28-4dae-a43d-400c7090101d.png|26294c56-3d88-4763-8285-558ec544912e.png|ce737b8a-3977-43f8-a3a8-19c79e2c1022.png	CLOAD Magazine
+adventureland		5a5b348a-f574-4116-ad33-e586cfa8382f.png	ef821f78-1179-470b-b43f-5370673aa8c0.png	Adventure International
+air command			1500a1c9-5c28-43fb-bc5e-210bfb2dcba6.jpg	Simutek
+air flight simulation			32900521-ecaa-48f2-bbcd-03b2c93c6c94.png	Instant Software
+air raid		c4fdee3b-eae1-4e2c-aae6-50ab77eb844d.png	8078aa17-4a88-4eb9-8ccf-39ea0e1b711c.png|cb5d1018-d5bc-414e-b2fd-361894b1d8fc.png	TRS-80 Software Exchange
+air traffic controller		4761df9e-221e-41bd-b08a-7d1ce32b5b82.png	70d82e9b-2484-43b1-9ce8-f3da593a7653.png	Creative Computing Software
+airline		d65441c9-2a42-43d4-9715-6e4c2274807b.png	r2_431c7d2f-f45b-4a5c-bb75-43143a848ee6.png	Adventure International
+airmail pilot			7d1d467f-d906-4dc3-83a1-ed6b93c564d7.png|a75961c3-937b-4471-9e17-6e3a48d997b0.png	Instant Software
+alexis			359f87b6-21f7-4bd0-a362-2760cae4c894.png|53a7bf0e-171b-4126-a30a-71c2455a4aba.png|8a0bd99d-b9be-4bcc-b754-913f938bd3db.png	CLOAD Magazine
+alien armada			921f8765-1be2-4fa6-8d17-dc01d6f121fa.png	Liberty Software
+alien cresta			4712588e-c86a-4d4a-93e4-8b68269b5bd4.png|4e9cbcbe-68c5-4651-b916-e8b1a7cd0cb7.png|9a0a159f-b7fc-4daa-8315-abaf46191a54.png	Dubois and McNamara Software
+alien defense			5eff8edc-d893-438d-b9b1-f16f7b4d1b66.png	Soft Sector Marketing
+alien invasion		c4943a23-744f-48b5-b3d8-e4ff04ab2f37.png	a14ff4da-1b30-4d3b-ab28-ea76f095dce0.png	Acorn Software Products
+alien s eggs			0721be75-b6af-4f84-bcb0-0bb16705016c.png|4417aa5c-5c90-4f2e-af45-c636c7bdec36.png|ae88b298-d7ef-40c3-8c3a-93ecc4ee5640.png	Micro 2000
+alien taxi			28359b56-8a78-45c2-9898-ee5dcb20bb77.png|aca9b2fc-4988-47dc-bb2a-972e2d9be4da.png	Fantastic Software
+all star baseball			12744bf7-a711-4717-911e-dd07e2701ad8.png|18bcc769-d91b-43e3-8376-39fa3f1b6858.png|7e6956f1-7140-4b5e-aba6-47c53c7dde1b.png	TRS-80 Software Exchange
+allstar baseball			12744bf7-a711-4717-911e-dd07e2701ad8.png|18bcc769-d91b-43e3-8376-39fa3f1b6858.png|7e6956f1-7140-4b5e-aba6-47c53c7dde1b.png	TRS-80 Software Exchange
+android nim		78a97055-a7ed-479a-bbc0-6f06de38fbda.png	686f4669-7747-4963-b91c-e0bdb28bdcb5.png|df27b73e-8aaa-4fdb-a39e-1931137cd0c0.png	Softside
+andromeda conquest		1906d68d-83b7-46bd-b32a-62f6445367e2.png	43ce8e9e-b97a-4062-a96b-65754b324bc4.jpg	The Avalon Hill Game Company
+ants			ccce966e-79c2-43c1-94f5-e9a97661d767.png|e3591a2b-bca7-428c-bd02-0ed62dd46b18.png	Synergistic Solar
+apple panic			89524d5b-b8e6-4de2-99ee-0a6527171566.png	Funsoft
+arabian nights			df827204-ecb8-4e72-b30d-2c43360ebc7a.png	SoftSide Magazine
+arabian nights adventure			df827204-ecb8-4e72-b30d-2c43360ebc7a.png	SoftSide Magazine
+arachnid			5939fdfb-0017-4f37-be1d-a145e9208cb8.png	Computer Shack
+arena			2badc652-34be-4610-8cff-824b7de7a915.png|3dc6c8f7-fbaa-43e5-bc0b-f08cd423a842.png|48aa615f-9dc3-46ef-a7d6-3d51d76551d2.png	CLOAD Magazine
+arex		8d3c08db-d51c-4705-b4f5-d59551fa4777.png	3b9cf5d4-252e-4cdd-b73b-d2e32cfe4717.jpg	Adventure International
+armored patrol			5b917dfc-d25b-4583-834b-d129366df91e.png|c253f871-4c71-4164-a43d-c40c83f4417a.png|cebdeef5-8a97-45b7-be3f-2c34349296c2.png	Adventure International
+arrow of death 1		6a0c6d8d-3460-4312-9cc1-3baf677ee3e7.png	62915d82-42b3-4836-9b0e-f77c5f294da8.png	Molimerx
+arrow of death 2		3eb3bd38-1295-495d-aec7-0160acecdaea.png	dd2fe2e7-e187-43ae-b3ff-792f63229f99.png	Molimerx Ltd.
+assault		923fbf70-2681-4d1f-876a-253d06cb6ac7.png	7944b49f-6864-45b0-a10c-c2509d3c61ee.png|8df84067-6d44-4a2e-800b-8afccf4b6990.png	Computer Shack
+asteroid			7f97343a-4d80-4fe5-bd5d-7cac0c77ab01.png|r2_0272c2fa-937e-48cf-977a-f3664fe27745.png	Instant Software
+astroball			fac3f9c0-82ce-41a4-8c2e-88a82cc05330.png	Acorn Software Products
+asylum			db4c26f7-e288-471c-a64c-6a77d5dcabd9.png	Med Systems Software
+asylum i			db4c26f7-e288-471c-a64c-6a77d5dcabd9.png	Med Systems Software
+atom splitting			38f02557-c87f-4e02-9a66-32a45a344d6e.png|c0168cde-327b-4db7-a8c0-1a9ed9723ae3.png	Aim Software Distribution
+attack force		40657f24-5ee1-486c-9d95-30b2ac08ed09.png	r2_45de5584-a82e-419c-9480-6e29843c75bc.png	Big Five Software
+b 1 nuclear bomber		056dcaca-5a3c-4caf-a44c-c122d2c8baa1.png	042fac6e-6d10-4463-bb28-4bbd040f1d73.png|56023711-c4b9-4d46-90d2-a92be9389949.png|76159abc-b10d-46f0-b591-ad8e68894cb4.png	The Avalon Hill Game Company
+back 40			12ae9298-5080-4a7d-8647-1a90b153b412.png	Adventure International
+backgammon		ee12076c-ee51-4099-9fa1-ab9521e37deb.png	eb5f05a8-25d5-40e2-82ca-e6f9f208f59e.png	Tandy
+baja race			33755fe3-7d42-48c3-afde-828ebcd42355.png|f96481b6-0f9a-4bb2-8d6d-c439980bbe4f.png	Computer Shack
+ball turret gunner			49de2a08-2eb3-4305-8101-6e3263a9797d.jpg	Instant Software
+balrog		r2_aa6c8d9c-6cfd-4cc4-95cb-a3bb616433e4.png	084e6d47-672a-4d31-9c1d-1f2c51ad281b.png|4084b404-9f37-4457-93ca-c3ba3c806892.png	Adventure International
+basketball			c36b500d-92c3-4c34-bd54-f0d965683374.png	Acorn Software Products
+batter up			fa6d252f-a0ba-4bbe-b7c6-442e115dc2eb.png	TRS-80 Software Exchange
+batter up a microbaseball game			211d2953-2f84-471a-8492-0dfaef46e471.png|b9731203-df81-4ff1-92d9-0cf1e2b1d4f5.png	Hayden Software
+battle for normandy		3ab5ee50-2d01-47b9-842e-9211416daa37.png	669cea83-f183-43fc-94d3-0542dc4d7c69.png	Strategic Simulations
+battle of shiloh		8ddc4a58-1608-4baf-8b98-cfbb41b7bab2.png	ca9c3081-bfd7-44c8-88f8-c9296313040c.png	Strategic Simulations
+battle of the bulge tigers in the snow		d4bac146-5529-42c4-bfa8-84404b2f6269.png	a0a4408d-1f8f-4ff1-8a51-894d9e31fff8.png	Strategic Simulations
+battle of zeighty			47c829f9-182c-4f38-81b9-bacc2c530fe4.png	JMG Software
+battle station			9e007ae4-724a-4714-a598-c6a91808d7db.png|c9a448bf-d5b5-41fb-bc29-604159854114.png	Dubois and McNamara Software
+battleground			3809277f-5929-4441-9ecf-f2ba2fc448b5.png	Instant Software
+bedlam			5fb85639-4012-4619-9341-a9a9dd6724b8.png	Tandy
+bedlam adventure			5fb85639-4012-4619-9341-a9a9dd6724b8.png	Tandy
+bee wary			180fea45-bf8e-4926-8f54-bcc615b20c99.png	80-NW Publishing Company
+beewary			180fea45-bf8e-4926-8f54-bcc615b20c99.png	80-NW Publishing Company
+blitzkrieg		r2_b0cfde6a-d5fe-4a6b-843b-a4de1eba6c1b.png	672eee6e-f454-48b4-8174-b4c08071bb50.png	ALA Software
+board games 1			68cfc711-9f9b-4fe4-b505-f1f65e4e0c7c.jpg|7123696f-2cf4-4dcf-b7cc-d1581a8768b0.jpg|71892580-18c8-4449-90b7-0dd5748159c9.jpg	Creative Computing Software
+bosk one			0aa59aae-1f84-46e2-a9da-839891fdbdbc.png	Cosmic Software
+boskone			0aa59aae-1f84-46e2-a9da-839891fdbdbc.png	Cosmic Software
+bounceoids			2f796d82-3fa1-4e56-b41a-cded8f926e9a.png	The Cornsoft Group
+bridge challenger		e1dd38f1-3725-4a00-8a2b-f4bf08213a1c.png	11247a02-424c-47f7-a6d5-cd538e705789.png	Personal Software
+caterpillar			c1089b82-d891-4cf6-82fb-3c32d911ec80.jpg	Soft Sector Marketing
+cavern quest		d5342053-a92a-414a-8e7a-4e9aba64cd0b.png	1cc15fae-99b8-49b4-a367-93de217aa0b4.png	SoftSide Magazine
+centipede attack			73ed2a25-36ac-42d0-974f-5422b5c9c228.png|f0788fda-e91e-4c25-a8b1-53818ab887ec.png	Dubois and McNamara Software
+chessmate 80			f93e9a71-05bd-451f-8e28-2c2d081e61a0.png	Instant Software
+chicken			0eaa3537-66cc-4078-b1ed-bddc4a1ba839.png	Soft Sector Marketing
+circus			d85e5fae-acd0-481e-a622-978233ac0605.png	Molimerx
+clash			5b469c14-f0ee-4551-8c40-9668fe5fb023.png	Computer Shack
+close assault		a26d8138-93ca-4d11-910a-6b595ff2baad.png		The Avalon Hill Game Company
+computer acquire		a39deab7-0405-4aa0-9515-a07f44804945.png	6534426f-b546-42eb-9be1-fbed0d3ffadd.png|f7a14b59-41ca-4a98-8088-5453efcd2e03.png	The Avalon Hill Game Company
+computer diplomacy		60124cdd-bc87-40c9-8175-5b001d03aeca.png	916941f8-da95-4e0b-a262-a34465cbd3e4.png	The Avalon Hill Game Company
+computer football strategy		b92b1956-7368-48f8-870a-3b32f704fe02.png	17d74cf9-a4b7-47df-b407-ced68cbcd791.png	Avalon Hill
+computer foreign exchange			07bdb8a3-cb2a-4ef5-8ced-f46d65df9701.png	Avalon Hill
+computer stocks and bonds		b1ae8ed6-a46f-4ecd-97cc-3b4a794ff3d3.png	db26fa2d-bb81-4d25-9098-08a7cee14276.png	Avalon Hill
+conflict 2500		r2_733270e6-803c-42bf-8eb1-a0a55e58ab4a.png	9e07bb17-8f6a-4235-b896-d8b4d0791f8c.png	The Avalon Hill Game Company
+conquest of chesterwoode			a7022de5-65eb-4d03-beca-51a9582e2797.png	Adventure International
+cosmic fighter		805a3db6-1816-4eb8-a02e-1ec7c10d79f5.png	9feb9878-3d67-4ec4-9910-c5b3153c9b8e.jpg	Big Five Software
+cosmic patrol			1a52e916-87dd-4f3c-9ac1-273fcd3a2d3c.png|293046c8-2ad2-46e4-b484-6f02eadf182a.png	Instant Software
+count		27ea6436-d1ca-44e2-994d-ae63e42a60a6.png	7907cd1a-dc59-4047-a246-b59a49958fd3.png	Adventure International
+crazy painter		0b2a1cb4-03dd-4899-bb76-bab878cc2b4a.png	88f0965f-578c-4e51-8919-d26bed2a8d6b.png	The Cornsoft Group
+creative computing board games 1			68cfc711-9f9b-4fe4-b505-f1f65e4e0c7c.jpg|7123696f-2cf4-4dcf-b7cc-d1581a8768b0.jpg|71892580-18c8-4449-90b7-0dd5748159c9.jpg	Creative Computing Software
+crush crumble and chomp		2c1e12e9-332a-4d23-a4d9-6fb2eb5fb75b.png	r2_134d689c-cd58-41db-9147-2db2c207bc99.png	Automated Simulations
+cubes			84aba478-13b6-4659-bbb8-fe20d6fd9ffc.jpg	80-NW Publishing Company
+curse of crowley manor		r2_ffaeb577-51d5-43b1-81e9-09d29984327f.png	218def39-58ee-4383-aed4-08c1bf2b1ba5.png	Adventure International
+curse of ra		a1d1514e-e111-46bb-8843-b27aade126e8.png		Epyx
+cyborg			07bade92-eaae-4a0a-9238-4422b757853a.png	Molimerx
+dancing demon			10527d8b-73a9-467e-8f16-f9bb976fca3f.png	Tandy
+danger in drindisti		f5b0a1fb-1ea1-40cc-af3e-a8c5e4f3f0dc.png		Automated Simulations
+datestones of ryn		f09101cd-a194-481a-ba99-593e8c848520.png	8e0c1d6f-cadb-4dfb-8e56-755e1f3e86fa.jpg	Automated Simulations
+deadline	r2_7d3e0f5f-e619-45d4-b007-b34b47b3d026.png	b89fef85-6c53-41f7-bdbe-7b466f261ab4.png		Infocom
+death dreadnaught			42070fe9-3bd0-40c5-8fff-9e4428d5f7c1.png	The Programmer's Guild
+death planet the dog star adventure			30bf7226-d401-48b2-a38a-088d10e5216c.png	Adventure International
+deathmaze 5000			73e77580-c742-40b1-923f-37711c93ecef.png	Med Systems Software
+defence penetrator			9b76df18-fbb4-462c-8841-8cc02bf61c0d.png|abf61385-cd02-4977-8298-35a73ca0dad1.png|bc6dcd8c-1eec-4dc7-9dca-1dd9eb981525.png	Cosmic Software
+defense command		63e6f0ac-5157-4524-815d-a469deaea40b.png	01e61a8e-2222-4346-8a80-fe53a387212b.png|1f3a2521-71ff-4655-8867-8bfad7e84610.png|3fd02749-6f01-4832-b955-fb5be9ecc1c3.png	Big Five Software
+demise			04d351ac-e764-449d-90c1-9ffd0802b462.png|a6e7b936-4a30-4593-933f-37ea995c3e61.png	Acorn Software Products
+demon seed			2cc5b583-0f30-4bbe-8826-82af71a5a017.png|4278c105-3085-468a-8c74-00f903184b71.png|43e54473-b307-4793-862e-18a6fcd6c652.png	Trend Computer Company
+demon venture 1 reign of the red dragon			115782bb-4251-4f53-b454-00cc86c24c95.png	Adventure International
+desert isle			722ad1a5-7e98-485a-a43f-d4cdc438c622.png	Aim Software Distribution
+devil s dungeon			0900c1ea-47b8-4944-b6af-20d7e15403d8.png|9d02a602-c6eb-4c33-9449-ae97f7e9b9fb.png|ef3fa33b-a472-40a0-b5b9-ac5905fa7997.png	Personal Software
+digout			5ff32981-3c77-45c8-9bc9-4bdf883cdbe0.png	Computer Shack
+diplomacy		60124cdd-bc87-40c9-8175-5b001d03aeca.png	916941f8-da95-4e0b-a262-a34465cbd3e4.png	The Avalon Hill Game Company
+dnieper river line		e54acf4f-6838-4711-be85-ec5576edb27c.png	d802a2e8-8387-462f-9988-096bea45e4fc.png	The Avalon Hill Game Company
+domes of kilgari			aef25ab3-20e6-4ec7-acf9-4f74067e0053.png	The Programmer's Guild
+donut dilemma			4d5f12dc-fd8f-4086-baa2-4936cc5adedc.png	Fun Division
+double feature spook house and toxic dumpsite			aabcffa7-1030-415a-a785-7537b07c025c.png|eeb33c50-26f0-4eec-acab-32a1460f875b.png	Adventure International
+dragon quest adventure			d4cd74c0-bc28-4ba9-ac48-bcd029d3c04e.png|r2_ea953e42-a192-4043-9493-e6fcbe11fb54.png	The Programmer's Guild
+dragonquest			d4cd74c0-bc28-4ba9-ac48-bcd029d3c04e.png|r2_ea953e42-a192-4043-9493-e6fcbe11fb54.png	The Programmer's Guild
+dragons of hong kong			1da588d0-8caf-4ce8-b515-656c1d78764a.jpg|cbd2bd6d-c095-4094-a0cc-7cdd2a812b42.jpg	Adventure International
+duel n droids			bf2562fc-7d30-4cb2-85a5-b36bdf1f0aa5.png	Acorn Software Products
+dungeon escape			44a17c97-fcdd-4be3-93ba-6ca810bf0d7f.png	Computer Shack
+dunjonquest curse of ra		a1d1514e-e111-46bb-8843-b27aade126e8.png		Epyx
+dunjonquest danger in drindisti		f5b0a1fb-1ea1-40cc-af3e-a8c5e4f3f0dc.png		Automated Simulations
+dunjonquest datestones of ryn		f09101cd-a194-481a-ba99-593e8c848520.png	8e0c1d6f-cadb-4dfb-8e56-755e1f3e86fa.jpg	Automated Simulations
+dunjonquest hellfire warrior		r2_3e9b879d-16e8-4eed-9092-d988b6c6290c.png	874dcf40-73f9-44a8-94de-e6353494b329.jpg	Automated Simulations
+dunjonquest morloc s tower		2240a084-0101-4985-ba44-8368555e24e7.png	cb0a1717-2d3b-4ed1-8ce5-1761e728749c.png	Epyx
+dunjonquest sorcerer of siva		336b3a27-6278-41cc-8e79-3f0cade34552.png	851c0a75-9369-4265-b5cd-551afa2c2203.jpg	Epyx
+dunjonquest temple of apshai		c9b3cc6f-93fa-47a2-8895-335bf8a34b7c.png	6304d0c0-cc88-4dd9-aba1-840d85f9ccaa.png|c61e0067-e155-4c9a-81d8-fbd2a5f51bdc.png	Automated Simulations
+dunjonquest the keys of acheron		9d4d187a-bece-47ae-b170-4e1b1e4013ba.png		Automated Simulations
+dunjonquest upper reaches of apshai		00f8005f-70d8-402a-ae8e-5e1c8f69a8d1.png		Epyx
+dunzhin		e54b269c-4941-4c54-9945-f5145ed55858.png		Med Systems Software
+earthquake san francisco 1906		r2_61b852de-2454-462b-ba54-f283e143ce87.png	11ba9edb-b2fb-4554-afbd-932a75fa2ea4.png	Adventure International
+eliminator		r2_07c4ddef-3a6d-4557-9487-ece282503bf4.png	2ce32afa-62e3-4dac-91d5-c7fd2970f892.jpg	Adventure International
+eliza			3735ac8d-d572-4ba8-a952-dab315d53e0e.png	Tandy
+empire		569231cb-8eb7-42a4-92d9-8107af1966cb.png	2c536adf-c362-4036-85b2-3c35a691b191.png|3ba3b643-5e2d-4775-9c40-691498ff7c77.png|406a65b3-5262-42be-8eb8-9b1ca81c7f46.png	CLOAD Magazine
+empire of the over mind		a30508a8-ee23-4202-afbb-b37697486ca7.png	6ed4fad0-f0cd-45cf-b349-aa9ded6f4536.png	Avalon Hill
+enchanted island		r2_781ff91d-b3fa-4588-a4c9-8dcfc23e9fdb.png	3b88db27-aa83-41c3-8da2-2c23b08925c9.png	Mad Hatter Software
+enchanter		03866e08-6e29-4caf-a27b-ecfac0847ed6.png	325e04b5-011b-466b-9c69-a45720a156af.png	Infocom
+escape from pulsar 7		227df85d-d1fe-4e5a-b270-09b087e67c30.png	b8e873b7-c149-48cd-ad4f-e1d762305624.jpg	Molimerx
+escape from traam		r2_f3c8710d-5bcb-4bcb-97bb-5756d4a93941.png		Adventure International
+escape zone			7bc6fd9a-1657-4ba8-92c9-ca68b7e38b13.png	Fun Division
+eureka		r2_17f099ad-25bb-4ad9-b073-3d3c63a7d727.png	0a4b6741-8b64-49d9-8c01-1d40c4c16aa4.png|r2_0dfd9a91-b9be-4b9e-8096-63d3057a6182.png	Softsmith Software
+everest explorer		r2_cf93fbe4-d44d-4104-9e0b-df08f768ae91.png	b0253231-af71-47fc-839b-944ebc5299ff.png	Acorn Software Products
+fasteroids		78a3ddf5-e472-482c-953d-5a924036eeb9.png	19710375-63d9-477f-855b-e9605620582b.jpg	Adventure International
+flight simulator		83cdcd0d-6a20-4f53-a908-d26777652cf3.png	06e735c6-9046-4c96-944c-4df01fae83ab.png	Sublogic
+flying saucers			3b09de3f-1e9a-45cb-8627-2dffde518ce5.png	Tandy
+football manager		r2_da1bc453-7c49-42a2-8f0c-2f4ee5e50ecb.png		Addictive Games
+football strategy		b92b1956-7368-48f8-870a-3b32f704fe02.png	17d74cf9-a4b7-47df-b407-ced68cbcd791.png	Avalon Hill
+foreign exchange			07bdb8a3-cb2a-4ef5-8ced-f46d65df9701.png	Avalon Hill
+fortress			da429bfb-2341-48dd-bd22-2440f66618d9.png	Soft Sector Marketing
+fortress ii			8ac5a105-2567-4a49-a3df-ab36130b447c.jpg	Soft Sector Marketing
+four cubes			84aba478-13b6-4659-bbb8-fe20d6fd9ffc.jpg	80-NW Publishing Company
+frogger	a044d008-1de8-4939-91f1-4c2fed59211d.jpg	0bed7366-ad06-4591-a914-070d111c113f.png	ed53e160-60bc-45e2-bb70-e80fd653bffb.png	The Cornsoft Group
+fury			14992546-ecd9-4e37-b8e0-00bc0b96c0d1.png|91b32d39-4bb2-409e-80cb-aec337bc4a33.png	Computer Shack
+g f s sorceress		r2_46614033-de9f-4d28-88e3-df10f3aec5c0.png	ba3323d6-6692-43cc-a4df-3b4bb1ef15f0.png	Avalon Hill
+galactic empire		r2_49e62829-f6e6-464c-8623-40c7b53308e8.png	ecbc2654-d134-4996-ba96-54434cdc1972.png	Adventure International
+galactic revolution		b1e60fe3-7d49-4879-8d21-dbe3402fe4c2.png	74fe23fc-3f98-4d71-8862-ee17793be570.png	Adventure International
+galactic saga 1 galactic empire		r2_49e62829-f6e6-464c-8623-40c7b53308e8.png	ecbc2654-d134-4996-ba96-54434cdc1972.png	Adventure International
+galactic saga 2 galactic trader		r2_92b53eac-82cb-4ea2-b189-6470838849e1.png	2e19af74-8a5d-40d0-b4fb-58ee8092d2af.png	Adventure International
+galactic saga 3 galactic revolution		b1e60fe3-7d49-4879-8d21-dbe3402fe4c2.png	74fe23fc-3f98-4d71-8862-ee17793be570.png	Adventure International
+galactic trader		r2_92b53eac-82cb-4ea2-b189-6470838849e1.png	2e19af74-8a5d-40d0-b4fb-58ee8092d2af.png	Adventure International
+galaxy		68dc37fc-cdaa-406a-8939-6e3000cd68dd.png	388a2b1c-b743-47d7-b894-b9e0fe40e815.png|ddd03b32-9896-49f5-893a-6a1235e3fa96.png	Avalon Hill
+galaxy invasion		1da4f1b6-094f-4757-8770-f8949fd646cf.png	8321eb5c-c17b-4d10-bf15-0379d4405825.png	Big Five Software
+gammon gambler		r2_9bab4fd6-b5b4-4caa-9628-32ee5cf8f228.png	7b53e4db-b461-4937-8b30-8aa6081d2628.png	Tandy
+gauntlet			3cabf3fa-941d-4d55-bee0-4b51aaa2bf2e.png|4f559b1b-04b6-4f03-a8c0-147e5c45f068.png	Computer Shack
+gauntlet of death			a1b7ffc0-bda0-43ae-ae0a-8a0d8644e5c6.png	The Programmer's Guild
+ghost hunter		r2_f85aa23e-42ee-4886-bc8a-09c3c2cfc68e.png	aa84dcb2-b94b-4192-9662-e128361dd751.png	Dubois and McNamara Software
+ghost town		r2_e654e079-70f5-4c17-b583-59b329b26c0f.png	0eb3556a-f7eb-4d57-bf0c-26c285bad37b.png	Adventure International
+gladiator			d9151c83-b512-411a-a358-fe620512e984.png	Fun Division
+gobble man			2dfe7f71-5411-4030-a597-defd34f75a8c.png	Beam Software
+gobbleman			2dfe7f71-5411-4030-a597-defd34f75a8c.png	Beam Software
+gobbler			4810b42f-2b4b-4730-8457-1bdfce70e231.png	Superior Software (US)
+gobbling box			e6573af0-19c4-4d27-a553-d453ae7a1b4d.png	Misosys
+golden baton		94cccde9-cd34-4bac-8fdf-9787fcc68183.png	6a2e0562-9235-42ca-a207-27ee46be4be4.png	Molimerx
+golden voyage		716a52ae-7aaa-4f95-a5b3-bbc6698ea7e4.png		Adventure International
+gravitron		1c1c6074-18d8-42f2-abc9-778187925dea.png	0da6bf01-35ab-4339-b6f4-1c1bab13f011.png	CLOAD Magazine
+greymoon			a6b7051c-b138-4266-ad8e-a8e000a68279.png	Computer Shack
+gridiron a microfootball game			34f359dc-c52c-436e-8e79-a2cd73ab6067.png	Hayden Software
+hamurabi		8b641cb6-3fe6-49ef-9989-1b309e0bc3be.png	9b555160-a068-4612-900c-924ef06e5c70.jpg	Creative Computing Software
+haunted house		e334e5d1-67ce-44b5-8479-110c8308fa1a.png	e757312e-a119-4e62-b2b5-2b934eb5e431.png	Radio Shack
+hellfire warrior		r2_3e9b879d-16e8-4eed-9092-d988b6c6290c.png	874dcf40-73f9-44a8-94de-e6353494b329.jpg	Automated Simulations
+hercules		r2_241ad5f6-bafe-4fb7-88d4-299b66e4b2fa.png	f2d6314b-9f5e-4189-ab62-f4bf90bb6dd0.png	ALA Software
+his majesty s ship impetuous		r2_3b963e45-be7d-4858-8cfd-75203b8ea3b8.png	03013b01-bbfd-40f7-a843-2494ddae0218.png	Adventure International
+hitchhiker s guide to the galaxy		33f1ba10-4a50-467d-913c-0b076147f0cc.png	0755816a-20b7-4f1f-865e-8130dd57bf86.png	Infocom
+hobbit			a5c6927f-bde0-40b1-8a62-2633d7e6bbde.png	CLOAD Magazine
+hoppy			1ecd3133-1516-41dd-85ac-59525bcf6388.png|feb9e83c-7851-48de-9ccc-fc01108589d3.png	Dubois and McNamara Software
+human adventure			8f092888-c205-402a-bc8d-721c1457f3f1.jpg	Med Systems Software
+icbm			710af077-a92f-4504-8ba8-d2a575f3c501.png	SoftSide Magazine
+in the hall of the mountain king			09ba4337-b6cf-4e12-bb50-823b3b117d40.png|50f78ae7-7f64-4d6c-a17b-380255f3b9b9.png|efe595d4-b3a8-4da2-946a-dc300e6b2f22.png	Tandy
+indoor micro soccer		2a3fe666-97f6-4ae5-98e3-d33b17db1880.png		Pel-Tek
+indoor soccer		2a3fe666-97f6-4ae5-98e3-d33b17db1880.png		Pel-Tek
+infidel		c6c6ef38-3f69-41d2-ac6f-ca67f4e6f484.png	abefeb12-8215-40ad-ad36-d1f88da51fbb.png	Infocom
+insect frenzy			1bc36ab2-bf4e-4baa-9867-69a68ecc53b0.png	Dubois and McNamara Software
+institute		eee7110e-26ea-489c-8792-5060c9c0789f.png	a01c6e23-a608-4ca9-878e-16640ffd11ea.png	Med Systems Software
+interactive fiction 1 six micro stories			e2123ed7-6873-424f-9366-29205c9c70d1.png	Adventure International
+interactive fiction 2 local call for death			7393b455-9569-43ea-8ff1-9ac8dc5cdebf.png	Adventure International
+interactive fiction 3 two heads of the coin			6b833773-cd29-42bb-a70f-ce6a783492d8.png	Adventure International
+interactive fiction 4 his majesty s ship impetuous		r2_3b963e45-be7d-4858-8cfd-75203b8ea3b8.png	03013b01-bbfd-40f7-a843-2494ddae0218.png	Adventure International
+interactive fiction 5 dragons of hong kong			1da588d0-8caf-4ce8-b515-656c1d78764a.jpg|cbd2bd6d-c095-4094-a0cc-7cdd2a812b42.jpg	Adventure International
+invaders			0a04be89-82ef-4ae4-9af9-9bdd38ebd012.png|31f83075-50ca-4a81-91a6-d69c833f2dbb.png	Level IV Products
+invaders from space			127a1756-dc12-4dc8-bc10-51509bc7d431.png	Acorn Software Products
+invaders plus			a1cc9bad-d8a9-4a8a-8830-64b4b0ac9a3a.jpg	Level IV Products
+invasion force		a148ef29-84ae-406a-8b7f-3ef80196dafa.png	0e679040-2c5b-4e44-886b-d9c6fbb6eb3c.png	Tandy
+invasion orion		6f913a9d-68c5-4e0a-ba3f-b85705ac7df3.png	8c99e475-7e18-4297-a3f6-bf2b562475bd.png	Automated Simulations
+jet fighter pilot			1b9af2fb-e824-450d-a177-0985b7603088.png|7edff6bf-b8ca-4c7e-944c-ccba60fcf62c.png	Instant Software
+john s tenpin			24edaed1-ae4a-4b7c-ba45-071e7774df87.png|cb2f6593-2f2e-492a-beef-6fc3a39fa7ee.png	Acorn Software Products
+journey to the centre of the earth		9706fb30-e15c-474e-89d5-6991ce9aa718.png	60c8a250-ec49-4b17-b2b1-40d963585516.png	Mad Hatter Software
+journey to the centre of the earth adventure		9706fb30-e15c-474e-89d5-6991ce9aa718.png	60c8a250-ec49-4b17-b2b1-40d963585516.png	Mad Hatter Software
+jovian			e9bfff47-5257-46e8-84b8-c92973eab3f6.png	Computer Shack
+jungle raiders			46b65a16-290d-4b3e-98eb-574ac4c518d4.png	Dubois and McNamara Software
+kaiv		4b748a89-0435-413d-90ed-5f421c9f2bb0.png		Med Systems Software
+keys of acheron		9d4d187a-bece-47ae-b170-4e1b1e4013ba.png		Automated Simulations
+kid venture 2 a visit from st nicholas			19bb0c86-a345-4a60-9a6a-6ee6d640993e.png|4d33e48a-343e-4d08-9036-584c032c49ab.png	Adventure International
+killer beetles			593449dd-e69e-4c5c-bbb5-75d04deb50d6.png	Dubois and McNamara Software
+killer gorilla		fcc6e8a0-3f5e-448a-9546-96b2f53da9e6.png	2d6867d5-0789-4904-84e5-c3bc1ac3f8fb.png	Dubois and McNamara Software
+labyrinth			8ce05b9b-f1c9-4875-be04-c6d2a348ae92.png	Med Systems Software
+laser ball		a62e9e76-50c2-4710-83c5-c26a41f19267.png	41f529a7-77f3-4cd3-9020-d3f41860e114.png	Adventure International
+laser blazer			02d2d98d-5124-4533-9910-ef6518c91d77.png|9a7936fe-298e-45c7-ae30-added624e1bb.png	Softsmith Software
+laser defense			4ca10443-b60b-4a9e-a12b-3cdc38522080.png|f4c8b61d-72c0-46ed-8bb3-babb05bb9f87.png	Med Systems Software
+leaper			93134c11-1692-46aa-b9d1-8579423e56bc.png	Cedar Software
+liberator			8301f371-c493-4e91-a4f3-8b30c1149890.png|e94b2388-ce04-413f-bf3f-401046fe8c7b.png	Computer Shack
+life two			13bcc8f0-fbc8-4d8b-a957-823eba26f437.png|1ee7d4b4-895d-4390-b115-04f047204791.png	80-NW Publishing Company
+lifetwo			13bcc8f0-fbc8-4d8b-a957-823eba26f437.png|1ee7d4b4-895d-4390-b115-04f047204791.png	80-NW Publishing Company
+local call for death			7393b455-9569-43ea-8ff1-9ac8dc5cdebf.png	Adventure International
+lords of karma		r2_218ffc85-f4f1-4155-8703-8dda40fa869e.png	553aeae9-58f6-4371-819a-7934f613f715.png	The Avalon Hill Game Company
+lost ship adventure			37377291-d4d3-42d0-a8cd-604f6ae51a9a.png	The Programmer's Guild
+lucifer s realm		r2_413b7629-ac1c-4c07-b94f-b5c685b263a7.png	ac97796b-bae9-45a4-b7b7-ca167afb29bc.png	Med Systems Software
+lunar lander		r2_e81a161d-0d62-4e0d-a13f-adb6fda1df42.png	f7e52bfa-36d4-4cd5-b985-a96737308384.png	Adventure International
+maces and magic 1 balrog		r2_aa6c8d9c-6cfd-4cc4-95cb-a3bb616433e4.png	084e6d47-672a-4d31-9c1d-1f2c51ad281b.png|4084b404-9f37-4457-93ca-c3ba3c806892.png	Adventure International
+maces and magic 2 stone of sisyphus		ef1b261b-1d0a-4b51-8590-61a29d25105b.png		Adventure International
+maces and magic 3 morton s fork		ec38aa88-7dd1-4e6a-b66f-1f82ed28f85f.png		Adventure International
+mad mines			51281cf9-67c2-4cee-ad0b-2ca6555073dc.png|5bb2e85b-0dc4-489b-aeac-d98ec9673f9e.png|92216aa0-b600-4823-952f-1c35a1c8ccd6.png	Funsoft
+madam rosa s massage parlor			a11e13f5-b2e4-475e-90c0-cddd510eb26c.png	Softcore Software
+magic carpet		ec670d18-91ca-4b49-9972-46f705ae9104.png	4de8330a-33aa-49d3-92f1-a3a8233d40b9.jpg	Tandy
+magic carpet adventure		ec670d18-91ca-4b49-9972-46f705ae9104.png	4de8330a-33aa-49d3-92f1-a3a8233d40b9.jpg	Tandy
+market			b7ec137f-647f-495f-89ca-dab0ac41bae3.png|bc4f9352-55cf-47e5-aab4-0e0509350ffc.png	GRT
+martian patrol			a8912927-3608-415c-a312-e36da8202772.png	Melbourne House Software
+master reversi			d7d9e743-9f5c-4ecb-96bc-ebfcf6dff33a.jpg	Instant Software
+mean checkers machine			a1eced76-384c-49b9-9053-34cd0c417ed1.png	Adventure International
+mean craps machine			acf3c9c2-6011-4f87-a981-29e21e41ae03.png	Adventure International
+meteor mission		afe525a9-d460-4a05-8a15-02a76814f686.png		Big Five Software
+meteor mission 2		b402288a-c763-4928-a015-46b4dd5cc861.png	49708afe-6de1-47d7-91dc-b264a9263898.png	Big Five Software
+meteor mission ii		b402288a-c763-4928-a015-46b4dd5cc861.png	49708afe-6de1-47d7-91dc-b264a9263898.png	Big Five Software
+microchess 1 5		r2_1fa4412d-33a1-4d5e-a3f2-be4c37eb03e0.png	a14b905e-95f8-409c-9a0c-c44bdd9e798c.jpg	Personal Software
+microsoft adventure		r2_818a9f30-353f-45c6-98e8-0a81e6a6d364.png	3c0e0423-a806-4bbc-8af6-47c74bbe838f.png|41f000ee-8379-46d1-b7ab-84e45f5617b8.png	Microsoft
+midway campaign		r2_5a73db16-a6fe-4538-bea4-5f1b6c24c3af.png	61151a66-29e7-4535-b3ab-7f7f8ce5f579.png|718d3401-e578-4045-ab0c-04bb8904b1ca.png	Avalon Hill
+mini golf		e7b96ce3-85ca-4234-9596-7ff2fbb11db8.png	04f565cf-eaf4-41ce-badd-d3f601b498ac.png|6243960b-16aa-45e8-8fa2-736aad50810d.png|9a0d124f-35df-4181-8221-bb18a189d76a.png	SoftSide Magazine
+misadventure 1 madam rosa s massage parlor			a11e13f5-b2e4-475e-90c0-cddd510eb26c.png	Softcore Software
+misadventure 2 wet t shirt contest			24d30390-f397-4a40-9ef8-f6c0d15cc2d5.png	Softcore Software
+misadventure 3 sewers of moscow			88e2463c-3a89-47fb-a5e7-5cb033204564.png	Softcore Software
+misadventure 5 naked nightmare			b3048531-aa77-486d-b4a3-a7e85c2a38a7.png	Softcore Software
+missile attack		7ac3b34b-6686-4125-a751-7fedbdfa15fd.png	b2f305fe-3604-41c0-a4fe-21a258c127a2.png	Adventure International
+mission impossible		60465ddb-8919-4894-9e5f-b49aa5601e53.png	6c7f7309-7954-4381-8cef-a6b32749e377.png	Adventure International
+monster chase			178befc3-2a6b-482b-a5e4-6404e61a6f29.png	CLOAD Magazine
+monty plays monopoly		704d3cc8-94f8-4326-b467-7f855344772c.png	62a95a05-c646-4ed5-ab35-81b2e529e71b.jpg|7c739059-9c64-4958-a6a5-ce2b68c7eae4.jpg	Tandy
+monty plays scrabble		r2_7a0c630f-48d3-4d5e-8725-fad1b2e58988.png	1191ce7b-f477-4cc5-9c5e-d37758eed371.jpg	Ritam
+moon rover			a5843b42-d568-4782-9258-45c877b4b94c.png	Computer Shack
+morgoth		509c1305-1338-475f-8434-2bfae0d03acd.png	0b06a4a3-aaf2-4b55-adab-7ef47f620a9e.png|0dc3f7ff-2bfc-4562-8f06-b68606a2f94b.png|20ba0827-0bf7-4d29-85bd-51449b79db49.png	Cosmic Software
+morloc s tower		2240a084-0101-4985-ba44-8368555e24e7.png	cb0a1717-2d3b-4ed1-8ce5-1761e728749c.png	Epyx
+morton s fork		ec38aa88-7dd1-4e6a-b66f-1f82ed28f85f.png		Adventure International
+mutant attack			a9bafe47-aab2-48ba-8a5b-6682226f7d70.png	Tandy
+mysterious adventures 02 the time machine		ad6b75f2-c500-4e76-a0e9-b32bacef39b2.png	4aec2fe9-72f9-44c5-9496-0b193757a9cb.png	Molimerx
+mysterious adventures 05 escape from pulsar 7		227df85d-d1fe-4e5a-b270-09b087e67c30.png	b8e873b7-c149-48cd-ad4f-e1d762305624.jpg	Molimerx
+mysterious adventures 10 ten little indians		570ad696-975a-4be2-8d55-607b1437ad03.png		Molimerx
+mysterious adventures 11 waxworks		883fe31d-3e73-48e6-ba9d-233e2ea76831.png		Molimerx
+mysterious adventures no 1 the golden baton		94cccde9-cd34-4bac-8fdf-9787fcc68183.png	6a2e0562-9235-42ca-a207-27ee46be4be4.png	Molimerx
+mysterious adventures no 2 arrow of death 1		6a0c6d8d-3460-4312-9cc1-3baf677ee3e7.png	62915d82-42b3-4836-9b0e-f77c5f294da8.png	Molimerx
+mysterious adventures no 3 arrow of death 2		3eb3bd38-1295-495d-aec7-0160acecdaea.png	dd2fe2e7-e187-43ae-b3ff-792f63229f99.png	Molimerx Ltd.
+mysterious adventures no 6 circus			d85e5fae-acd0-481e-a622-978233ac0605.png	Molimerx
+mystery fun house		r2_4050284f-6339-4b63-96c8-680ba78c996e.png		Adventure International
+naked nightmare			b3048531-aa77-486d-b4a3-a7e85c2a38a7.png	Softcore Software
+neutroid			110b34dc-9792-4ae2-b74e-0bbeeaf292bb.png	Fun Division
+new world		r2_fde23a96-712f-4370-8625-12c0ea56c045.png		Automated Simulations
+night flight		r2_ffba09d4-ab7a-445c-8d06-3a7c948830a2.png	02b130e7-f8e5-41b8-83f0-2a9402cf0e72.png	Instant Software
+night walker			73018cbc-42fb-4794-991f-d436e756b935.jpg	Adventure International
+nightwalker			73018cbc-42fb-4794-991f-d436e756b935.jpg	Adventure International
+north atlantic convoy raider		r2_cafaa45a-93bc-4664-b19e-eadcb8ed23be.png	1e5eb38b-5f40-4a5f-9dc3-47dffa88e3a3.png	Avalon Hill
+nukewar		r2_8fb3e946-aeb7-4d6a-81fb-121171ffd8db.png	a687fac4-5ba8-4703-ae76-17fbdb50a54b.png	Avalon Hill
+olympic decathlon		7416304b-c9c8-422c-bed7-7f01df18ee5d.png	ce72a3b0-de55-466d-9ac8-051608403786.jpg	Microsoft
+other ventures 2 the curse of crowley manor		r2_ffaeb577-51d5-43b1-81e9-09d29984327f.png	218def39-58ee-4383-aed4-08c1bf2b1ba5.png	Adventure International
+other ventures 3 escape from traam		r2_f3c8710d-5bcb-4bcb-97bb-5756d4a93941.png		Adventure International
+other ventures 4 earthquake san francisco 1906		r2_61b852de-2454-462b-ba54-f283e143ce87.png	11ba9edb-b2fb-4554-afbd-932a75fa2ea4.png	Adventure International
+outhouse		2134445d-36d7-4473-9eb1-1692077fa1ba.png	0654c3f6-5765-44d0-9450-06fae843630d.png|34540b3c-c451-4e34-80a7-22b9cdc3352d.png|5282843c-8109-43a0-8137-7be07c322a1b.png	Soft Sector Marketing
+outland			c2f8c9cd-34af-4bf7-a983-840df8ac700b.png	Malabar Trading
+paddle pinball			740e2aa7-fe64-497f-b684-955d33771aed.png	Tandy
+panik			f601a0c7-5cd1-4bb8-ac96-5541ef3e999c.png	Fantastic Software
+paradise threat		r2_418edf69-a853-4fa1-976a-2203a1ec8263.png	70df2ffd-e4c6-4b95-bc52-50a842225148.png	Med Systems Software
+penetrator		6b81b273-1479-4387-b607-72aa05c23458.png	d8b418a6-8b3b-47e4-9c88-e0ac32958063.png	Melbourne House
+penguin			307c56be-1bf9-4570-bffc-a26861d13012.png|d91bbe39-a756-4963-9051-d7d8e4a04cb8.png	Dubois and McNamara Software
+pigskin			33fae697-117c-4f3c-84c6-61db9bf4dcac.png|db1455dd-5956-41b1-9d2a-48373e3ec43e.png	Acorn Software Products
+pinball			61e66dc7-ee7c-4de2-a897-ed6d96f69ed1.png	Acorn Software Products
+pirate adventure		2d9b45fe-4516-4313-b7d0-d23eec5db631.png		Adventure International
+planet miners		r2_a4bea1c1-7274-4ada-9c78-341e609e885d.png	43c052b0-d69f-48e2-a817-225bf9d06e98.png	Avalon Hill
+planetfall		3b35368c-95de-49ab-8b55-a2589139ca62.png	84d25d69-08d5-4d58-b101-ecabad77b111.png	Infocom
+planetoids		78a3ddf5-e472-482c-953d-5a924036eeb9.png	19710375-63d9-477f-855b-e9605620582b.jpg	Adventure International
+poker pete			11d74b72-c4f5-4a4d-b206-d44ee89b66c5.png|b0b92a39-1153-40f2-bdaa-3fd2c75cc9b6.png|e960e78f-3d5e-4e5d-b374-4bce4a2d7c9a.png	Quality Software
+project omega			215c116e-bc8f-4217-896d-03f987599a58.png|5f7a3cef-5318-44e4-8c75-ca680596a79d.png|c4b27bf9-f787-4970-8157-1391d1838917.png	Adventure International
+pyramid			a7afa148-f9d2-4251-9cec-262ef12ee793.png	Aardvark Action Software
+pyramid 2000			c9622c1f-a8ce-4eed-ae37-794105e08a19.png	Tandy
+pyramid of doom		fbfef4e6-3fe7-4b76-9705-d575991a1592.png	9ac0fcfc-320b-4712-8759-702ce2f5a615.png	Adventure International
+quad			fbd67cb3-1b51-4c12-9838-9dc68325fb9a.png	Acorn Software Products
+quest			7307ee3d-a47a-461a-8e8c-0c2c4aa94eba.png	Mad Hatter Software
+quest 1		r2_0c65b2e6-50c7-43f1-b30e-b3ea22d73d74.png	766e1daa-d490-42d5-ad6a-f27a158d4d46.png	SoftSide Publications
+quick watson			51821625-2a49-44ef-ab28-2be14dd72c7f.jpg	Radio Shack
+ra ka t			b58f991d-ab3d-4f9c-883c-3dd3d7b55a62.png	Tandy
+raaka tu			b58f991d-ab3d-4f9c-883c-3dd3d7b55a62.png	Tandy
+raaka tu adventure			b58f991d-ab3d-4f9c-883c-3dd3d7b55a62.png	Tandy
+rally		357f9ac3-6f75-469e-a034-96391aa659dd.png	34080500-3460-4c1e-9b7f-3e3ac2faa55d.png	Soft Sector Marketing
+rally racer			3f100df5-35e3-4cce-9364-753795e98bcb.png|4766333b-774e-444b-8ab2-747cf3825c01.png	Cosmic Software
+rear guard		r2_195c99cf-9ce0-47fb-abad-71ccf966b686.png	5bb4ac1f-4e51-4ed4-8479-2bbe3848226d.jpg	Adventure International
+regilian worm			f3a3341e-3d50-43db-9d93-3405e85e1d15.png	Softsmith Software
+reign of the red dragon			115782bb-4251-4f53-b454-00cc86c24c95.png	Adventure International
+rescue at rigel		21db83b7-af21-4909-b7ca-0ef5d15fc9d4.png	81457131-eef6-4a25-a714-6522c0f332c3.png	Epyx
+revenge of rivet race			ff153054-1717-4ba6-a077-f20d11ccd1b2.png	Quality Software
+robot attack		8853013d-4a93-456d-abaa-1d491a1fe0e5.png	5d826247-4387-4588-b7e5-d3845c2820a2.jpg	Big Five Software
+ruins at time s edge			0134e3f2-26e3-4f56-8d5a-2c2126365411.png|305e5f84-e4c9-4bcb-a60c-c2bfec911d76.png|37967cc4-4367-4c9f-b976-fc77d84e023d.png	AW Software
+saigon the final days		r2_5df4b832-8942-424a-89d5-55d1fe5f3beb.png	75802836-d6d5-4851-9574-87c333088a68.png	Adventure International
+sands of mars		r2_8154b06d-79e6-4740-9852-292c416504d6.png	1a286c79-5eaa-4c17-a66e-7f320909c198.png	Crystal Software Electronics
+santa paravia and fiumaccio		5d64efc9-e32d-41e0-933d-42215e490591.png	2e26d055-4139-432b-9da1-1f0db7af2f7a.png|94bf7b67-9e79-4ff7-8d6e-602f4bc407bc.png|ee0c00c7-0976-4c73-b0a6-3266c70e6c8b.png	TRS-80 Software Exchange
+sargon a computer chess program		f9938ba3-5051-46a9-ac3f-ef23b3d28ba2.png	e99284a9-246d-4f83-ad18-a71fac57f96d.png	Hayden Book Company
+sargon i		f9938ba3-5051-46a9-ac3f-ef23b3d28ba2.png	e99284a9-246d-4f83-ad18-a71fac57f96d.png	Hayden Book Company
+sargon ii		cac72362-2f8f-4f85-a09e-c8b9bfc3583d.png	2bdf8f60-6109-4cb3-aae9-8d9b2cc70f06.png	Hayden Book Company
+savage island part one		9dab1ce4-f5fa-4c25-99de-9beedafc7a5d.png		Adventure International
+savage island part two		f5bc295f-5eea-4481-9e5a-68878febdde8.png		Adventure International
+sc 78503 starfighter			87b09881-67c1-4727-b95d-6c621305fc52.png|98adf0ff-9d87-4c75-9ff0-c94f3b338141.png	Adventure International
+scarfman		abe06f6c-ba0e-4582-9eeb-46fc0b06dca7.png	f1ea1135-7a5f-4d91-a942-4153495b7d58.png|f8f80d7f-82f6-418a-8e44-baf04b0424f4.png	The Cornsoft Group
+scott adams adventure 01 adventureland		5a5b348a-f574-4116-ad33-e586cfa8382f.png	ef821f78-1179-470b-b43f-5370673aa8c0.png	Adventure International
+scott adams adventure 02 pirate adventure		2d9b45fe-4516-4313-b7d0-d23eec5db631.png		Adventure International
+scott adams adventure 03 mission impossible		60465ddb-8919-4894-9e5f-b49aa5601e53.png	6c7f7309-7954-4381-8cef-a6b32749e377.png	Adventure International
+scott adams adventure 04 voodoo castle		766ff606-a0cb-4c08-9144-4a984f51bc23.png		Adventure International
+scott adams adventure 05 the count		27ea6436-d1ca-44e2-994d-ae63e42a60a6.png	7907cd1a-dc59-4047-a246-b59a49958fd3.png	Adventure International
+scott adams adventure 06 strange odyssey		d204980b-c9d1-42d6-b9fa-c3bb8e8dbd27.png	19addc43-f582-484d-b213-2b4f05ce9c24.png	Adventure International
+scott adams adventure 07 mystery fun house		r2_4050284f-6339-4b63-96c8-680ba78c996e.png		Adventure International
+scott adams adventure 08 pyramid of doom		fbfef4e6-3fe7-4b76-9705-d575991a1592.png	9ac0fcfc-320b-4712-8759-702ce2f5a615.png	Adventure International
+scott adams adventure 09 ghost town		r2_e654e079-70f5-4c17-b583-59b329b26c0f.png	0eb3556a-f7eb-4d57-bf0c-26c285bad37b.png	Adventure International
+scott adams adventure 10 savage island part one		9dab1ce4-f5fa-4c25-99de-9beedafc7a5d.png		Adventure International
+scott adams adventure 11 savage island part two		f5bc295f-5eea-4481-9e5a-68878febdde8.png		Adventure International
+scott adams adventure 12 golden voyage		716a52ae-7aaa-4f95-a5b3-bbc6698ea7e4.png		Adventure International
+scott adams adventure 13 sorcerer of claymorgue castle		bfc4aace-7dbb-4acd-b8f6-c7d00e39d71a.png	7dc1d1fc-48db-4574-99e2-3fe358867f29.png	Adventure International
+sea dragon		e47396f8-72a5-44ef-8491-2478a9537d90.png	2f74a010-6a50-4855-9019-8af537fea6ac.png|4bf6f415-4a1c-4e25-8b71-61527055d05b.png|ac122eb9-7966-406e-97fa-70364994076c.png	Adventure International
+seadragon		e47396f8-72a5-44ef-8491-2478a9537d90.png	2f74a010-6a50-4855-9019-8af537fea6ac.png|4bf6f415-4a1c-4e25-8b71-61527055d05b.png|ac122eb9-7966-406e-97fa-70364994076c.png	Adventure International
+search for elsoliado			4f197bed-a8f8-439b-bd37-63749febb7d9.jpg	Adventure International
+sewers of moscow			88e2463c-3a89-47fb-a5e7-5cb033204564.png	Softcore Software
+showdown			220ee6e1-48b5-48ff-ad56-ebdbb815343e.png	Adventure International
+silver flash			4f7f6495-d93f-4801-b753-521fb6c0484c.png	Adventure International
+silver flash pinball			4f7f6495-d93f-4801-b753-521fb6c0484c.png	Adventure International
+six micro stories			e2123ed7-6873-424f-9366-29205c9c70d1.png	Adventure International
+sky scraper			218e289d-69c7-47fa-9473-ccf70fd23bff.png|55e2e81d-9a7d-4d8d-a4c1-403ff6f64e81.png	Superior Software (US)
+sky warrior			76e32366-b854-420f-ae16-a5b7503f184c.png	Adventure International
+skyscraper			218e289d-69c7-47fa-9473-ccf70fd23bff.png|55e2e81d-9a7d-4d8d-a4c1-403ff6f64e81.png	Superior Software (US)
+sleuth			2fecc68e-f32c-45ef-9bef-6e4507beba6f.png	Mad Hatter Software
+snake eggs			8666ef6f-eb1b-4d40-84f7-472502fa7275.png	TRS-80 Software Exchange
+sorcerer of claymorgue castle		bfc4aace-7dbb-4acd-b8f6-c7d00e39d71a.png	7dc1d1fc-48db-4574-99e2-3fe358867f29.png	Adventure International
+sorcerer of siva		336b3a27-6278-41cc-8e79-3f0cade34552.png	851c0a75-9369-4265-b5cd-551afa2c2203.jpg	Epyx
+space ace 21			0641c742-7e81-4f2a-8756-4dd44030d90e.png|bd44ab9d-ad34-4d88-a6dd-dfcf03429635.png	Synergistic Solar
+space castle			6390b3fa-ae09-414d-8919-d2200bf5400e.png|7acdcf73-3cf3-4302-ba69-d09f3b770736.png	The Cornsoft Group
+space colony			ed810968-a2f2-4ce8-9b6b-803325850327.png	Adventure International
+space invaders		4a531375-0238-4ec6-b543-5c05064957bd.png	c1c8ea34-9291-4b75-86a6-9e786eaca5c9.png	TRSoft
+space rock			006b9d9e-6ac8-4b0d-a99e-aca1abd454e2.png	Acorn Software Products
+space rocks			006b9d9e-6ac8-4b0d-a99e-aca1abd454e2.png	Acorn Software Products
+space shootout			358758d2-e749-46c2-bda0-993d7b67db30.jpg	Dubois and McNamara Software
+space trek ii			2736b711-37df-4910-87ae-69f91dfa2714.jpg	Instant Software
+space war		r2_030faed1-ec31-431d-b219-857a9d1e5c3b.png	c180ec57-8b5b-4d60-8b6c-b85f5e3ffbce.png	Acorn Software Products
+space war real time space battle in machine language		r2_030faed1-ec31-431d-b219-857a9d1e5c3b.png	c180ec57-8b5b-4d60-8b6c-b85f5e3ffbce.png	Acorn Software Products
+space warp			c7bb283e-8b27-45bf-9b20-a63424c5e0f2.png	Personal Software
+spox			b935ee59-2f16-4c12-b1ff-d2f93ade76f6.png	Softsmith Software
+star cresta			13b9e969-fb20-4307-9b0c-5bd2fd508003.png|80dab151-15bf-45b1-8db0-08189291104a.png	Cosmic Software
+star flite the voyage of the enterprise		r2_4472207e-dfe5-4fa6-801f-8464fab0c2c6.png	da9c522d-145d-4c75-9a71-67c0e1538c0a.png	Adventure International
+star quest i the escape			fd25a094-6283-42ce-bd66-6e47401d42eb.png	Tandy
+star trap			957d8ad3-c9ac-4e95-b0fa-40be10669fd2.png	Med Systems Software
+star trek 3 5		r2_4472207e-dfe5-4fa6-801f-8464fab0c2c6.png	da9c522d-145d-4c75-9a71-67c0e1538c0a.png	Adventure International
+star trek iii v 3 5		r2_4472207e-dfe5-4fa6-801f-8464fab0c2c6.png	da9c522d-145d-4c75-9a71-67c0e1538c0a.png	Adventure International
+star warrior		r2_0e667cd9-eb4d-4299-9c33-858fd7d54e5d.png	0e9cc51e-d786-4461-9c7a-293b692b8264.png	Epyx
+starfighter			87b09881-67c1-4727-b95d-6c621305fc52.png|98adf0ff-9d87-4c75-9ff0-c94f3b338141.png	Adventure International
+starquest			fd25a094-6283-42ce-bd66-6e47401d42eb.png	Tandy
+starquest rescue at rigel		21db83b7-af21-4909-b7ca-0ef5d15fc9d4.png	81457131-eef6-4a25-a714-6522c0f332c3.png	Epyx
+starquest star warrior		r2_0e667cd9-eb4d-4299-9c33-858fd7d54e5d.png	0e9cc51e-d786-4461-9c7a-293b692b8264.png	Epyx
+stellar escort		1f282930-405f-4a6a-9775-2c22a73ba917.png	6756e5dc-3ed6-421c-8332-f308d652e802.png|d6d428a5-8927-494e-a8a3-04a7ba2fc2fe.png	Big Five Software
+stellar warp			74f5b218-7aa3-404e-9402-d4307223c4b0.png|fe7d18cd-d25d-490f-a97b-7e5fe5302751.png	Cosmic Software
+stocks and bonds		b1ae8ed6-a46f-4ecd-97cc-3b4a794ff3d3.png	db26fa2d-bb81-4d25-9098-08a7cee14276.png	Avalon Hill
+stone of sisyphus		ef1b261b-1d0a-4b51-8590-61a29d25105b.png		Adventure International
+str tos			d339630b-bc28-4386-8156-8689adc61b98.png	Adventure International
+strange odyssey		d204980b-c9d1-42d6-b9fa-c3bb8e8dbd27.png	19addc43-f582-484d-b213-2b4f05ce9c24.png	Adventure International
+stratos			d339630b-bc28-4386-8156-8689adc61b98.png	Adventure International
+strike force		e4483323-e4f5-4c31-b1cf-c2ee2ee276d1.png	cea06578-80f8-4246-97c7-a86ce30cc019.png	Melbourne House
+strip blackjack			98912cf8-0241-4984-8442-2df80d24c5eb.png	
+stronghold			0eae1fa1-06de-40ca-86a1-9de23e1d6055.png	Computer Shack
+super nova		ca738b4a-b149-4842-b8ff-b696ff9accfa.png	r2_17486948-3bf7-478d-b631-a062db2b557e.png	Big Five Software
+sword of roshon			83717a1c-fdda-4254-8e11-0f2838c80d8c.jpg	Tandy
+sword of roshon interactive fiction			83717a1c-fdda-4254-8e11-0f2838c80d8c.jpg	Tandy
+t80 fs1		83cdcd0d-6a20-4f53-a908-d26777652cf3.png	06e735c6-9046-4c96-944c-4df01fae83ab.png	Sublogic
+tank arkade		0991604a-03cc-41ad-9380-69859c486b51.png	d335cd3a-560a-4dad-80b9-1bd77f4e0f9d.png	Avalon Hill
+tanktics		653f8c7a-8ed9-4fde-9e06-766dbec63cb1.png	92aafe07-6483-4ff7-ba4d-042cd866d56b.png	Avalon Hill
+telengard		877b993f-8cf2-447f-8ae2-766aa4954844.png		Avalon Hill
+temple of apshai		c9b3cc6f-93fa-47a2-8895-335bf8a34b7c.png	6304d0c0-cc88-4dd9-aba1-840d85f9ccaa.png|c61e0067-e155-4c9a-81d8-fbd2a5f51bdc.png	Automated Simulations
+temple of the sun			7c286560-fcd3-4c55-a11d-7142c242838f.png	The Programmer's Guild
+temple of the sun adventure			7c286560-fcd3-4c55-a11d-7142c242838f.png	The Programmer's Guild
+ten little indians		570ad696-975a-4be2-8d55-607b1437ad03.png		Molimerx
+ten pin bowling			24edaed1-ae4a-4b7c-ba45-071e7774df87.png|cb2f6593-2f2e-492a-beef-6fc3a39fa7ee.png	Acorn Software Products
+tenpin			24edaed1-ae4a-4b7c-ba45-071e7774df87.png|cb2f6593-2f2e-492a-beef-6fc3a39fa7ee.png	Acorn Software Products
+tenpins			24edaed1-ae4a-4b7c-ba45-071e7774df87.png|cb2f6593-2f2e-492a-beef-6fc3a39fa7ee.png	Acorn Software Products
+threshold zero			b58a6cf9-bbc5-43c6-b29f-815f28d5d030.jpg	The Alternate Source
+tigers in the snow		d4bac146-5529-42c4-bfa8-84404b2f6269.png	a0a4408d-1f8f-4ff1-8a51-894d9e31fff8.png	Strategic Simulations
+time bandit		7d18ca67-9a19-4717-b481-71a57c49aa75.png	b6cf8a13-5832-4bb5-adb8-63211283b391.png|ed205ed3-0b58-4a77-b9d8-b8399ff291fc.png	Michtron
+time machine		ad6b75f2-c500-4e76-a0e9-b32bacef39b2.png	4aec2fe9-72f9-44c5-9496-0b193757a9cb.png	Molimerx
+time runner		444cf435-c4da-492a-a76f-f73cb724ede4.png		Funsoft
+time trek			701af877-f10d-4686-9ea5-5fc7e619e959.png	Personal Software
+trap			5758f46f-1960-4401-b69f-dd28cd61df84.png	Instant Software
+trs 80 checkers			96947f54-5ca5-485d-8b12-96ced6c94b84.png	Instant Software
+tuesday morning quarterback		r2_474a6c29-2ecb-45c7-8a1e-82edcbf1ddfc.png	4888844c-c37d-4b3f-9464-15009509c011.png	Automated Simulations
+tunnels of fahad			b01413cc-e968-4186-bc31-4fa59be75277.png|d9e57bdc-38e0-4aba-a76a-3a0b00ad79d6.png	Adventure International
+two heads of the coin			6b833773-cd29-42bb-a70f-ce6a783492d8.png	Adventure International
+ultra trek			9baea5c8-45af-450d-9429-b03ca4fcf796.jpg|db5215a6-382a-44e6-aa63-d22a48fdc1eb.jpg	Galactic Software
+upper reaches of apshai		00f8005f-70d8-402a-ae8e-5e1c8f69a8d1.png		Epyx
+valley		d84aa26d-c383-4847-993b-99cb42999197.png		ASP Software
+vc		9def450d-65ba-42ae-87cf-abfe85779574.png	91615ee8-7ea6-4993-938e-3230db6a7756.png	Avalon Hill
+venture			cea8474e-714f-4485-8cec-60a0d3ac4864.png	Horizons Software
+vexus			16d4ccc2-8c68-47a6-8d57-8988edadc17d.png	Soft Sector Marketing
+voodoo castle		766ff606-a0cb-4c08-9144-4a984f51bc23.png		Adventure International
+voyage of the valkyrie		f27969d9-8f9c-4f33-8b2e-a0a678005709.png	56102e92-1c4b-4850-aee6-0f018a03e71e.png|6b36bae3-4d2e-42dd-a1a1-2571dc70ca7e.png	Advanced Operating Systems
+voyager i		f7b0fd3a-04ec-41a0-854b-2b44a4814882.png	19d487c8-3104-4f2b-8eff-6fccf68574bb.png|6719c8e0-ba68-416c-80eb-145baaab0b79.png	Avalon Hill
+voyager i sabotage of the robot ship		f7b0fd3a-04ec-41a0-854b-2b44a4814882.png	19d487c8-3104-4f2b-8eff-6fccf68574bb.png|6719c8e0-ba68-416c-80eb-145baaab0b79.png	Avalon Hill
+warrior of ras vol 2 dunzhin		e54b269c-4941-4c54-9945-f5145ed55858.png		Med Systems Software
+warrior of ras vol 2 kaiv		4b748a89-0435-413d-90ed-5f421c9f2bb0.png		Med Systems Software
+warrior of ras vol 3 wylde		5d53c3a7-e40d-4005-87f7-066f6363a7b5.png		Med Systems Software
+warzone			022f1d77-19e6-47b5-8071-bc86d7d5c55d.png	Computer Shack
+waxworks		883fe31d-3e73-48e6-ba9d-233e2ea76831.png		Molimerx
+weerd		8ff8fe02-050a-4b2f-9f55-86468c5c2b2d.png	1a385827-a9c5-4d15-a295-9dba6a9f1505.png|479724b3-ee5d-4039-9888-73df885f922e.png	Big Five Software
+wet t shirt contest			24d30390-f397-4a40-9ef8-f6c0d15cc2d5.png	Softcore Software
+who am i old testament			c7b62d18-01ab-4683-80ae-da85012bd3f2.png	
+winged samurai		r2_6fa5cc53-fb29-420e-894e-0ebbc8290d54.png		Discovery Games
+wizard s sword			a763bb81-4c35-4b68-8163-440dcb43f76a.png	SoftSide Magazine
+wylde		5d53c3a7-e40d-4005-87f7-066f6363a7b5.png		Med Systems Software
+xenos			1e498d74-b3b9-4215-abb0-d6f614d5b36f.png	Tandy
+zaxxon		abbecfee-be78-45d1-9e6b-8e9511d0a02e.png	00d0926c-fb3a-42eb-93cd-216742057717.png|05f16b22-603b-4e5b-8beb-7660b1a468e0.png|1c9ba568-4225-4ed3-8d17-5e4469df7683.png	Cogito Software Company
+zork		fc7202ad-060a-4758-9a2d-31fb3d7ab59b.png		Infocom
+zork i		fc7202ad-060a-4758-9a2d-31fb3d7ab59b.png		Infocom
+zork i the great underground empire		fc7202ad-060a-4758-9a2d-31fb3d7ab59b.png		Infocom
+zork ii		ad519024-07fe-47af-b1d5-a1f450474fad.png	7ab7425e-4e1f-40a9-97c2-14e00439e57e.png	Infocom
+zork ii the wizard of frobozz		ad519024-07fe-47af-b1d5-a1f450474fad.png	7ab7425e-4e1f-40a9-97c2-14e00439e57e.png	Infocom
+zork iii		2c9fc471-f7ff-4c40-b4a6-2463a006a250.png	14138969-cf15-41df-b4fd-c3462cf7ab24.png	Infocom
+zork iii the dungeon master		2c9fc471-f7ff-4c40-b4a6-2463a006a250.png	14138969-cf15-41df-b4fd-c3462cf7ab24.png	Infocom

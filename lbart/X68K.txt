@@ -68,6 +68,7 @@ alice no yakata ii			d40dc999-7fc7-4ee3-ab65-e5d1ecfcf67c.png	Alice Soft
 alien sector		5c6c38e6-60c0-44e5-9b68-a02d575cd651.png	37e9b78b-22a8-466f-895e-94d276da82a8.png|e502443a-3a4b-432f-af76-ad90669d230d.png	Micomsoft
 alien syndrome	546b3507-2e85-4a4d-9fb3-13a8d28041eb.jpg	afc3556f-98e6-41d5-af87-95015435e5c9.png	790fb6bd-3ee0-40a0-b491-5cbeae57b2ae.png	Dempa Shimbunsha
 alshark	r2_7287ff0e-11b5-44c8-8a3e-1533ba628a6d.png	r2_5d354a5b-1a6c-48fa-9614-a61fe7069f86.png		Right Stuff
+ambivalenz		r2_8b06eca8-bcba-4d66-a980-c2ee44cca9d4.png	cc85322c-326f-47f1-b866-598699d183d3.png	Alice Soft
 ambivalenz niritsu haihan		r2_8b06eca8-bcba-4d66-a980-c2ee44cca9d4.png	cc85322c-326f-47f1-b866-598699d183d3.png	Alice Soft
 ame game		9471d86c-4b33-4879-9be9-6b6c1fcd9812.png	0befc7c5-6db2-47dd-b8bf-1f9ff95a6385.png|fe701780-1b66-435e-9032-dcd5ce6c7d22.png	Shin-Kisshin
 american heroes bf 92 extra version			13b44c08-bae6-44b3-979f-b7a2390aac4a.png	LTT
@@ -82,6 +83,7 @@ arcus		r2_72b4019d-c20d-423e-a4fe-bd6a964acd06.png	965cdcf2-9041-4850-8037-ffb08
 arcus ii silent symphany		89b6f3ec-5faa-463f-b493-0345362a0e3c.png		Wolf Team
 arcus ii silent symphony		89b6f3ec-5faa-463f-b493-0345362a0e3c.png		Wolf Team
 arcus odyssey	r2_453fb41f-da7e-41c7-80e8-143985cd57fb.jpg	e4901d61-34c1-4e60-a9ba-afa5f2ca5436.png		Wolf Team
+arcus pro 68k		r2_72b4019d-c20d-423e-a4fe-bd6a964acd06.png	965cdcf2-9041-4850-8037-ffb08293973d.png|b6374b51-3f14-4fe8-90a0-a49b3802b788.png|c39ea78d-c215-45f2-a9f2-b77c1c45634c.png	Wolf Team
 arcus pro68k		r2_72b4019d-c20d-423e-a4fe-bd6a964acd06.png	965cdcf2-9041-4850-8037-ffb08293973d.png|b6374b51-3f14-4fe8-90a0-a49b3802b788.png|c39ea78d-c215-45f2-a9f2-b77c1c45634c.png	Wolf Team
 arcush		r2_367b5445-db27-4685-b3cd-4f092bb39110.png		Wolf Team
 are you happy shiawase			b7b3490e-1ab4-492f-9bb8-cdc215f7ba77.png	
@@ -100,8 +102,9 @@ atomic runner chelnov	1283925b-4b4f-4a9a-9fd9-20a706ae8848.png	r2_fef87681-5938-
 aya chan suplex ii			2422b3c5-fadc-43ba-bff4-cfe800bf33ad.png	
 ayachan suupurekkusu ii			2422b3c5-fadc-43ba-bff4-cfe800bf33ad.png	
 ayayo s after life			2fd7b82c-08cd-49e7-adb1-b44154b77d14.png	HARD
-ayayo s love affair			b0084e9f-6708-4d86-ba68-62a056031ff0.png	HARD
+ayayo s love affair		r2_b23a69e4-3fd2-4472-8816-4e9a2199770a.png	b0084e9f-6708-4d86-ba68-62a056031ff0.png	HARD
 ayumi chan monogatari		r2_713c4396-3a56-4d9c-ad1a-503e5963df30.png		Alice Soft
+ayumichan monogatari		r2_713c4396-3a56-4d9c-ad1a-503e5963df30.png		Alice Soft
 b point		5580f5cf-58e5-470b-976b-95eb84569e64.png	6b77ac26-4246-408c-b45a-0d3b23037a13.png|82e3130e-538e-4d4e-ad44-7af4f52f862d.png	Group WIPL
 b system		7b1480a8-8f82-41c0-8407-e82d455a8e87.png	2edd97fd-195d-4590-8f38-bd1d159dafc7.png	Sprite
 babel		bd69ee04-7986-46cc-a9a1-de8f90c079fd.png	87fda14e-9fc9-4fb3-a369-32ac4e727f1f.png|eeee6b26-b075-4d4d-b35a-39909a6cd198.jpg	
@@ -113,7 +116,7 @@ bakudan yuugi			9c921a76-432f-426c-bb83-c2893e8f6195.png
 bakudanma			e5929f12-406a-47cd-96d1-114374bc211d.png	
 bakuretsu aniki		a48f58c1-1636-4c10-b560-ee2db535af97.png	bcbbdc2e-000d-4d06-8cf1-3ee554975f87.png	
 bakuretsu kukeidan		a48f58c1-1636-4c10-b560-ee2db535af97.png	bcbbdc2e-000d-4d06-8cf1-3ee554975f87.png	
-balloon fight	20f749e8-d7a3-4546-a074-90c48a25699c.jpg		310471a4-d6a4-4a35-8001-13a5b7bc7f15.png	
+balloon fight	20f749e8-d7a3-4546-a074-90c48a25699c.jpg	043a06a4-9996-4184-812e-a51d47e37772.png	310471a4-d6a4-4a35-8001-13a5b7bc7f15.png	
 bandit kings of ancient china	f0d7eb79-5bb4-4620-af9d-9b9343d99d30.png	r2_997e8d3e-b40a-4756-87c0-67c943addf9b.png	09c4084a-575d-4bc9-bd09-e96515906518.png|97098ae1-bdaa-47ac-820f-21af20342dde.png|e461f83a-061b-41ad-bea5-138f0dcca1c9.png	Koei
 baraduke		5c6c38e6-60c0-44e5-9b68-a02d575cd651.png	37e9b78b-22a8-466f-895e-94d276da82a8.png|e502443a-3a4b-432f-af76-ad90669d230d.png	Micomsoft
 barcelona fighter 92		19123f0f-2d5c-4f56-8107-3184792f45e0.png	37c86b47-f7aa-4c15-99ff-ed2c63d6c082.jpg|819c1b49-135c-418e-9f95-9f22ba6942e4.png	Kuma
@@ -126,6 +129,7 @@ battle chess	r2_ada6ccfb-231a-46fd-95c0-3f22e5d20cab.jpg	c2115b23-a239-4f87-9cd6
 battle city	21e4ad91-0b35-49e1-9c2f-ea6d12e89add.jpg	94ed1cd0-7ec7-42b2-b615-4a54c16c6f0a.png	03c1bf13-54d6-44f7-a04f-d6b0e1a1ba93.png	
 battle unit			39289464-cdbe-4b40-af81-828696cad46e.jpg|b348f147-f84c-435b-95a1-d7fc6c3d06be.png	Pan-Q
 battle unit ii			6ff15a3a-843a-4429-9166-69cdf19f7945.jpg|70cf3a16-5eb7-49f4-aa30-3ba588995849.jpg|81242e07-2985-41d2-8e99-05617a22199a.jpg	Takumi Soft
+battletech		e1a996dd-1a85-469b-8b16-359599ba447a.png	216cc822-b929-4449-96aa-f80117481fcd.png|4117ded2-a46b-403e-abc0-d1c56c7f1fce.png|b726dbf0-b859-473e-96ea-1dc2dadcf258.png	Cross Media Soft
 battletech ubawareta seihai		e1a996dd-1a85-469b-8b16-359599ba447a.png	216cc822-b929-4449-96aa-f80117481fcd.png|4117ded2-a46b-403e-abc0-d1c56c7f1fce.png|b726dbf0-b859-473e-96ea-1dc2dadcf258.png	Cross Media Soft
 be rain		r2_a05564b4-9d58-4dd4-aef8-b0eb8d2fefab.png	ee353252-b175-4049-a113-0427b6427110.png	Software House Parsley
 beast		2bd62eb8-716a-4208-898b-d15efd67b5d1.png	2e12daa2-d537-4a34-b8e0-c305f3d13481.png	Birdy Soft
@@ -136,13 +140,14 @@ beast injuu no yakata		2bd62eb8-716a-4208-898b-d15efd67b5d1.png	2e12daa2-d537-4a
 bell s avenue			e64d644b-00d1-4b58-8373-b07777cd2283.png	Wendy Magazine
 binbin mahjong peach angel			2eab37b3-9a92-40a5-ab4a-58deed3afba9.png	Brother Kougyou
 binbin mahjongg peach angel			2eab37b3-9a92-40a5-ab4a-58deed3afba9.png	Brother Kougyou
-birdy world			49aa035c-f256-4b04-b55d-726b3c0a7629.png	Birdy Soft
+birdy world		1bff496c-68ad-401d-8e47-a07b0b0e5503.png	49aa035c-f256-4b04-b55d-726b3c0a7629.png	Birdy Soft
 bishoujo cg daihyakka		r2_db547839-a02f-4bec-92ef-1cb40965a250.png		Effort
 bishoujo noriko			47139657-6b4c-41c9-b91a-105b1703a44d.png|b20fd61d-2655-4828-a1e9-a53e9ffe2508.jpg	New System House Oh!
 bishoujo senshi lady fighter			066ef9b5-bcbc-4471-ab92-4a645b817350.png|0b9aee68-bb24-46c1-9e7c-8a076017c0e3.png	Sprite
 bishoujo senshi moon fighter			3316cf05-63b0-4362-9893-c5c67c49f7ad.png|9cb6423d-4abe-41c1-bd4f-e8e0965177b5.png	Sprite
 bishoujo senshi sailor v		r2_0c400c12-6e16-4b37-a589-0688c7f8f2ad.png	f0e4c951-d7ab-41a9-8976-bd97f3283deb.jpg	DK Software
 bishoujo senshi super moon fighter x		b48dd589-4abc-46f8-ab8d-d809738cee49.png	187077dc-cff1-424f-9f92-f502d8b8a44a.png	Sprite
+bishoujo shashinkan moving school		18041672-aefc-4170-be0e-da3726ee3ec6.png		
 bleed out sakuretsu		d711d98e-f579-4477-91e3-8a534c1606d8.png	4a373b66-ef5b-4af7-a0f2-46e99796e257.png	Gold Cats Project
 blind spot			d84c67e3-1395-4519-a20b-e52ffebeab22.png	Dolphin Game Studio
 blitzkrieg		b12bcc06-f615-4320-93d1-c5768753d0c3.png	f7def22d-f70e-40ae-9f2e-0d04ad62e6db.png	SystemSoft
@@ -153,6 +158,7 @@ blue waver special			7d52f78c-5ce4-4e5d-a918-57025212b4a1.png|bd78033d-b0c1-4090
 blue wings 2 blue knights		e6058d62-5340-41b5-8137-30267c315d74.png	9da4a0bd-c59e-4848-b8ec-d23388b433e1.png|edb2312c-4c5e-42fa-b616-55fafc2aefa5.png	OS Software
 bodhidharma		89c2cea1-1ce5-46af-98ed-ee350c5830a4.png	b3829274-6128-45d8-84ae-8ddcc9544325.png	Take Soft
 bodhidharma mark 2		02af0409-5c8e-41dc-a247-dfe277728579.png	0e61f856-6c30-4b12-b68e-907db8e3981e.png	Take Soft
+bodhidharma mark ii		02af0409-5c8e-41dc-a247-dfe277728579.png	0e61f856-6c30-4b12-b68e-907db8e3981e.png	Take Soft
 bomber man		r2_c6c00dab-7222-42b9-bc7b-6235bebe80ab.png	3bf04d5c-9d0d-4593-8a71-dd97797c5c3e.png|b7756daf-eb2e-4684-a3bb-2ae6a87e5a9b.png	Hudson Soft
 bonanza bros	6edfcffc-eb4d-4dbf-9d19-b28f065ae1f1.jpg	360c7465-ba66-469e-b23c-6c44279f14eb.png	3920cdf8-3f3f-48da-bb64-3a07aacd9e91.png|ffc64653-8830-41f7-8e90-00a8612dc40e.png	Sharp
 bonn yobik 2		acac9f8a-ded5-4972-90d6-9839249364af.png		Software House Parsley
@@ -165,13 +171,16 @@ boyoyon		fa3c769e-3996-4f90-9456-80f3785c187c.png	00c31e18-194f-4615-be5c-421dc7
 branmarker		3a4738eb-18f6-4f07-96e7-fcca23c3f02c.png	9b655a77-62b6-4b11-858c-2dcb80ea07fe.png|b10df31f-ff0a-4041-8513-6ef4cfbcb22d.png	D.O.
 break down		ca365884-7ce2-4c32-b7bb-5efbd8d7e4d6.png	3d635250-c838-4cff-a87b-e8c9b8c8ea12.png	Slime Soft
 bretonne lais		40267d26-27e4-4ba1-b94d-fce8e7d26bcd.png	2e3bd5d8-0529-49a0-baad-00dc3e658320.png|ca93de1b-deb0-4b37-b22e-94838bce7ea8.png	SystemSoft
+bsystem		7b1480a8-8f82-41c0-8407-e82d455a8e87.png	2edd97fd-195d-4590-8f38-bd1d159dafc7.png	Sprite
 bubble bobble	3596e3ec-86e6-4e49-ad4c-aae6f1d5730e.png	ff227791-3ce3-4534-83dd-a2ba4b994e5b.png	4d6fe2dc-2758-499f-9ea5-b757f3f7cc52.png	Micomsoft
 buster	2ecc13ef-b3c8-4419-8224-89fd14d38cf4.png	8f60862b-2ade-4257-b0b4-d1821953d21a.png	981f3189-371e-4d5f-a511-535a52bf5b93.jpg|7d60806b-8a49-41b3-8e6b-19f03075de61.png	Eiji Hashimoto
 butasan		bbb20546-6dd6-4f8b-a74a-78d83f03efb2.png	47888431-a58a-4811-bd8e-4f214832fc0d.png|88512781-ce97-4ff2-b769-b6eebf2ab27f.png|f43d509f-b47e-4236-a023-98fa49df6aea.png	Micomsoft
+byakuya monogatari		r2_13f748d4-1cec-4447-9d25-912bbdeabef2.png	da1542e1-085b-4248-a205-b6e51e619612.png	East Cube
 byakuya monogatari winchester ke no matsuei		r2_13f748d4-1cec-4447-9d25-912bbdeabef2.png	da1542e1-085b-4248-a205-b6e51e619612.png	East Cube
 c on z		e991a82d-edae-4d39-86a6-56be12a73cb3.png	597d142b-2424-40af-a337-023df8ae49cc.png|98b3e8f6-495b-410f-aff1-b938d38d481c.png	Login Soft
 c onz		e991a82d-edae-4d39-86a6-56be12a73cb3.png	597d142b-2424-40af-a337-023df8ae49cc.png|98b3e8f6-495b-410f-aff1-b938d38d481c.png	Login Soft
 cal		r2_8aa8a1ff-a41b-42f2-b29c-0c16eb6a9cd0.png	bc608673-a2d4-4213-9959-35200ca5efd6.png	Birdy Soft
+cal 2		a2942111-f10b-471b-821a-b381a63572ea.png	1f8db211-7f0b-46ac-998e-e2546da9e6f6.png	Birdy Soft
 cal eien no bishoujotachi		r2_8aa8a1ff-a41b-42f2-b29c-0c16eb6a9cd0.png	bc608673-a2d4-4213-9959-35200ca5efd6.png	Birdy Soft
 cal ii		a2942111-f10b-471b-821a-b381a63572ea.png	1f8db211-7f0b-46ac-998e-e2546da9e6f6.png	Birdy Soft
 cameltry		47bb6440-0dc6-4e3d-b8be-063273f253f0.png	109c5043-29fa-4ecf-a389-b0d8665e8154.png|362c488a-73fb-414f-8c93-888d907665fd.png	Dempa Shimbunsha
@@ -179,12 +188,13 @@ campaign ban daisenryaku ii		9f14a5e7-5bec-475c-a4c1-e6835799fd9c.png	427f7bb2-f
 campaign hen daisenryaku ii		9f14a5e7-5bec-475c-a4c1-e6835799fd9c.png	427f7bb2-f224-4ec0-a2ac-573bf583dd0d.jpg|a5de8761-5130-4384-8a87-d1363c65f7a1.jpg	SystemSoft
 can can bunny		50d64401-1bf1-4ad3-bdb5-7b1a265f6c4e.png	b350da95-8a63-46e4-a5da-7f8181197df0.png	FairyTale
 can can bunny extra		78294644-7ba6-4dee-bb2e-3fbce80e9d3e.png	30266aae-9566-41be-9d0a-e195303aee91.png	Cocktail Soft
-can can bunny premiere			f109a9ff-a3cc-4a40-82b8-db7da9ff273e.png	IDES
+can can bunny premiere		28503409-d010-4459-814e-edcb5f493542.png	f109a9ff-a3cc-4a40-82b8-db7da9ff273e.png	IDES
 can can bunny superior		4529a683-7bdd-444d-a30e-d5bb34ff0e0c.png	2de9ff8b-34a8-4b07-aae2-9e7861fdd01c.png	FairyTale
 cannon sight		d5c729dc-edde-4da0-89e8-cf869c570254.png	9a0028a4-bb05-4e16-9ebe-01741aba9c69.png	Nippon Computer Club Renmei Kikaku
 carat		0677e7b8-005d-4dbd-b7f5-9ab72e961413.png	a3909147-af9a-4e8f-9539-36c5431b3c63.png	Cybertech Custom
 carat magical block		0677e7b8-005d-4dbd-b7f5-9ab72e961413.png	a3909147-af9a-4e8f-9539-36c5431b3c63.png	Cybertech Custom
 caroll		08e72d15-a1b7-404d-b710-986ca2de38a0.png	1ef79bd4-7b4c-42a7-9818-c2ae0421c59c.png	New System House Oh!
+casablanca		r2_acc73ee3-b538-4a55-b6f5-db5dcdb26062.png	3a661a83-8b5b-4cc0-8527-a46734a0ae77.png|a8cd7162-db9c-4d4c-9738-fb7cf6586c03.png|c17711d4-09f2-4d6d-881c-772cbec81593.png	Thinking Rabbit
 casablanca ni ai o		r2_acc73ee3-b538-4a55-b6f5-db5dcdb26062.png	3a661a83-8b5b-4cc0-8527-a46734a0ae77.png|a8cd7162-db9c-4d4c-9738-fb7cf6586c03.png|c17711d4-09f2-4d6d-881c-772cbec81593.png	Thinking Rabbit
 casablanca ni ai wo satsujinsha ha jikuu wo koete		r2_acc73ee3-b538-4a55-b6f5-db5dcdb26062.png	3a661a83-8b5b-4cc0-8527-a46734a0ae77.png|a8cd7162-db9c-4d4c-9738-fb7cf6586c03.png|c17711d4-09f2-4d6d-881c-772cbec81593.png	Thinking Rabbit
 castles		4dcd54eb-4d89-4080-b0df-9be493c1cda6.png	73f9ee35-fb1e-46b4-b909-5ff1f559059e.png|8d43b111-55c8-4063-a004-108edcf0ea23.png|ee5351ab-b679-4de4-a989-41f568dbdf57.png	
@@ -197,6 +207,7 @@ ch t ry retsuden dino land	r2_33b5394a-5369-4c8e-9f29-1187dd4d36cb.jpg	51ac384e-
 cha cha fighter v		2fc4df83-43e5-40ee-a240-45a337581ca5.png	033e3e56-c694-4302-97dc-77ae4fb07198.png|50f390d8-323c-4701-a0d8-0ac5c4157485.png|bdc6f0fb-5913-4129-b1d6-acd29ad72a67.png	TMK
 chacha fighter v		2fc4df83-43e5-40ee-a240-45a337581ca5.png	033e3e56-c694-4302-97dc-77ae4fb07198.png|50f390d8-323c-4701-a0d8-0ac5c4157485.png|bdc6f0fb-5913-4129-b1d6-acd29ad72a67.png	TMK
 chaos angels		7e3f520e-477e-483a-bca0-392113b6b919.png	a166ab22-5c98-439d-8aa9-ef337c4f2bf1.png|c5c341e0-3279-438a-b629-1afff98a8d8c.png	Little Sound
+chaos strikes back		e7e6e3fc-d368-4ad2-93a2-d0c6a4828e7c.png		
 chase h q	1ebad971-8e32-4ff4-8899-7351dca86382.jpg	41d650d9-b2a8-4879-a742-2b4cc3bc1626.png	11b5fb84-03fc-4f0f-9767-b418a10906c5.png	TAKERU
 chase hq	1ebad971-8e32-4ff4-8899-7351dca86382.jpg	41d650d9-b2a8-4879-a742-2b4cc3bc1626.png	11b5fb84-03fc-4f0f-9767-b418a10906c5.png	TAKERU
 chelnov atomic runner	1283925b-4b4f-4a9a-9fd9-20a706ae8848.png	r2_fef87681-5938-44e2-8f48-e3651ffcb8c9.png	1cde493c-3ad2-4eb1-9da4-1f0bffb1d14b.png|90ae809d-643a-416b-a8c4-0a8fe70dc8b6.png|e5520e3f-7ae8-4e6c-9839-a4a2e30ba3bb.png	Micomsoft
@@ -252,7 +263,7 @@ cybermission		9b05797d-9bff-4d73-9124-0eb19b365bcf.png	7b86c6fd-38cc-444d-a8e6-0
 cynthia		0713aa15-c0df-478c-b8dc-6f6e491fe7bc.png	0606c8a2-daa7-4b22-bfab-2195f18caabf.png|a1a4056d-66a7-427b-a39d-58118faf2ea9.png	Dempa Shimbunsha
 d again the 4th unit five			03bd3a65-f5c7-45c7-9e88-7c1de1e465ab.png|06659908-55ef-478f-b49c-fb9e3148242d.png|5919f48d-7af1-4891-b4d7-908693f5cf3d.png	Data West
 d ky sei			57915df6-e429-4302-a79c-2d11d34468b1.png	elf
-d p s dream program system			f36555c9-58c9-43b7-8d2c-275b0afec310.png	Alice Soft
+d p s dream program system		bac6f736-1796-42ec-b1b2-c8eb1f4a2d01.png	f36555c9-58c9-43b7-8d2c-275b0afec310.png	Alice Soft
 d p s sg set 2			d7e5d8ba-45a5-4436-93c1-fb50ebe94119.png	Alice Soft
 d p s sg system ver 2			d7e5d8ba-45a5-4436-93c1-fb50ebe94119.png	Alice Soft
 d return		4925789f-d5bd-42cf-9111-69cd2924f855.png	c9ee7f62-47e6-4353-89d9-0d065f904785.png|f36123b4-8713-4d20-b4f9-0659369ba906.png	Nihon Computer Club Renmei
@@ -265,7 +276,7 @@ daikairei dainippon teikoku kaigun no kiseki			7a826250-b24f-4a98-a155-102c07607
 daikairei nankai no shitou			195f855b-bf2f-4f21-b172-3f5e77508d46.png|2d5aff40-7e25-4637-a5f4-a482b332be1d.png|d6c6d1af-82fb-4ee8-938e-cfa5f26c1bf7.png	ArtDink
 daikoku jidai		ccc3fbaa-80f7-48f8-9a10-d86117bd82d3.png	77c36a25-0e78-45ad-9bd8-ac7d5d5be9ca.png|ae7f30b7-4d3f-4baa-b786-21877cd3de8c.png|be10ca39-91d1-4287-9738-bd2fa25d38e8.png	Koei
 daikoukai jidai	e7d230d4-0eac-42e1-ac58-491fc3da5b71.png	ccc3fbaa-80f7-48f8-9a10-d86117bd82d3.png	77c36a25-0e78-45ad-9bd8-ac7d5d5be9ca.png|ae7f30b7-4d3f-4baa-b786-21877cd3de8c.png|be10ca39-91d1-4287-9738-bd2fa25d38e8.png	Koei
-daikoukai jidai ii	6588c30a-706c-40c6-9d68-0ba20c1e6149.jpg		18afe245-1bdd-466f-85ad-fd5f2756e2f2.png|c645e451-d25a-4f55-95f5-59f7b7058bd2.png|e8dcd052-c9b1-46a5-b7e5-1b9cfb20c665.png	Koei
+daikoukai jidai ii	6588c30a-706c-40c6-9d68-0ba20c1e6149.jpg	6f081ca6-9498-4c71-a74b-bff60f59e978.png	18afe245-1bdd-466f-85ad-fd5f2756e2f2.png|c645e451-d25a-4f55-95f5-59f7b7058bd2.png|e8dcd052-c9b1-46a5-b7e5-1b9cfb20c665.png	Koei
 daimakaimura	1c5ca126-d13c-451b-9820-7d67c9e6c2d3.png	c8e9e87c-aa5d-4517-a170-93dd7f69c7d5.png	e2dd42c8-e5bd-4f51-b92a-2c8d50383b55.png	Capcom
 daisenryaku ii campaign version		9f14a5e7-5bec-475c-a4c1-e6835799fd9c.png	427f7bb2-f224-4ec0-a2ac-573bf583dd0d.jpg|a5de8761-5130-4384-8a87-d1363c65f7a1.jpg	SystemSoft
 daisenryaku iii 90		r2_ceb70e30-c558-4522-92d3-0df96c23b142.png	e800e815-9f26-4be3-8f11-f2298c27f1c2.png|fd18f7cd-bb43-4094-9762-df6ae2408954.png	SystemSoft
@@ -277,14 +288,16 @@ dariball		3f47688a-7da2-4e48-8a6c-c0b4592b71ef.png	8f8c150f-575e-4ed4-98fc-fe77d
 darius	78503079-24b0-4240-83b7-0af1eb6c392c.jpg	6788888c-1627-4558-aaf7-02242be34dc6.png	a29640a3-6d38-43b5-8afe-b69da57c64e7.png|df5fc09a-bed3-4f83-bf8a-9e353f1c7165.png	Hasamichi
 darius dokomade tatakaemasuka		6230f2ce-682e-4b14-a3d8-38fca41480c8.png	f187e70b-6ea2-4906-94c1-4c503b58103a.png	
 darius extra version		86a3a7fb-55aa-4f81-af8e-f8d30911e583.png	044a3e01-004d-47db-bfb2-fa094ad2bde2.png|f9afa460-c06e-4eec-ae00-53a3a1b9989f.png	Fukuiinchou
+dark castle		f88693ab-6416-4fee-915d-4cfd9622250a.png		
 darwin s dilemma		eabae24c-10dc-403c-a6b9-73ed2ecc7ac7.png	a993e6b3-05aa-4eed-9490-47af46dfa7ad.png	StarCraft
 dash yarou		4d537767-d76d-4808-b96d-a5290330a02d.png	0c51db7c-d9e2-443b-855f-dc0f315e70ad.png|1e7911d4-6403-4d2e-8394-8e1db87ece3a.png|df2ad85e-7d94-45bf-8cc7-3ba60ddb5521.png	Sharp
 datenshi kyouko			a6b28797-0543-446f-bab5-6f7091072920.png	New System House Oh!
 datenshi kyouko part i			a6b28797-0543-446f-bab5-6f7091072920.png	New System House Oh!
+de ja		6ac2fbe0-e185-45d4-98ec-8b47117a7272.png		elf
 de ja ii		73d3f6e0-1e09-4ff9-9b42-e6447c93aab3.png	f28cf51b-726c-4ed8-93c6-06c8e88d4645.png	elf
 de ja ii kizashi		73d3f6e0-1e09-4ff9-9b42-e6447c93aab3.png	f28cf51b-726c-4ed8-93c6-06c8e88d4645.png	elf
 dead of the brain	04e4112d-7c33-46ef-8549-0a77dee2dd70.jpg	92875390-0c9b-4554-aceb-4a6879cfceb4.png	3b15c640-818c-42bd-a9f9-bc0dd05d4709.png|7973623b-b6d7-47c8-a7b9-30803942dfe8.png|ff7eac62-d425-4a04-8eb0-80f94a55c361.png	FairyTale
-death brade	95ab24f3-132a-4519-8481-72c8faa434b5.jpg		03d31942-0469-44d8-8442-3c464a9b3e81.jpg|c824320c-cdc2-4399-8188-14b19fe575ba.jpg	SPS
+death brade	95ab24f3-132a-4519-8481-72c8faa434b5.jpg	r2_bb3fe836-e1e4-41f8-9ec0-55146351ec33.png	03d31942-0469-44d8-8442-3c464a9b3e81.jpg|c824320c-cdc2-4399-8188-14b19fe575ba.jpg	SPS
 death bringer		r2_cc49a0bb-1bd0-43d5-a97e-b19d29a41834.png		Telenet Japan
 death fighter		ebbc9e0c-1afc-4dd7-a6aa-1369166e7b36.png	4ac31f59-b4cd-4acb-8728-524a0eb0d838.png|56034d18-c791-42c0-be8d-836f429e8a0f.png	Battle Arts
 death fighter v2		ebbc9e0c-1afc-4dd7-a6aa-1369166e7b36.png	4ac31f59-b4cd-4acb-8728-524a0eb0d838.png|56034d18-c791-42c0-be8d-836f429e8a0f.png	Battle Arts
@@ -293,6 +306,7 @@ deflektor	7ab416d0-cc66-4b5a-83c9-e3c2c9436d48.jpg	e663802b-f81b-4a6c-952a-b3c33
 delta arm		e993c68d-ed20-40cc-9e44-73b2cc2ecfbe.png	beff9c93-8c7e-468a-9ab6-5ac43930ced3.png|fa00e685-5ae7-4cf5-81d9-625d3e32e992.png	Login Soft
 desperado		b6f2f362-38ce-4104-be91-5166e8d9e4fd.png	0211f833-8963-48e1-8487-305eb0bb69e3.png|25ec789e-9d1d-43b8-bb6d-436827095a97.png|e9dac4d0-b887-43e0-a173-8727949524cf.png	Kabosu
 detana twin bee	554bd805-2afb-432e-91d3-f7ab09198193.jpg	996be496-729f-4a4f-84ae-27f3db699d70.png	3c375322-02d8-46ee-b7b1-37deb063bc71.png	Konami
+detana twinbee	554bd805-2afb-432e-91d3-f7ab09198193.jpg	996be496-729f-4a4f-84ae-27f3db699d70.png	3c375322-02d8-46ee-b7b1-37deb063bc71.png	Konami
 devil chain		714cf0f8-6db0-4078-9a44-2dd596f6ec9d.png	072e572e-7238-46f7-bb98-9ece6262ab18.png|3b7d941f-98f0-43a3-ae18-e4f2aa9a89b2.png	G-Limited
 diable de laplace		eaebfd06-5b0d-4bd3-96c8-d4eae00c477c.png	141579f5-7516-42dc-a3e8-52e58f46b0be.png|8dd5184e-d147-46d8-af34-03015219984e.png	Humming Bird Soft
 diamond explorer ii		4c2586e1-7e6d-445c-9897-b9213cbecb42.png		Michael Company
@@ -323,7 +337,7 @@ double eagle			35436798-ecd7-433b-bec3-f26b98cbe30d.png|3db71c2f-b414-4184-8c0c-
 double target		39744622-86e4-434c-9787-ad72f6498125.png	73879add-ae34-45c1-b16b-18bf655c164b.png|e8224564-718b-4885-bddd-42e8b8bca8c9.png	Proceed
 douke shisatsujin jiken			2aca8e2f-40f8-47a1-a925-eaefc3c9f12a.png|c18c301e-69bc-47e5-a01b-e9d8730b46dc.png	Thinking Rabbit
 doukyuusei			57915df6-e429-4302-a79c-2d11d34468b1.png	elf
-downtown nekketsu monogatari			6210904a-5860-43cd-93e1-87f3f82f7a51.png|f578530a-34b7-4bcd-92c5-2fef5692f687.jpg	Sharp
+downtown nekketsu monogatari		7a0394b3-5319-4d5c-a6d9-1b6e2e887cd8.png	6210904a-5860-43cd-93e1-87f3f82f7a51.png|f578530a-34b7-4bcd-92c5-2fef5692f687.jpg	Sharp
 dr stop		b995830d-28a5-4b04-8f4c-ddf8b76dd7a5.png	63141f6c-016e-408e-a3db-cf009346b27c.png	Alice Soft
 dracula hakushaku	24f84bcd-dcb0-4958-8b40-609cd128ccdb.jpg	8ecf18de-c2b5-408f-bd7b-cc466d33ca0e.png		IDES
 dragon			c03a30e8-5bb6-483d-9ed8-4db4e6db2478.png	LOG
@@ -332,16 +346,19 @@ dragon city x shitei		6d0dfdf6-17f5-46b5-9ae4-eb1da7de8d78.png	2a2b34c5-6c2e-4b1
 dragon cross			6d6cc522-438d-43cd-ae3b-cf35c85d15b8.png|be72ae89-c54b-4830-97c4-03c10b0642ff.png	Masqurade
 dragon eyes		34db2e4c-7e41-4d66-8802-4340a14b11a8.png	ac4a0cf5-4de0-4605-b88c-e559eaa382d1.png	Game Technopolis
 dragon eyes the space opera		34db2e4c-7e41-4d66-8802-4340a14b11a8.png	ac4a0cf5-4de0-4605-b88c-e559eaa382d1.png	Game Technopolis
-dragon knight			1b44668b-e331-42f5-8bf6-89449d43122d.png|ba34e3e9-24f2-4935-b6dc-9296ebdf175b.png	elf
+dragon knight		1f3144f7-a976-4da9-a324-11ab94bd761f.png	1b44668b-e331-42f5-8bf6-89449d43122d.png|ba34e3e9-24f2-4935-b6dc-9296ebdf175b.png	elf
 dragon knight 2		72009ea4-7d91-4fd9-8c46-7b31b5db095f.png	8a4e5c1f-6103-4c3a-b683-d265be7b4194.png|b8885adb-2422-44f3-846f-cdef4bb5edee.png	elf
+dragon knight 3		ee9288c0-e152-44d4-b37a-ec7eacb16679.png	48e1d229-d300-4e62-8e05-a64225098203.png	elf
 dragon knight 4	r2_7f96d6d2-83eb-4864-b7b5-7d3c6eea2022.png	1fc45a20-8599-4cdb-b71d-4aa3ddc4e9a7.png	b48a2614-632e-4b6f-bc34-ef86e2178ea2.png|cf3a481b-0f0a-451c-afbb-93d702d21360.png	elf
 dragon knight ii		72009ea4-7d91-4fd9-8c46-7b31b5db095f.png	8a4e5c1f-6103-4c3a-b683-d265be7b4194.png|b8885adb-2422-44f3-846f-cdef4bb5edee.png	elf
 dragon knight iii		ee9288c0-e152-44d4-b37a-ec7eacb16679.png	48e1d229-d300-4e62-8e05-a64225098203.png	elf
 dragon province			25d370c3-3a58-4744-830c-0e97fb036949.png|2f35dbb0-0b48-43d5-b255-a60880cfd9af.png	Justice
-dragon quest	0651b011-5510-495e-a88f-6befae7d006d.png		a5510971-f2a2-4949-ab61-00b3e5ccca0d.png	Mitsuru Kamiyama
+dragon quest	0651b011-5510-495e-a88f-6befae7d006d.png	70218830-813f-4922-a831-49568cdfa7df.png	a5510971-f2a2-4949-ab61-00b3e5ccca0d.png	Mitsuru Kamiyama
+dragon slayer	r2_f57b8c04-b3c4-4682-a07f-7bcf01cef56a.jpg	7d7fd516-1018-455e-967a-6a4f81634fc1.png	447a21ac-7fac-41b8-8f42-b6950454cac2.png|907a5f13-7cd7-42f8-8f89-d2c2c4f68008.png	SPS
 dragon slayer eiyuu densetsu	r2_f57b8c04-b3c4-4682-a07f-7bcf01cef56a.jpg	7d7fd516-1018-455e-967a-6a4f81634fc1.png	447a21ac-7fac-41b8-8f42-b6950454cac2.png|907a5f13-7cd7-42f8-8f89-d2c2c4f68008.png	SPS
 dragon slayer the legend of heroes	r2_039e196c-dc90-4752-b145-d1c7fbb03790.png	7d7fd516-1018-455e-967a-6a4f81634fc1.png	447a21ac-7fac-41b8-8f42-b6950454cac2.png|907a5f13-7cd7-42f8-8f89-d2c2c4f68008.png	SPS
 dragon spirit	b7c5fdfe-ac2e-4c14-95e1-22e8e5349f2d.jpg	6affeb39-5ae2-4fce-9320-e10902350c90.png	d22ce16b-b9c6-48a7-b856-88efa270f836.png|f1b99d5e-cc3c-432c-9424-a7f1243f2d65.png	Micomsoft
+dragon strike		d4923f6f-ac43-4ec6-97df-1a3796c34389.png	e79083ab-4b1f-4b16-ab75-60b9f28b6fdb.png	Pony Canyon
 dragon wars	ce134a10-62ae-4e8a-b5ae-503579f057e3.jpg	r2_d2489bbf-2204-42f4-bcc1-0163baa6fcaf.png	444693b9-bc8e-49c6-9c1c-19c20239b382.png	StarCraft
 dragonstrike		d4923f6f-ac43-4ec6-97df-1a3796c34389.png	e79083ab-4b1f-4b16-ab75-60b9f28b6fdb.png	Pony Canyon
 drakkhen	23d487e8-4300-4524-a6b5-6123fc17d2ef.jpg	20c8f52d-e339-458b-a5f3-7e71f654eff1.png		Sony
@@ -367,10 +384,11 @@ endan genpei souranki irowanioedo			0d82938e-4b9d-4156-9ab9-a1cd9c6aaaf7.jpg|7af
 entf hrer			df92864f-12ce-4d76-a01a-cf85e105fe94.png	Zenryuutuu
 entfuhrer yousei yuuka jikken			df92864f-12ce-4d76-a01a-cf85e105fe94.png	Zenryuutuu
 entfuhrer yousei yuukai jiken			df92864f-12ce-4d76-a01a-cf85e105fe94.png	Zenryuutuu
+etoile princess		e1199366-2731-41e9-93ed-3b8e276d675e.png	36d98a3c-04a1-4ab1-9ef8-7bfa2f365829.jpg|4d60fad2-76bd-4468-91ba-f074eb67ad20.jpg	Exact
 etoile princesse		e1199366-2731-41e9-93ed-3b8e276d675e.png	36d98a3c-04a1-4ab1-9ef8-7bfa2f365829.jpg|4d60fad2-76bd-4468-91ba-f074eb67ad20.jpg	Exact
 europa sensen	12d668c2-1551-4fe7-bf1a-8551763b3f36.png	89a039fb-69d6-4d38-9eeb-6591a770b562.png	255a2db6-f84c-444d-ab27-698a77716e7a.png|30c360d0-68b1-4162-8019-78ff2c10d95c.png|df4545d0-8e1e-4cf8-9832-472cbd72067f.png	Koei
 europe sensen		89a039fb-69d6-4d38-9eeb-6591a770b562.png	255a2db6-f84c-444d-ab27-698a77716e7a.png|30c360d0-68b1-4162-8019-78ff2c10d95c.png|df4545d0-8e1e-4cf8-9832-472cbd72067f.png	Koei
-evil stone			bdf5f67e-fd7d-40d2-a0ca-35d57a857ccd.png	Zenryuutuu
+evil stone		26b6fe3f-bc7b-4028-bafa-8153261c01fd.png	bdf5f67e-fd7d-40d2-a0ca-35d57a857ccd.png	Zenryuutuu
 excitebike		f28446d6-50e9-4f61-a2f0-6fa6936f4aa8.png	db67ac9a-ce2b-41cc-8699-135647ad1330.png	
 exon		bd1a96f5-8b78-43c2-ba7b-60f9cb5bac82.png	8d50f322-ce40-46b6-a51c-bb733e3b0e80.png	Nippon Softech
 exterlian			bd8af325-9f5d-427f-a639-0e6b8d3ee9fb.png|dd0ca9fa-c56e-4b45-8c55-e63e33d0687c.png	D.O.
@@ -395,6 +413,7 @@ fevrie		7a1b95d0-39e8-46b5-8329-817aa700e03e.png	d6733a8d-f202-47ac-b65c-7f9bab9
 final fight	8d8c2e1f-651c-423a-a836-d6d3c7aa8fe5.png	r2_51af1bbb-c85e-4c2f-856d-7a30f13e275c.png	1a20ddd0-8ead-4376-84d0-5763db136b9d.png|46493938-5197-4659-82f1-afb98b04f8d8.png	Capcom
 final mission first mission 2		6d5047e7-e6e5-43f7-8617-b09c175bbfa2.png	a44c6282-970b-4213-9f29-b6a9b19e9194.png|f5addecd-2605-4805-9ec6-a0c5041c5cb5.png	YOH
 final zone	9ce0a3cb-d1d3-4d89-b886-f675e8c11da1.png	49e3b687-5bf0-45cf-aadf-d35030de66af.png	1e21a139-6b8e-4c57-a219-416da7b510a0.png|b8627d31-9832-447d-b227-6302d04ac9f6.png|cfabd8eb-bb89-47c5-b730-384af880e9b3.png	Wolf Team
+fire		68719f2b-016a-4950-a9f8-cd77808f86cc.png		
 firia		68eebaf9-0a28-4372-aceb-fc6dd4600124.png	176d3dd3-f0ce-44df-b9a2-5d150f333afb.png|8208fe01-ba60-4f70-a414-d72e9794f874.png	Scuderia Phantom
 first blow		47cab12a-522d-45ad-9727-45153c20c821.png	63b23cc2-d515-49c7-816b-7e6feb6311a3.png|68de09aa-82d6-4015-ad50-75c412ca9918.png	Project G
 first crisis ma jin no toubou			01833ade-a1db-4966-b548-9549e0872548.png|c3406594-8146-40da-9b06-78ff8a1222ae.png|e11bdde4-8eb5-4f13-94fa-fe09bcf891dc.png	Minkey Soft
@@ -405,6 +424,8 @@ first queen ii sabaku no jo		383b3185-45fc-4e8b-a39c-00a53e0c6975.png	603fd1cf-a
 first queen ii sabaku no joou		383b3185-45fc-4e8b-a39c-00a53e0c6975.png	603fd1cf-a1f4-4430-a1e8-7251356eebe8.png	Kure Software Koubou
 flame wing		7cc21fd4-20c4-446e-a9e6-c38f34342dde.png	7956d0b5-6729-4617-9e8f-594525156dff.png|ff241dd3-d492-47c8-bc17-739504752797.png	Itasenpara
 flaming dart		706c54b4-9483-43b2-8b99-e978d7e066bf.png	5c2efcd9-e23c-40a6-9a4e-ffa0afec4c19.png|5eca6842-929a-4b92-a84e-8258fd001051.png	Login Soft
+flappy 2		r2_e2d4f252-3f99-4198-8372-7e5a398045da.png	6c524c91-69d4-4749-aea9-add9382384e6.png	dB-Soft
+flappy 2 blue star		r2_e2d4f252-3f99-4198-8372-7e5a398045da.png	6c524c91-69d4-4749-aea9-add9382384e6.png	dB-Soft
 flappy 2 blue star fukkatsu no hi		r2_e2d4f252-3f99-4198-8372-7e5a398045da.png	6c524c91-69d4-4749-aea9-add9382384e6.png	dB-Soft
 flappy 2 the resurrection of blue star		r2_e2d4f252-3f99-4198-8372-7e5a398045da.png	6c524c91-69d4-4749-aea9-add9382384e6.png	dB-Soft
 flipull		dca7143b-e6aa-4c26-bcc3-979ac1de35a8.png	45eaf7b7-3b69-463f-8e5c-f9d00857d07a.png|fbd52bd8-8412-4249-a637-331ffaa98d45.png	Mro
@@ -436,7 +457,7 @@ gaiarm		1bda948d-dd74-463d-bf98-a2ecc9feed3a.png	0ef93e1f-4d92-49b4-a7ba-5b89858
 gakuen bomber		5d3febd4-e93d-48a6-bf8e-31d79f11d63f.png	81c09809-e287-4665-ae70-af786bf5cd1d.png	Active Software
 gakuen toshi z			31552bf5-f20b-4118-844b-78f928d40401.jpg|71b0f5c3-30a5-4486-9e0f-f497008e4489.jpg|a34d684c-d8e3-4c8b-b027-a50529960b7e.jpg	Brother Kougyou
 gal mind 2			31820d1d-4400-4da7-9093-fb8ffbffa748.png|85ce7397-fb66-405f-ae47-4b7a22aa3d9a.png	Coto Software
-galaga			1f20573e-50e1-4369-beff-1409becc169e.png	Namco
+galaga		7371592f-5c03-423a-aabe-8b7365468bdc.png	1f20573e-50e1-4369-beff-1409becc169e.png	Namco
 galaga 88	r2_fbd3f9c2-60f3-4125-aa08-5ab3db070078.jpg	r2_2f8ae7cf-da21-4642-9b16-0a120c33b902.png	c69015e2-8b63-416e-b199-c6f2227769c3.png	Micomsoft
 galaxian	f94ce1d6-1b53-4fac-a6f8-30170520bcd3.jpg	747b5795-a30e-40f7-a092-271fbe24040e.png	f5149959-593a-4e71-a004-0e0be2762b61.png|fec34ef6-4146-40e9-9a3d-4109d70e3326.png	XYZ
 galaxian 2		d27f8d55-b02d-434f-9988-d79405bf5044.png	8422e120-9790-4797-bdf3-35dfcc04de7a.png|e434ba42-216d-4993-8607-445a52b5483d.png	68 Bank
@@ -462,6 +483,7 @@ genghis khan		a9e56c97-013d-4efe-a282-f4b8a0c36456.png	7a7ffa09-b328-4f7f-80a5-9
 genghis khan ii clan of the gray wolf	8d4e8094-0097-4332-b234-ac1141fa5139.png	0e0a0b2c-a046-458d-82b2-88efc13f8810.png		Koei
 genjuuki undead line		21d85ba6-df9e-4468-a71d-a7998c0e7622.png	79452281-7fad-4f34-930f-2ea2965ea366.png|f481b94b-74c7-46ac-bedf-cd3f8dd00672.png|f9dd68f1-2e27-4d0d-bdac-8b472cf70bfd.png	T&E Soft
 genocide	f52e30c1-ad31-4950-9f0f-a1f85d674266.png	b897e097-29c9-44e7-8345-59c3267d5c3e.png	d212f650-3ba8-449c-8fd0-9cbe788ac1dd.png	Zoom
+genocide 2		41158d5f-cc7e-4f7b-9131-84394cfe08e7.png	2ff843d9-2fb4-459b-9b19-bb4adaa394ec.png	Zoom
 genocide 2 master of the dark communion		41158d5f-cc7e-4f7b-9131-84394cfe08e7.png	2ff843d9-2fb4-459b-9b19-bb4adaa394ec.png	Zoom
 genpei t ma den	b98f89cf-67f7-43f4-ba13-b22f003ab29c.jpg	r2_3dff9536-0bd9-42a2-b06b-1a39bd028a29.png	12bf5d0a-754c-4204-83c0-723d9bbd3267.png|955aff5c-f2b8-4a81-b71b-4077b766760b.png|b75f1dcb-dba7-4449-91ed-ab93252a5448.png	Micomsoft
 genpei toumaden	b98f89cf-67f7-43f4-ba13-b22f003ab29c.jpg	r2_3dff9536-0bd9-42a2-b06b-1a39bd028a29.png	12bf5d0a-754c-4204-83c0-723d9bbd3267.png|955aff5c-f2b8-4a81-b71b-4077b766760b.png|b75f1dcb-dba7-4449-91ed-ab93252a5448.png	Micomsoft
@@ -478,6 +500,7 @@ ginga eiyuu densetsu ii		90c080c2-367d-478b-8c10-3105daf2c711.png	94d6a5f3-f688-
 ginga eiyuu densetsu ii dx kit		96753411-51af-484b-9d51-530263ecda1a.png	22b51540-d4ac-49ae-bd4c-a6b0dc75f3e3.png	Bothtec
 ginga eiyuu densetsu ii dx set		96753411-51af-484b-9d51-530263ecda1a.png	22b51540-d4ac-49ae-bd4c-a6b0dc75f3e3.png	Bothtec
 ginga eiyuu densetsu power up and scenario shuu			a5822f41-1813-42a1-84cd-d8c1709c5a18.png|ed3ae0b7-4c78-46d4-8eca-cf7d875375bc.png	Bothtec
+girls paradise		ce7ffd64-46f8-4e06-a5a4-d84663910f4d.png	b18d17cc-73aa-4560-aeda-8fdaa75e3c5b.jpg|e93ef0cd-8f98-4af5-88f0-064cbddfecfc.jpg|55cac74f-2c82-4300-b264-d6a0d29cb569.png	Great
 girls paradise rakuen no tenshi tachi		ce7ffd64-46f8-4e06-a5a4-d84663910f4d.png	b18d17cc-73aa-4560-aeda-8fdaa75e3c5b.jpg|e93ef0cd-8f98-4af5-88f0-064cbddfecfc.jpg|55cac74f-2c82-4300-b264-d6a0d29cb569.png	Great
 girls paradise rakuen no tenshitachi		ce7ffd64-46f8-4e06-a5a4-d84663910f4d.png	b18d17cc-73aa-4560-aeda-8fdaa75e3c5b.jpg|e93ef0cd-8f98-4af5-88f0-064cbddfecfc.jpg|55cac74f-2c82-4300-b264-d6a0d29cb569.png	Great
 giza xix			d36b07fa-a755-49ea-8534-4e541f4fbda8.png	FairyTale
@@ -493,6 +516,7 @@ gram cats 2			c50ab670-6c24-4ba0-9584-c5ba857884b9.png	Dot Plan
 granada	023bd4c6-5fb7-469f-bbe1-4d61b774c5e1.jpg	r2_6083b1a0-dac2-4dbe-8807-b93b1c7510c6.png	056af441-00d3-47ba-be27-1eaa9971258c.png|417162d3-3cee-43ab-b482-046c4b958f61.png	Wolf Team
 grandi florum mischeif of iveris		98a5c095-3d4f-4c4d-bf81-b5c4053ed5e1.png	5506cf7f-85c1-4b15-bb1c-ceefddd821c8.png	Compac
 grobda		98e8da0a-c4b2-406c-b82d-5b52ea463c8f.png	46319f6e-ad66-47e6-881b-b89878272b97.png|5ddfd98e-70fb-43cd-a516-83e5cf7cd345.png	Little Sound
+ground master		664d87f7-52f1-4cdd-a28e-fa124e524836.png	88f480d3-29cd-4ab1-87c2-cffcef22176c.png|ed095818-bd28-437e-b431-c1d61098218e.png	XAIN
 ground master ushinawareta houju no densetsu		664d87f7-52f1-4cdd-a28e-fa124e524836.png	88f480d3-29cd-4ab1-87c2-cffcef22176c.png|ed095818-bd28-437e-b431-c1d61098218e.png	XAIN
 ground master ushinawareta takara shu no densetsu		664d87f7-52f1-4cdd-a28e-fa124e524836.png	88f480d3-29cd-4ab1-87c2-cffcef22176c.png|ed095818-bd28-437e-b431-c1d61098218e.png	XAIN
 group x		ca8a308a-b2be-403e-a50f-318e4b70b2cd.png	768805f6-cdb3-40c7-b8ea-70d60d5d09cc.png	Compac
@@ -508,15 +532,15 @@ h ma hunter lime dai 11 wa			7c62faf6-fbf5-4254-af2d-8bab532c0908.png|a40769ab-9
 h ma hunter lime dai 2 wa			d1de589c-8972-40b2-9d69-b81a9164b095.png|e9c15632-79df-40fc-a48e-b427fe3b3898.png	Brother Kougyou
 h ma hunter lime dai 3 wa			70e91921-c3b3-402b-b435-c4fff31e82e3.png|dc6553b1-bed4-4478-b055-4dc03562a8d6.png|f6821eeb-b604-4c73-9635-30e2cef2768b.png	Brother Kougyou
 h ma hunter lime dai 6 wa			b861ca8e-ec9e-4563-96d7-385d3e5d3b27.png	Brother Kougyou
-hacchake ayatosan ii ikenai holiday			b0084e9f-6708-4d86-ba68-62a056031ff0.png	HARD
-hacchake ayayo san			5a2acb58-061a-4329-88fa-9a3e105d1d62.png	HARD
-hacchake ayayo san 2 ikenai holiday			b0084e9f-6708-4d86-ba68-62a056031ff0.png	HARD
+hacchake ayatosan ii ikenai holiday		r2_b23a69e4-3fd2-4472-8816-4e9a2199770a.png	b0084e9f-6708-4d86-ba68-62a056031ff0.png	HARD
+hacchake ayayo san		r2_b23a69e4-3fd2-4472-8816-4e9a2199770a.png	5a2acb58-061a-4329-88fa-9a3e105d1d62.png	HARD
+hacchake ayayo san 2 ikenai holiday		r2_b23a69e4-3fd2-4472-8816-4e9a2199770a.png	b0084e9f-6708-4d86-ba68-62a056031ff0.png	HARD
 hacchake ayayo san 3 watashi icchatta n desu			2fd7b82c-08cd-49e7-adb1-b44154b77d14.png	HARD
-hacchake ayayo san ii ikenai holiday			b0084e9f-6708-4d86-ba68-62a056031ff0.png	HARD
+hacchake ayayo san ii ikenai holiday		r2_b23a69e4-3fd2-4472-8816-4e9a2199770a.png	b0084e9f-6708-4d86-ba68-62a056031ff0.png	HARD
 hacchake ayayo san iii			2fd7b82c-08cd-49e7-adb1-b44154b77d14.png	HARD
 hacchake ayayosan 3 utashi icchatan desu			2fd7b82c-08cd-49e7-adb1-b44154b77d14.png	HARD
-hacchake ayayosan ii ikenai holiday			b0084e9f-6708-4d86-ba68-62a056031ff0.png	HARD
-hacchake ayayosan pro68k			5a2acb58-061a-4329-88fa-9a3e105d1d62.png	HARD
+hacchake ayayosan ii ikenai holiday		r2_b23a69e4-3fd2-4472-8816-4e9a2199770a.png	b0084e9f-6708-4d86-ba68-62a056031ff0.png	HARD
+hacchake ayayosan pro68k		r2_b23a69e4-3fd2-4472-8816-4e9a2199770a.png	5a2acb58-061a-4329-88fa-9a3e105d1d62.png	HARD
 haita tsuun dash		97c44e18-0384-4f1a-8e96-ad28938e9775.png	04c2d306-0462-4ad9-8b67-03ee2fd29b39.png|f5968b35-35aa-4ac7-beff-2d6193228bd8.png	QTQ's Workshop
 haita tsuun dasshuu		97c44e18-0384-4f1a-8e96-ad28938e9775.png	04c2d306-0462-4ad9-8b67-03ee2fd29b39.png|f5968b35-35aa-4ac7-beff-2d6193228bd8.png	QTQ's Workshop
 hakobune ni notte		6121de37-8ce3-42bd-9d4a-ca4e4c45f777.png	2f607247-9f13-438f-8108-c8c650e3c967.png|5dd10ddd-26b2-44ba-b77e-016f84a084db.png	MOAI Soft
@@ -526,12 +550,12 @@ hanafuda hourou		b6dec10b-50f3-4f89-9bb7-717e10867dfb.png	308515da-0727-459b-a3e
 hanafuda hourouki		b6dec10b-50f3-4f89-9bb7-717e10867dfb.png	308515da-0727-459b-a3ea-8222b5799b1a.png|ead862fb-0ae9-4f96-8583-885f68d0371c.png	Dot Plan
 hanafuda tengoku			0914a2a2-48b3-4ff0-8e34-23b9565c7920.png|fdb63e72-87eb-401a-902f-bf82aa954ed2.png	Junk System
 hare nochi oosawagi		ebcf71d6-36f1-4b8e-ad22-5ed62fcfde02.png	a8ac8682-1773-4424-8aa2-9bd3d26bf183.png	Cocktail Soft
-hatchake ayayo san ii ikenai holiday			b0084e9f-6708-4d86-ba68-62a056031ff0.png	HARD
+hatchake ayayo san ii ikenai holiday		r2_b23a69e4-3fd2-4472-8816-4e9a2199770a.png	b0084e9f-6708-4d86-ba68-62a056031ff0.png	HARD
 hatchake ayayo san iii watashi itchattandesu			2fd7b82c-08cd-49e7-adb1-b44154b77d14.png	HARD
-hatchake ayayo san pro 68k			5a2acb58-061a-4329-88fa-9a3e105d1d62.png	HARD
+hatchake ayayo san pro 68k		r2_b23a69e4-3fd2-4472-8816-4e9a2199770a.png	5a2acb58-061a-4329-88fa-9a3e105d1d62.png	HARD
 hatenkou		44e92eac-c6e0-4807-8d8b-d949425e34c8.png	2825932b-87a0-416a-86b5-21d994447902.png|91bcb5b1-f3b3-423f-b12f-8a3de44497ec.png	Haiteidoradorazu
 heart of saphilamun		ebd6e932-e1e8-4a1e-a7a2-7f457db8e322.png	46c821c8-d60b-49cf-b49c-a17cd18bab17.jpg|49af1a6f-c302-4185-9097-f7153eef5baf.jpg|e0533ec1-b61e-44b4-8859-74f76ac4a9cd.png	Annandule Project
-heavy nova	r2_27898219-0905-4a93-b7a6-360bc9a7f7aa.png		8eb9bc7a-f5d7-4fff-867e-45e2b376ff3b.png	TAKERU
+heavy nova	r2_27898219-0905-4a93-b7a6-360bc9a7f7aa.png	cc584fb1-52db-42d0-b9c2-c3666e510876.png	8eb9bc7a-f5d7-4fff-867e-45e2b376ff3b.png	TAKERU
 hellhound		fab11a36-be8b-47b5-a020-f05f3ec97c00.png	5eb1197b-da0f-403d-83ef-74f77ed44fb5.png|b4a9d831-f8fd-4819-8871-d01c653c5f54.png	Breakthrough
 hetzer		a88fc750-459a-4436-9152-d0c47b189711.png	a8661978-3fc0-4eb6-882b-0bf95ef794da.png|de92947f-407d-4d06-bad7-277ad97fc641.png|fa34529e-3554-4988-86d0-8131fe679951.png	Inoue Ken
 himitsu no hanazono		c4e21dff-baff-439c-8208-85ecf65c32f1.png	6080d50a-51b0-4fea-9ffb-aba6d6b96d9a.png	Game Technopolis
@@ -562,14 +586,15 @@ houma hunter lime dai 11 wa			7c62faf6-fbf5-4254-af2d-8bab532c0908.png|a40769ab-
 houseki tsukai jewel master		7fcdf119-e7c3-49b1-910d-872f75dc6011.png	73113b3b-ba28-480b-8449-814b6517d1d7.png|ab932862-4f48-45c3-80b1-570c921e68ff.png	TFS - Nekono Kokoubou
 how many robot			1dc0e4bd-3f78-41be-b154-b1634d4d880e.png	
 hr how many robot			1dc0e4bd-3f78-41be-b154-b1634d4d880e.png	
-hydlide 3			6b332ae2-aadf-4a58-a262-b13e7392caab.png|babcccf5-8aa8-4f20-9b89-c7b59c51bac0.png|fc9843b0-14ef-4d76-8876-07732c0f5554.jpg	Brother Kougyou
-hydlide 3 the space memories special version			6b332ae2-aadf-4a58-a262-b13e7392caab.png|babcccf5-8aa8-4f20-9b89-c7b59c51bac0.png|fc9843b0-14ef-4d76-8876-07732c0f5554.jpg	Brother Kougyou
+hydlide 3		36d026dd-26f6-44f4-871e-171b2d2bf1a5.png	6b332ae2-aadf-4a58-a262-b13e7392caab.png|babcccf5-8aa8-4f20-9b89-c7b59c51bac0.png|fc9843b0-14ef-4d76-8876-07732c0f5554.jpg	Brother Kougyou
+hydlide 3 the space memories special version		36d026dd-26f6-44f4-871e-171b2d2bf1a5.png	6b332ae2-aadf-4a58-a262-b13e7392caab.png|babcccf5-8aa8-4f20-9b89-c7b59c51bac0.png|fc9843b0-14ef-4d76-8876-07732c0f5554.jpg	Brother Kougyou
 hydlide ii shine of darkness	r2_4261ec9e-1440-49fb-b883-eecc99a67746.png	48fb05a8-698c-472f-9b56-a9ffb65669b5.png	3b863ae7-101f-45d5-b8ac-bcb3401954b8.png|a3bfd5c6-85bc-442d-94fc-9873f8222d25.png	Yokoshiba Soft
 iinoyama no oishii		33399cdf-baa2-4af6-927a-81aed3a98a18.png	536c8626-7e2d-4d1c-b090-7ed5f2fd4ed9.png|55337150-ad51-4ee8-9396-531667b882dd.png	Toukyou Kogei Daigaku Programming Kenkyuukai
 ika blade		0fb1528a-a59d-4fb7-9fe0-8e6497f48bb7.png	541f404a-b6f7-481a-8832-1978d437a8cf.png|b6c5f34b-fd55-4ccc-93f5-d4bdf5d3fb29.png	Yax
 ikkaku toushi cecil		02bf7031-d313-46fb-b27c-4014c4cbfd6f.png	1fdcab59-5568-481a-ac2b-5537f48b6592.png|6a9ff332-e7b0-4d3e-a96b-9048dba42461.png	T&H Projects
 illumina		8bb3dbd0-a627-4a49-8ddc-02ff59e9804e.png	079c0662-e22a-461c-a696-d334db12ad07.png|9188a326-d8dd-4333-9097-0b66e1c9c934.png	FairyTale
 illumination laser			a3ee9440-1a33-499b-9503-2c8c556e2f1d.png	
+illusion city		8b7c2ed5-2aa0-4bbe-aa7f-35649e9a0f4a.png	521ee038-1cb7-4ed7-bd03-eaff7926b6c3.png|edd853e1-be2f-4cac-aa6d-7ab9fdb8fc60.png	TAKERU
 illusion city gen ei toshi		8b7c2ed5-2aa0-4bbe-aa7f-35649e9a0f4a.png	521ee038-1cb7-4ed7-bd03-eaff7926b6c3.png|edd853e1-be2f-4cac-aa6d-7ab9fdb8fc60.png	TAKERU
 image		824f3931-7517-4066-b6d0-17e641e1eb31.png	86d37152-8d62-40e0-ab8b-f14dde1f86a8.png	Software House Parsley
 image fight	r2_5a802183-a692-4564-8d59-634318dd36b4.jpg	r2_a32f4ee7-9ab3-40a6-a9f1-8a6fee8b4ab0.png	5a24c834-1a19-4a7b-b88b-5b352370993b.png|d0f5d529-62fb-49cc-b64b-2b6533706a64.png	Irem
@@ -629,6 +654,7 @@ kaerimichi wa kiken ga ippai			a502ec00-86cb-4937-b34d-51d5b0fafa1b.png	D.O.
 kaisen game daa			b49cf0ad-2bf6-4381-8814-9b2b385d2708.png|fa58ae9e-04a9-4680-b889-da3b9bf1d852.png	Project Team Interrupt
 kaizoku		252fc503-6320-4727-8d81-3b13b2a3f2bb.png	3fa96ea9-d30c-4bc1-8aa6-8e41aa4d3285.png|b50fb484-10bb-426d-ae55-ff3ebc1852f8.png	ORB
 karei naru jinsei mina san no okage desu		fc05d33b-d2a1-47c1-8f03-3d194d5ca997.png	da1fdff1-309e-4081-a5d3-b72c838594bb.png	FairyTale
+karei naru jinsei minasan no okage desu		fc05d33b-d2a1-47c1-8f03-3d194d5ca997.png	da1fdff1-309e-4081-a5d3-b72c838594bb.png	FairyTale
 kareinaru jinsei mina san no okage desu		fc05d33b-d2a1-47c1-8f03-3d194d5ca997.png	da1fdff1-309e-4081-a5d3-b72c838594bb.png	FairyTale
 karou densetsu		cc7ba0c1-9906-4ece-b683-03c9413efc3c.png	1bf5c2e2-4424-4081-aec3-c0a530f0c080.png|ff64cc66-389e-423e-986e-b238044cdf37.png	DCS
 karou densetsu honban		67666295-2a54-4214-a769-b198a222ebaa.png	2fe5e120-46b1-42b4-b7ac-f2c292489b9b.png	DCS
@@ -655,10 +681,11 @@ king ou ii the kick master			5e5ed0c1-2ea5-429a-9589-5f2eb2bd61f0.png|ded25455-3
 kishikaisei taiho shichimauzo hyouka ban		2d799ce2-69a5-4b67-bf63-bb4c11b110e9.png	1eceb58c-d8b7-4cd8-8394-12e6269b00fc.png|c3e44b63-56c0-4349-a5e5-0113df5c37bd.png	Taam Phanrom
 kishikaisei taiho shichimauzo hyoukahan		2d799ce2-69a5-4b67-bf63-bb4c11b110e9.png	1eceb58c-d8b7-4cd8-8394-12e6269b00fc.png|c3e44b63-56c0-4349-a5e5-0113df5c37bd.png	Taam Phanrom
 kitahei 68k		r2_9fd39c38-cadf-4b22-b7ee-25eab17afe63.png	cb774e62-69aa-451f-aae0-782ed465b2eb.jpg|d58c2289-3afd-4527-b33d-007694773ecb.jpg	SPS
-kiwame			d00d5190-89f8-437e-8bb6-f842656401a4.png	LOG
+kiwame		c2d87889-7ad7-42ab-b109-0859f9eb81ed.png	d00d5190-89f8-437e-8bb6-f842656401a4.png	LOG
 klax	bf822ff1-ba2a-49cc-b388-a5488e105dfe.png	76b5a6fd-9a71-4b55-bfad-1f53231856d3.png	54c87d5c-70c5-48d3-af06-869ee44edb3a.png|9b7753ba-4bd2-41c3-baaa-1194529483cf.png	Hudson Soft
 knight arena			2406fc69-a136-49c8-9a60-714371bb3e8c.png|da3bbdfe-6777-4f11-a1ad-002ca2a69c23.png	Creation Team Xelf
 knight arms the hyblid framer		51f8bc6c-6811-4363-be3a-ffd177a56ce9.png	1f97b266-7322-43ea-ab81-0f37cb773bca.png|a6feeba3-0b9b-475e-b7d1-b72b820fa12d.png|c086ee6a-ca43-4e17-9536-c57d94716f54.png	Arsys Software
+knight arms the hybrid framer		51f8bc6c-6811-4363-be3a-ffd177a56ce9.png	1f97b266-7322-43ea-ab81-0f37cb773bca.png|a6feeba3-0b9b-475e-b7d1-b72b820fa12d.png|c086ee6a-ca43-4e17-9536-c57d94716f54.png	Arsys Software
 knights of xentar	d62181a0-8071-4355-9d0d-4277fe78da2b.png	ee9288c0-e152-44d4-b37a-ec7eacb16679.png	48e1d229-d300-4e62-8e05-a64225098203.png	elf
 kobe renai monogatari			e1f3d296-a684-4740-9d31-f85f6291dea8.png	Zainsoft
 kobishoujo noriko			47139657-6b4c-41c9-b91a-105b1703a44d.png|b20fd61d-2655-4828-a1e9-a53e9ffe2508.jpg	New System House Oh!
@@ -696,8 +723,8 @@ last batallion	5897da9d-8b9a-4f9e-b63b-08e2c32c1525.jpg	r2_463366bf-3dc4-4e48-91
 last battalion	5897da9d-8b9a-4f9e-b63b-08e2c32c1525.jpg	r2_463366bf-3dc4-4e48-9187-f6251739cc3f.png	9d89de42-3bcf-47c4-9580-76fb9bf437e8.png|d3c556c9-6fc4-46d5-9815-59184e4dd8b0.png	Sting
 last tempest		5b7a04ef-50cf-4672-86fb-8e0b375fd971.png	3a6c00de-5aea-45a2-92a4-8449311204a6.jpg|d8f60c72-0648-4dc7-9fb1-0881cba97062.jpg	Tea Planning
 laydock		22789aa3-f5d5-4a3e-a0f2-04a916a6f12d.png	08aec53d-e93e-4b00-ac30-a3ec5779cf24.png|8f21c116-d776-41d4-a7be-e5029d7f38ee.png	Hoshishiba Takayuki
-leading company	8f56dd99-af9c-41f6-8daa-95f96ea4f7c3.jpg		03263971-b707-480f-b191-d30a07a67465.png	Koei
-lemmings	6904294b-7736-492d-842a-a3883d6c657d.png		38c0dc9a-d570-483c-8daa-415bc7896008.png|f12bb91b-6835-421a-8892-217f1f3b6eda.png	Imagineer
+leading company	8f56dd99-af9c-41f6-8daa-95f96ea4f7c3.jpg	003a46d6-82ce-4067-8d4c-bda4a54bacca.png	03263971-b707-480f-b191-d30a07a67465.png	Koei
+lemmings	6904294b-7736-492d-842a-a3883d6c657d.png	ae372983-2474-4730-ab32-faf0f177a2ac.png	38c0dc9a-d570-483c-8daa-415bc7896008.png|f12bb91b-6835-421a-8892-217f1f3b6eda.png	Imagineer
 lenam sword of legend		7fcbec5d-2fb7-4e80-89bf-eb233f29b3f9.png	3e2a61b9-9af4-4920-8fa4-7ba420c6d0d3.jpg|d94b23d7-13a9-4022-97fb-46db4ee5c018.png|dec9f61a-0dab-4c8e-ade1-34c99a855b02.jpg	Hertz
 level point		3eb6ca14-dc7b-4ec2-acb0-7c3f46e65d36.png	5ea83d99-3f14-4840-865d-f0e0d993fdd9.png|91dc8160-3cbd-499a-9337-2d15966fe67a.png|d9915102-7df8-423b-aa22-28a1fa84507d.png	Erenvmvrcom
 lexus 2			195acd43-ef72-464b-8f41-c1bb0a5b67e5.png	SPC Soft
@@ -710,6 +737,7 @@ lime light			3f3a3d2d-ddaa-4808-9c10-c9dcb2a1f536.png|9f01dae3-102a-4d2b-9e74-14
 lipstick adventure		4047eff1-220f-411e-a8f9-c8b50bbefcb2.png	c394d49c-71de-4522-a537-1a8ec2b01824.png	FairyTale
 lipstick adventure 2		404aaa54-ca0e-4236-9a4d-037bc8ca0f43.png	79e23591-5928-4db9-b598-2f3b2bcf6bc5.jpg	Brother Kougyou
 lipstick adventure 3		bfda8984-9482-4f69-bf1b-679a345c665a.png	32d3b81f-f418-4848-880c-0f95e117e701.png	IDES
+lipstick adventure ii		404aaa54-ca0e-4236-9a4d-037bc8ca0f43.png	79e23591-5928-4db9-b598-2f3b2bcf6bc5.jpg	Brother Kougyou
 little chinese		f253bd50-7ac5-4b57-adf3-33dc482cb3c3.png	4ee49e9d-d2c1-450a-8408-cbce2b5c3c7d.png|8e3b8094-e522-4bd2-b077-24cae45787cf.png	Takeboo
 little chinese dash		e5965c49-da9c-422e-a50e-c8b7a2886dc3.png	35a010dc-8fe3-4057-8cda-f5e8fa734468.png|bbb766af-4583-4cac-88d0-1552c2864948.png	Takeboo
 little chinese final edition		faed17f9-083f-42c7-93eb-51178cb0d443.png	9393cf55-1254-4169-b091-342d01574e12.png|aa00e40c-b30e-4be7-bd9c-064852b6fa22.png	Takeboo
@@ -719,11 +747,12 @@ lode runner	22eb79fe-b57e-4453-aa87-d517db3fdbb6.png	e4e9345b-69e4-4154-aaba-a68
 lodoss t senki fukujinzuke			295172bb-ce82-4e48-a2ff-eddd5f2bef60.png	Brother Kougyou
 lodoss t senki haiiro no majo		c0e758ef-d6bd-44d2-9fc6-2e008a573a58.png	045c752b-0e8d-4507-9534-6a359a81bed8.png|1f601739-e9be-49cc-b2ae-019dd54b3f4c.png|3b3f9c38-3b10-440b-a36a-a8e1f8efa6ed.png	Humming Bird Soft
 lodoss t senki ii goshiki no maryuu		d28a7be5-03ee-4830-b24e-a8b7a5768f79.png	3495c125-73b6-44e7-b582-f20be66ca9d8.png|57f5e1a1-6457-495b-bc92-fbda72aa5442.png|ca46be95-22c9-47ee-be4c-fdf06d1b7c13.png	Humming Bird Soft
+lodoss tou senki		r2_c2bb40c6-1818-43f6-889f-782b2f91623c.png		
 lodoss tou senki fukujindzuke			295172bb-ce82-4e48-a2ff-eddd5f2bef60.png	Brother Kougyou
 lodoss tou senki haiiro no majo		c0e758ef-d6bd-44d2-9fc6-2e008a573a58.png	045c752b-0e8d-4507-9534-6a359a81bed8.png|1f601739-e9be-49cc-b2ae-019dd54b3f4c.png|3b3f9c38-3b10-440b-a36a-a8e1f8efa6ed.png	Humming Bird Soft
 lodoss tou senki ii goshiki no maryuu		d28a7be5-03ee-4830-b24e-a8b7a5768f79.png	3495c125-73b6-44e7-b582-f20be66ca9d8.png|57f5e1a1-6457-495b-bc92-fbda72aa5442.png|ca46be95-22c9-47ee-be4c-fdf06d1b7c13.png	Humming Bird Soft
 loop eraser		7458fd0e-756c-448f-a2d6-d77b451cdb19.png	962f5065-22f9-4e00-a5e8-94d8c40650a2.png|f1f10a92-9aba-426d-b455-9a394a10d289.png	Nihon Computer Club Renmei
-loopz	r2_98497705-8436-4ea8-964e-b7b574417331.jpg		2d83f870-0390-4c41-936b-8c524bef215d.png|3c8e1ea0-bd03-4c9f-bf20-053a5135488d.png|e86a3670-bf3c-4939-b237-f6cde548cb52.png	Brøderbund Japan
+loopz	r2_98497705-8436-4ea8-964e-b7b574417331.jpg	a440356b-92ae-4777-bd4a-cb106a255562.png	2d83f870-0390-4c41-936b-8c524bef215d.png|3c8e1ea0-bd03-4c9f-bf20-053a5135488d.png|e86a3670-bf3c-4939-b237-f6cde548cb52.png	Brøderbund Japan
 lords of the rising sun		15b2ad81-1d2d-40e3-94b0-8b900fe1fe85.png	12a1dce0-8eb0-4a48-ae57-409ddd5a19e4.png|6fcfae91-d04c-4199-84d5-f9c7b55597fb.png|7dfced16-5f64-45bb-8308-601a81e1e11c.png	Victor Interactive Software
 lot lot lot		38f1e572-60e4-4f96-8c1c-4298384fcdf7.png	5c4e4aeb-9c1f-4789-9ac4-60a37a4824da.png|e5a9db7a-5029-4b45-8287-ed41f4a191c2.png	Nakatani Shuuyou
 love story in kobe			e1f3d296-a684-4740-9d31-f85f6291dea8.png	Zainsoft
@@ -794,6 +823,7 @@ mayumi		24e65e0a-bece-4b6c-8f90-6ed733a9faa7.png	5b68f788-95b7-4f33-96c6-c4683ea
 mcha		b0be81c7-bb7f-4f25-84ec-e2ace12688e1.png	2ac11104-3fb2-44e9-9d76-7d535174a980.png|e8b9d6f0-8a5a-450e-b422-55a16bc7cd5f.png	FNeW
 mechwarrior		e1a996dd-1a85-469b-8b16-359599ba447a.png	216cc822-b929-4449-96aa-f80117481fcd.png|4117ded2-a46b-403e-abc0-d1c56c7f1fce.png|b726dbf0-b859-473e-96ea-1dc2dadcf258.png	Cross Media Soft
 mega lo mania	a5e88206-9b10-4d49-aff6-b56a7101786b.jpg	26c4aed1-c39d-4130-9c34-c5c89eccd29c.png	295221b6-3cc2-4c96-b809-68477611078e.png	Imagineer
+megalomania	a5e88206-9b10-4d49-aff6-b56a7101786b.jpg	26c4aed1-c39d-4130-9c34-c5c89eccd29c.png	295221b6-3cc2-4c96-b809-68477611078e.png	Imagineer
 megami de pon		286bc6b9-a244-4c38-9abb-0a5e014b5378.png	14abc1a6-54c3-48b0-ae93-470992a74a9c.png|3cf0b505-1dc2-4ec3-955f-6f417a78fbc2.png	DCS
 memory broken		1f36bb70-ef7d-4f5e-9c56-79828808096c.png	974bfade-e87a-47b2-960c-bf628c121026.png|db798b90-735d-4988-9560-4619cbbd7f80.png	Fukuiinchou
 mercury the prime master		dba7767e-bf96-406e-b368-3c3d00c01664.png	6b502949-387b-4349-a331-2c97329a44cc.png|d385067a-3537-4766-9cc7-9889bd9cfe05.png	Maxima
@@ -831,10 +861,10 @@ mobile suit gundam classic operation		42c375c4-e26d-426b-b662-ec648140de4e.png	e
 mogura attacker		66fa1786-6ea9-4278-870a-e4949d13dd1d.png	11988d41-ed05-4874-a003-ce7be87204f3.png|625b222b-dcc6-42bd-9301-d17cc8186338.png	Project Makkusu
 mokona in space		738f286e-410f-4382-9c32-2a05025eda2a.png	01671ad7-2656-4c6d-84a8-1b7a9983cdbb.png|faf8d583-680b-4c99-8a0b-410fc21e9496.png	68 Bank
 molo q		3e3478a6-3229-47ab-8079-e9d754333077.png	4875091e-c4ed-4512-ab6a-d3efc6d593e0.png|e1d4293a-56ae-4d83-ac45-af628ce23c5f.png	Login Soft
-momotar densetsu			547a196b-1378-4ebb-ab3c-2c48c137dd0c.png|94d7647f-b42d-4069-9347-43beb172e3d2.png|e765feb0-ac70-48d8-8a0a-c7dc1b7fef38.png	Hudson Soft
+momotar densetsu		r2_ed0963bc-5079-4b1c-b3d4-e45de019c1a5.png	547a196b-1378-4ebb-ab3c-2c48c137dd0c.png|94d7647f-b42d-4069-9347-43beb172e3d2.png|e765feb0-ac70-48d8-8a0a-c7dc1b7fef38.png	Hudson Soft
 momotaro ii ohime sama ga ippai			cb472931-da8b-4b0f-b924-75024bc8ebdf.png|ee266c99-2bc0-4499-96cb-7345338a5d9f.png	Todo2
-momotarou densetsu			547a196b-1378-4ebb-ab3c-2c48c137dd0c.png|94d7647f-b42d-4069-9347-43beb172e3d2.png|e765feb0-ac70-48d8-8a0a-c7dc1b7fef38.png	Hudson Soft
-momotarou densetsu peach boy legend			547a196b-1378-4ebb-ab3c-2c48c137dd0c.png|94d7647f-b42d-4069-9347-43beb172e3d2.png|e765feb0-ac70-48d8-8a0a-c7dc1b7fef38.png	Hudson Soft
+momotarou densetsu		r2_ed0963bc-5079-4b1c-b3d4-e45de019c1a5.png	547a196b-1378-4ebb-ab3c-2c48c137dd0c.png|94d7647f-b42d-4069-9347-43beb172e3d2.png|e765feb0-ac70-48d8-8a0a-c7dc1b7fef38.png	Hudson Soft
+momotarou densetsu peach boy legend		r2_ed0963bc-5079-4b1c-b3d4-e45de019c1a5.png	547a196b-1378-4ebb-ab3c-2c48c137dd0c.png|94d7647f-b42d-4069-9347-43beb172e3d2.png|e765feb0-ac70-48d8-8a0a-c7dc1b7fef38.png	Hudson Soft
 momotarou ii ohimesama ga ippai			cb472931-da8b-4b0f-b924-75024bc8ebdf.png|ee266c99-2bc0-4499-96cb-7345338a5d9f.png	Todo2
 mon mon shinkei suijaku			af6eb594-47d8-4c4e-99a5-f31acfccae66.png	Todo2
 mon mon shinkei suijaku 2			d311fc63-6bf6-4aa0-b5c1-04f976d8cd9d.png	Todo2
@@ -844,17 +874,19 @@ mon mon shinkei suijaku ex v1 00			b0dbb59a-db62-43d5-a2f1-aaccaf34d003.png	Todo
 monster panic		81e502ff-7835-4053-9c8a-70c64088ff93.png	4680c7fb-f850-47f1-a490-4cfde587ede3.png	IT\SPS-Net
 moon cresta and terra cresta	8850a322-af37-4405-83f7-9e3139a4885a.png	b2671ef5-860b-4b5d-9e5d-f8000e041f88.png	17b2d5dc-b946-4443-97c0-2aa434ca23fd.jpg|09a6902f-ea1c-4cf4-a0aa-c0f73e950bf8.png|507f13b6-51e7-474b-b51e-befee16f3d92.png	Micomsoft
 moon crystal		e71aba30-0dc1-49f6-bfd5-f265dd89c42c.png	8ecac4b2-04e2-4a11-87f2-5746bb12f925.png|cd52d602-ae49-4ad2-a600-2091c0510699.png	Orange House
+moon light chan rin shan		1644eb1e-452f-4cee-970a-705ece82a639.png	94c968dc-702c-416f-a134-4a33fb2e667a.png	D.O.
 moonlight chan rin shan		1644eb1e-452f-4cee-970a-705ece82a639.png	94c968dc-702c-416f-a134-4a33fb2e667a.png	D.O.
 moonlight chan rinshan		1644eb1e-452f-4cee-970a-705ece82a639.png	94c968dc-702c-416f-a134-4a33fb2e667a.png	D.O.
-morita shogi ii			4094992b-1f47-485a-bf14-344341105afe.png	Enix
-morita shougi ii			4094992b-1f47-485a-bf14-344341105afe.png	Enix
+moria		r2_675190a0-c8a8-4070-b291-87d0c2dbd7be.png		
+morita shogi ii		da1f2a20-9b19-401c-96ed-69d5f3d160ae.png	4094992b-1f47-485a-bf14-344341105afe.png	Enix
+morita shougi ii		da1f2a20-9b19-401c-96ed-69d5f3d160ae.png	4094992b-1f47-485a-bf14-344341105afe.png	Enix
 moritan othello			61090d2d-1689-490d-ac94-210c588b3cf0.png|a5a3dac9-fc04-484b-ad4c-b0ff2eb760cd.png	Morita Kazurou
 moritan othello v6 1			61090d2d-1689-490d-ac94-210c588b3cf0.png|a5a3dac9-fc04-484b-ad4c-b0ff2eb760cd.png	Morita Kazurou
 motos		r2_97e44633-6504-4c49-997a-21e58ab26365.png	43daaea9-dad8-4206-9f5c-58d82527e118.png|6aef19ec-bf5e-4df1-a0b3-19ea67b0cf4f.png	Micomsoft
 mugen senshi valis ii	001a21ed-cd3b-4816-8543-3242801f06c3.jpg	7eb838df-07cf-4fd1-94c8-0030037e40f4.png	8c48e310-53ee-46ce-9de8-4ad6da88e2b5.png|aa3541a7-8b5e-4395-afb0-7216a1e67956.png|b5b27f20-b37b-4333-b172-defb6d06687b.png	Telenet Japan
 murder club dx		455671bb-d621-4bfb-b871-1be08fd8e524.png	24dffbf7-9e81-4aa5-98e2-1217601cb89e.png|8c838942-c165-46c9-a5cb-79fedcaf583b.png	Riverhill Soft
-mutant fighters			03d31942-0469-44d8-8442-3c464a9b3e81.jpg|c824320c-cdc2-4399-8188-14b19fe575ba.jpg	SPS
-mutant fighters death brade	82e4e1fc-fe83-468d-b22f-0b5f386b6bb7.png		03d31942-0469-44d8-8442-3c464a9b3e81.jpg|c824320c-cdc2-4399-8188-14b19fe575ba.jpg	SPS
+mutant fighters		r2_bb3fe836-e1e4-41f8-9ec0-55146351ec33.png	03d31942-0469-44d8-8442-3c464a9b3e81.jpg|c824320c-cdc2-4399-8188-14b19fe575ba.jpg	SPS
+mutant fighters death brade	82e4e1fc-fe83-468d-b22f-0b5f386b6bb7.png	r2_bb3fe836-e1e4-41f8-9ec0-55146351ec33.png	03d31942-0469-44d8-8442-3c464a9b3e81.jpg|c824320c-cdc2-4399-8188-14b19fe575ba.jpg	SPS
 my eyes		fd989595-1cba-40f9-83d5-25da123f8f2b.png	4c57c2ae-cde3-43d2-ad48-df023f361918.png	Birdy Soft
 mystery house		976ab7ff-60a4-4c49-883b-a88fa21de71e.png	51122dd0-2eaa-4f4b-bc77-9c8b640b3c54.png	Imai Takashi
 nagakute amai yoru twilight zone iii		e3d2237e-9c9a-4b66-b61f-ae3d10f07811.png	0025e446-73bd-4301-9d78-6129d6481a22.png|d7616906-6198-46da-822f-3ec45f327c4c.png	Great
@@ -883,7 +915,7 @@ nervous black jack		a4475278-fd59-4c70-9120-f56b8f6a3764.png	2f14690d-9b3b-4635-
 neural gear		39de55a1-4c28-4164-a373-fb0e65607a01.png	578dfb28-be6d-429c-bf2e-9ee234e9bfe4.png|eea3c3a1-dae4-4838-a84f-155482de8862.png	Cross Media Soft
 new 3d golf simulation harukanaru augusta	35b00699-e5d9-4c9c-93dc-f0c748e9a1ef.png	ff8e1e1c-09b9-445c-a660-549c382067d2.png	36ec5c5e-276d-4588-89c7-ed3c54529cb8.png	T&E Soft
 new bokosuka wars		2e9b0bbf-14b4-4847-8762-c17db1ec0114.png	899592c2-b01b-4366-b09e-7b265b93b045.png|cee1cd2b-c8d6-4725-b5ad-e0a9e87ed199.png	Salt
-new horizons	6588c30a-706c-40c6-9d68-0ba20c1e6149.jpg		18afe245-1bdd-466f-85ad-fd5f2756e2f2.png|c645e451-d25a-4f55-95f5-59f7b7058bd2.png|e8dcd052-c9b1-46a5-b7e5-1b9cfb20c665.png	Koei
+new horizons	6588c30a-706c-40c6-9d68-0ba20c1e6149.jpg	6f081ca6-9498-4c71-a74b-bff60f59e978.png	18afe245-1bdd-466f-85ad-fd5f2756e2f2.png|c645e451-d25a-4f55-95f5-59f7b7058bd2.png|e8dcd052-c9b1-46a5-b7e5-1b9cfb20c665.png	Koei
 new zealand story	66e94f82-c04d-4910-b32a-da84eac07804.jpg	aaf1e5c3-3a64-4114-b32b-3b2a0aa5868b.png		Sharp
 newzealand story	66e94f82-c04d-4910-b32a-da84eac07804.jpg	aaf1e5c3-3a64-4114-b32b-3b2a0aa5868b.png		Sharp
 nicoll		56b3e5df-ae54-4937-a2e3-8f14766e33c4.png	2f26cd69-f6f6-4fb6-9c5a-7ae4e9432d8a.png|3612f7b5-93d5-45dd-bc8f-898598674c59.png	New System House Oh!
@@ -897,13 +929,14 @@ noah			cf398df4-957c-499d-9d8b-3329c6cd3b3b.png	M.N.M Software
 noble mind			50cd1ffa-0809-48a2-883d-ce60736672c1.png|58c805bf-18d5-4c79-98e4-b8629f54cfc8.png|b40bf3bc-0c7b-43fd-af72-9dcc5bc492a1.png	Brother Kougyou
 nobunaga no yab ha den			441dc67e-2493-4777-8aaa-c189867105f0.png|4649b89c-967c-4910-ab44-0e1468eb0b92.png|6a2353df-aecf-4b98-8453-cffaad2c4e6d.png	Koei
 nobunaga no yab sengoku gun y den		r2_ad5e2777-673e-4651-badb-41071ac3ab32.png	0c5a0a2e-0506-443a-a264-152c684381ae.png|8663707a-528d-4b17-9da1-2842ecebc235.jpg|d4e4583a-a3ea-4da0-bed1-b707e4e42668.jpg	Koei
-nobunaga no yab zenkoku ban			2c244a7d-e370-4385-b105-25d5867f7e1a.jpg|5a44f51f-4e01-466e-b77e-af6163f94192.jpg	Koei
+nobunaga no yab zenkoku ban		669c22c8-e0bc-48db-ad1d-4cb543413fa6.png	2c244a7d-e370-4385-b105-25d5867f7e1a.jpg|5a44f51f-4e01-466e-b77e-af6163f94192.jpg	Koei
+nobunaga no yabou		1e0ec847-ca2b-411f-a017-c04ab5c30ba4.png		
 nobunaga no yabou bushou fuuunroku		6890e7d5-e40f-4d31-9780-b4fecfc31b5d.png	969bf9d4-9181-4f33-8677-c7ed9d2d3615.png|9f378aa8-7862-4362-8daa-980096eafe23.png|e6607da3-4964-4860-9a23-c3a447924c29.png	Koei
 nobunaga no yabou hanouden			441dc67e-2493-4777-8aaa-c189867105f0.png|4649b89c-967c-4910-ab44-0e1468eb0b92.png|6a2353df-aecf-4b98-8453-cffaad2c4e6d.png	Koei
 nobunaga no yabou sengoku gunyuuden		r2_ad5e2777-673e-4651-badb-41071ac3ab32.png	0c5a0a2e-0506-443a-a264-152c684381ae.png|8663707a-528d-4b17-9da1-2842ecebc235.jpg|d4e4583a-a3ea-4da0-bed1-b707e4e42668.jpg	Koei
-nobunaga no yabou zenkokuban			2c244a7d-e370-4385-b105-25d5867f7e1a.jpg|5a44f51f-4e01-466e-b77e-af6163f94192.jpg	Koei
-nobunaga no yabou zenkokuhan			2c244a7d-e370-4385-b105-25d5867f7e1a.jpg|5a44f51f-4e01-466e-b77e-af6163f94192.jpg	Koei
-nobunaga s ambition	d6117fe5-fa19-43dd-aa36-cd8f967dc058.jpg		2c244a7d-e370-4385-b105-25d5867f7e1a.jpg|5a44f51f-4e01-466e-b77e-af6163f94192.jpg	Koei
+nobunaga no yabou zenkokuban		669c22c8-e0bc-48db-ad1d-4cb543413fa6.png	2c244a7d-e370-4385-b105-25d5867f7e1a.jpg|5a44f51f-4e01-466e-b77e-af6163f94192.jpg	Koei
+nobunaga no yabou zenkokuhan		669c22c8-e0bc-48db-ad1d-4cb543413fa6.png	2c244a7d-e370-4385-b105-25d5867f7e1a.jpg|5a44f51f-4e01-466e-b77e-af6163f94192.jpg	Koei
+nobunaga s ambition	d6117fe5-fa19-43dd-aa36-cd8f967dc058.jpg	669c22c8-e0bc-48db-ad1d-4cb543413fa6.png	2c244a7d-e370-4385-b105-25d5867f7e1a.jpg|5a44f51f-4e01-466e-b77e-af6163f94192.jpg	Koei
 nobunaga s ambition ii		r2_ad5e2777-673e-4651-badb-41071ac3ab32.png	0c5a0a2e-0506-443a-a264-152c684381ae.png|8663707a-528d-4b17-9da1-2842ecebc235.jpg|d4e4583a-a3ea-4da0-bed1-b707e4e42668.jpg	Koei
 nobunaga s ambition lord of darkness	7208238d-1f10-494e-b5bf-1bf1dc5458ec.png	6890e7d5-e40f-4d31-9780-b4fecfc31b5d.png	969bf9d4-9181-4f33-8677-c7ed9d2d3615.png|9f378aa8-7862-4362-8daa-980096eafe23.png|e6607da3-4964-4860-9a23-c3a447924c29.png	Koei
 nobunaga s ambition record of generals in turbulent times		6890e7d5-e40f-4d31-9780-b4fecfc31b5d.png	969bf9d4-9181-4f33-8677-c7ed9d2d3615.png|9f378aa8-7862-4362-8daa-980096eafe23.png|e6607da3-4964-4860-9a23-c3a447924c29.png	Koei
@@ -925,6 +958,7 @@ original games			7a989ccf-3848-4bb4-9909-4c1289273055.png	Tau Software
 otaku dama		e795b41b-af01-4462-8a9b-12166a7f1c24.png	fa4f0117-30fe-43cc-a0ea-8ffaef9290df.png|77f713f8-2ea5-4eec-844c-9aa8a81fb6bf.png	Mitsuky
 otoko dama		e795b41b-af01-4462-8a9b-12166a7f1c24.png	fa4f0117-30fe-43cc-a0ea-8ffaef9290df.png|77f713f8-2ea5-4eec-844c-9aa8a81fb6bf.png	Mitsuky
 ougon no buta		957f868c-637a-4b80-ae76-39dd74476ad7.png	72a2bd4f-9055-42f8-8870-e93d36f94b32.png|cd335ce7-151b-439e-8b87-9b58b0a7a8ca.png	Shoujo
+ougon no rashinban		f74bc9d3-c2e8-401a-ac75-e557e011d3e4.png	74265906-dc92-4f5d-b355-2967f5069aaf.png	Riverhill Soft
 ougon no rashinban shouyou maru san francisco kouro satsujin jiken		f74bc9d3-c2e8-401a-ac75-e557e011d3e4.png	74265906-dc92-4f5d-b355-2967f5069aaf.png	Riverhill Soft
 overtake		7a6c83da-986f-42eb-ae0a-1bf5b5a97452.png	d120e5fe-3c6d-49b7-b905-a9c119bc4e03.png	Zoom
 p t o pacific theater of operations	7f913a9e-f020-442d-9404-d9f1d35f8b4a.png	674f221f-324c-4d28-aed4-1c8d2f06f0e3.png	410757d0-c3dc-462d-97a5-e712193b8fdf.png|73b5ce4d-486b-4354-9aa5-0473b66f34d4.png|d81ad472-9e9d-4dd4-93e7-c6d447cd0380.png	Koei
@@ -951,10 +985,12 @@ pensan cd		af553e13-996c-482c-b5cf-b35b932679ed.png	57b023e5-a92e-4251-a13b-241f
 pentaris		57dc7426-2ec5-458d-9102-a27825127bb2.png	02996c84-0aea-4d23-98fe-cce6774d406b.png|085dfe37-77fb-4e51-9abc-0801d005c0e5.png	Phoenix
 phalanx		r2_5eba47de-c8f1-41c7-8820-4cea7706fed7.png	c01c5af8-7ef0-4ad8-b2ca-d2592e70f469.png|ee97491f-70bd-4aec-bd82-e99d0fa227e4.png	Zoom
 phalanx the enforce fighter a 144	489db994-3b0f-44f7-8f7d-05b0c9189f0f.png	r2_5eba47de-c8f1-41c7-8820-4cea7706fed7.png	c01c5af8-7ef0-4ad8-b2ca-d2592e70f469.png|ee97491f-70bd-4aec-bd82-e99d0fa227e4.png	Zoom
-phantasie iii the wrath of nikademus			0d3a9b45-8699-4ac1-bc45-249589b675f2.png|62cd34dd-eb85-4ea7-9c35-97b203def095.png	StarCraft
+phantasie iii the wrath of nikademus		47f77cb4-7fff-4d1e-9f87-a05df844a910.png	0d3a9b45-8699-4ac1-bc45-249589b675f2.png|62cd34dd-eb85-4ea7-9c35-97b203def095.png	StarCraft
+phantasie iv		34f68f3e-cff3-448a-b4b0-8e102727c1ef.png	3a872324-6942-4fc2-9863-b024ef212261.png	StarCraft
 phantasie iv the birth of heroes		34f68f3e-cff3-448a-b4b0-8e102727c1ef.png	3a872324-6942-4fc2-9863-b024ef212261.png	StarCraft
 pias		3c26ed37-0be1-4409-be50-55eed9517e6b.png	c27c5d23-86e6-4aa0-ab42-ee092f69a56c.png	Birdy Soft
 pias biki sakareta seishun		3c26ed37-0be1-4409-be50-55eed9517e6b.png	c27c5d23-86e6-4aa0-ab42-ee092f69a56c.png	Birdy Soft
+pinball		a0bb024f-e69d-4019-864c-729ba851a63b.png		
 pinball pinball		r2_0c765dc6-2465-467e-913a-399941caa73d.png	98c23a27-4f87-4687-8edf-454926b0b1b0.png	Nippon Softech
 pinky ponky 2 twilight games		495e9212-ff9e-4894-8a69-b6ec94c6629c.png	f3460bfa-9ad6-4cad-b95b-83215ad2723c.png	elf
 pinky ponky 3 battle lover		b2874dfe-5784-49ef-b35a-789e8e096986.png	5b512de2-00f6-4b80-b169-cb21bb07705e.png	elf
@@ -968,7 +1004,7 @@ pinky ponky dai 3 shuu battle lovers		b2874dfe-5784-49ef-b35a-789e8e096986.png	5
 pinky ponky part 1		fbdc5291-23dd-4346-b5ed-9eed5325c508.png	621ce57c-e1f9-4479-8f7f-b6103b7dfd32.png	elf
 pinky ponky part 2		495e9212-ff9e-4894-8a69-b6ec94c6629c.png	f3460bfa-9ad6-4cad-b95b-83215ad2723c.png	elf
 pinky ponky part 3		b2874dfe-5784-49ef-b35a-789e8e096986.png	5b512de2-00f6-4b80-b169-cb21bb07705e.png	elf
-pipe dream	0d73883c-6e28-4dbf-b69e-bca13df133cb.jpg		0a8bdbc0-ccbf-4bf1-bf76-69728ccd7894.png|49ae4208-2057-47e4-afdb-87aedd1d532b.png	Bullet-Proof Software
+pipe dream	0d73883c-6e28-4dbf-b69e-bca13df133cb.jpg	r2_fe200fd7-4a44-455a-ab63-2252aa9b5200.png	0a8bdbc0-ccbf-4bf1-bf76-69728ccd7894.png|49ae4208-2057-47e4-afdb-87aedd1d532b.png	Bullet-Proof Software
 pipyan		563a2926-491d-4737-87cb-b1e87196eb38.png	23d560e0-a2f8-429f-818d-77b073ee65ee.png|c0a05922-5401-4f94-b7d4-9135ee3ab1ac.png	Brother Kougyou
 pitapat			7669aeb1-79cd-41fc-8804-1eb1a8898c87.jpg|922d69e6-9dbc-424c-81a6-ec664b515594.jpg	Victor Interactive Software
 pizza busters		c95069fd-5eed-427c-83da-b55a7690a5ba.png	07b4dc06-08fc-4848-87f2-5fcbef67286f.png|397b190a-52de-409b-81dc-b246f40a85a8.png	XYZ
@@ -979,8 +1015,10 @@ plesea		60708d1e-202a-4c46-a9fe-19a4cb44f449.png	41a5c2a5-18e3-48fa-9cc2-fd7b184
 poker sisters gold		4da416fc-83e8-4261-a827-f00fa3f30a75.png	5acf55d9-dbae-4294-b23f-6a54adce57e1.png|b5ffc262-f87d-4fe3-aafc-f942c2f5dcc2.png	MGR Software
 pole to win		129cd8d3-f8c1-442e-a051-0dc3e1302b81.png	f5b52201-e8a4-462f-9866-b14c3733373e.png	Mix
 ponyon		4301367f-11e2-4cc6-8c93-0734259b0deb.png	54f001db-a9eb-4306-a954-d948f3017cf1.png	Ponytail Soft
-populous	r2_c888d880-0871-4059-8169-e8f0afc42286.png		4c62f4ed-7266-44a9-9da6-915e7db97c9b.jpg	Imagineer
-populous ii trials of the olympian gods	1b10c83f-7b80-49cb-b545-c48ed3b523af.png		6d7b6663-c03d-40a7-b94b-cb49e2550b4e.jpg	Imagineer
+populous	r2_c888d880-0871-4059-8169-e8f0afc42286.png	81c5877c-a878-460e-8972-283551da1341.png	4c62f4ed-7266-44a9-9da6-915e7db97c9b.jpg	Imagineer
+populous ii	1b10c83f-7b80-49cb-b545-c48ed3b523af.png	7d3aa3bf-658d-4a96-a07d-1ddf76945085.png	6d7b6663-c03d-40a7-b94b-cb49e2550b4e.jpg	Imagineer
+populous ii trials of the olympian gods	1b10c83f-7b80-49cb-b545-c48ed3b523af.png	7d3aa3bf-658d-4a96-a07d-1ddf76945085.png	6d7b6663-c03d-40a7-b94b-cb49e2550b4e.jpg	Imagineer
+populous promised land		7547d5d4-d0b5-41e3-a454-c666ff918e84.png	22c762c2-c045-40a9-96dc-6c09ad3260d2.jpg	Imagineer
 populous the promised lands		7547d5d4-d0b5-41e3-a454-c666ff918e84.png	22c762c2-c045-40a9-96dc-6c09ad3260d2.jpg	Imagineer
 porolith		44fb0100-17f1-4dc9-bcd9-f87b338a97a5.png	7afadc4f-62b5-4710-bef8-8a7d17f3843b.png|841541f9-260e-4c3e-9d61-d0f59c6c09ae.png	Ko.mo.mo
 port tower monogatari		134de8d6-3334-4db7-8dc9-b36b88d64e28.png	057fa178-30bd-4edc-abf5-259d30796abe.png|3d1a104b-e8f0-4399-8ba2-21eae0c7dfac.png	Brings Onion Software
@@ -992,21 +1030,23 @@ powermonger	r2_be226d9b-1278-44aa-9af3-ddc2e3e0ba10.png	bff6b45a-4814-4a59-b463-
 poyo poyo		4d0b1b26-ddcd-4c53-8e19-d9dcf8a0536f.png	2c765db4-90c3-44ff-a49b-48e4a134a3f6.png|2f27d496-9dfe-4755-9981-18a7db16862c.png	Faarutoona
 premium		207f9ec2-cf53-4478-99fa-4e6af151df33.png	146239b3-075c-42b7-b75a-f03b6ff36e0b.png|efc2f085-9a37-4934-a1a6-6d702b56bb22.png	Silky's
 premium 2		f066c258-e3a8-41b5-aa5f-0b0b7538789c.png	756ad8ba-84b7-4598-861a-cea62eb84ad2.png	Silky's
+premium ii		f066c258-e3a8-41b5-aa5f-0b0b7538789c.png	756ad8ba-84b7-4598-861a-cea62eb84ad2.png	Silky's
 present 2			0b548c64-2f46-4e87-b4c0-943d5dff0672.png	Orange House
 pretty doll		87bf5bc2-80c8-4674-afc8-bf6dadae2a4f.png	b2f4ab52-703c-488e-b0cd-c1b7c19b44b5.png	New System House Oh!
 prince of persia	81470faa-7670-4524-809d-0e7840c6618d.jpg	6a957d6e-6eae-4105-ba0d-78d56a424c22.png	07e85653-4561-45b6-9dd2-add42377fc8a.png|34a94f22-cf82-417a-a9bf-41aeb8feebea.png	Brøderbund Japan
 princess ha street girl			c1ef58eb-0e1e-4c4d-a8d4-cabb376635bb.png	Zenryuutuu
+princess maker		e32ac9a1-8ef3-48d9-8392-d75420023c31.png		New Corporation
 princess wa street girl			c1ef58eb-0e1e-4c4d-a8d4-cabb376635bb.png	Zenryuutuu
 prism 68k			e1679b32-6d2d-4d31-a5bb-ae9edccbf545.png	Wolf Team
 pro soccer 68		148ca4d8-723a-4a0f-956e-6a644b9d1c6e.png	2f7cedd5-d9b9-4e5e-aaa0-3475b059467a.png|c250b936-2377-4536-862d-7e6239e5f61c.png	Imagineer
 pro student g		92f57704-479a-47f7-907c-2e4524141058.png	23e36ca3-26cf-45f2-ba5c-a279a6605535.png	Alice Soft
 pro tennis world court	1403fbef-9793-4b61-a047-36a6ba09c592.jpg	7bb17017-9778-40da-a5c5-aa56dcf8e09b.png	3c4dac58-f3d0-4877-ad3d-bc3926fca641.png	SPS
-pro yakkyuu world stadium			f79455ca-175e-4f90-b709-8b8a8aa62ddc.jpg	SPS
-pro yaky world stadium			f79455ca-175e-4f90-b709-8b8a8aa62ddc.jpg	SPS
+pro yakkyuu world stadium		28ac911d-d0aa-4c49-995a-f318a55cf54d.png	f79455ca-175e-4f90-b709-8b8a8aa62ddc.jpg	SPS
+pro yaky world stadium		28ac911d-d0aa-4c49-995a-f318a55cf54d.png	f79455ca-175e-4f90-b709-8b8a8aa62ddc.jpg	SPS
 production manager		dd4a96a3-7760-479e-ad3f-f0d05e0f7690.png	a47d7447-8662-4703-ae07-b7c295441cfb.png	Compac
-professional mahjong gok			95491d84-5c5d-431a-822f-8ed270c9b20f.png|cfb7708f-a3f0-4c2f-92d0-954eb856a6f5.png	ASCII
-professional mahjong gokuu			95491d84-5c5d-431a-822f-8ed270c9b20f.png|cfb7708f-a3f0-4c2f-92d0-954eb856a6f5.png	ASCII
-professional mahjongg gokuu			95491d84-5c5d-431a-822f-8ed270c9b20f.png|cfb7708f-a3f0-4c2f-92d0-954eb856a6f5.png	ASCII
+professional mahjong gok		42623f90-20c1-4607-b075-5aa49c7b331d.png	95491d84-5c5d-431a-822f-8ed270c9b20f.png|cfb7708f-a3f0-4c2f-92d0-954eb856a6f5.png	ASCII
+professional mahjong gokuu		42623f90-20c1-4607-b075-5aa49c7b331d.png	95491d84-5c5d-431a-822f-8ed270c9b20f.png|cfb7708f-a3f0-4c2f-92d0-954eb856a6f5.png	ASCII
+professional mahjongg gokuu		42623f90-20c1-4607-b075-5aa49c7b331d.png	95491d84-5c5d-431a-822f-8ed270c9b20f.png|cfb7708f-a3f0-4c2f-92d0-954eb856a6f5.png	ASCII
 profit		c2d60d77-5119-459e-91e9-865ce91cafb2.png	4f038361-695c-4534-9c17-4634c45072d1.png|9eb2c202-5d40-4a10-903b-2bbb239c608f.png|d8bdcde0-36d4-4c25-a460-64639eed927f.png	DSN-9
 project d h n vol 1			0a6357c0-de41-4127-ab15-0a8ccdc35bf4.png	D.H.N.
 prostitute maker		2fd39567-3268-4426-805d-2a82e71891e4.png	d6fe5e71-c570-4a2a-a32b-d836493f2323.png|13cc0563-56a7-47e9-a1c2-3c969196dbc1.png	T&H Projects
@@ -1015,12 +1055,14 @@ psycho harrier		3bfa8f14-fe52-4f83-a06f-bde384e06519.png	58d012d5-52ff-4ab7-8506
 psycho pigs uxb		bbb20546-6dd6-4f8b-a74a-78d83f03efb2.png	47888431-a58a-4811-bd8e-4f214832fc0d.png|88512781-ce97-4ff2-b769-b6eebf2ab27f.png|f43d509f-b47e-4236-a023-98fa49df6aea.png	Micomsoft
 puchi puchi pro 68k			1ae025ef-f407-4d7d-b059-71ae5d307802.png|4700d54e-8ac2-42e4-8387-d24e9a9c2dc9.png	Hazama Kuroo
 puchipuchi pro 68k			1ae025ef-f407-4d7d-b059-71ae5d307802.png|4700d54e-8ac2-42e4-8387-d24e9a9c2dc9.png	Hazama Kuroo
+punincess maker		e32ac9a1-8ef3-48d9-8392-d75420023c31.png		New Corporation
 puppet show part 1			b360b5bd-10b9-4129-960f-84c6d986fd09.png	Great
 push bon		babe362a-4ecb-4bdf-96dd-99c0136b3e47.png	0a984903-7639-4db0-8350-9eef02ac1d95.png|8ecc1d2c-f172-41f7-b763-f2c63758d9e2.png|d77be578-3d5e-410e-815c-061adb3c7788.png	
 puyo puyo	2ffa45eb-45b9-4ab9-bdd3-01853f8634ca.jpg	r2_608f152b-981e-4ea5-94ff-466ef7e88ee7.png	24ead109-6e2d-4bc9-9131-536673bc99bd.png|756855c9-fa64-4f19-9383-fd3ec2c6ed51.png	SPS
 puzznic	dc76fdb0-8b4e-4b33-ae71-570b658a15dd.jpg	5adb5bf9-3304-4c01-a2b7-812a69ea437d.png	70207e04-8e18-43de-a902-7e31398b29cd.png	Brøderbund Japan
 puzznick	dc76fdb0-8b4e-4b33-ae71-570b658a15dd.jpg	5adb5bf9-3304-4c01-a2b7-812a69ea437d.png	70207e04-8e18-43de-a902-7e31398b29cd.png	Brøderbund Japan
 q		3e3478a6-3229-47ab-8079-e9d754333077.png	4875091e-c4ed-4512-ab6a-d3efc6d593e0.png|e1d4293a-56ae-4d83-ac45-af628ce23c5f.png	Login Soft
+quarter staff the tomb of the setmoth		6d25d950-e92f-4a78-a302-58822f127959.png	700ebc3d-89ff-42d0-825e-7f4dfc64a0a4.png	StarCraft
 quarterstaff the tomb of setmoth		6d25d950-e92f-4a78-a302-58822f127959.png	700ebc3d-89ff-42d0-825e-7f4dfc64a0a4.png	StarCraft
 quarth	r2_930c7592-5e70-43f5-ad01-7844749e695e.png	63537550-6b73-4ab9-9b3d-df4647e0ad7f.png	8604aff4-d837-4c1f-bbed-e0af519328d0.png	Konami
 queen of duelists gaiden alpha		542361d1-8aa8-4131-9148-cbe5f7f24d37.png	732481d1-fd08-4d88-ba45-61f8e43951de.png|4de672af-a8ec-4e36-887c-86f1c0b28cc0.png	Xing Entertainment
@@ -1066,18 +1108,19 @@ reserve		f72a1a8c-6cda-4725-9e92-a2486555418b.png	00a1e183-e094-4cc8-91fc-ef364c
 return of ishtar		r2_0159d015-861d-43f5-a1e5-970b4c13ac60.png	b5613517-7311-497f-8a1e-1e26dd84ef5e.png	SPS
 return of ishtar ishtar no fukkatsu		r2_0159d015-861d-43f5-a1e5-970b4c13ac60.png	b5613517-7311-497f-8a1e-1e26dd84ef5e.png	SPS
 ring master i the shadow of filias		9f467a20-5dec-4700-b915-f316632af390.png	44989213-26fb-4989-967e-7a0ce1f96c8a.png|af2f3f91-f3e7-4725-8a9d-1153b9257175.png	Hobby Japan
+ring master ii		35f3b980-4743-45c6-b1f6-a57029827fe3.png	960878dd-b30c-44a4-b00d-d0603b3c7f06.png	Hobby Japan
 ring master ii forget you not evermore		35f3b980-4743-45c6-b1f6-a57029827fe3.png	960878dd-b30c-44a4-b00d-d0603b3c7f06.png	Hobby Japan
 ring master the shadow of filias		9f467a20-5dec-4700-b915-f316632af390.png	44989213-26fb-4989-967e-7a0ce1f96c8a.png|af2f3f91-f3e7-4725-8a9d-1153b9257175.png	Hobby Japan
 rinne tensei reversible game tanba		03e89cc8-817e-4e3f-a59d-e1674870fe86.png	5b089246-f923-464c-ac93-aa2ee95cf0d7.png	Micronet
 rinne tenshou reversible game tanba		03e89cc8-817e-4e3f-a59d-e1674870fe86.png	5b089246-f923-464c-ac93-aa2ee95cf0d7.png	Micronet
 rise of the phoenix	6de605b6-e75d-46e4-aeba-f7b3643b686c.png	2647f46e-f8c9-4369-bdfc-045f196cfcf9.png	3e437c23-1769-4c2e-8cb3-bea2f7bc33ab.png|b989a5cf-40d3-4719-b596-1ff2cf3e87cf.png|c23d2905-53cf-426d-bf3e-7b2c517a3d53.png	Koei
 rising sun		15b2ad81-1d2d-40e3-94b0-8b900fe1fe85.png	12a1dce0-8eb0-4a48-ae57-409ddd5a19e4.png|6fcfae91-d04c-4199-84d5-f9c7b55597fb.png|7dfced16-5f64-45bb-8308-601a81e1e11c.png	Victor Interactive Software
-river city ransom			6210904a-5860-43cd-93e1-87f3f82f7a51.png|f578530a-34b7-4bcd-92c5-2fef5692f687.jpg	Sharp
-road blaster	4df3c147-0a9d-4bc3-acee-b3522f733860.jpg		729f1081-78e9-48f7-ac73-60c45a18feb3.png|b62fd854-5974-4245-b2d2-cbb14bae7e5c.png	Jitensha Sōgyō
+river city ransom		7a0394b3-5319-4d5c-a6d9-1b6e2e887cd8.png	6210904a-5860-43cd-93e1-87f3f82f7a51.png|f578530a-34b7-4bcd-92c5-2fef5692f687.jpg	Sharp
+road blaster	4df3c147-0a9d-4bc3-acee-b3522f733860.jpg	63dbab55-79a4-402a-b6e5-1ff62b82f646.png	729f1081-78e9-48f7-ac73-60c45a18feb3.png|b62fd854-5974-4245-b2d2-cbb14bae7e5c.png	Jitensha Sōgyō
 robot construction r c		fe10d190-3c1a-4ef9-a254-00466eb1fa48.png	b85603ac-1844-49a2-8868-5c2ec5e6dba0.png|ea9d4586-058d-4109-8d13-7e8b3e7e9a4d.png	Electric Sheep
 rogue alliance			71a9e246-facc-426f-b2c2-d976366791d8.png|b40de315-f357-4f39-ab14-f3a6f724b38b.png|f3891926-aa26-41a2-81ae-f96350936cbe.png	Star Craft
 romance of the three kingdoms		a93f582a-4f8e-47cc-b147-f36daf491f73.png	3c1df329-d6b3-4d90-b7bf-9d17b03ef286.png|62f8862f-0f5d-4203-afb1-abd8776c1484.png	Koei
-romance of the three kingdoms ii	19a3fc87-a724-40e6-b40c-f1bbac0944c4.jpg		3c463fad-fb5b-4f62-ae5f-79ea5e311177.png|a935c38a-5a4a-489d-ae8e-e9cd2f1f1c6c.png	Koei
+romance of the three kingdoms ii	19a3fc87-a724-40e6-b40c-f1bbac0944c4.jpg	451a02e3-d065-4be4-960f-9a50443c045e.png	3c463fad-fb5b-4f62-ae5f-79ea5e311177.png|a935c38a-5a4a-489d-ae8e-e9cd2f1f1c6c.png	Koei
 romance of the three kingdoms iii dragon of destiny	76e598f9-6b6c-45fb-b05f-c148f7a2245f.jpg	ced5343c-8539-4bde-8484-752e1d3e1a71.png	395ffa95-0f73-4788-90ec-ae799049a6ff.png|6cbfe482-8f1b-479a-b97a-5cf87546e4df.png	Koei
 rotate		c1e288b8-ab27-4ddc-9eec-56db696497b6.png	14a37d49-a0f6-4f72-bf6c-930f626d947f.png|963084d7-2c32-4fd2-a763-7b9877ce2082.png	Annandule Project
 rouge manatsu no kuchibeni		7fd35e66-ec29-408a-82a6-9390f9090621.png	15fb4aae-8134-48b8-b9af-e3704d5322cb.png|8b20502c-3236-4767-980f-5a671eac7cbc.png	Birdy Soft
@@ -1085,11 +1128,12 @@ royal blood		8c04f0ff-c55f-43a6-b5a3-4eae7f787729.png	1402eecb-e068-410c-b798-33
 rune worth kokui no kik shi		r2_85cf9106-f3d1-4171-838b-ae6d5491c701.png	013290f7-5b95-4f5e-b4f0-dbf1f9a0dbcd.png|61776f69-e09c-46c5-9cc7-3ea71b18c895.png	T&E Soft
 rune worth kokui no kikoushi		r2_85cf9106-f3d1-4171-838b-ae6d5491c701.png	013290f7-5b95-4f5e-b4f0-dbf1f9a0dbcd.png|61776f69-e09c-46c5-9cc7-3ea71b18c895.png	T&E Soft
 rygar	r2_93a9c289-520f-495e-b0c8-c37534bb2b72.jpg	fe37d303-2965-42dc-82af-2225daf01599.png	1cc08652-f223-4949-ac84-904477a9b8d2.png|c24f6781-2139-4653-a98b-2110c62120e1.jpg	Micomsoft
-ryu kyu			285526a5-82ca-4ab1-b77a-39b9ce690c7f.png|887eb45c-d8fe-4ea8-b3dd-82bf7727bfc9.jpg	ASCII
+ryu kyu		c2a45967-db88-4e7a-b5b5-77f454b62d4e.png	285526a5-82ca-4ab1-b77a-39b9ce690c7f.png|887eb45c-d8fe-4ea8-b3dd-82bf7727bfc9.jpg	ASCII
 ryu naki no ryu yori		62de1042-f1dd-45a9-af75-6618ea6c2839.png	702a0173-8083-42db-808a-6e7d5c43a919.png|7f745765-a64c-409b-81c4-fbe146db4de6.png	Wolf Team
 ryu naki no ryuu yori		62de1042-f1dd-45a9-af75-6618ea6c2839.png	702a0173-8083-42db-808a-6e7d5c43a919.png|7f745765-a64c-409b-81c4-fbe146db4de6.png	Wolf Team
-ryukyu			285526a5-82ca-4ab1-b77a-39b9ce690c7f.png|887eb45c-d8fe-4ea8-b3dd-82bf7727bfc9.jpg	ASCII
-ryuukyuu			285526a5-82ca-4ab1-b77a-39b9ce690c7f.png|887eb45c-d8fe-4ea8-b3dd-82bf7727bfc9.jpg	ASCII
+ryukyu		c2a45967-db88-4e7a-b5b5-77f454b62d4e.png	285526a5-82ca-4ab1-b77a-39b9ce690c7f.png|887eb45c-d8fe-4ea8-b3dd-82bf7727bfc9.jpg	ASCII
+ryuu kyuu		c2a45967-db88-4e7a-b5b5-77f454b62d4e.png	285526a5-82ca-4ab1-b77a-39b9ce690c7f.png|887eb45c-d8fe-4ea8-b3dd-82bf7727bfc9.jpg	ASCII
+ryuukyuu		c2a45967-db88-4e7a-b5b5-77f454b62d4e.png	285526a5-82ca-4ab1-b77a-39b9ce690c7f.png|887eb45c-d8fe-4ea8-b3dd-82bf7727bfc9.jpg	ASCII
 s a r u m a n e of tetris		b5ddc6b9-0ee0-494d-99fa-0d289e374d82.png	0ed5df5e-a115-4cd7-9a96-2dc5e6579437.png	Pineapple
 sabao dama tonda		2d26f844-7405-4172-9f45-f1f88ca2ef22.png	7fc568ff-67e2-487a-a57a-b52d8d7da0eb.png|c628541d-bb56-4520-85a8-bf9d938c8402.png	Opt.1
 sabnack		e920eef4-b8ae-40b6-9f3b-0a835c643b27.png	0f8dc1eb-7999-48df-918f-2a0a943c668b.png	Kogado Studio
@@ -1098,12 +1142,13 @@ sailormoon chou card quiz game moon quiz		3518ddd8-e5bd-4c23-a24f-6e514590908e.p
 salamander	51d2588b-7baa-4900-bec4-9738a8353a0d.jpg	r2_aab33515-bba9-47d8-af69-1729e2b815ce.png	8109f375-4580-45a0-b268-9280a565eb23.png|928dade1-b218-4208-b9f8-d8a08749410b.png|c1f10ab1-bb44-4c48-a4bd-8ea775b4dd36.png	Sharp
 same game		87c08b34-29cb-4e4b-85f7-d08736540b98.png	cb2dc244-9b5c-480c-8bab-18c3f93feba4.png|f4abc51a-64f9-4751-ac0e-61c0b67f5217.png	Makoto
 san goku shi		a93f582a-4f8e-47cc-b147-f36daf491f73.png	3c1df329-d6b3-4d90-b7bf-9d17b03ef286.png|62f8862f-0f5d-4203-afb1-abd8776c1484.png	Koei
-san goku shi ii			3c463fad-fb5b-4f62-ae5f-79ea5e311177.png|a935c38a-5a4a-489d-ae8e-e9cd2f1f1c6c.png	Koei
+san goku shi ii		451a02e3-d065-4be4-960f-9a50443c045e.png	3c463fad-fb5b-4f62-ae5f-79ea5e311177.png|a935c38a-5a4a-489d-ae8e-e9cd2f1f1c6c.png	Koei
 san goku shi iii		ced5343c-8539-4bde-8484-752e1d3e1a71.png	395ffa95-0f73-4788-90ec-ae799049a6ff.png|6cbfe482-8f1b-479a-b97a-5cf87546e4df.png	Koei
 sangokushi		a93f582a-4f8e-47cc-b147-f36daf491f73.png	3c1df329-d6b3-4d90-b7bf-9d17b03ef286.png|62f8862f-0f5d-4203-afb1-abd8776c1484.png	Koei
-sangokushi ii			3c463fad-fb5b-4f62-ae5f-79ea5e311177.png|a935c38a-5a4a-489d-ae8e-e9cd2f1f1c6c.png	Koei
+sangokushi ii		451a02e3-d065-4be4-960f-9a50443c045e.png	3c463fad-fb5b-4f62-ae5f-79ea5e311177.png|a935c38a-5a4a-489d-ae8e-e9cd2f1f1c6c.png	Koei
 sangokushi iii	76e598f9-6b6c-45fb-b05f-c148f7a2245f.jpg	ced5343c-8539-4bde-8484-752e1d3e1a71.png	395ffa95-0f73-4788-90ec-ae799049a6ff.png|6cbfe482-8f1b-479a-b97a-5cf87546e4df.png	Koei
 santa kun		ac9a6957-28f3-47cd-8924-f48d74d00cbd.png	f384869e-01a3-4137-af7a-bcc3e9e7e5cf.png|ff2d8455-9903-46d2-a30d-cf0703deec24.png	Active Software
+santakun		ac9a6957-28f3-47cd-8924-f48d74d00cbd.png	f384869e-01a3-4137-af7a-bcc3e9e7e5cf.png|ff2d8455-9903-46d2-a30d-cf0703deec24.png	Active Software
 saori bish jo tachi no yakata		f13afd93-86ac-4f11-9520-750ce105fcf9.png	d7423283-a8fa-49c7-81ae-05b63b65ac1c.png	FairyTale
 saori bishoujo tachi no yakata		f13afd93-86ac-4f11-9520-750ce105fcf9.png	d7423283-a8fa-49c7-81ae-05b63b65ac1c.png	FairyTale
 saori bishoujotachi no yakata		f13afd93-86ac-4f11-9520-750ce105fcf9.png	d7423283-a8fa-49c7-81ae-05b63b65ac1c.png	FairyTale
@@ -1128,6 +1173,7 @@ scrap			1f42f8d4-f85c-4ca2-8185-54a0cb7c3b81.png|6e3e2a0f-6afd-410f-8e13-f95fe32
 sd fighter		8ceb2b4c-2b7d-4f5b-abf1-91dafd71f610.png	402824bc-efb6-4a2f-a8f1-69573501312f.png|695cdb63-a9af-43c8-9326-89e91d1dbe1e.png	Une Une Soft
 sd toki no kagi			a084889b-81c9-4cdb-afe9-6195d05e0197.png|ded2de9a-ee87-47e1-829d-0def2e710616.png	
 see saw		0db58d1f-87d2-498d-ae04-03ec15002077.png	13d9764c-7e2f-437d-bc29-5900c7446154.png|6bd29e84-c1d6-40e9-ab99-59844a9777c7.png	Yama
+see through		d6b9725b-3f45-4a0d-80e4-e9b0f9152758.png	319d2d06-4521-45ea-8780-0abb5d335d15.png|85519807-73ae-4876-a7bb-21be8efab690.png	Flying Garden
 see through v2		d6b9725b-3f45-4a0d-80e4-e9b0f9152758.png	319d2d06-4521-45ea-8780-0abb5d335d15.png|85519807-73ae-4876-a7bb-21be8efab690.png	Flying Garden
 sei runa gakuen chikoku daisensou no maki			2e901c78-7fb4-47fe-8db6-6f052c374da5.png	Pasoket
 sei runa gakuen chikoku taisen sou no maki			2e901c78-7fb4-47fe-8db6-6f052c374da5.png	Pasoket
@@ -1148,11 +1194,11 @@ senshasen v1 0			c3be5e9d-e973-439f-83e1-729107086c1c.png	Yamaco
 sf2 ce		57a0c16a-fd02-400a-82cb-2a53b455e206.png	d781f618-4930-44e4-8b86-6f3969157178.png	Capcom
 sh jo densetsu			df812aef-6d67-4cd6-9ae9-c21a40ea9ece.png	New System House Oh!
 shangai ii dragon s eye		2c96c981-8246-4b84-b538-e5ce8398eba4.png	48c6222f-0fab-40a5-91f0-673ed7df9aa9.png|97dcd633-5aaa-4dd9-9933-2b6df4e1d88b.png|b30bdee4-1372-42af-a6ed-495dea8c5004.png	Brother Industries
-shanghai			89d5d5a9-289a-4464-bf91-4fbc30e84307.png	SystemSoft
-shanghai banri no ch j			7b575fd3-6cbf-452c-a246-cc7d1bf8bda0.png|d917ef7e-2608-4e0b-8a0d-e31955b6efa0.png|e4a4e692-b1d9-46be-86b2-8e4d25e32679.png	Electronic Arts Victor
-shanghai banri no choujou			7b575fd3-6cbf-452c-a246-cc7d1bf8bda0.png|d917ef7e-2608-4e0b-8a0d-e31955b6efa0.png|e4a4e692-b1d9-46be-86b2-8e4d25e32679.png	Electronic Arts Victor
-shanghai ii			455cfbeb-4ddf-4b52-be83-7189b009b06f.png|909d0a91-f9d2-47ec-b559-21186f86d30b.png|a4a679cf-fd86-4e06-ae7a-77c304f7ec52.png	Hudson Soft
-shanghai triple threat	r2_2245d949-655e-4698-b7f5-8d8065eef665.png		7b575fd3-6cbf-452c-a246-cc7d1bf8bda0.png|d917ef7e-2608-4e0b-8a0d-e31955b6efa0.png|e4a4e692-b1d9-46be-86b2-8e4d25e32679.png	Electronic Arts Victor
+shanghai		be65ce20-a77d-4e93-9280-ae4fb0bd4d62.png	89d5d5a9-289a-4464-bf91-4fbc30e84307.png	SystemSoft
+shanghai banri no ch j		4f1df896-0deb-4854-9aad-9beadf95c19f.png	7b575fd3-6cbf-452c-a246-cc7d1bf8bda0.png|d917ef7e-2608-4e0b-8a0d-e31955b6efa0.png|e4a4e692-b1d9-46be-86b2-8e4d25e32679.png	Electronic Arts Victor
+shanghai banri no choujou		4f1df896-0deb-4854-9aad-9beadf95c19f.png	7b575fd3-6cbf-452c-a246-cc7d1bf8bda0.png|d917ef7e-2608-4e0b-8a0d-e31955b6efa0.png|e4a4e692-b1d9-46be-86b2-8e4d25e32679.png	Electronic Arts Victor
+shanghai ii		f5c278cb-399a-45cb-9745-167afbce0380.png	455cfbeb-4ddf-4b52-be83-7189b009b06f.png|909d0a91-f9d2-47ec-b559-21186f86d30b.png|a4a679cf-fd86-4e06-ae7a-77c304f7ec52.png	Hudson Soft
+shanghai triple threat	r2_2245d949-655e-4698-b7f5-8d8065eef665.png	4f1df896-0deb-4854-9aad-9beadf95c19f.png	7b575fd3-6cbf-452c-a246-cc7d1bf8bda0.png|d917ef7e-2608-4e0b-8a0d-e31955b6efa0.png|e4a4e692-b1d9-46be-86b2-8e4d25e32679.png	Electronic Arts Victor
 shangrlia		abd10c6c-5a5b-4bf3-80bf-1879a76164e7.png	c7e55272-7425-4d6b-9603-74b12c6b4a30.png	elf
 shangrlia 2	d7543a92-d547-4f35-8746-7dd3e6c4d487.jpg	eb921eda-fc51-46e1-8cc7-7fc2bff29a9d.png	4ffd0324-a50f-4926-8b52-3a22ea3bcf5c.png|e80d02a0-e7cd-44ec-97a6-fd77ce9f2c98.png	elf
 shangrlia 2 special			da3a8349-2c19-4d72-890d-ac28b7af54c9.png	elf
@@ -1168,11 +1214,12 @@ shooting 68k		c276d070-7462-4121-911d-04e07a3027ed.png	79ece774-945c-45b2-9d3e-f
 shougi seiten			6a89ab52-9d92-41e0-abeb-bdf5677fb3e7.png	Home Data
 shoujo densetsu			df812aef-6d67-4cd6-9ae9-c21a40ea9ece.png	New System House Oh!
 shouten			2c2415b0-9631-485a-b0de-122de98d9850.png|5a3b009c-b509-4849-b790-d1aeae1a6008.png	Software Factory T's
+shuffle puck cafe	7ce4577d-ff1a-467a-8465-37baf85068ae.jpg	4bc5445c-506d-4dc9-a229-ded33a82df4c.png	bb6be95d-10fa-4feb-8b4d-c56e0ac248c4.png|f05231ed-966e-421b-b6ff-0856b948fd21.png	Brøderbund Japan
 shufflepuck cafe	7ce4577d-ff1a-467a-8465-37baf85068ae.jpg	4bc5445c-506d-4dc9-a229-ded33a82df4c.png	bb6be95d-10fa-4feb-8b4d-c56e0ac248c4.png|f05231ed-966e-421b-b6ff-0856b948fd21.png	Brøderbund Japan
 signatory chouinsha			0b10509d-0af2-44e8-8074-67c37e3a4c26.png	NCS
-silent m bius case titanic			a2734255-a513-4787-9715-05e21024c0f1.png	Gainax
-silent mobius case titanic			a2734255-a513-4787-9715-05e21024c0f1.png	Gainax
-silent moebius			a2734255-a513-4787-9715-05e21024c0f1.png	Gainax
+silent m bius case titanic		90bd6d03-9e18-465c-97f5-c21a61517549.png	a2734255-a513-4787-9715-05e21024c0f1.png	Gainax
+silent mobius case titanic		90bd6d03-9e18-465c-97f5-c21a61517549.png	a2734255-a513-4787-9715-05e21024c0f1.png	Gainax
+silent moebius		90bd6d03-9e18-465c-97f5-c21a61517549.png	a2734255-a513-4787-9715-05e21024c0f1.png	Gainax
 silent service silence of the fleet		8b7396d9-1119-4825-888a-f6e351b5900a.png	ee1f920e-968e-4713-89ce-9e6e9f4d4076.png	G.A.M.
 silk road		10d5b800-fa89-4c0b-900a-23ff9caa18fb.png	a6aff9cf-6535-406f-98ca-8c8191444966.png	Sprite
 silk road 2		cbb68201-214a-40f4-a510-ed4e1977cfe5.png	8c6fc668-5b4c-4e60-b858-73bccefa3188.png|99f44286-fc4e-4753-b308-10590553c4db.png	Sprite
@@ -1183,6 +1230,8 @@ silkroad legend of gero v2 10r		10d5b800-fa89-4c0b-900a-23ff9caa18fb.png	a6aff9c
 silsteel	3e4cba9e-1ce7-4b1a-9830-fbbd4b208b6a.jpg	dfccac73-2638-4d5b-9525-7cbbe434731a.png	8d3952d6-fb61-4a4f-b414-7fe2ffa46062.png|bb33eea2-193e-4da3-9b00-33b01fd675e1.png	P.Pink.Pot
 silver ball		058fcd2c-0c95-4ab6-8ae2-e1c8d295209d.png	999d0f97-0b1d-4b71-8a41-3077592ac3e6.png|e24074af-3592-4b64-a1ab-34b7ff62c028.png	X-Soft
 silver crystal		ba780272-2057-4420-8afa-bde9e7980df6.png	5b7e2e91-c4d1-4172-b0c7-cb07631c8fd0.png|86d38823-83a6-4009-9968-be480917248a.png	Kunugi J.
+sim city		a48b95d9-6f38-4d83-932e-7d9c489e7ea3.png		Imagineer
+sim city terrain editor		3c612356-289b-46c5-8bea-5d3c48f23c56.png	19d2f969-3261-4272-8ab8-5fa4d0182dca.png|8977d69d-ce2f-4c0c-9be7-16f13b280bed.png	Imagineer
 simant the electronic ant colony	507bc18f-4b17-4339-84e2-c30a5323643c.jpg	25d38917-a422-4bf2-a138-96db49f96500.png	2fefe8b6-fc10-4732-a116-4e2aee317736.png|7d692ae6-b2da-4742-9987-fbd8fba82c29.png|9c1ab4f3-cdd5-4aac-8532-13d6cf108971.png	Imagineer
 simcity		a48b95d9-6f38-4d83-932e-7d9c489e7ea3.png		Imagineer
 simcity terrain editor		3c612356-289b-46c5-8bea-5d3c48f23c56.png	19d2f969-3261-4272-8ab8-5fa4d0182dca.png|8977d69d-ce2f-4c0c-9be7-16f13b280bed.png	Imagineer
@@ -1198,7 +1247,7 @@ soft de hard na monogatari			086c3e56-222c-4295-aca2-9626216a000c.png|a84d0c52-3
 soft de hard na monogatari 2			48305f38-5f70-467e-a509-e78259b5ffe3.png	System Sacom
 sokoban perfect			98baaae3-f0cd-46c3-9b88-041e3f7592cb.png	Thinking Rabbit
 sol feace	ab1da8dd-ce77-403b-af54-7b5f32729c4b.jpg	5d30b002-f5bd-4831-a7ca-321d9ba6c8fb.png	7901a4d8-b840-4958-a75a-064288e8badf.png|7a440cd1-0e4e-476d-9d07-548d3c2e068c.png	Telenet Japan
-solitaire poker			285526a5-82ca-4ab1-b77a-39b9ce690c7f.png|887eb45c-d8fe-4ea8-b3dd-82bf7727bfc9.jpg	ASCII
+solitaire poker		c2a45967-db88-4e7a-b5b5-77f454b62d4e.png	285526a5-82ca-4ab1-b77a-39b9ce690c7f.png|887eb45c-d8fe-4ea8-b3dd-82bf7727bfc9.jpg	ASCII
 solitaire tiny ban		0439c2ed-e06f-4045-8872-6b21b1a01d73.png	12198eb6-7744-43de-9abe-ea60ea3da01b.png|ebcd71be-dc1c-405a-b4f2-50d4b31267e0.png	Miro
 solitaire tiny han		0439c2ed-e06f-4045-8872-6b21b1a01d73.png	12198eb6-7744-43de-9abe-ea60ea3da01b.png|ebcd71be-dc1c-405a-b4f2-50d4b31267e0.png	Miro
 solitea		0439c2ed-e06f-4045-8872-6b21b1a01d73.png	12198eb6-7744-43de-9abe-ea60ea3da01b.png|ebcd71be-dc1c-405a-b4f2-50d4b31267e0.png	Miro
@@ -1206,13 +1255,13 @@ solitea tiny ban		0439c2ed-e06f-4045-8872-6b21b1a01d73.png	12198eb6-7744-43de-9a
 sonic linker			71489ee6-0a69-4a90-80db-1abb24ae143c.png|5ebf9dcf-2321-4846-8098-b0845e5ce075.png	May-Be Soft
 sorakakeru businessman		a5c50b10-5b36-418d-8b1c-69128d32a35a.png	6805ccee-8f17-4903-b7b5-b9e41655772e.png	Zenryuutuu
 sorcer striker	r2_f96f088c-bd35-498e-a8d0-a48ffa57b9ac.jpg	r2_3b10f18d-b7a4-4161-9cc1-9017a4fd99d4.png	2ac140c6-6d2f-4e50-a4d5-2a69ee82a806.png	Electronic Arts Victor
-sorcerian	8e2f68de-53c6-4588-8f7b-c1589b27b377.jpg		66720c2d-296b-4e56-bfc1-891c3897093c.png|9ec3364a-f01d-4e3f-8784-27c7db2d54f1.png	Yasty-Serv
+sorcerian	8e2f68de-53c6-4588-8f7b-c1589b27b377.jpg	58c9b693-37cf-47ef-bb1c-753c7131471c.png	66720c2d-296b-4e56-bfc1-891c3897093c.png|9ec3364a-f01d-4e3f-8784-27c7db2d54f1.png	Yasty-Serv
 sorcerian sugoroku			0f23582f-cfb5-4faa-9e49-b7f7aa617032.png|b700eb2e-0ac5-46db-ac82-389bb291182c.png	Missy.M
 sotsugy		ab425a13-4ff6-458f-b5c8-a6b866a0f448.png	e21ed0f7-e70a-437e-b758-36f0c946ce8f.png	Japan Home Video
-sotsugy shashin miki			128d56fb-e421-41b2-8c0d-cfa1f1448b24.png|f3ec874c-b6f0-4c6d-8886-87213e295f99.png	Cocktail Soft
+sotsugy shashin miki		8c15c77a-f2fc-448e-b20f-4ff0d6b74b9b.png	128d56fb-e421-41b2-8c0d-cfa1f1448b24.png|f3ec874c-b6f0-4c6d-8886-87213e295f99.png	Cocktail Soft
 sotsugyou graduation		ab425a13-4ff6-458f-b5c8-a6b866a0f448.png	e21ed0f7-e70a-437e-b758-36f0c946ce8f.png	Japan Home Video
-sotsugyou shashin miki			128d56fb-e421-41b2-8c0d-cfa1f1448b24.png|f3ec874c-b6f0-4c6d-8886-87213e295f99.png	Cocktail Soft
-sotsugyou shashin with biki			128d56fb-e421-41b2-8c0d-cfa1f1448b24.png|f3ec874c-b6f0-4c6d-8886-87213e295f99.png	Cocktail Soft
+sotsugyou shashin miki		8c15c77a-f2fc-448e-b20f-4ff0d6b74b9b.png	128d56fb-e421-41b2-8c0d-cfa1f1448b24.png|f3ec874c-b6f0-4c6d-8886-87213e295f99.png	Cocktail Soft
+sotsugyou shashin with biki		8c15c77a-f2fc-448e-b20f-4ff0d6b74b9b.png	128d56fb-e421-41b2-8c0d-cfa1f1448b24.png|f3ec874c-b6f0-4c6d-8886-87213e295f99.png	Cocktail Soft
 souhou blue phoenix		dd28e962-2bc7-400e-bc85-47c9438d77ee.png	074d81ad-9da3-49df-9e07-bb8c2d32b9ce.png|92337c5a-37df-416b-879d-4bb8b168b1bc.png	Still RISE
 souhou blue phoenix taste version		cb7e347d-7fd4-4cf6-a7aa-2a249654cb3f.png	2e8ff740-f162-4bd4-bacf-6b8863afd75d.png|439de7fb-da8e-45b9-9770-e7a05dfc13e1.png	Type BPHXTST in Human68k OS
 soukoban perfect			98baaae3-f0cd-46c3-9b88-041e3f7592cb.png	Thinking Rabbit
@@ -1228,6 +1277,7 @@ special tenanmon		cce99fad-4809-45d1-90df-ef5445eeca42.png	85422a7e-84e9-4685-b3
 special tiananmen		cce99fad-4809-45d1-90df-ef5445eeca42.png	85422a7e-84e9-4685-b37b-d25a47f33b21.png|bd182535-dd81-43e7-990a-336ca88139c4.png	Pekin Net
 spindizzy ii			0fd9530b-8507-4603-854b-7b22d785baec.png|e374f03f-41ea-47d6-bf8f-54d01fb2c7a3.png	Arsys Software
 spindizzy worlds			0fd9530b-8507-4603-854b-7b22d785baec.png|e374f03f-41ea-47d6-bf8f-54d01fb2c7a3.png	Arsys Software
+square resort		4533211a-9ad1-4514-a11b-5d57d243f0ce.png	48572f2c-19f4-44f5-b434-50735a184a73.png	Family Soft
 square resort hyper senshasen		4533211a-9ad1-4514-a11b-5d57d243f0ce.png	48572f2c-19f4-44f5-b434-50735a184a73.png	Family Soft
 star blade		46a94e2e-0454-494f-a960-defd0b031dd5.png	54d08661-024e-4547-9eba-4d6a11d5d1e7.png|8ee65f1a-3ac2-4ca3-95ef-bd5c788f6daf.png|be7b81f2-5d9c-4b87-8c18-affae230b314.png	Nami.dat
 star blade v1 00		46a94e2e-0454-494f-a960-defd0b031dd5.png	54d08661-024e-4547-9eba-4d6a11d5d1e7.png|8ee65f1a-3ac2-4ca3-95ef-bd5c788f6daf.png|be7b81f2-5d9c-4b87-8c18-affae230b314.png	Nami.dat
@@ -1238,14 +1288,14 @@ star destroyer bosconian		94f29be4-dacd-461f-83b8-283fd6616e78.png	0b2dd2f6-964d
 star fighter		2e44b8cf-9621-4f7c-a3c9-7e36bc80f349.png	8177cb01-169e-4949-8278-119fc9739ecd.png|bc6191dd-c359-48cb-ad3e-810f8ac80d21.png	Faw
 star force		r2_5d38a5cd-bb99-4d88-b796-8343ac937651.png	5e655c7b-d7a1-4478-a2d2-e493cfb92723.jpg|6debe272-ae5b-475b-8d44-a2e99fbc3924.jpg|82284255-722f-4ae5-8968-b35e6eba3270.jpg	Micomsoft
 star luster		dbe24574-e458-4f58-9534-8e04c90622cb.png	71e39692-8c64-4016-b918-4fa92aa3dbcc.png	Namco
-star mobile			680bd7e7-6e20-4aac-8b71-691b93d02bf9.png	M.N.M Software
+star mobile		488edae6-4ee4-4ab0-8f93-478e68040adb.png	680bd7e7-6e20-4aac-8b71-691b93d02bf9.png	M.N.M Software
 star trader	1484402e-6d04-46b1-b385-da5e0a6d8879.jpg	bdcfa90f-95a3-4b7c-aac4-59f41e6eff77.png	a98b8c24-a7cb-4a9c-b96b-798e6c19ff36.png|c776e014-e16a-4d84-be5a-437086124645.png	TAKERU
 star trek		b4dfc2d7-ceac-47ae-8d9e-b5c83690a9a8.png	c2b8447e-441e-4038-8d4d-ac63b9b0cfa7.png	To$hi
 star war			e8eac720-1aae-49e6-b6ce-5c111596ea8e.png	K.Y.A.T.
 star war 1991 v2			e8eac720-1aae-49e6-b6ce-5c111596ea8e.png	K.Y.A.T.
 star wars attack on the death star		4d03aef8-9fd6-44d0-a9a7-063bb5a7ee42.png	c4bdf823-6e98-45af-9512-cef41b9b1f86.png|e4b4f86a-e0b8-4a29-8fb9-22386f4becbf.png	Victor Musical Industries
 star wars attack on the deathstar		4d03aef8-9fd6-44d0-a9a7-063bb5a7ee42.png	c4bdf823-6e98-45af-9512-cef41b9b1f86.png|e4b4f86a-e0b8-4a29-8fb9-22386f4becbf.png	Victor Musical Industries
-starship rendezvous			7d0f7fae-47af-48ea-bf90-3a0d333c478e.jpg|ea30903d-4705-40d2-a9f9-e57f51031b81.jpg	Scaptrust
+starship rendezvous		fd776a75-4083-45ed-89c5-7d1377096bd5.png	7d0f7fae-47af-48ea-bf90-3a0d333c478e.jpg|ea30903d-4705-40d2-a9f9-e57f51031b81.jpg	Scaptrust
 steel gunman		88ac0d18-41a2-4421-b3d0-c71c874e7fa5.png	497c27b1-c234-44ff-a915-47c34aa21b2b.png|c28a892e-55bc-44d1-b273-f0ab28ffc792.png	Shuuru Shuuru
 stox		4eabebc3-ca6b-4cb9-b222-bfaf34d375c5.png	cd9300f8-06ff-44b7-afd5-a2740cc51aa1.png|d0884ab0-4a1d-43e0-a291-c14b255f5dc4.png	Pineapple
 strawberry daisenryaku novu			7b519885-bbed-4f7e-b23c-bade8ab7589a.png|b4268679-82bc-4f3d-82f6-c292cf11dbad.png	Fairy Tale
@@ -1255,6 +1305,8 @@ street haita 2			316e15a4-7bfe-4831-a88f-1824838206bb.png|b2dfe6bc-3c45-41c1-8bb
 street harrier		r2_be59bdc9-4413-4af2-9fa8-c9e84f2672a2.png	2c757bc0-8e06-40f7-bc0d-abaa16136664.png|a8cb9a2e-3d4f-45d0-af01-9033c492a677.png	
 strider	r2_27e82509-afef-4f9c-b01b-f67f924a8926.jpg	47c1598b-d7e2-4075-b6ab-831930d5b29d.png	7e161dfe-a8ae-4694-a470-dfd385b8524d.png	Capcom
 strider hiryu	r2_27e82509-afef-4f9c-b01b-f67f924a8926.jpg	47c1598b-d7e2-4075-b6ab-831930d5b29d.png	7e161dfe-a8ae-4694-a470-dfd385b8524d.png	Capcom
+strider hiryuu	r2_27e82509-afef-4f9c-b01b-f67f924a8926.jpg	47c1598b-d7e2-4075-b6ab-831930d5b29d.png	7e161dfe-a8ae-4694-a470-dfd385b8524d.png	Capcom
+strip fighter ii		2e620c97-1226-4129-875c-96112bea74b4.png		
 strip fighter ii sutonyan dash			e295426e-b6bb-46c8-a954-7e801822c32e.png	Nankoku Byouyou
 suikoden tenmei no chikai	f0d7eb79-5bb4-4620-af9d-9b9343d99d30.png	r2_997e8d3e-b40a-4756-87c0-67c943addf9b.png	09c4084a-575d-4bc9-bd09-e96515906518.png|97098ae1-bdaa-47ac-820f-21af20342dde.png|e461f83a-061b-41ad-bea5-138f0dcca1c9.png	Koei
 sukaparojii		7e716d0b-3094-401c-a39c-7cc5e73b36ca.png	2462b964-0953-4b3a-a1d3-864861be490e.png|cf966f03-9c90-4de8-93bc-f46302d48453.png	Dream Staff
@@ -1268,19 +1320,22 @@ super first mission			d22189f1-f82c-41dc-b2b1-f7721130f29a.png|f26d0c23-2719-480
 super fiss fighting sailor soldiers		7be95198-8e52-4ef2-85d0-0dfda8d18e0d.png	123903b0-2f0f-4902-9f19-80a2bb862c45.png|e7a36b57-5c3f-4f67-8e72-971aeb671749.png	Fiss Seisaku Iinkai
 super graphic theater			2e3e86ff-a42d-41ac-b25e-1f37c5cd3d51.png|cb235fbe-9a08-4fd4-a770-6fb183e5732d.png	Angeldust
 super hang on	23e3abf1-51ac-4bc0-880f-c770bcd3a590.jpg	r2_e80e60d3-bd3a-4ded-96b9-1217ce6ea804.png	dcc0f633-efe2-4a6f-8eaa-b875553a963c.png	Sharp
-super hydlide	r2_93a1ad41-7d9f-4110-9855-a0b768a02d92.jpg		6b332ae2-aadf-4a58-a262-b13e7392caab.png|babcccf5-8aa8-4f20-9b89-c7b59c51bac0.png|fc9843b0-14ef-4d76-8876-07732c0f5554.jpg	Brother Kougyou
+super hydlide	r2_93a1ad41-7d9f-4110-9855-a0b768a02d92.jpg	36d026dd-26f6-44f4-871e-171b2d2bf1a5.png	6b332ae2-aadf-4a58-a262-b13e7392caab.png|babcccf5-8aa8-4f20-9b89-c7b59c51bac0.png|fc9843b0-14ef-4d76-8876-07732c0f5554.jpg	Brother Kougyou
 super jack pro 68k		856d4644-3223-43a9-a378-92bd73ff1a92.png	58ecdc86-4d90-471c-af98-a03807b0dc28.png|8d37ce5a-c929-4422-8074-27bda6e9d822.png	Big Club
 super las vegas		a1bd03ae-4767-45c2-958f-9e1e39281e43.png	45ea1aff-cc4a-4d2f-8a66-418f369bcb25.png	Nippon Dexter
 super las vegas ii			17216e9a-51a8-4da0-a1f7-17dbfce9d1f0.png	Nippon Dexter
+super mario bros		5220824a-73d1-409c-8326-59f334d9a455.png		
 super meikou ponjan			04ea0597-acec-41bd-bd35-518013b8da66.png|c9891e71-906d-4074-9d57-a1077c89277e.png	P-1
 super meikou ponjan p 1			04ea0597-acec-41bd-bd35-518013b8da66.png|c9891e71-906d-4074-9d57-a1077c89277e.png	P-1
 super nobunaga no yab bush f un roku		6890e7d5-e40f-4d31-9780-b4fecfc31b5d.png	969bf9d4-9181-4f33-8677-c7ed9d2d3615.png|9f378aa8-7862-4362-8daa-980096eafe23.png|e6607da3-4964-4860-9a23-c3a447924c29.png	Koei
 super pakris ex		e3d84def-4abe-4768-9a8f-9a600fb5fe4d.png	3e6e82ff-aea4-415d-99f7-cf088d23b53d.png|c0ca3575-676e-4ddf-b382-da7b0223e99c.png|d58f4942-bc15-40d1-aeb3-eaf29a4f6c2f.png	G' Software
-super real mahjong pii and piii			460ea877-d0bc-41a6-a143-f4b1b4d339f0.png	Ving
+super real mahjong pii and piii		f5a0ab09-7232-46a0-8f4a-5a89ce453b66.png	460ea877-d0bc-41a6-a143-f4b1b4d339f0.png	Ving
+super real mahjong piv		58da2818-bb47-4f04-bf33-7e02a461ac69.png		Ving
 super shanghai dragon s eye	b50c9f0f-c7ec-4d41-b313-5f471e388a8c.png	2c96c981-8246-4b84-b538-e5ce8398eba4.png	48c6222f-0fab-40a5-91f0-673ed7df9aa9.png|97dcd633-5aaa-4dd9-9933-2b6df4e1d88b.png|b30bdee4-1372-42af-a6ed-495dea8c5004.png	Brother Industries
 super shinpi no kyoseki		e71a2f13-fffc-4b1c-9718-87f65e5f6a6b.png	ae5a6bbb-b988-4cdd-b1ec-cc64ec16fdfc.png|aef14813-55ee-442a-9020-f9060f40f19b.png	FC Software
 super star shooter		ac5ec5e5-2daa-451a-8a03-2437a09f7c74.png	75741e7d-d871-4d6a-8be1-3e3f6656421a.png|88457f79-fb59-4ec2-b6cb-0336c81e1450.png	Dotmap Brothers
 super street bomber x		e2764871-6af7-4b0e-9ce5-63bcba358665.png	288bfa36-1e1c-42c8-bd17-111410134ef4.png	Dragon Studio
+super street fighter ii	1f5f4839-9780-4b63-a415-77e328315609.jpg	16f1fe1c-df6c-457a-96df-3f5da49ec304.png	2e05f673-137c-4042-8ada-7f0b0fb76683.png|53608df7-25ba-4eed-afdc-ce22f6519bb2.png	Capcom
 super street fighter ii the new challengers	1f5f4839-9780-4b63-a415-77e328315609.jpg	16f1fe1c-df6c-457a-96df-3f5da49ec304.png	2e05f673-137c-4042-8ada-7f0b0fb76683.png|53608df7-25ba-4eed-afdc-ce22f6519bb2.png	Capcom
 super tiny phalanx		d9410b28-fd3f-42d3-a47a-a2ed0efda2e6.png	59df2e09-23bb-4c18-b8d0-5f4cc74b2b56.png|6ca901f7-792a-4b60-84f2-c2b44b1acaac.png	XYZ
 super ultra machine cyborg marilyn dx		88873d0a-77d3-41ab-8257-cb24a6f6546b.png		Jast
@@ -1289,7 +1344,8 @@ super ultra mutchin puri puri cyborg maririn dx		88873d0a-77d3-41ab-8257-cb24a6f
 super x day x		0f70a35d-d90f-45da-8ddd-f85747f54f98.png	5bc8b502-1a88-423f-bac0-8f08106f23ea.png|e110d0f2-205d-48c1-a0f9-9f922af416f3.png	PYX
 super x day x 95			1bbd87ab-b8cf-4e5d-ab9d-7ce81ce15e8a.png|def1a281-5cc8-4b4b-9468-53a8429d2c6f.png	PYX
 super xevious		85dae8d6-e68f-4c10-8f11-a0898a8811ba.png	80a5b99a-12db-42c6-aa85-e7916efe148e.png	Dempa Micomsoft
-superior mahjongg pii and piii			460ea877-d0bc-41a6-a143-f4b1b4d339f0.png	Ving
+superior mahjongg pii and piii		f5a0ab09-7232-46a0-8f4a-5a89ce453b66.png	460ea877-d0bc-41a6-a143-f4b1b4d339f0.png	Ving
+superior mahjongg piv		58da2818-bb47-4f04-bf33-7e02a461ac69.png		Ving
 sweet angel			ef49ca52-b8e9-4756-a0ad-d8a1e2762350.png	Active Software
 sweet emotion			66895acf-163e-4140-b194-5b5dbad2e498.png	Discovery Software International
 sword master		09f1b82e-cdb8-4d17-8f42-bd1642f0cc9a.png	01b9874a-c705-4fe0-a344-7ec805c06587.png|05194550-cf57-4a99-a762-e825be3795ee.png|3091adbe-8730-45e2-8e7a-0645f2849fbc.png	TYTTK
@@ -1309,7 +1365,7 @@ taik risshiden			6dac98d9-bf29-46a4-a2c5-8020d398b06a.png|6dbca17d-04d6-4556-98e
 taikairei dainihon teikoku kaigun no kisaki			7a826250-b24f-4a98-a155-102c076079e2.png|a90b7e96-acbc-4278-ad3d-cf4313442dc0.png	ArtDink
 taikairei nankai no shitou			195f855b-bf2f-4f21-b172-3f5e77508d46.png|2d5aff40-7e25-4637-a5f4-a482b332be1d.png|d6c6d1af-82fb-4ee8-938e-cfa5f26c1bf7.png	ArtDink
 taiko risshiden			6dac98d9-bf29-46a4-a2c5-8020d398b06a.png|6dbca17d-04d6-4556-98e7-5d0d69f9b7e1.png|c7473e36-460e-4ca5-8046-f00374f6edce.png	Koei
-taikou risshiden	5b4038d8-4e1d-47e5-8a7e-cf48b7a1151b.jpg		6dac98d9-bf29-46a4-a2c5-8020d398b06a.png|6dbca17d-04d6-4556-98e7-5d0d69f9b7e1.png|c7473e36-460e-4ca5-8046-f00374f6edce.png	Koei
+taikou risshiden	5b4038d8-4e1d-47e5-8a7e-cf48b7a1151b.jpg	f1a8f02d-2594-48ee-a8cb-56191189e1e2.png	6dac98d9-bf29-46a4-a2c5-8020d398b06a.png|6dbca17d-04d6-4556-98e7-5d0d69f9b7e1.png|c7473e36-460e-4ca5-8046-f00374f6edce.png	Koei
 tail chaser		30b7f7fa-e4ba-49fe-88c3-439825dd8c83.png	0ca9543b-c5f0-41f2-b62e-987bff85ac5f.png|3e13e38c-50de-413e-8be8-c2239a38712b.png	Neko Mimi Shoujo Dan
 tail chaser neko mimi shoujo dan		30b7f7fa-e4ba-49fe-88c3-439825dd8c83.png	0ca9543b-c5f0-41f2-b62e-987bff85ac5f.png|3e13e38c-50de-413e-8be8-c2239a38712b.png	Neko Mimi Shoujo Dan
 taisen kakutou karatedou			b06775e0-cf48-4ad0-8c0b-0d4b3470f672.png|f71905e7-bd1f-442e-82a8-775622547f61.png	Nishio Kouzou
@@ -1319,7 +1375,7 @@ take the a train iii	74e84b2b-528f-4cfc-b2de-7491df207c3e.jpg	r2_15c7b637-7797-4
 tako game ii		d46f3508-423b-428d-91ea-7f1866adfaf3.png	4aa0e579-5275-4857-95e9-d0de03d9ee25.png|fecd29a1-71e3-4ca6-9ef5-e3c863d1a39e.png	Norikun
 tanba		03e89cc8-817e-4e3f-a59d-e1674870fe86.png	5b089246-f923-464c-ac93-aa2ee95cf0d7.png	Micronet
 tank 6		b4eee965-e815-4e4e-8ca9-d4f7d5d50cb8.png	ac8887cd-f7e6-4502-8308-701f79098cb2.png|ed2c537e-8789-46db-a67c-6a6072b5d494.png	TEC - EPT
-tank battalion			6f0c560e-0116-469f-bfed-b1019017f576.png|f3270702-9881-4cb8-bfd7-9d4860f0bcea.png	L. Sound
+tank battalion		r2_81187ad4-2a87-4a52-8e3f-3709d5748892.png	6f0c560e-0116-469f-bfed-b1019017f576.png|f3270702-9881-4cb8-bfd7-9d4860f0bcea.png	L. Sound
 tatakae dai 8 kikou shidan			00de94e8-d37f-4f29-b041-d71a32db5e77.png|5c783fa7-6d7a-499f-b08c-27da84bd9f10.png	PYN
 tatakae konyanko comike 46			b20f7d38-9a91-4277-847f-1e5df41e332c.png	Nankoku Byouyou
 tatakae konyanko comike 47			4d967a32-9428-49fc-a41f-d8c5ecb9c797.png|f0020416-567d-4e1c-b7f2-410d071bebf7.png	Nankoku Byouyou
@@ -1327,7 +1383,7 @@ tatakae konyanko ex		r2_3283ea84-e818-49f8-84bd-30c8438a4136.png	238cb196-e0e1-4
 tau software s original games			7a989ccf-3848-4bb4-9909-4c1289273055.png	Tau Software
 teitoku no ketsudan	17e86145-8188-4e78-9603-b3a1e5b58d5b.png	674f221f-324c-4d28-aed4-1c8d2f06f0e3.png	410757d0-c3dc-462d-97a5-e712193b8fdf.png|73b5ce4d-486b-4354-9aa5-0473b66f34d4.png|d81ad472-9e9d-4dd4-93e7-c6d447cd0380.png	Koei
 tekken seisai		883be4c2-7df5-45b3-a208-54945faa7209.png	62eed4fd-31dd-4de6-b221-a509fe6d09e5.png|fb0565cb-8051-4150-bf3d-93570678a03c.png	Iron Gear
-telenet music box			679e151f-c06a-41ed-8a82-8b29f2886789.png	Nippon Telenet
+telenet music box		52d26808-34c4-4424-8f65-d06fa328e4d6.png	679e151f-c06a-41ed-8a82-8b29f2886789.png	Nippon Telenet
 tenchi muyou		d51207dd-d35b-4c56-b784-3d4a492345fb.png	062fc6d2-80e3-40c6-954f-194a4336f081.png|e780defb-41f2-49df-9673-b5f01c69bfe2.png	
 tenchi muyou no puzzle de pazurou		r2_cc00a3bf-a11c-4f5a-a458-77e40e1e6265.png	0b481002-e4ef-4e04-a81b-503b3ce4bd26.png	
 tenchi muyou puzzle de pazurou		r2_cc00a3bf-a11c-4f5a-a458-77e40e1e6265.png	0b481002-e4ef-4e04-a81b-503b3ce4bd26.png	
@@ -1343,6 +1399,7 @@ tenshi tachi no gogo iv yuko			af2b3da4-c13d-4b3d-98a7-eb273f8c136f.png	Jast
 tenshi tachi no gogo iv yuuko			af2b3da4-c13d-4b3d-98a7-eb273f8c136f.png	Jast
 tenshi tachi no gogo vi my fair teacher			697c345d-176f-41ae-8a39-94b6ea0fc24a.png	Jast
 tenshin ranma		02423a3e-06d7-47ac-b25c-334caabad91d.png	23c254c5-dbe6-4418-bf3f-61323d2bda58.png|395be19b-4dd5-4b80-bd9a-5396e94d5c2b.png|549a55bc-d819-4484-b77a-99f495ce77f9.png	elf
+tenshitachi no gogo		77d684fb-f844-48a9-a64d-dea22ae0bcd9.png		
 tenshitachi no gogo iii bangai hen			348d3755-14d3-4cd3-ac07-3af50731a26a.png	Jast
 terra drive		7efee97e-2dee-4425-ab83-94a602f54fda.png	1aea1177-106c-42d7-bedf-fb9b134fcddf.png|2747791b-14a7-4cdc-af87-dee001d1d148.png|3f4bc770-ff7f-4f0e-aded-9c4dc7f90461.png	Unique's
 tesera kimi wa yogoreta tenshi ka seinaru majokka		9c5273c3-f9be-4a1f-94d3-f7351c1312df.png	b5bb3405-1720-47ce-b31f-3a8e2fb8f2e4.png	Technopolis Soft
@@ -1391,8 +1448,10 @@ tritorn final			0baff92c-9c20-4ae0-bd9d-21e6ec019022.png	Zainsoft
 ts kai gag adventure narutomaki hich			9a838641-9dab-4b47-b1dd-20195a45a39d.png	Zenryuutuu
 tsuukai gag adventure narutomaki hichou			9a838641-9dab-4b47-b1dd-20195a45a39d.png	Zenryuutuu
 tsuukai gag aventure narutomaki hichou			9a838641-9dab-4b47-b1dd-20195a45a39d.png	Zenryuutuu
+tunnels and trolls		r2_9da23918-9e77-4379-a1c1-86b9cc764617.png	333aabd0-cc3b-4ad8-9ea1-90b5e4458ae4.png|c16b5126-2c50-49f1-86a7-8916c6f4394b.png	StarCraft
 tunnels and trolls crusaders of khazan		r2_9da23918-9e77-4379-a1c1-86b9cc764617.png	333aabd0-cc3b-4ad8-9ea1-90b5e4458ae4.png|c16b5126-2c50-49f1-86a7-8916c6f4394b.png	StarCraft
 twilight			687af1d8-aed7-44c2-831e-8db17c6f22ee.png	Studio Twinkle
+twilight zone 3 nagakute amai yoru		e3d2237e-9c9a-4b66-b61f-ae3d10f07811.png	0025e446-73bd-4301-9d78-6129d6481a22.png|d7616906-6198-46da-822f-3ec45f327c4c.png	Great
 twilight zone 4 dreamy alien girls			a2ccac4f-28c4-4f9c-b942-ac718a5465c1.png|88c8b977-793c-4ba2-87f8-a4d5bc46fe16.png|8eaa2242-baff-470e-8395-9e9e345cce26.png	Great
 twilight zone iii nagakute amai yoru		e3d2237e-9c9a-4b66-b61f-ae3d10f07811.png	0025e446-73bd-4301-9d78-6129d6481a22.png|d7616906-6198-46da-822f-3ec45f327c4c.png	Great
 twilight zone iv tokubetsuhen			a2ccac4f-28c4-4f9c-b942-ac718a5465c1.png|88c8b977-793c-4ba2-87f8-a4d5bc46fe16.png|8eaa2242-baff-470e-8395-9e9e345cce26.png	Great
@@ -1405,12 +1464,13 @@ uch kait funny bee		deec1657-fa55-4402-92ba-a277276642ff.png	6be308bf-09d3-4d54-
 uchuu kaitou funny bee		deec1657-fa55-4402-92ba-a277276642ff.png	6be308bf-09d3-4d54-a5a3-461434be3425.png	Alice Soft
 uchuu kakeru businessman		a5c50b10-5b36-418d-8b1c-69128d32a35a.png	6805ccee-8f17-4903-b7b5-b9e41655772e.png	Zenryuutuu
 uha uha 2			577306f9-13d9-43ad-98e1-1e205dd1bdab.png	
-ultima iv avatar no tankyu			b9748723-ad09-4d4f-ba16-3645715aff99.png|bc7096f9-ee13-4298-b9d2-d0df593e97e9.png|dc960002-f350-4850-abc0-c86013a4512d.png	Pony Canyon
-ultima iv quest of the avatar	5c21a020-53c7-4eaf-95a9-749769045f74.png		b9748723-ad09-4d4f-ba16-3645715aff99.png|bc7096f9-ee13-4298-b9d2-d0df593e97e9.png|dc960002-f350-4850-abc0-c86013a4512d.png	Pony Canyon
+ultima iv avatar no tankyu		fc31cbe9-5204-4c9c-a2d4-675bf0b64439.png	b9748723-ad09-4d4f-ba16-3645715aff99.png|bc7096f9-ee13-4298-b9d2-d0df593e97e9.png|dc960002-f350-4850-abc0-c86013a4512d.png	Pony Canyon
+ultima iv quest of the avatar	5c21a020-53c7-4eaf-95a9-749769045f74.png	fc31cbe9-5204-4c9c-a2d4-675bf0b64439.png	b9748723-ad09-4d4f-ba16-3645715aff99.png|bc7096f9-ee13-4298-b9d2-d0df593e97e9.png|dc960002-f350-4850-abc0-c86013a4512d.png	Pony Canyon
 ultima v warriors of destiny		4430e3b1-e7a5-4143-98c5-31b53d42df33.png	1ac169a1-4147-4608-bebf-88a94c351744.png	Pony Canyon
-ultima vi the false prophet			b5d06008-ac78-476f-9fea-4765efdfb235.png|dca9b53a-d987-4b3c-9448-b63ca1172744.png	Pony Canyon
+ultima vi the false prophet		6de3d674-8368-4f0c-b1d2-88911c81568e.png	b5d06008-ac78-476f-9fea-4765efdfb235.png|dca9b53a-d987-4b3c-9448-b63ca1172744.png	Pony Canyon
 uncharted waters	e7d230d4-0eac-42e1-ac58-491fc3da5b71.png	ccc3fbaa-80f7-48f8-9a10-d86117bd82d3.png	77c36a25-0e78-45ad-9bd8-ac7d5d5be9ca.png|ae7f30b7-4d3f-4baa-b786-21877cd3de8c.png|be10ca39-91d1-4287-9738-bd2fa25d38e8.png	Koei
 undead line	a0872c20-f8b9-4044-857e-d80b3121fcda.jpg	21d85ba6-df9e-4468-a71d-a7998c0e7622.png	79452281-7fad-4f34-930f-2ea2965ea366.png|f481b94b-74c7-46ac-bedf-cd3f8dd00672.png|f9dd68f1-2e27-4d0d-bdac-8b472cf70bfd.png	T&E Soft
+undeadline	a0872c20-f8b9-4044-857e-d80b3121fcda.jpg	21d85ba6-df9e-4468-a71d-a7998c0e7622.png	79452281-7fad-4f34-930f-2ea2965ea366.png|f481b94b-74c7-46ac-bedf-cd3f8dd00672.png|f9dd68f1-2e27-4d0d-bdac-8b472cf70bfd.png	T&E Soft
 undeadline denjuuki		21d85ba6-df9e-4468-a71d-a7998c0e7622.png	79452281-7fad-4f34-930f-2ea2965ea366.png|f481b94b-74c7-46ac-bedf-cd3f8dd00672.png|f9dd68f1-2e27-4d0d-bdac-8b472cf70bfd.png	T&E Soft
 undeadline genjuuki		21d85ba6-df9e-4468-a71d-a7998c0e7622.png	79452281-7fad-4f34-930f-2ea2965ea366.png|f481b94b-74c7-46ac-bedf-cd3f8dd00672.png|f9dd68f1-2e27-4d0d-bdac-8b472cf70bfd.png	T&E Soft
 urotsuki douji			4858a396-b46c-448a-8fca-6af0703514c8.png	FairyTale
@@ -1425,6 +1485,7 @@ valis the fantasm soldier ii	001a21ed-cd3b-4816-8543-3242801f06c3.jpg	7eb838df-0
 valist leznalt		b2ba279c-0cc4-42b2-917c-5ac275af8884.png	e6a52fdb-845b-484c-8ac4-15a891e18a39.jpg	
 valusa no fukush		f4908d42-8b0c-4939-b458-e010eba20169.png	47cf900c-c350-4710-8947-e63ed4cf152f.png|fecc3d73-9a90-4dd6-933c-8297a70fa2f4.png	Zainsoft
 vampire high school		a74e9fdd-3fba-44cb-ab17-1057ce22807b.png	5e136a5b-9de7-401c-aaee-1ef249ce4f6d.png	Dot Plan
+vampire highschool		a74e9fdd-3fba-44cb-ab17-1057ce22807b.png	5e136a5b-9de7-401c-aaee-1ef249ce4f6d.png	Dot Plan
 vengeance of barusa		f4908d42-8b0c-4939-b458-e010eba20169.png	47cf900c-c350-4710-8947-e63ed4cf152f.png|fecc3d73-9a90-4dd6-933c-8297a70fa2f4.png	Zainsoft
 video game anthology vol 01 terra cresta moon cresta	8850a322-af37-4405-83f7-9e3139a4885a.png	b2671ef5-860b-4b5d-9e5d-f8000e041f88.png	17b2d5dc-b946-4443-97c0-2aa434ca23fd.jpg|09a6902f-ea1c-4cf4-a0aa-c0f73e950bf8.png|507f13b6-51e7-474b-b51e-befee16f3d92.png	Micomsoft
 video game anthology vol 02 atomic runner chelnov		r2_fef87681-5938-44e2-8f48-e3651ffcb8c9.png	1cde493c-3ad2-4eb1-9da4-1f0bffb1d14b.png|90ae809d-643a-416b-a8c4-0a8fe70dc8b6.png|e5520e3f-7ae8-4e6c-9839-a4a2e30ba3bb.png	Micomsoft
@@ -1447,6 +1508,7 @@ video game anthology vol 4 libble rabble		3bdfd358-26fa-4b1f-8026-3391b01171be.p
 video game anthology vol 6 butasan		bbb20546-6dd6-4f8b-a74a-78d83f03efb2.png	47888431-a58a-4811-bd8e-4f214832fc0d.png|88512781-ce97-4ff2-b769-b6eebf2ab27f.png|f43d509f-b47e-4236-a023-98fa49df6aea.png	Micomsoft
 video game anthology vol 7 dragon buster		r2_f58b7195-195b-4e63-a43c-0788a0af866f.png	a57adb61-f9e3-4fa3-8969-352c8486e79d.png|be6862fc-133b-434a-8278-73e5cf3358fd.png	Micomsoft
 video game anthology vol 8 exciting hour shusse zum		r2_15c8f7d8-8e1e-40fd-a7c0-ce3b46135d77.png		Dempa Shimbunsha
+view point	b3f6349e-b5e6-41b7-b8e6-9deb05f7c695.jpg	c9ce3f47-57da-487f-8f0d-fc1edff2de74.png	3bfa2388-0132-4eae-a99c-1be568caf743.png|702c011c-ba50-456c-828f-7a5ac2fa2a69.png	Nexus Interact
 viewpoint	b3f6349e-b5e6-41b7-b8e6-9deb05f7c695.jpg	c9ce3f47-57da-487f-8f0d-fc1edff2de74.png	3bfa2388-0132-4eae-a99c-1be568caf743.png|702c011c-ba50-456c-828f-7a5ac2fa2a69.png	Nexus Interact
 viper v6		44e728c0-b6df-4691-bc02-2e06aa43479d.png	090d8f12-c027-4fe4-a59a-f3b531fe5773.png	Sogna
 viper v6 turbo		44e728c0-b6df-4691-bc02-2e06aa43479d.png	090d8f12-c027-4fe4-a59a-f3b531fe5773.png	Sogna
@@ -1460,6 +1522,7 @@ w tank		53808b63-7353-4435-ba99-f8baf9c8a7bf.png	c7223667-0721-403c-a059-23ea6bb
 wakao g		379b9a94-0c59-4fcc-a2ec-d714cc624df3.png	2faf94f9-4b66-4f6f-9956-2c49ca7f82b7.png	Ura Nanigashi
 war torn versnag		12bdc7a1-5438-4dc9-a44a-318e38dbb1d2.png	3b05385c-dfb2-465b-9bdb-89893a76f4d2.png|6d448f87-cc9c-43f0-af37-02b1c82af199.png	Family Soft
 war torn versnag versnag senran		12bdc7a1-5438-4dc9-a44a-318e38dbb1d2.png	3b05385c-dfb2-465b-9bdb-89893a76f4d2.png|6d448f87-cc9c-43f0-af37-02b1c82af199.png	Family Soft
+warning type 68		d25c32d8-79b6-44fe-9790-fe825e58362a.png	c926899f-cc24-4847-851e-3af8a160c12c.png	Cosmos Computer
 warning type68		d25c32d8-79b6-44fe-9790-fe825e58362a.png	c926899f-cc24-4847-851e-3af8a160c12c.png	Cosmos Computer
 water blue		b3b7150e-9e6d-4f2f-909f-c5dd72428bb0.png	04336d9a-9e57-4ee2-a0df-0db1b5074705.png|98be3e51-4772-41e4-82d0-d5aa9eeac30a.png	Hypa Soft Lab
 wild card		26f4959c-1a45-4bf5-9823-c5425fa24230.png	2c623b31-1df8-433c-b63e-a1ed491c25f1.png|bea29238-952b-448d-bd6d-f5c33c81e83d.png	Mr. Karmu
@@ -1473,7 +1536,7 @@ world class baseball		e9dbdeb2-f327-4adb-995c-a7860f617d79.png	aeb6386f-9b32-43e
 world golf 3			394e0e71-663e-4db0-b532-4a38ce6c5b52.png	Enix
 world golf iii			394e0e71-663e-4db0-b532-4a38ce6c5b52.png	Enix
 world of x68000 fortress attack and gj		5631cc74-af39-4f77-ba49-45b48b89daa2.png	7c358ddc-fb13-4f6a-a41b-8a648afaa910.png|c1572747-d609-45a9-a9fe-23383ab3af70.png	The World of X68000
-world stadium			f79455ca-175e-4f90-b709-8b8a8aa62ddc.jpg	SPS
+world stadium		28ac911d-d0aa-4c49-995a-f318a55cf54d.png	f79455ca-175e-4f90-b709-8b8a8aa62ddc.jpg	SPS
 worlds of ultima the savage empire		f8166dd7-d8ef-4b77-bd1b-57098991f08c.png	de64d3e9-6210-44af-9c10-2d334aa9a58f.jpg	Pony Canyon
 wrecking crew		bdbf92c1-3c11-4dfe-b35e-d136d633c6d6.png	63e30a7c-a443-47f6-b03f-5587c5bd9900.png	A20
 wrestle angels 3		aca980b9-cde3-47b5-83be-8b32b39b4c16.png	5695ba50-c3ff-45d3-a292-503c14f9393f.png|d84cc6bb-807a-4e8d-9a2b-51809e0dbc7b.png	Xing Entertainment
@@ -1481,7 +1544,8 @@ wrestle angels special			49883973-87d5-47b1-a8b0-8bae92bf5afc.png	Xing Entertain
 x na			1ddc811e-33bf-4422-8ffb-e241719f8629.png|2ec7551c-a105-4b60-bd2e-19dd28c90789.png|d756adc6-f6fc-4be2-b669-116c9631e4da.png	FairyTale
 x type		68cb65fe-c2ec-4c23-829a-afca054223b9.png	5c195335-1021-442c-a3eb-d8218e0b7471.png|6be769f5-6b0f-4e45-9a9f-545f846c24c2.png	Sprite
 xadlak		a54ad69f-5683-4985-bb3d-208a83ad8959.png	739cb624-272f-461b-8cb9-4228f5cb0870.png|b2fc29d1-406e-484e-a419-579ef4b09676.png|b5129cf5-4bcb-4ac7-b072-3709eef64c74.png	Sprite
-xak the art of visual stage			3069a6e2-5581-4f18-aa16-ce518adad68c.png|4565ffa1-6308-4bdb-9b27-3d5750efb1bb.png|ddb25eb3-3c8d-4f3c-8fa2-1bec6aaf5d4e.png	Micro Cabin
+xak ii rising of the redmoon		d219a070-bc0c-4994-8461-22f658004007.png		TAKERU
+xak the art of visual stage		5fd481cb-a075-49f0-beaa-00a6cdc7c7b4.png	3069a6e2-5581-4f18-aa16-ce518adad68c.png|4565ffa1-6308-4bdb-9b27-3d5750efb1bb.png|ddb25eb3-3c8d-4f3c-8fa2-1bec6aaf5d4e.png	Micro Cabin
 xanadu		a24e5528-8365-489a-8928-ea7dbb7a9c9a.png	288259a2-1c37-430b-9462-974b0d915e10.png|550e123b-4d4e-4b55-a30f-54e4f365de78.png|63b3741d-46dd-4274-a4d6-e8fffc239b31.png	Yokoshiba Soft
 xenon 2 megablast	bdfd9886-438e-4ab5-82be-16af16a958f5.jpg	aba606e4-8c2b-4268-8d1d-bd70c7ad91a1.png	9124b34e-55a4-4139-94d9-6a0a32187179.png|9f160d2b-2310-4615-89bc-c76563604289.png	Epic
 xevious		85dae8d6-e68f-4c10-8f11-a0898a8811ba.png	80a5b99a-12db-42c6-aa85-e7916efe148e.png	Dempa Micomsoft
@@ -1509,9 +1573,11 @@ ys	aaef6aae-c594-4f0b-b4fa-3fe1bcfc743a.jpg	79c25ae3-6150-409b-830a-230a9bec5db2
 ys 1		79c25ae3-6150-409b-830a-230a9bec5db2.png	0bfe10a4-fe30-4ea9-9a89-91de992b3469.png|be5b7d29-dd5f-435d-b76a-041c63a3ae09.png	Dempa Shimbunsha
 ys 1 ancient ys vanished omen		79c25ae3-6150-409b-830a-230a9bec5db2.png	0bfe10a4-fe30-4ea9-9a89-91de992b3469.png|be5b7d29-dd5f-435d-b76a-041c63a3ae09.png	Dempa Shimbunsha
 ys 2 ancient ys vanished the final chapter		2b296648-ad85-40be-a7bb-a8521f102c14.png	1c555514-58f1-4a33-a337-98f5ddc1a19c.png|73917942-6ebc-4699-81d2-f38d89ba17c6.png	Missy.M
+ys 3 wanderers from ys	64373f4c-8195-402c-ac22-43e95699fc9d.jpg	504ad9d3-687a-4a4b-a02b-2e4f365f69a8.png	8b2df0ee-0cfa-4563-8665-7643d2df781b.jpg|91ef819a-a76a-49e4-9168-88490a340c8f.jpg|ca4e6575-5e70-4313-b86d-3a5398a2a514.png	Nihon Falcom
 ys iii wanderers from ys	64373f4c-8195-402c-ac22-43e95699fc9d.jpg	504ad9d3-687a-4a4b-a02b-2e4f365f69a8.png	8b2df0ee-0cfa-4563-8665-7643d2df781b.jpg|91ef819a-a76a-49e4-9168-88490a340c8f.jpg|ca4e6575-5e70-4313-b86d-3a5398a2a514.png	Nihon Falcom
 zan kager no toki		b9f6c589-9038-4846-acdd-9cf0dce8bfa5.png	a20add10-3f04-4559-9593-6f28217ff87c.png	Wolf Team
 zan kagerou no toki		b9f6c589-9038-4846-acdd-9cf0dce8bfa5.png	a20add10-3f04-4559-9593-6f28217ff87c.png	Wolf Team
+zark legend		671ee857-6f8c-4ec4-a5db-4f4b9eb89099.png	d2fcb9ca-e2ab-4ff0-9c70-4f434f8a8f30.png|e90483d0-3134-4045-8451-0161941dc433.png	Maxima
 zark legend special		671ee857-6f8c-4ec4-a5db-4f4b9eb89099.png	d2fcb9ca-e2ab-4ff0-9c70-4f434f8a8f30.png|e90483d0-3134-4045-8451-0161941dc433.png	Maxima
 zavas		84fb73b0-3bcd-41c1-a196-c3ca34ad5c59.png		Popcom Soft
 zenkai denshoku		50308489-f945-41d4-9be1-dfade96fa5dd.png	ac389b09-ed4e-41ed-9aff-28886e126a1a.png	Victor Interactive Software

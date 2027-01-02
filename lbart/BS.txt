@@ -65,6 +65,7 @@ bs super aleste	r2_3a7163cd-32b7-41e1-b644-0894b32f7c85.jpg	8618ab98-c893-4c8e-b
 bs super bomber man		cdb21819-3a4d-44bb-8718-38ed499cccaf.png	2fef0058-b277-4f2a-ae4b-880f8c2d4e57.png	St. GIGA
 bs super digital spot the difference waiwai check 11 15		r2_d396f88a-3234-41f6-b92b-365aa4ba4c67.png	fa83c54d-0fd1-46cb-b096-1238ff3d4fbc.png	St. GIGA
 bs super digital spot the difference waiwai check 3 21		f8b21a84-ca3e-493a-b9d0-20e962c058c4.png	dedbbfe0-10c8-4af8-933b-74ba30dd10a5.png	St. GIGA
+bs super mario bros 2 power challenge	r2_0222fb7f-9e69-4502-9b63-b49618f42faa.png	r2_104bf597-e8e4-4529-9ad2-176886a2c067.png	r2_f066983e-6a7c-46e1-9d80-09ca2ddfb4d6.png|aa84b3ee-fab5-4451-908d-f4320cd2d7e2.png	St. GIGA
 bs super mario collection dai 3 shuu		6fdcd56d-9533-44c7-af89-863d6e2aa5b9.png	090e5979-9dd8-4115-b054-e561ea765e62.png|64ad2092-eb88-4a18-8b98-356e85edb252.png	Nintendo
 bs super mario usa power challenge	r2_0222fb7f-9e69-4502-9b63-b49618f42faa.png	r2_104bf597-e8e4-4529-9ad2-176886a2c067.png	r2_f066983e-6a7c-46e1-9d80-09ca2ddfb4d6.png|aa84b3ee-fab5-4451-908d-f4320cd2d7e2.png	St. GIGA
 bs super mario usa power challenge dai 1 kai		94a0dfc2-fd81-4910-b274-c3349add95c0.png		St. GIGA
@@ -149,6 +150,7 @@ dezaemon bsx version sugoi stg 2 crystal guardian		r2_3b2ab27e-5284-4343-bf71-3b
 dezaemon bsx version sugoi stg jintai		r2_5ac7e6c0-53da-42d2-a6bc-76ee4d5b95a9.png	4d0621db-a6a8-4507-8b61-b22326738420.png	Athena
 dokapon gaiden honoo no audition		44a58dda-baa3-461f-ad91-941c9425e55e.png	e8d16250-41f8-4a80-85af-297f2bd84db1.png	Nintendo
 dr mario	040faf73-e412-4cb8-9e00-5c2096d977c3.jpg	238da50f-60e5-4ac8-855c-4138e2a3909f.png	723ce791-0faf-419d-8c98-e200ae926528.png	Nintendo
+dr mario bs	040faf73-e412-4cb8-9e00-5c2096d977c3.jpg	238da50f-60e5-4ac8-855c-4138e2a3909f.png	723ce791-0faf-419d-8c98-e200ae926528.png	Nintendo
 dr mario bs ban	040faf73-e412-4cb8-9e00-5c2096d977c3.jpg	238da50f-60e5-4ac8-855c-4138e2a3909f.png	723ce791-0faf-419d-8c98-e200ae926528.png	Nintendo
 dragon slayer eiyuu densetsu		5c417fab-6610-4cc8-b952-63129ce8384a.png	f49799fb-0a80-4d0e-823a-e2236c6fc25f.png	Nintendo
 dynami tracer	r2_541ee866-2c83-4980-9867-7e68ecff3080.jpg	r2_ebd60949-7de0-4651-b4f5-be6077c776f2.png	2c523d04-38e2-4e07-985a-cd5789d2dce4.png|2fac1ba3-d1ee-4b79-b10e-56e240285918.png|67e62ffe-5633-458d-85c7-26a794687b51.png	Nintendo
@@ -173,30 +175,37 @@ i love golf o b club		6a21da03-4193-4a47-8fd6-6f565232d082.png	06f3b3dd-a669-494
 i love golf out of bounds club		6a21da03-4193-4a47-8fd6-6f565232d082.png	06f3b3dd-a669-4944-8b9e-2f6ee410c27c.png|869b4c48-911d-4d1f-90ed-329487544820.png|61e18cbc-c1b0-4518-ba55-3893c4526fbe.png	St. GIGA
 ikari no yousai	ee0b21bc-b332-40b2-88ae-004cf33c6b61.jpg	67ea7ab7-ae15-4026-9a4c-d5b10a41415b.png	93c23a93-f645-4756-9e65-25f637e13c6c.png	Nintendo
 jewel of live ii		90674d21-e9cd-4d71-b2a0-ff528474679e.png	11c75396-6586-4a1f-b86b-01fb8afededb.png	Nintendo
+jissen pachi slot hisshouhou twin		ab0a9f2a-f49d-426d-bb87-36b880e75abf.png		
 k b no omochabako b sub ru		f4a9e574-2fa5-43f5-825c-6f475a99193d.png	29f616c2-be44-4756-abf3-66ecca5c3654.png	Nintendo
 k b no omochabako hoshi kuzushi		712298e9-a1c9-48fb-8fc4-83423acc4b6d.png	b78abea0-e647-4009-817a-aa229317f42d.png	Nintendo
 kaizou choujin shubibinman zero	r2_c7bfe707-d90d-4fbf-916a-9099b01dde34.jpg	9244039f-7e82-4dfe-bff3-2488f5f8e5dc.png	959227a2-2d7d-4fd6-ac5d-7f7dd4528ab7.png|b8f5cf69-4440-4fb7-bcf9-f58eb1de8f12.png	NCS
+kaizou chounin shubibinman zero	r2_c7bfe707-d90d-4fbf-916a-9099b01dde34.jpg	9244039f-7e82-4dfe-bff3-2488f5f8e5dc.png	959227a2-2d7d-4fd6-ac5d-7f7dd4528ab7.png|b8f5cf69-4440-4fb7-bcf9-f58eb1de8f12.png	NCS
 kessen dokapon oukoku iv densetsu no yuusha tachi		244039d3-ca29-4a69-946d-06aa843d451e.png	be0d27f7-2e8b-40f7-8f8b-2d6f9d4eb11b.png	
 kid klown no crazy chase	r2_e5673b5d-d88b-4c77-8ea3-0c2df73cd228.jpg	e64a0ee6-364f-471c-9ecb-87a16e12efb4.png	2391ce7c-a2d4-444c-9854-cb586a257364.png	Kemco
+kiki kaikai nazo no kuro manteau		fdc5e5b1-dc8d-497a-9f26-2769780b57d9.png	ebc96cab-e2db-4e43-9244-1c45358ef1f7.png	
 kikikai kai nazo no kuro manteau		fdc5e5b1-dc8d-497a-9f26-2769780b57d9.png	ebc96cab-e2db-4e43-9244-1c45358ef1f7.png	
 kirby no omocha hako arrange ball		af7311f1-6e0e-4007-a435-c02ca3363e87.png	7062251e-60b2-43c5-ab8d-4d429eee337c.png	Nintendo
 kirby no omocha hako ball rally		3bf15ca3-3032-4cdc-bf9d-f44a32b8c8c0.png	a0aef3f2-09aa-4062-be74-31bbdeaf7f35.png	Nintendo
-kirby no omocha hako cannonball			c6dd02fe-4036-40be-8994-7e9408ede2bb.png	Nintendo
+kirby no omocha hako cannonball		r2_1795789f-cd97-4687-bb98-5640bc102a1f.png	c6dd02fe-4036-40be-8994-7e9408ede2bb.png	Nintendo
 kirby no omocha hako guruguru ball		9943aeff-a45b-424d-a3db-3f4fef25acfd.png	34621416-df39-403a-b71c-4a1b6cb3ba0a.png	Nintendo
+kirby no omocha hako kachiwari megaton punch o tameshi ban		r2_1795789f-cd97-4687-bb98-5640bc102a1f.png		Nintendo
 kirby no omocha hako pachinko		8ea3ca93-a4f0-487a-a91a-511f226a7df7.png	cf4a106a-bd80-43f7-bd8b-7342fbef29e6.png	Nintendo
 kirby no omocha hako pinball		1200cea8-e283-431b-88dc-56397978fbc1.png	b0f2b5db-d673-475d-9912-5b19b5dbcff2.png	Nintendo
+kirby no omocha hako setsuna no mikiri o tameshi ban		r2_1795789f-cd97-4687-bb98-5640bc102a1f.png		Nintendo
 kirby no omochabako arrange ball		af7311f1-6e0e-4007-a435-c02ca3363e87.png	7062251e-60b2-43c5-ab8d-4d429eee337c.png	Nintendo
 kirby no omochabako ball rally		3bf15ca3-3032-4cdc-bf9d-f44a32b8c8c0.png	a0aef3f2-09aa-4062-be74-31bbdeaf7f35.png	Nintendo
 kirby no omochabako baseball		f4a9e574-2fa5-43f5-825c-6f475a99193d.png	29f616c2-be44-4756-abf3-66ecca5c3654.png	Nintendo
-kirby no omochabako cannon ball			c6dd02fe-4036-40be-8994-7e9408ede2bb.png	Nintendo
-kirby no omochabako cannonball			c6dd02fe-4036-40be-8994-7e9408ede2bb.png	Nintendo
+kirby no omochabako cannon ball		r2_1795789f-cd97-4687-bb98-5640bc102a1f.png	c6dd02fe-4036-40be-8994-7e9408ede2bb.png	Nintendo
+kirby no omochabako cannonball		r2_1795789f-cd97-4687-bb98-5640bc102a1f.png	c6dd02fe-4036-40be-8994-7e9408ede2bb.png	Nintendo
 kirby no omochabako guruguru ball		9943aeff-a45b-424d-a3db-3f4fef25acfd.png	34621416-df39-403a-b71c-4a1b6cb3ba0a.png	Nintendo
 kirby no omochabako hoshi kuzushi		712298e9-a1c9-48fb-8fc4-83423acc4b6d.png	b78abea0-e647-4009-817a-aa229317f42d.png	Nintendo
+kirby no omochabako kachiwari megaton punch o tameshi ban		r2_1795789f-cd97-4687-bb98-5640bc102a1f.png		Nintendo
 kirby no omochabako pachinko		8ea3ca93-a4f0-487a-a91a-511f226a7df7.png	cf4a106a-bd80-43f7-bd8b-7342fbef29e6.png	Nintendo
 kirby no omochabako pinball		1200cea8-e283-431b-88dc-56397978fbc1.png	b0f2b5db-d673-475d-9912-5b19b5dbcff2.png	Nintendo
+kirby no omochabako setsuna no mikiri o tameshi ban		r2_1795789f-cd97-4687-bb98-5640bc102a1f.png		Nintendo
 kirby s toy box ball rally		3bf15ca3-3032-4cdc-bf9d-f44a32b8c8c0.png	a0aef3f2-09aa-4062-be74-31bbdeaf7f35.png	Nintendo
 kirby s toy box baseball		f4a9e574-2fa5-43f5-825c-6f475a99193d.png	29f616c2-be44-4756-abf3-66ecca5c3654.png	Nintendo
-kirby s toy box cannonball			c6dd02fe-4036-40be-8994-7e9408ede2bb.png	Nintendo
+kirby s toy box cannonball		r2_1795789f-cd97-4687-bb98-5640bc102a1f.png	c6dd02fe-4036-40be-8994-7e9408ede2bb.png	Nintendo
 kirby s toy box round and round ball		9943aeff-a45b-424d-a3db-3f4fef25acfd.png	34621416-df39-403a-b71c-4a1b6cb3ba0a.png	Nintendo
 kirby s toy box star break		712298e9-a1c9-48fb-8fc4-83423acc4b6d.png	b78abea0-e647-4009-817a-aa229317f42d.png	Nintendo
 kirby s toybox arranging balls		af7311f1-6e0e-4007-a435-c02ca3363e87.png	7062251e-60b2-43c5-ab8d-4d429eee337c.png	Nintendo
@@ -217,6 +226,7 @@ let s pachinko nante gindama 1		1706788a-d818-41a0-a718-01f9ed1b7dba.png	ef3e439
 let s pachinko nante gindama 2		a786b8b3-98a2-489c-bfca-a47f4b994dec.png	84dea777-37c6-425c-b3dd-3a7d54bf795a.png	Daiichi
 let s pachinko nante gindama 3		8ef3c499-3d81-483b-9c8d-7c6ab849c9ce.png	b0d8f4e0-687d-416c-b21c-096102225f02.png	Daiichi
 let s pachinko nante gindama 4		ec9716fd-a296-4034-b85c-08057bf7421b.png	9e00fb38-e78b-4602-ba94-ae70591c60e3.png	Daiichi
+let us cling together		f9c01d60-c3ab-4816-8b99-e28f7b497b7a.png		
 logos panic goaisatsu bs ban		830c7c13-acb2-49e6-afba-474b10cfcae9.png	6cc4ddec-0cb3-41a4-bdbd-22b052fcec32.jpg|afe4ea7f-da9a-40d3-bf8f-7ceb6c412e27.jpg	Yutaka
 lord monarch		0e80227a-54a9-43ad-9a9a-fc806d4036ec.png	06bd37d2-3985-4d1f-821f-89ae2435ced2.png	Nintendo
 mario paint bs ban		1a3e9381-915d-4717-b216-d31094cea2ff.png	77401b2b-1505-49f5-b5be-f3e2d493250a.png	Nintendo
@@ -229,10 +239,12 @@ monopoly yellow cup		291b7608-36cb-4199-b0fb-f9fbd477282c.png	d329b3f9-ac89-46ba
 new 3d golf simulation waialae no kiseki		2db7302f-0a56-41cf-b4f3-8fe438b2ad88.png	d3e0bee8-5f84-4b12-9c67-beebdba9468a.png	
 new yatterman nandai kandai yajirobee	4c567e8b-f177-4f5a-9ca7-2c7bb13f25db.png	282ee709-02c3-4acc-8349-5f8276d636f7.png	444888ed-b206-40bb-abdb-c64dac4d5ced.png	
 nintama rantarou 2	39e13495-4c24-4e9e-b128-8ab83bd15ccd.png	97ea40c9-349a-43c3-8c14-8f77a86cdab3.png	acfbe47b-48b0-4196-8cae-dd21bbfee1ce.png	Nintendo
+nintama rantarou special		r2_bc4c2c35-d18b-4702-b0d9-2356eb3ca63e.png		
 panel de pon event 98		2aa291cd-b8c1-4196-8f71-4996c1cbed0d.png	37d28ff8-f4d5-4282-b719-403d496e3375.png	Nintendo
 panel de pon event version 2		5d98f485-c331-47bd-bb8f-8c293653fffa.png	66878c30-1ab3-47e9-8ab9-8434aa7c3c8a.png	Nintendo
 pico pico pirates		r2_933d960f-6d43-4a27-9695-e110d010268d.png	r2_215f38e3-d2e0-4e00-80b7-174328ff628d.png|r2_cf3aa7e2-bf7a-4797-aeb5-b108e22fbc64.png	St.GIGA
 picross np vol 7		196152d9-75d4-4e22-b0b5-8c49dd775ded.png	b8a5cfa7-a492-4fb4-b602-18e8e80c0bca.png	Nintendo
+pro mahjong kiwame iii		a32a618b-d343-48b1-8ce0-8051920c7f37.png		
 radical dreamers	0220834a-2db5-4188-8b55-45f3006c25d7.jpg	7399cedf-d85d-438f-b966-2c2b9f826162.png	0e121473-d300-4abb-8ba9-78b8dd35ab64.png|c2114ed5-1bcb-464d-90b2-c0e65f2d9ffd.png	Squaresoft
 radical dreamers nusume nai houseki	0220834a-2db5-4188-8b55-45f3006c25d7.jpg	7399cedf-d85d-438f-b966-2c2b9f826162.png	0e121473-d300-4abb-8ba9-78b8dd35ab64.png|c2114ed5-1bcb-464d-90b2-c0e65f2d9ffd.png	Squaresoft
 rajikaru dor m zu nusumenai h seki	0220834a-2db5-4188-8b55-45f3006c25d7.jpg	7399cedf-d85d-438f-b966-2c2b9f826162.png	0e121473-d300-4abb-8ba9-78b8dd35ab64.png|c2114ed5-1bcb-464d-90b2-c0e65f2d9ffd.png	Squaresoft
@@ -244,24 +256,31 @@ satella walker 2 dai 1 wa mokumoku kemuri panic		195ec56e-5b3e-4f83-84bc-0c4e087
 satella walker 2 sate bou o sukuidase		2f07ce84-ce5d-4eec-b164-13733f07de97.png	f2d58cdb-c506-41e7-aeb9-1ca40c3a48b7.png	Nintendo
 satella walker sate bou o sukuidase		2f07ce84-ce5d-4eec-b164-13733f07de97.png	f2d58cdb-c506-41e7-aeb9-1ca40c3a48b7.png	Nintendo
 satellaview super mario bros 2	r2_0222fb7f-9e69-4502-9b63-b49618f42faa.png	r2_104bf597-e8e4-4529-9ad2-176886a2c067.png	r2_f066983e-6a7c-46e1-9d80-09ca2ddfb4d6.png|aa84b3ee-fab5-4451-908d-f4320cd2d7e2.png	St. GIGA
+satellaview super mario bros 2 power challenge	r2_0222fb7f-9e69-4502-9b63-b49618f42faa.png	r2_104bf597-e8e4-4529-9ad2-176886a2c067.png	r2_f066983e-6a7c-46e1-9d80-09ca2ddfb4d6.png|aa84b3ee-fab5-4451-908d-f4320cd2d7e2.png	St. GIGA
 shanghai banri no choujou		4f1df896-0deb-4854-9aad-9beadf95c19f.png	86381c1a-9a83-4683-b2fe-77fd4a50148b.png	Nintendo
+shodan morita shougi		02241f56-a609-4c81-bce2-015cbfcae98a.png		
 sonic blast man	r2_bd877485-cb2f-4b2d-b7a3-ff93c59b4e0d.jpg	fffc616d-5d3f-4b38-bb98-afe041a7ec97.png	cbbd6fa7-687f-4b3e-89b6-a1dd231eb264.png	Taito
+space invaders the original game		r2_2d5a04cb-f39d-4b07-9b4f-4202c57d0e3c.png		
 special tee shot		1d52da6b-5669-43fd-b4c6-b238ee5bea19.png	fac53f3b-c450-44dc-aa60-d09593d38281.png|f6fb8349-c834-4ac9-851d-de62793f0aca.jpg	Nintendo
 spriggan powered bs prelude		e50adbeb-fdd5-4c0a-8a2b-e9d49fe294e7.png	f87ce29e-7b67-4210-8fda-00583cd61574.png	Naxat Soft
 star soldier 2 minute mode		085f9040-046a-4041-9180-a6dc96f64e5a.png	2e0485dc-3a19-43d7-b257-6179363b2608.jpg	
 super aleste	r2_3a7163cd-32b7-41e1-b644-0894b32f7c85.jpg	8618ab98-c893-4c8e-bfb5-6d08d404bbcf.png	44610684-c52d-49f1-8811-36f9a240b7ad.png	
 super bomber man	r2_df206b8f-b53f-4ee1-a03f-c7338a3f2e67.jpg	cdb21819-3a4d-44bb-8718-38ed499cccaf.png	2fef0058-b277-4f2a-ae4b-880f8c2d4e57.png	St. GIGA
+super bomber man 2		e03aac00-f32e-447b-948a-0de623714305.png	9e27be1d-a456-4174-826c-12ccc6bccf14.png	
+super bomberman	r2_df206b8f-b53f-4ee1-a03f-c7338a3f2e67.jpg	cdb21819-3a4d-44bb-8718-38ed499cccaf.png	2fef0058-b277-4f2a-ae4b-880f8c2d4e57.png	St. GIGA
 super bomberman 2		e03aac00-f32e-447b-948a-0de623714305.png	9e27be1d-a456-4174-826c-12ccc6bccf14.png	
 super e d f		d85ac640-6fe5-4229-a400-21d7d6f4ce7c.png	f38901de-ced6-4e32-a225-e83d33cd834f.png	Nintendo
 super famicom wars bs ban hagoromo jima		r2_57312717-ba40-47dc-89a4-b6f0219594bb.png	7d8dd0a8-29d6-4594-99ab-a8a7c445ef5a.png	Nintendo
 super famicom wars bs ban tsukinowa jima		2886eb54-ae69-4d43-b168-8e1ee3ee950e.png	dbd8ad95-7395-4988-ad65-4b1ee10ebb98.png	Nintendo
 super famicom wars bs version hagoromojima		r2_57312717-ba40-47dc-89a4-b6f0219594bb.png	7d8dd0a8-29d6-4594-99ab-a8a7c445ef5a.png	Nintendo
+super final match tennis		eaea8583-2b79-4831-90d0-25266fd97a5a.png		
 super fire pro wrestling	a94383bd-ed35-4417-958d-e1cfbbc14a5b.png	543caf3a-4d33-4d99-bd72-3324c3141add.png	a7bf8904-bad6-4a61-9fb1-a31d13889ba4.png	Human Entertainment
 super formation soccer	a1f8fc5c-53f5-4dc3-8b97-34989a72149a.png	bde216cb-f356-4d04-8870-ce7b8514391c.png	c6cfa962-9337-487b-84b1-5bcd0439ce25.png	Nintendo
 super mahjong taikai		aced97cc-11ca-43e4-9c3c-ebda337df4e8.png	a5709607-b2b6-4004-b1d2-fcdb952fe37e.png|d4d2f2ff-bfff-4158-b56e-4e768821e111.png|f1a974af-285c-4845-8a81-111f6b4ed39f.png	Nintendo
 super nazo puyo rulue no roux	f6e57341-ec71-454d-843c-03137fa4f9e6.jpg	40377317-cb7d-4875-96fb-a64687ee8377.png	f0b62078-2374-410a-af5e-de6c6bca8816.png	Banpresto
-super nazo puyo tsuu rulue no tetsuwan hanjouki	r2_12c9124f-45d6-4806-9e6f-197caab21aaf.jpg		68a9abc3-d4f8-445b-86b4-0ecb4cb151d8.png|7ecbdb4c-898c-48fd-a0a2-c5be16df6e3b.png	Nintendo
+super nazo puyo tsuu rulue no tetsuwan hanjouki	r2_12c9124f-45d6-4806-9e6f-197caab21aaf.jpg	c902c1cc-cce7-48cb-b6e0-78c46931b723.png	68a9abc3-d4f8-445b-86b4-0ecb4cb151d8.png|7ecbdb4c-898c-48fd-a0a2-c5be16df6e3b.png	Nintendo
 super ninja kun	r2_2b2d6ca1-6d09-487f-a914-0fa2fc7ccb3a.jpg	1197fc14-7359-43fe-baf5-3cf02e7fb11b.png	0f63215e-fd28-423f-98f3-12572175c035.png	Nintendo
+super pinball behind the mask		r2_098a3680-4c03-46cd-9320-650a11a71f99.png		
 super puyo puyo	926e32fc-1ddc-4647-917a-7333f0ede53a.png	4b1f8608-9dd8-40ca-a767-43f67a924fb0.png	6fab5866-9cb9-4c6a-8860-e795415ed686.png	Compile
 super puyo puyo tsuu bs ban	470381ed-80ef-4b8b-b877-e3e0c5edf360.jpg	a72d3f87-da29-42a2-93f3-f5e1f15717d4.png	db825c27-15d9-401e-bee2-e7dfc1ea4c51.png	Compile
 super puyo puyo tsuu remix	295e11b0-c396-4479-b90a-10b8b1fac595.jpg	f7580fb7-9958-4850-9dd7-d02988a51158.png	0d7ecc98-676d-485d-83b4-e47602bba67f.png|6cd3dfb4-32d4-4bc0-a708-03a89b2fe051.png	Compile
@@ -272,7 +291,9 @@ sutte hakkun 98 fuyu event version		c35e44fa-ac13-4093-965a-e63b516532d5.png	ac1
 sutte hakkun bs version 2		9743515c-393f-43b3-92d6-77f884ca898a.png	969a5c57-65e9-4a63-8da3-804a220fcd24.png	St. GIGA
 sutte hakkun event version		8c210df3-98a2-4f35-b126-c736480d7184.png	07928d75-ceef-49df-9d1e-674c35da0e5d.png	St. GIGA
 table game daisyugo shougi mahjong hanafuda		e1493ac7-9697-4ca3-98f8-8cee51217fc2.png	d575f4fe-8465-4f02-b095-db5c04cf0835.png	
+tactics ogre let us cling together		f9c01d60-c3ab-4816-8b99-e28f7b497b7a.png		
 tamori no picross		56b14d2a-c1e8-43a7-9409-0f828b0f0bbe.png	0ea2e230-ae59-4a03-adb5-62a4fd092562.png	Nintendo
+tamori no picross bakushow mondai no houkago no ousama kayoubi		56b14d2a-c1e8-43a7-9409-0f828b0f0bbe.png	0ea2e230-ae59-4a03-adb5-62a4fd092562.png	Nintendo
 tamori no picross bakushow mondai no houkago ousama kayoubi		56b14d2a-c1e8-43a7-9409-0f828b0f0bbe.png	0ea2e230-ae59-4a03-adb5-62a4fd092562.png	Nintendo
 tantei club yuki ni kieta kako	7ec9ac38-0794-4032-9c9e-a47fa1040748.jpg	d2933224-2146-4038-8501-d8ce780c0a37.png	07e27407-985a-47bd-a59e-792457941658.png|102be126-5191-42a2-b7fc-1d26c629994f.png|46c1a140-999d-4f05-83b5-14c726a83df0.png	Nintendo
 tenchi souzou	r2_34cdc185-303b-4c96-9ca5-3f3ae7c57726.jpeg	c6330ea6-ec21-4eab-92d8-18ed6fccc233.png	6007fae0-30a9-4a27-9ccf-7258e3e3650b.png	
@@ -293,6 +314,7 @@ yoshi no panepon bs ban		f737cf2b-f9ac-44db-b401-0617d7e196cc.png	74607bed-bb22-
 yuki no waiwai kids		r2_ee602d92-1fdb-40f3-ba2c-72fecdb0daed.png	r2_07a931db-d950-4630-8868-adcb3ec91366.png|aca2ac00-4e13-4061-89f3-b7ebe2408be8.png	
 yuki s wai wai kids		r2_ee602d92-1fdb-40f3-ba2c-72fecdb0daed.png	r2_07a931db-d950-4630-8868-adcb3ec91366.png|aca2ac00-4e13-4061-89f3-b7ebe2408be8.png	
 yuki s waiwai kids		r2_ee602d92-1fdb-40f3-ba2c-72fecdb0daed.png	r2_07a931db-d950-4630-8868-adcb3ec91366.png|aca2ac00-4e13-4061-89f3-b7ebe2408be8.png	
+zelda no densetsu kamigami no triforce		r2_b4284db1-c07d-47f7-89f1-07f76b19f6a0.png		
 zoot mahjong		da0103a4-881c-465a-a72e-e664adc6c5ff.png	d774e0f7-5399-4af1-9a8b-e5033fa8d2e8.png	Nintendo
 zootto mahjong		da0103a4-881c-465a-a72e-e664adc6c5ff.png	d774e0f7-5399-4af1-9a8b-e5033fa8d2e8.png	Nintendo
 zootto mahjong event version		1d9b8e82-a746-4d28-a17f-d0cd6a4e47ca.png	1ee483b0-af0f-48e0-80a3-cf1fd51b1648.png|359ad142-5099-466d-96b8-46337824a092.png	Nintendo

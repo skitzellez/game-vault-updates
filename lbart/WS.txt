@@ -1,8 +1,11 @@
+02	r2_e107a487-2762-40cd-9d06-6ff836311e10.jpg	6184a5da-d579-4d08-8077-b13d9dd50435.png	0177168e-6642-442c-9af3-f278e9e9ba04.png	Bandai
 2		68fb2578-565c-4f7e-962a-e2a9f28a0022.png	4300349e-5bf8-471d-bc5d-e60acc7893b2.png	Bandai
+2 ws		116329bb-a9a3-4415-97bc-fa9771e02e40.png	6b35fcb4-a308-4f7d-b6a1-8e113ddf2e6f.png	Koei
 alchemist marie and elie futari no atelier		b49e2d0c-a5b6-4d3c-be95-1e022b39f4de.png	d189da7a-5c9a-4a96-9d95-8cba3c0542de.png	E3 Staff
 anchor field z		a886b04d-c406-4895-8155-8707daf5fe47.png	fef0fb1d-8e85-4d98-b37c-58aede566f1b.png	Sammy
 anchorz field		a886b04d-c406-4895-8155-8707daf5fe47.png	fef0fb1d-8e85-4d98-b37c-58aede566f1b.png	Sammy
 and	4e3f7e4d-5543-4fc1-b630-7c454601e17c.png	8e08b459-7fc8-416c-9aa0-7b18af5136e9.png	722070c6-4dc3-4642-8c7b-bd0d878233ba.png	Sammy
+and v	r2_325e732e-2c6a-45d0-8909-e413e190dafa.jpg	0bc873c9-e504-4f39-8461-4bc3f419d736.png	ad793b3a-4dd5-4db2-bab9-3f6b792e75b3.png	Bandai
 another heaven memory of those days		893d741c-3e88-4b4b-a4d4-2f6e93de2f0b.png	75fd0c50-073a-48df-afcd-04522249ad22.png	Omega Micott
 arc the lad kijin fukkatsu	r2_027527ec-cae4-44c7-b133-d252cc940f87.jpg	3ee9a796-bfbd-408c-9b72-f874911892cc.png	dfe1e9a7-7bee-420a-843c-341248168347.png	Bandai
 arc the lad kishin fukkatsu	r2_027527ec-cae4-44c7-b133-d252cc940f87.jpg	3ee9a796-bfbd-408c-9b72-f874911892cc.png	dfe1e9a7-7bee-420a-843c-341248168347.png	Bandai
@@ -12,6 +15,7 @@ bakus dekotora densetsu for wonderswan		d36e2579-feaa-4656-8570-7768f39f0c6e.png
 bakusou dekotora densetsu		d36e2579-feaa-4656-8570-7768f39f0c6e.png	695c255f-8f09-4fb1-960f-4185c52f2335.png|996ec068-57a0-451e-ac67-29c0d87cc99d.png	Human Entertainment
 bakusou dekotora densetsu for wonderswan		d36e2579-feaa-4656-8570-7768f39f0c6e.png	695c255f-8f09-4fb1-960f-4185c52f2335.png|996ec068-57a0-451e-ac67-29c0d87cc99d.png	Human Entertainment
 battle spirit digimon frontier	r2_86317ce4-d4c1-4893-8b48-789de0d207e3.jpg	c7f7b611-70b2-4d44-a62e-a29b0807beab.png	9e359298-2561-44c1-a240-4f2184bff896.png	Bandai
+battle spirit digimon tamers	r2_df0ff2a5-029d-41ec-b857-6bb8432aeb16.jpg	327a33e4-fcd3-48bf-a5a5-ba5d172d77ee.png	0978e4fe-d097-4ddd-b2c8-a8201a827030.png|c6f6098d-6efa-4c39-91a0-2706f588cbe2.png	Bandai
 battle spirit digimon tamers ver 1 5	r2_df0ff2a5-029d-41ec-b857-6bb8432aeb16.jpg	327a33e4-fcd3-48bf-a5a5-ba5d172d77ee.png	0978e4fe-d097-4ddd-b2c8-a8201a827030.png|c6f6098d-6efa-4c39-91a0-2706f588cbe2.png	Bandai
 beat mania for wonderswan		3589452a-8f6c-4428-a65c-fb75b4a8960c.png	6b522479-9baf-484e-9b71-789824080deb.png	Konami
 beatmania	r2_fbd34b5d-d219-4f48-b8c5-35e75cc6c638.jpg	3589452a-8f6c-4428-a65c-fb75b4a8960c.png	6b522479-9baf-484e-9b71-789824080deb.png	Konami
@@ -29,15 +33,18 @@ chocobo no fushigi na dungeon for wonderswan	80654694-80ca-4791-a157-e50158ca1be
 chocobo s dungeon for wonderswan	80654694-80ca-4791-a157-e50158ca1bef.png	d916a59b-d776-46e8-a6c0-fad202bef71a.png	3a8586c0-83a4-4748-a155-9b4ae3b8dfc9.png	Bandai
 chocobo s mysterious dungeon	80654694-80ca-4791-a157-e50158ca1bef.png	d916a59b-d776-46e8-a6c0-fad202bef71a.png	3a8586c0-83a4-4748-a155-9b4ae3b8dfc9.png	Bandai
 chou aniki otoko no tamafuda	r2_9377ecea-ddd6-404f-9c8d-ea12aa2d54e3.jpg	936d5425-32bf-4380-8520-b69e817c3c4f.png	a4d7c355-0560-4362-9ab3-0c7c0e188c1a.png	Bandai
+chou denki card battle youfu makai	5d340cb9-e6a8-4253-94bf-43d92cae388f.png	0cd338ed-b22e-4b68-80d4-f208875d42f4.png	c62ef579-0428-4311-b18e-81babd21712e.png	Koubunsha
 chou denki card battle youfu makai kikuchi shuugyou	5d340cb9-e6a8-4253-94bf-43d92cae388f.png	0cd338ed-b22e-4b68-80d4-f208875d42f4.png	c62ef579-0428-4311-b18e-81babd21712e.png	Koubunsha
 clock tower	r2_53d753de-ddc6-4f97-8593-9ea9ddf5b197.png	618c3c48-9cbd-46c3-ad9c-2ba9eae8912e.png	fafd6c9d-e15e-46b0-b54a-1c9fe8849efd.png	Kaga Tech
 clock tower for wonderswan	r2_53d753de-ddc6-4f97-8593-9ea9ddf5b197.png	618c3c48-9cbd-46c3-ad9c-2ba9eae8912e.png	fafd6c9d-e15e-46b0-b54a-1c9fe8849efd.png	Kaga Tech
+compact		ef8f41b4-2f4e-4942-96f1-501a1fc6bf16.png	906bfd9e-a420-4696-b5aa-976e21cf55cf.png	Banpresto
 cracky mini			2429288b-6460-4c5a-b5cb-eaa72f6fdb23.png	
 crazy climber	r2_db35ca1d-f849-426e-82a0-a27522d6324e.jpg	aa645486-c20a-4f0a-b128-cceed4cb872d.png	ae2649f3-888b-4b94-a302-0d2f84d37a36.png	Nihon Bussan
 d s garage 21 koubo game tane o maku tori	5aef5273-d58a-4911-a656-25949994f2f4.png	8c12ffe0-4de5-40e6-9c4c-cbd2f947ba67.png	ec733bc9-7d81-4019-bf79-30ce9d64b1db.png	Bandai
 d s garage 21 koubo game tane wo maku tori	5aef5273-d58a-4911-a656-25949994f2f4.png	8c12ffe0-4de5-40e6-9c4c-cbd2f947ba67.png	ec733bc9-7d81-4019-bf79-30ce9d64b1db.png	Bandai
 dark eyes battle gate		2ae0d44d-1607-4758-aa9b-5d858411d603.png	dc2e2cdd-0fa4-4a05-8b2c-11647dde1797.png	Bandai
 dark eyes battlegate		2ae0d44d-1607-4758-aa9b-5d858411d603.png	dc2e2cdd-0fa4-4a05-8b2c-11647dde1797.png	Bandai
+debut ws		fb641794-a9a6-4c80-b548-6b26adde0dfe.png	38bf4ef8-5151-4a3b-9c9f-779014442a96.png	Bandai Visual
 densha de go	99798d07-c40e-4f5f-a982-e8dfb7113af2.png	4b609813-9588-4902-985a-91bdaef76025.png	de4bb341-a4eb-450f-8f89-1d8495998250.png	Taito
 densha de go 2	793fdacb-69ce-43bc-b8f2-e2dc4fc907eb.png	f8c7cc79-bff6-43f6-b9ac-34a4a47bfa0b.png	3470ed8e-1b9a-438a-9c2f-a1e953311f77.png	CyberFront
 detective conan majyutsyushi no chousenjyou	27c6a6ba-4b7e-4b45-95e4-5694b3eb6beb.png	8891d718-15a5-4bba-885c-d5c264cc2605.png	3ab45c86-d9b9-47d7-b45d-32fcb6fa57f4.png	Bandai
@@ -70,6 +77,7 @@ dokodemo hamster 3 odekake saffron		b1c87b6e-f308-412d-ad23-cd8bf81090a6.png	082
 dragon ball		20f72480-0d2f-4d61-8f81-25fec49e4fa7.png	20f4f7bc-08da-4a0f-99b5-1aa26753f2b9.png	Bandai
 engacho	r2_4f4557b9-f1d7-4007-a1bc-acbb73ccb944.jpg	c66cd1ba-7de0-4772-9e90-a980909df3d4.png	907d98e1-4171-4c44-96ec-c0dcf3cebdd3.png	Nihon Application
 engacho for wonderswan	r2_4f4557b9-f1d7-4007-a1bc-acbb73ccb944.jpg	c66cd1ba-7de0-4772-9e90-a980909df3d4.png	907d98e1-4171-4c44-96ec-c0dcf3cebdd3.png	Nihon Application
+ex	r2_7c5652f1-5c6f-4c2b-9daa-647335262722.jpg	78ce251e-ef04-4dd3-8716-97d9e22c8afc.png	0ac92f74-04b1-409f-bccc-ca1ec9145251.png	Bandai
 fever sankyo koushiki pachinko simulation		acebe221-040d-45ac-b21f-3b82ed9e7399.png	5bbc7190-40f0-4913-91df-dcf6778d9089.png	Interbec
 fever sankyo koushiki pachinko simulation for wonderswan		acebe221-040d-45ac-b21f-3b82ed9e7399.png	5bbc7190-40f0-4913-91df-dcf6778d9089.png	Interbec
 final fantasy	e0cc1aec-b9c5-42bb-a3cf-b49cc4abbb26.jpg	15ed1df9-27c2-463b-bb9c-06762c6496d6.png	cef08b59-4737-485b-bf34-6c7f97dfb4d1.png	Squaresoft
@@ -78,7 +86,9 @@ final fantasy iv	19e9aa70-763f-4850-8663-f62502dba229.png	e9ca9869-ddba-404c-987
 final lap 2000	0aac95a7-1a98-477b-9aaf-0fb33915e7df.png	95493d1d-b6b5-4803-bba7-6ba97564b42e.png	54eb2098-8368-4bcc-8502-4d56a6cfa52f.png	Bandai
 final lap special gt and formula machine	r2_45113ecd-78b6-4d6d-99a1-bff1d12591ab.jpg	d34e647a-8fe6-4236-81c2-ef0cb7d7bfff.png	31712f6a-a90a-435d-9bdd-11ddc26fd166.png	Bandai
 fire lancer			53bd0ed8-09ef-4878-8d0d-3d501836b036.png	Onigiri Service
+fire pro wrestling		56e7bfab-64a7-46da-a707-1bd9608368db.png	4f8c0df1-c80b-4fe9-965d-5a09dbda9578.png	Kaga Tech
 fire pro wrestling for wonderswan		56e7bfab-64a7-46da-a707-1bd9608368db.png	4f8c0df1-c80b-4fe9-965d-5a09dbda9578.png	Kaga Tech
+fishing freaks bass rise		b43b5382-6abd-4ed7-a420-80620b9b0207.png	38813033-8743-456e-8170-1ec70e78585e.png	Interbec
 fishing freaks bass rise for wonderswan		b43b5382-6abd-4ed7-a420-80620b9b0207.png	38813033-8743-456e-8170-1ec70e78585e.png	Interbec
 fishing freaks bassrise for wonderswan		b43b5382-6abd-4ed7-a420-80620b9b0207.png	38813033-8743-456e-8170-1ec70e78585e.png	Interbec
 flash koibito kun		fe374ce6-4921-4ee6-8b1e-ef0ce740dbc3.png	08852b4d-98a8-4ee7-abd7-f5abb9f72275.png	Koubunsha
@@ -88,6 +98,7 @@ from tv animation one piece mezase kaizoku ou		4db76b6b-f9a7-4050-b6ba-a7953f2d7
 from tv animation one piece niji no shima densetsu		5c061128-b099-4fb6-bfc1-610f3dfc0da7.png	f55ba380-d81a-4607-8bcf-b5dc5af52a0b.png	Bandai
 from tv animation one piece treasure wars		635dc5f7-9bb8-4661-8d05-dcb3093df34f.png	2c64fa29-6e0b-445e-8627-9fc72086a520.png	Bandai
 from tv animation one piece treasure wars 2 buggy land e youkoso		99b3e878-e0f7-4db6-8b44-b80372fe3873.png	708ea3b8-d844-4562-b943-224fc300766f.png	Bandai
+from tv animation one piece treasure wars 2 buggy land he youkoso		99b3e878-e0f7-4db6-8b44-b80372fe3873.png	708ea3b8-d844-4562-b943-224fc300766f.png	Bandai
 front mission	r2_88cb9c1a-0dbf-470c-b669-fc66aeecf443.jpg	902f01bc-636d-4568-a587-82b12579c0e1.png	4a03e372-661b-4c55-aa84-9ae9271674e5.png	Squaresoft
 ganso jajamaru kun	aa7a8c80-575d-4ddb-a3c9-02b6cfb53463.png	5c862036-43f5-4e83-a402-9d38d2950847.png	30ee8210-1733-4738-b7fd-74c7c3df9578.png	Jaleco
 gekitou crash gear turbo gear champion league		2cadaf56-dd40-46ca-ba47-50a07d46ec7e.png	933cfead-ca6a-41c1-9983-c02037bf33dd.png	Bandai
@@ -133,6 +144,8 @@ kidou senshi gundam vol 2 jaburo		0972a4b8-bdb5-4fe8-9a24-1ee72167c0f8.png	002f8
 kidou senshi gundam vol 3 a baoa qu		ea8828ad-b55e-418b-97d8-f13a001c033f.png	7f06e70a-14fe-4358-b298-488c20006a56.png	Bandai
 kinnikuman ii sei choujin seisenshi		4ad68e5a-4a37-4481-a085-5965f1dfa3c9.png	4fbffd04-4254-41d9-b8b8-5a40d897399a.png	Bandai
 kinnikuman ii sei dream tag match		989349c3-b87a-4b65-b7d1-d2f8be16bcc7.png	e16ab4f2-7fa9-4e6f-aa9d-5003509c8808.png	Bandai
+kinnikuman iisei choujin seisenshi		4ad68e5a-4a37-4481-a085-5965f1dfa3c9.png	4fbffd04-4254-41d9-b8b8-5a40d897399a.png	Bandai
+kinnikuman iisei dream tag match		989349c3-b87a-4b65-b7d1-d2f8be16bcc7.png	e16ab4f2-7fa9-4e6f-aa9d-5003509c8808.png	Bandai
 kinnikuman niisei dream tag match		989349c3-b87a-4b65-b7d1-d2f8be16bcc7.png	e16ab4f2-7fa9-4e6f-aa9d-5003509c8808.png	Bandai
 kinnikuman nisei choujin seisenshi		4ad68e5a-4a37-4481-a085-5965f1dfa3c9.png	4fbffd04-4254-41d9-b8b8-5a40d897399a.png	Bandai
 kiss yori seaside serenade	aedc9491-d192-47f1-8202-c56aad446ec9.png	e1739607-c516-46ec-9ee9-40a40495c8f8.png	f0bc0569-3e53-431b-8132-b5ec4dc80278.png	KID
@@ -179,8 +192,10 @@ mobile suit gundam msvs		4f115995-6f6c-48f8-b2fc-d82dc9f5a6df.png	9bf16e47-dc4b-
 mobilewondergate		2ff043be-a0e1-4a63-8f40-364423044af1.png	da997917-c725-4891-858a-36bfaf9a9ec7.png	NTT DoCoMo
 moero pro yakyuu rookies	2519212e-2003-4636-8963-66a041a533cb.png	a53c4b15-d30b-4954-85e4-9099cf0770ff.png	ff912ce0-7922-4289-8dc8-fc5f1761da50.png	Jaleco
 morita shogi for wonderswan	1edb2970-0aa2-4274-ac49-f13895abc47c.png	76162270-51ca-470e-8f92-ddb23a75edd3.png	905d7fe7-d074-4e5d-b8ab-83295d94e1d4.png	Yuki Enterprise
+morita shougi	1edb2970-0aa2-4274-ac49-f13895abc47c.png	76162270-51ca-470e-8f92-ddb23a75edd3.png	905d7fe7-d074-4e5d-b8ab-83295d94e1d4.png	Yuki Enterprise
 morita shougi for wonderswan	1edb2970-0aa2-4274-ac49-f13895abc47c.png	76162270-51ca-470e-8f92-ddb23a75edd3.png	905d7fe7-d074-4e5d-b8ab-83295d94e1d4.png	Yuki Enterprise
 mr driller	r2_d515e6e7-dd06-4c56-9825-e2934d4f095e.jpg	156d71fa-8586-4934-b3dc-729854678063.png	95e5ba05-3f1c-49c4-91bb-1e813e828daf.png	Namco
+msvs		4f115995-6f6c-48f8-b2fc-d82dc9f5a6df.png	9bf16e47-dc4b-4d1f-8db5-b688300910dd.png	Bandai
 namco super wars	r2_b36d2c04-5696-4a8e-86a6-4f72149df3a0.jpg	ea7cead1-7ced-41bd-a779-9ee466ed7e34.png	dac79f13-71bc-4ef7-b1e4-167d7f911e74.png	Bandai
 naruto konoha ninpouchou		2c749963-0b95-4b54-99b4-6052fac87265.png	384d72b6-70bf-43a9-ab1d-febf155f8e2e.png	Bandai
 nazo oh pocket		99a9b47e-0ba5-42c5-b263-c4fa00b8af6d.png	2fce894a-c535-4c04-ae7e-2c654570e61c.png	Bandai Visual
@@ -189,6 +204,8 @@ neon genesis evangelion angel raising project	d03d6cbb-f37f-4eaa-8d9d-4257606ce0
 neon genesis evangelion shito ikusei	d03d6cbb-f37f-4eaa-8d9d-4257606ce025.png	0da6a534-03d4-4a76-9a5d-827bb3736944.png	0ec383dd-8781-491b-9b72-66e788136de4.png	Bandai
 nice on	d7e6549c-cf3c-4bbc-88fd-872374e1fd51.png	f78b8df8-1749-418b-b72c-a6170b793d42.png	63e5431a-9487-40c2-887d-bec76bc40ebd.png	Sammy
 nihon pro mahjong renmei kounin tetsuman	fc2ded48-7796-4270-b3c8-1cad98d6d31a.png	0d8b2014-2e58-4b9d-84f8-044e8220ce23.png	0de7eae0-6782-40e6-925d-96e73de2652e.png	Naxat Soft
+nippon pro mahjong renmei kounin tetsuman	fc2ded48-7796-4270-b3c8-1cad98d6d31a.png	0d8b2014-2e58-4b9d-84f8-044e8220ce23.png	0de7eae0-6782-40e6-925d-96e73de2652e.png	Naxat Soft
+nobunaga no yabou	b3da7323-0942-4662-853a-f2c208f9bd19.png	df15ffd5-7445-4620-a92d-792c9196e7f4.png	47bd4409-9ebb-4473-bc7d-d36ad4af55a4.png	Koei
 nobunaga no yabou for wonderswan	b3da7323-0942-4662-853a-f2c208f9bd19.png	df15ffd5-7445-4620-a92d-792c9196e7f4.png	47bd4409-9ebb-4473-bc7d-d36ad4af55a4.png	Koei
 oh chan no oekaki logic		73b711a2-51c8-46dc-9f97-177620886ddd.png	9d7fd9d7-d71e-4c7c-ac8b-e335eb3c9d7f.png	Sunsoft
 one piece become the pirate king		4db76b6b-f9a7-4050-b6ba-a7953f2d7739.png	3570538d-4659-4914-91b7-f678b2038219.png	Namco Bandai Games
@@ -206,6 +223,7 @@ puzzle bobble	r2_d255ef11-6af8-41ba-b7e2-feefe856686f.jpg	6fb15ed3-c1b8-4431-b5f
 rainbow islands putty s party	r2_4a15c6dc-5566-4e6d-a308-606910f221ae.jpg	r2_6c8f244d-2213-46f0-b862-1f199a87cada.png	aafa5718-74b3-4bb4-b98c-2c1deb921622.png	MegaHouse
 raku jongg		d54757b1-97f2-41f3-9e5f-693b3fdff724.png	db47120f-ac8c-4581-9cea-a4d424c0cd6d.png	Bandai
 rekishi simulation sangokushi ii		116329bb-a9a3-4415-97bc-fa9771e02e40.png	6b35fcb4-a308-4f7d-b6a1-8e113ddf2e6f.png	Koei
+retribution		3a31c4cf-16cb-431c-ba17-452c0584fe35.png	7bdf457a-e6d4-45cf-96e0-15138b865e2e.png	Mubik
 rhyme rider kerorican	r2_177d6a3b-38c8-4072-8920-67ace86a3dc1.png	1860a224-0971-4d3b-9301-97ddd6c99394.png	df823499-65cf-4a37-ad5a-400fe4dd4dbe.png	Bandai
 ring		f536b12b-d504-44fb-b313-83ced181ba8e.png	103aac56-9088-4ade-bf8e-1acd0d266580.png	Kadokawa Shoten Publishing
 ring infinity		f536b12b-d504-44fb-b313-83ced181ba8e.png	103aac56-9088-4ade-bf8e-1acd0d266580.png	Kadokawa Shoten Publishing
@@ -224,6 +242,8 @@ saint seiya ougon densetsu hen perfect edition	r2_b8ae08c0-0259-48e6-9f4e-eafc2e
 saint seiya ougon densetsuhen perfect edition	r2_b8ae08c0-0259-48e6-9f4e-eafc2e6a65c7.jpg	fd25525e-844f-4b2d-a812-74d2e0f5f599.png	e265f44a-40ac-4ac1-8bc4-0dce9b4a26af.png	Bandai
 sangokushi for wonderswan		3997348f-78b1-471b-8bbc-7336cfab7493.png	1fcbfce1-69e0-4d56-a507-8ffc588d59f8.png	Koei
 sangokushi ii for wonderswan		116329bb-a9a3-4415-97bc-fa9771e02e40.png	6b35fcb4-a308-4f7d-b6a1-8e113ddf2e6f.png	Koei
+sd		2a560a1b-8dc6-40d6-8fe9-7c5319247235.png	c0cc37b1-9f1d-4e15-b1d3-4ce090e06706.png	Bandai
+sd g		059c57ce-8a87-4a6d-9711-7a0d522271cc.png	49a11261-7901-48a5-bd07-d44604f5c689.png	Bandai
 sd gundam eiyuu den kishi densetsu		b7896866-fb25-4f0f-9399-9ee1a0f1faeb.png	12f4c5b9-9dcf-4dbb-bfa8-a465636705a9.png	Bandai
 sd gundam eiyuu den musha densetsu		5ecceae8-3659-4723-bd0d-a3b64427a74c.png	c61f8173-9519-4475-9a69-9b8ea893b05f.png	Bandai
 sd gundam eiyuuden kishi densetsu		b7896866-fb25-4f0f-9399-9ee1a0f1faeb.png	12f4c5b9-9dcf-4dbb-bfa8-a465636705a9.png	Bandai
@@ -243,6 +263,7 @@ shanghai pocket	r2_ad134ad9-3e85-49f4-8767-a3329043bfe4.jpg	0754fd29-7960-4e9c-b
 shin nihon pro wrestling toukon retsuden	r2_dedb0254-2d82-4f19-9bf1-dac3f45e4413.png	fea8f0ee-4796-4c5b-bffa-7c69c6b614fd.png	6906ce6b-5910-4df1-8016-bfe12566cf15.png	Tomy
 shin nippon pro wrestling toukon retsuden	r2_dedb0254-2d82-4f19-9bf1-dac3f45e4413.png	fea8f0ee-4796-4c5b-bffa-7c69c6b614fd.png	6906ce6b-5910-4df1-8016-bfe12566cf15.png	Tomy
 shougi touryuumon		7d2395fa-cc45-43df-934d-f86401d0e14d.png	50d3fa27-9fdf-4666-949b-9d1a874fcbda.png	Sammy
+side pocket		d4af7e2c-6f44-4903-aa98-075331861ad8.png	8639d608-654e-4b4f-9a9e-942e0539e17d.png	Data East
 side pocket for wonderswan		d4af7e2c-6f44-4903-aa98-075331861ad8.png	8639d608-654e-4b4f-9a9e-942e0539e17d.png	Data East
 slither link		1d411871-9238-4f92-a8d8-fd173e80771d.png	8425ef40-75c2-4203-a7f6-b8357f0fe8ac.png	Bandai
 soccer yarou challenge the world		1fff3f72-f629-4732-8468-a13cd28f13ef.png	a24cf786-824a-4510-b389-1edd076f32a4.png	Coconuts Japan Entertainment
@@ -291,6 +312,7 @@ uzumaki denshi kaiki hen	r2_f6e6ba9e-a85d-4be6-82ec-80890dc68aba.png	e08892e3-d9
 uzumaki denshi kaikihen	r2_f6e6ba9e-a85d-4be6-82ec-80890dc68aba.png	e08892e3-d9ba-4fee-b08e-779fbf15b328.png	8751d724-ed0f-4e13-80c4-2f682231b473.png	Omega Micott
 uzumaki noroi simulation	r2_83736359-fa76-4a42-b970-212b54caa90c.jpg	1d5f5e2d-5bb2-4af5-afb5-b8d10602f3e2.png	f5c158ef-46a0-4d85-88ac-6646c710c4ef.png	Omega Micott
 vaitz blade		d23e28bb-c08e-404e-83ba-92b8252a72ba.png	43f7d336-9ae6-41b1-bce3-86cf207bb835.png	Bandai
+ver 1 5	r2_df0ff2a5-029d-41ec-b857-6bb8432aeb16.jpg	327a33e4-fcd3-48bf-a5a5-ba5d172d77ee.png	0978e4fe-d097-4ddd-b2c8-a8201a827030.png|c6f6098d-6efa-4c39-91a0-2706f588cbe2.png	Bandai
 wasabi produce street dancer	r2_f0b0ee04-2581-4420-b39a-cf34246a74e2.jpg	ff15b122-a14f-4f4f-b4c9-478b34a8d68a.png	a410ba01-c1e7-4fd0-a09d-f2165ec73a1e.png	Bandai
 wild card		1ddc875e-d236-4431-8474-f0eceb14ebc3.png	80dbc889-62c5-4884-88d3-ee05ff2008ac.png	Squaresoft
 with you mitsumete itai		d69e4027-84a4-41a2-a997-4cb5c9cda3fd.png	96615233-0f87-4252-9945-bce6ad5ccc7b.png	Shall Luck
@@ -303,6 +325,8 @@ wonder stadium 99		7df32ff9-d98e-4546-a908-50f34862fbc9.png	da130c65-2548-4be9-9
 wondersnake			9f17e947-b7b6-4431-a6b6-9dc2772da06c.png	
 wonderswan handy sonar		199df223-6639-44f9-985d-47d70292ed87.png		Bandai
 working chocobo	r2_2ba50cef-77c3-4c04-ae5e-e1f6a2135a67.jpg	4447e529-b97d-4362-947d-a30b092a0f32.png	2a7e8044-b332-4148-9d3f-2e1b249eef4f.png|8d63964c-e2de-4593-80e9-5c84349fa69e.png|c8c02aa6-173c-4e94-bd38-4ddd852697a4.png	Squaresoft
+ws	r2_53d753de-ddc6-4f97-8593-9ea9ddf5b197.png	618c3c48-9cbd-46c3-ad9c-2ba9eae8912e.png	fafd6c9d-e15e-46b0-b54a-1c9fe8849efd.png	Kaga Tech
 wuz b produce street dancer	r2_f0b0ee04-2581-4420-b39a-cf34246a74e2.jpg	ff15b122-a14f-4f4f-b4c9-478b34a8d68a.png	a410ba01-c1e7-4fd0-a09d-f2165ec73a1e.png	Bandai
+x		035ae45a-5c75-4f82-938f-7ae89d04f866.png	43594dc2-e0cb-41a9-84a1-0cd7417ed4f4.png	Bandai
 x card of fate		035ae45a-5c75-4f82-938f-7ae89d04f866.png	43594dc2-e0cb-41a9-84a1-0cd7417ed4f4.png	Bandai
 xi little	r2_f449125a-b325-4bf5-ab24-380e6d09b9c0.jpg	5abd7b92-04b6-4746-a229-e512a6b57e19.png	101f3799-80f8-4cfb-be42-ea8348bb4d9f.png	Bandai

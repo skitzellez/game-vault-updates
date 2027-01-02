@@ -1,0 +1,14 @@
+minecraft	6ddd8a5b-1881-49bd-a4cc-f2340854afff.jpg	e873ae4c-8922-4bcf-ac4c-46de583db5a8.png		Mojang
+minecraft bedrock edition	01197796-3a19-47b0-a98f-1b5c0d071bd3.jpg	3414e114-1d1f-41c7-9cdc-b9abe8f7c70f.png	085891d0-6d4d-44a7-8c6f-218d1b1dc537.png	Microsoft Studios
+minecraft dungeons	r2_a0fca523-9100-434c-adae-dd65e384f6cb.jpg	r2_d5ed0edc-d08d-4a89-8b32-b00e0ed04bca.png	r2_61a84d65-ae47-485f-b8ce-478e53b2ca50.jpg|r2_73dd3cfd-0ec7-4522-a436-f478f55177b7.jpg|r2_d9f45414-3490-4748-a711-d41bfdad3ee5.jpg	Xbox Game Studios
+minecraft dungeons 2	b698695e-fab6-47a8-b4ed-91d0c102e4d3.jpg	348f4692-e669-4209-9239-24aa7b3ae368.png	4e7b8bde-c94f-4e63-9f22-9c1af0f4744e.jpg|8fd68a49-a236-4889-9dc8-6f66a39a2b63.jpg|cf259f13-7dd3-4aa4-80d3-4ebfaf57ddab.jpg	Xbox Game Studios
+minecraft dungeons ii	b698695e-fab6-47a8-b4ed-91d0c102e4d3.jpg	348f4692-e669-4209-9239-24aa7b3ae368.png	4e7b8bde-c94f-4e63-9f22-9c1af0f4744e.jpg|8fd68a49-a236-4889-9dc8-6f66a39a2b63.jpg|cf259f13-7dd3-4aa4-80d3-4ebfaf57ddab.jpg	Xbox Game Studios
+minecraft education edition	c68f7635-4d78-4c65-92f2-d6e52cad6026.png			Microsoft
+minecraft for windows	01197796-3a19-47b0-a98f-1b5c0d071bd3.jpg	3414e114-1d1f-41c7-9cdc-b9abe8f7c70f.png	085891d0-6d4d-44a7-8c6f-218d1b1dc537.png	Microsoft Studios
+minecraft java edition	6ddd8a5b-1881-49bd-a4cc-f2340854afff.jpg	e873ae4c-8922-4bcf-ac4c-46de583db5a8.png		Mojang
+minecraft legends		eb4422c1-f540-44f9-a7f0-f15fecfd8839.png	466ff3fa-52cc-4458-8f93-8eb91705a7d4.jpg|6cbc0014-5c1e-4704-bfc8-fc21ad0f4f2d.jpg|7e3fbeda-39e8-4ba2-833d-9708556e824c.jpg	Xbox Game Studios
+minecraft story mode	b01c371a-c728-4136-ba15-9304485eda43.jpg	c89d84c6-580b-4596-9d7b-6b3978498310.png		Telltale Games
+minecraft story mode a telltale games series	b01c371a-c728-4136-ba15-9304485eda43.jpg	c89d84c6-580b-4596-9d7b-6b3978498310.png		Telltale Games
+minecraft story mode season two	07509091-f54b-4517-bd3f-7b6be2e1f229.jpg	e1238d17-8736-4e66-9292-5186df5c7d90.png		Telltale Games
+minecraft windows 10 edition	01197796-3a19-47b0-a98f-1b5c0d071bd3.jpg	3414e114-1d1f-41c7-9cdc-b9abe8f7c70f.png	085891d0-6d4d-44a7-8c6f-218d1b1dc537.png	Microsoft Studios
+minecraft2	07509091-f54b-4517-bd3f-7b6be2e1f229.jpg	e1238d17-8736-4e66-9292-5186df5c7d90.png		Telltale Games

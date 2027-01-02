@@ -35,6 +35,7 @@ innsm su no yakata	r2_be560508-7dfa-4824-a2e3-ce843a3f1835.jpg	456b0222-1b23-478
 innsmouse no yakata	r2_be560508-7dfa-4824-a2e3-ce843a3f1835.jpg	456b0222-1b23-478c-87bc-8b8959cc8db8.png	d9f10498-186c-4f16-9fcf-9f68fc28868d.png	I'Max
 innsmouth no yakata	r2_be560508-7dfa-4824-a2e3-ce843a3f1835.jpg	456b0222-1b23-478c-87bc-8b8959cc8db8.png	d9f10498-186c-4f16-9fcf-9f68fc28868d.png	I'Max
 insecticide		r2_8da1ee92-fec4-4323-8127-b52c698f7373.png	r2_282f08f9-bd9f-4ea0-8793-9b1a68a72314.png	
+insmouth no yakata	r2_be560508-7dfa-4824-a2e3-ce843a3f1835.jpg	456b0222-1b23-478c-87bc-8b8959cc8db8.png	d9f10498-186c-4f16-9fcf-9f68fc28868d.png	I'Max
 jack bros	r2_1ebc830b-b4b3-4de4-95bc-5516960e70d4.png	r2_d47994ea-a96c-44bf-a551-32620da290af.png	ec57c6c9-7b2f-4826-a842-5697c9a28ca9.png	Atlus
 jack bros no meiro de hiihoo	r2_1ebc830b-b4b3-4de4-95bc-5516960e70d4.png	r2_d47994ea-a96c-44bf-a551-32620da290af.png	ec57c6c9-7b2f-4826-a842-5697c9a28ca9.png	Atlus
 jump dragon	ad9ce70d-6204-42ff-b83a-d2576a9db9ed.jpg	r2_dce65994-aea5-49e9-bb51-f53796f684f4.png	e15ae0c3-26ee-43cc-a7ca-6fb6e0fee241.png|r2_6b00a763-4a3b-4026-9071-99eeaf4ec66a.jpg	Nintendo
@@ -63,8 +64,10 @@ space squash	r2_2ccc97e2-b87f-4c86-97d7-1d99c996f121.jpg	2c29f7df-fb36-48ad-a184
 spong		r2_b1c2111e-2e76-4bed-b700-ebb9ba011f32.png	41e375bb-0b10-4a72-9202-d99a7d57583b.jpg	lorgeche
 starfox		r2_239c85f0-82a9-4e38-8008-3af47e1b16e2.png	r2_5460b48b-387e-4c63-b5f4-aa9dd7cd54d5.png	
 t and e virtual golf	r2_470741d2-b229-4114-bf90-9ab3dc607f8a.jpg	9e1d657b-4333-4645-8c99-bd60d551d213.png	da920a10-b2af-42d4-bada-dfd08964f348.png	Nintendo
+t e virtual golf	r2_470741d2-b229-4114-bf90-9ab3dc607f8a.jpg	9e1d657b-4333-4645-8c99-bd60d551d213.png	da920a10-b2af-42d4-bada-dfd08964f348.png	Nintendo
 teleroboxer	r2_b372f964-f1b4-406e-b298-107b14f0b6b7.jpg	r2_0116ef1d-7ac2-497b-a2d4-b5e06897a6a3.png	f9962dcc-6a59-4033-9fed-8b854ab5882b.png	Nintendo
 test chamber		r2_b97d3450-1ad5-4ec6-836b-08fe221d4022.png	b9ed30e0-ae85-4486-8231-15b241ec6bf9.png|d2a11a82-f346-4c0c-889b-92232e9cdc3f.png	Platonic Reactor
+tic tac toe		r2_c65720dc-c383-4626-9a6e-94cbeb6e0856.png		
 tobidase panibon	r2_ae1e9d12-03b5-47ee-9317-38baa6ee5268.jpg	5858626c-36a7-4764-8cf1-9ec49f50d64c.png	5d678488-6438-48f5-9f72-7d6efe8c9656.png	Nintendo
 tron		r2_13fe78e6-4960-43a4-b195-5cc413663fa3.png	2c903339-132a-4b9a-ab77-7a788c2ae715.png	Planet Virtual Boy
 tron vb		r2_13fe78e6-4960-43a4-b195-5cc413663fa3.png	2c903339-132a-4b9a-ab77-7a788c2ae715.png	Planet Virtual Boy

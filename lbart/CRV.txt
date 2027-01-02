@@ -1,0 +1,23 @@
+air sea attack		40f0058e-6bed-4e75-8662-f2c0f30cf2a9.png	41a192a5-2624-44f7-86b4-bf19a83e7463.png	VTech
+astro pinball		3af656cc-2e7c-46f7-bfbc-0c09d778d697.png	14a05a17-a4d1-413b-a50f-b22631c8670e.png	VTech
+auto chase		7054dfbf-a65b-4e27-98a8-c568a0c8f6d2.png	9ef7ad60-1e44-482a-a690-24404c1fc28d.png	VTech
+battleships		a504db7e-9e6d-456f-a6fc-467cdbe5ca48.png	b5515828-91d1-45b1-8263-00317c5dfbaa.png	Dick Smith Electronics
+bowling		c41859dc-bba7-4347-b438-c053773a0eea.png	1c558c25-0b73-4239-9994-3352ba8c9422.png	Dick Smith Electronics
+chopper rescue		f56bda42-d0bc-4f1e-b662-ba56e072c363.png	d79c69b3-da0f-4c5a-9276-16e0cfbfe23d.png	VTech
+code breaker		43ff7fed-3ab6-478d-b73e-df2993012767.png	de9cb6e7-4c6e-4545-ab62-141237cee16f.png	Dick Smith Electronics
+crazy chewy		472f7be5-d1bd-4c2b-bd8b-16f0c56b7b9d.png	c6321392-e5eb-426a-8002-50a6b8fac03a.png	VTech
+crazy chicky		2a33583d-d65a-4e2f-89d7-2ce568d2963a.png	49e430da-a248-4740-88dd-341db26e61e8.png|8394ff67-1ada-486c-a5b3-487cd1b5dd68.png	VTech
+crazy moonie		472f7be5-d1bd-4c2b-bd8b-16f0c56b7b9d.png	c6321392-e5eb-426a-8002-50a6b8fac03a.png	VTech
+crazy pucker		472f7be5-d1bd-4c2b-bd8b-16f0c56b7b9d.png	c6321392-e5eb-426a-8002-50a6b8fac03a.png	VTech
+deep sea adventure		a792b4a0-34de-4a74-8cd9-d0c707888527.png	0ee9968a-1610-47e0-b93a-694895b560f3.png|8b24545b-439b-42e8-8961-b190f4c22b59.png	VTech
+kivikauteen		0c5164da-9b94-4be4-a7e6-8a9632d786e8.png	2342814c-916d-4808-b2c3-cc907578e7c9.png	Salora
+locomotive		6d105a9d-24d4-488a-bd6b-46c0a17114e7.png	02e6ef42-0c68-44ee-b22e-771e9c92c965.png	VTech
+mouse puzzle		3dd23f29-6cc6-40e4-b95a-71b7cdd3b759.png	61bd6ac7-caff-478f-b1aa-828c515b5938.png|b3c7c963-aae1-4777-add6-feb9ea665f3f.png	VTech
+music maker		82ffc06d-448a-44a1-a34d-d07c32e11e07.png	f2283b8d-e8a3-4e32-a1d3-a6fb5ecb0415.png	VTech
+planet defender		63b4b9b7-d0a2-44d5-b537-77a2d03e349f.png	e42b042a-155b-4006-95f8-70dbd68790ef.png	VTech
+police jump		a5f1a1f0-7848-4d36-90ac-bf4a4aaf35d9.png	35f4e7f1-09dd-4ac5-b098-dda393c31f13.png|f8a585e3-73e2-4831-95af-f84a4217af6e.png	VTech
+soccer		969f2be1-6859-4c50-9258-4264c59f91ad.png	26e0793a-ef2e-4f03-9ff7-bf10e932fdb7.png	VTech
+sonic invader		c671f3af-2fdc-49a9-85fc-8fe8acb37470.png	2bea300d-5978-469e-bbdf-1b1c0a56d1cf.png	VTech
+stone age		0c5164da-9b94-4be4-a7e6-8a9632d786e8.png	2342814c-916d-4808-b2c3-cc907578e7c9.png	Salora
+tank attack		e09fed62-909b-4d51-99b4-6f2dd8f51c9b.png	9fa73263-eeb1-4a5c-98e5-7ba4ca69e496.png	VTech
+tennis		e35f520a-1ed8-4909-a37e-8e4ce2690c8c.png	c197996f-6cd3-4911-a637-70b076f0e909.png	VTech

@@ -6,9 +6,9 @@
 1048 mini			5a50f10f-b030-4017-9f7c-979f4bfcdb11.jpg	
 10maze			c47082db-1b02-495c-8a90-356cf7a8e51a.jpg	
 15 er puzzle			50f76139-42ad-4c13-83cd-ed8019260948.jpg	Tronic Verlag
-17 4			48baa49e-9adc-433f-b56e-87f03a35236f.jpg|633de3cf-7705-4bc1-aefb-09ed08a553ad.jpg	Computer-Aktiv-Verlags
+17 4		35f40744-8544-4d7b-bb5b-fd61549aec5e.png	48baa49e-9adc-433f-b56e-87f03a35236f.jpg|633de3cf-7705-4bc1-aefb-09ed08a553ad.jpg	Computer-Aktiv-Verlags
 1k mini bdash			b38fd6de-42e1-4a24-8166-2d0e33db600c.jpg	
-2048			3d0ff015-0ff3-40a9-b6ed-293da306aede.png	Legion of Doom
+2048		b7d3744e-f775-4ee2-bcbf-6aa509d7de73.png	3d0ff015-0ff3-40a9-b6ed-293da306aede.png	Legion of Doom
 2048 9l			f3902598-b3a1-4bd3-9437-1c43bfff0429.png	Legion of Doom
 2048 octaluxe			9c5d388b-6dbe-4fdc-96ba-79b583c2cc95.png	Fantastic Italian Research Enterprise
 21		46077f2f-32ec-4f9c-990a-0d69107e3bf1.png	9260b000-b853-40f8-a642-058c8bb7530e.png	Unisoft
@@ -27,11 +27,12 @@
 3d chess			3da19c7d-de68-40c2-b19e-3fcbcadd17a0.jpg	Robot Software
 3d color maze			d25bfd56-046c-4a2d-83ee-7af3438301f1.jpg	Gruppo Editoriale Jackson
 3d ghost chase			2299e192-8552-4167-b636-a7b69a23fc7c.png	Tynesoft Computer Software
+3d glooper		0db62785-f433-4e13-b250-049f0bbe25a4.png	618c1c4c-2188-4659-8488-ebdb7ab73a82.png|93356c1f-fb5c-4327-8ebd-38d61f5b0927.png	Audiogenic Software
 3d grand master			3da19c7d-de68-40c2-b19e-3fcbcadd17a0.jpg	Robot Software
 3d grandmaster			3da19c7d-de68-40c2-b19e-3fcbcadd17a0.jpg	Robot Software
 3d irrgarten			150bf745-10a8-4858-aa2f-bfb609b15cd4.png|7a5f5ff7-208a-4c26-a9e6-e879f949dcb8.png	
 3d master piece			7a8e5900-2e39-4a35-b00d-38f822bba672.jpg	
-3d maze			2299e192-8552-4167-b636-a7b69a23fc7c.png	Tynesoft Computer Software
+3d maze		12efeadf-5396-4746-b24e-da38e775401b.png	2299e192-8552-4167-b636-a7b69a23fc7c.png	Tynesoft Computer Software
 3d time trek		3bb00242-21c2-473f-ac7e-ebe8fbed6ab7.png	454a9e9f-9364-4d25-801a-736d6c932cd6.png	Anirog Software
 3x16			382ebaaf-078d-43a7-89c8-04a38813647a.jpg|f45e2345-3af2-4a43-8f5a-1ec2bbdf9f85.jpg	
 4 4 sarok			70c5637a-11ef-4931-8788-622566a48949.jpg	Novotrade Magyarország
@@ -60,8 +61,8 @@ action blob			51c363fa-f042-4dc8-a2bd-bb0154b8a24e.jpg	Sunshine Books
 adder hunting in the stone age		1e3c4f56-4078-4680-8047-822f2ada505d.png	79475601-b1e8-4519-9701-ac2c1334a698.jpg	
 adventure park			fc778de7-0270-4077-a087-50644039ae4b.png	
 adventures in time		9d55b871-8fb4-4a7d-8179-c0dd11b080e3.png	010e8a85-76e4-4712-b039-5a987fe10165.png|9ca3e662-75ca-48e5-b6a7-50f57abfee8a.png	Psytronik Software
-adventures of buckaroo banzai across the 8th dimension			d8a7546f-0683-4aee-b61b-664cb2722cc7.png	Adventure International
-aerial	r2_b4f95f7c-081e-4f78-bcf8-b32c7313319c.jpg		89dc02fa-f509-402b-a62d-bf401b7b487b.jpg	Inufuto
+adventures of buckaroo banzai across the 8th dimension		18dfce50-e4ff-49d4-83f6-e95164f33ac2.png	d8a7546f-0683-4aee-b61b-664cb2722cc7.png	Adventure International
+aerial	r2_b4f95f7c-081e-4f78-bcf8-b32c7313319c.jpg	0b9e6d93-849a-45d3-8031-48d8a965dc56.png	89dc02fa-f509-402b-a62d-bf401b7b487b.jpg	Inufuto
 aeroblitz		f1fb48ef-0107-45c1-92f3-b3613013ad35.png	ceabfc11-715e-469e-ae4b-32ec6b580df1.png	Visiogame
 affen wurf			2459b058-7370-400f-9025-c1a8b9489350.jpg	Compute MIT
 affenwurf			2459b058-7370-400f-9025-c1a8b9489350.jpg	Compute MIT
@@ -78,11 +79,11 @@ aknamezo			3c722852-b720-4833-849f-03b8422fb33c.jpg
 aladin			ce2f0af1-bf12-4a9e-a9a2-6d2de932f9ba.jpg	Computer-Aktiv-Verlags
 alex			a1cde81d-378d-4f73-b59e-aa0d29bd4f90.jpg	Novotrade Magyarország
 alfred			c5e4ea7d-f1fa-49b9-9ed5-dce77359e122.jpg	Tronic Verlag
-alien			3ad7697d-ef02-48a1-9030-86fef12448ac.png	Gameworx Software
+alien		r2_29b37a90-38c4-4933-ac3a-29ee0c0fb380.png	3ad7697d-ef02-48a1-9030-86fef12448ac.png	Gameworx Software
 alien 8	r2_f146b9d1-9837-4913-b382-1dea27b269f2.png		8f3192ca-7326-4a95-ae7d-870e46a174fe.jpg	
 alien attack		r2_712dcb72-d0a6-4f40-99ec-f6c7c48838f0.png	c5ed1c53-76d8-41e7-9ad9-6cb68fc39214.png|d3e6b5fe-9fe4-4dbe-803b-503a766d044c.png	Solar Software
-alien invasion			fde727ad-621b-41a2-84c2-05f7a449084f.jpg	Kingsoft
-alien storm			23b14d67-a85b-4ef1-9df4-12b3e19d623a.jpg	
+alien invasion		9e4314df-53a4-476d-a719-bed74fe13d8c.png	fde727ad-621b-41a2-84c2-05f7a449084f.jpg	Kingsoft
+alien storm		e738a17f-44cd-422b-a6d0-7f3a4a2e854c.png	23b14d67-a85b-4ef1-9df4-12b3e19d623a.jpg	
 aliens the computer game	f5554158-647e-4f0b-af48-07ad5ec5231c.jpg	78f2549c-44cd-4b8f-8426-69b6ffaf759d.png	b836d5fe-14ac-4bbd-86bc-d9c06cddb55a.png	Electric Dreams Software
 alkimista			97cd6928-86cf-4c2d-b1c6-4f9316d7e29d.jpg	Charlemagne
 alle negen			e143f0b7-0da9-440e-aadc-905d2bd20118.jpg	Courbois Software
@@ -105,7 +106,7 @@ astro plumber		57ff8d42-56e4-4d2e-bfa2-3e8141a2665e.png	08fca6fe-a6eb-4535-b2d1-
 atlantis		fabdb942-41c8-4882-9be2-d3750ab8cef6.png	c110bf81-e6d2-4233-a35e-e87a3da3654c.png	Anirog Software
 atomic mission		c5ac1561-6483-4ebc-92cb-7bfb485c9574.png	8a2d3326-0179-4621-9fe6-790a14e739b2.png	Commodore Business Machines
 auf wiedersehen monty	6d97fda2-9e6b-4b10-b342-6ccd8d571cf8.jpg	ac248a36-5a0c-48bf-ad12-613e52e16bea.png	57eb603b-dc69-45dc-bb9a-1120299a5104.png	U.S. Gold
-auriga			9f6ca5ac-6c83-40ab-b946-2c0fed880a99.png	Players Software
+auriga		62442d28-df4d-419f-bfbb-659ccc384ff0.png	9f6ca5ac-6c83-40ab-b946-2c0fed880a99.png	Players Software
 auto zone		e09b53d1-88fd-4236-b086-589d31570df4.png	e7d3f26f-a876-4703-bd3a-f3a77df1462b.png	Players Software
 autobahn		efc909b8-5580-4fa8-9038-0cb63986e039.png	1c441aa7-c721-4bae-bdb5-76fb310bee07.png	Tynesoft Computer Software
 axis		a5a84e5c-ea62-405a-b6cf-4f338750aa79.png	a9768074-96ba-4f92-9ae8-12a167737753.jpg	Anystone
@@ -133,12 +134,12 @@ bmx racer		r2_32e35963-186f-4de0-9390-98f43399ef26.png	0058d84c-2857-4209-8de7-9
 bmx racers		r2_32e35963-186f-4de0-9390-98f43399ef26.png	0058d84c-2857-4209-8de7-94f977951bd5.png|6bbf7ef2-044d-440d-b9b6-f808678350e4.png	Mastertronic
 bmx simulator	r2_fbb39d6b-ac11-4bc8-a659-1aa90ac55cf8.png	4623e0fd-837c-4788-b260-d7db3f32380e.png	2351d996-37f8-44f9-bc0a-fdd64b0d00c1.png|5e470513-573b-40e3-bb3b-c023a4a9cc54.png	Codemasters
 bomb jack	3c1c144d-c521-49e0-9889-da3d6aad9199.jpg	455d1324-a78b-4a80-9eb6-9414bca9699d.png	1fe17391-6317-468c-a296-c77f096764f9.png|a163bbe1-2a2c-4f69-80c4-e150b638776a.png	Elite Systems
-bomb jack ii			bb533b86-0466-444b-a87f-84a71d28cad3.png	Encore
+bomb jack ii		bfd83977-486d-49de-9240-924c2e099c23.png	bb533b86-0466-444b-a87f-84a71d28cad3.png	Encore
 bongo		66f32fac-c609-4e72-9e0c-b2c7ff9115f6.png	a3d2c640-e450-47b2-8ffb-b5ba9bd555f7.png	Kingsoft
 booty		4dd45935-cce9-4899-a39b-710dc58c80a4.png	5f86a33d-a6aa-4907-bcf0-fc81a3bb2b5b.png|e19c2743-e037-4db5-80e2-abaa9a727efc.png|e244d1e9-e12c-45fb-9600-037ce1c85d6e.png	Firebird Software
-boss			0639eb74-2b26-4099-b2ed-bf4255875038.png	Alternative Software
+boss		92213230-8694-4465-98d9-db9cbc745ced.png	0639eb74-2b26-4099-b2ed-bf4255875038.png	Alternative Software
 bounder and planet search	r2_9aa8bdff-6473-4414-8204-1a2af8fa8fa5.jpg		57b7c5d6-5b7d-4936-a052-bdb15ec0f1a4.png|fdeb7173-6276-474c-b0a8-07dd5de1fee7.png	Gremlin Graphics Software
-brian clough s football fortunes			5ff07fb7-e4c6-4895-83f6-402e519f7a1e.png|fd5a7375-3a14-44a1-a6ed-deba57ae7e9a.png	CDS Software
+brian clough s football fortunes		70e28cac-99ba-4b4d-b9a1-d8942d8c4175.png	5ff07fb7-e4c6-4895-83f6-402e519f7a1e.png|fd5a7375-3a14-44a1-a6ed-deba57ae7e9a.png	CDS Software
 bridge 4 0			6ab369de-67ec-4795-8a48-7d253ed688a7.png	Anco Software
 bridgehead		fdc78494-9c02-4571-8069-1a9818cd5bdd.png	d26322be-8e38-43e1-9009-702fe65194be.png|d7a6ebe5-acbf-4af0-b731-5714dfa7f363.png	Kingsoft
 bridgehead legionnaire 2		fdc78494-9c02-4571-8069-1a9818cd5bdd.png	d26322be-8e38-43e1-9009-702fe65194be.png|d7a6ebe5-acbf-4af0-b731-5714dfa7f363.png	Kingsoft
@@ -147,7 +148,7 @@ c16 compilation			4b8cb4c2-de33-4011-b28e-d1d26b2ec4c6.png|80594d27-17db-45c9-87
 c16 golf			c217ca04-508e-475f-a2e9-3533bf332a17.png	Yes! Software
 canoe slalom		d5021085-3db0-42b4-9bad-c107a4cef27a.png	edf85873-2ae7-4b2e-8006-dd73cadba1f2.png	Tynesoft Computer Software
 castle dracula adventure 5			3f97030d-b9ae-4795-b093-68f808af5e8c.png	Microdeal
-catacombs			2ca14e65-abc8-4711-b390-7ea40c747b66.png	Anirog Software
+catacombs		r2_00e8411e-3342-43cc-9ebb-ab4cbe494150.png	2ca14e65-abc8-4711-b390-7ea40c747b66.png	Anirog Software
 cave fighter		99f96ac6-6ec2-41b8-a658-823a5a872e0e.png	0df412f0-0545-4cb1-a27f-5f1e50bc3a16.png|8e55db95-aa25-40c8-9dbb-cb7e825a6037.png	Bubble Bus Software
 central command			6a097e87-c0d6-47c0-80d1-5e6af60948f0.png	Paxman Promotions
 championship wrestling		234dacc4-3615-4745-a96f-b31f6cdbae42.png	46d83ba4-e288-4af3-9623-556eb81c5678.png|b44222b7-84fa-46f1-93a8-9fb8733b188b.png	U.S. Gold
@@ -156,10 +157,10 @@ chip factory		a1c5bb0f-56ea-4192-90a9-5bdcd85cf313.png	1580f30d-e92d-4db8-ac6c-b
 chipx			46abae6b-2060-478b-a34b-b07a52468480.png	Kingsoft
 chipy			46abae6b-2060-478b-a34b-b07a52468480.png	Kingsoft
 chopper war		ffa47c88-e0ed-448f-8eb5-b6d7869b10cb.png	1acfb146-3e59-4689-a6f1-9e843634b918.png	Illusion Software
-circus			3fd9cc39-6578-40ee-9d74-609ae4a79a35.png|7cee3b3f-375f-4e64-9d72-fe03f8c41599.png	Channel 8 Software
-classic adventure	r2_68d04417-3a98-4d92-86eb-9cb03e923adc.png		dc264ca3-f9d4-4757-bd7e-a26e416a87c0.png	Melbourne House
+circus		5e518924-5cc1-49ec-8b0e-a267d5f3697b.png	3fd9cc39-6578-40ee-9d74-609ae4a79a35.png|7cee3b3f-375f-4e64-9d72-fe03f8c41599.png	Channel 8 Software
+classic adventure	r2_68d04417-3a98-4d92-86eb-9cb03e923adc.png	32edd236-f9b5-4727-a231-2bb289d491ce.png	dc264ca3-f9d4-4757-bd7e-a26e416a87c0.png	Melbourne House
 classic bridge			6ab369de-67ec-4795-8a48-7d253ed688a7.png	Anco Software
-classic snooker			675a788e-cc10-4bc3-b26e-12ffc52e6238.png	Anco Software
+classic snooker		e0b3ef60-fe73-491e-886c-b1224600ad0c.png	675a788e-cc10-4bc3-b26e-12ffc52e6238.png	Anco Software
 climb it		cfb9a2b6-c752-4151-a53f-0a0b6467ab46.png	a8fa1f2e-f4ce-459f-a15d-f27b9f72ca2c.png	Tynesoft Computer Software
 commando	55d7d02f-a068-420c-8887-04327458446a.jpg	1531cfd3-4152-450c-9808-d6742d3c019a.png	44abdba6-2637-4884-b2f6-9256b70a5ee1.png	Elite Systems
 commodore 16 showcase			59035c7c-fbf9-45f6-a4df-85ff95d659aa.png|796e9d71-98ef-4282-aad9-ff30c0ef2045.png|c46254bd-64d0-48fb-bc5d-8f4f5a190b60.png	Commodore Business Machines (UK)
@@ -167,28 +168,29 @@ commodore 16 starter pack			59035c7c-fbf9-45f6-a4df-85ff95d659aa.png|796e9d71-98
 control command			6a097e87-c0d6-47c0-80d1-5e6af60948f0.png	Paxman Promotions
 cops n robbers		r2_0961bd55-9d98-4643-9d91-e0a797b5ed5b.png	5690be97-31e7-478e-8388-d5124dba9f75.png|c7768d4d-5e0a-4b4c-95fa-844b57ebb3c3.png	Atlantis Software
 corman			7344bd26-5376-492c-97b1-7bdc68fc5b3b.png	Commodore Business Machines (UK)
-crazy golf			e3ef7782-2631-4bbb-90fa-3cc244b4c5e9.png|e705d494-1dff-449b-8e2c-6b817d927dee.png	Commodore Business Machines (UK)
-crillion			04c153af-54cc-44d0-a552-8d09e4990b59.png|2198b279-d3d9-417e-ab1d-e52d2879af4d.png	Kingsoft
+crazy golf		030b5685-bff3-4653-b99c-6af710dcfef7.png	e3ef7782-2631-4bbb-90fa-3cc244b4c5e9.png|e705d494-1dff-449b-8e2c-6b817d927dee.png	Commodore Business Machines (UK)
+crillion		53cdad94-792e-45d0-be37-491df18fc4fd.png	04c153af-54cc-44d0-a552-8d09e4990b59.png|2198b279-d3d9-417e-ab1d-e52d2879af4d.png	Kingsoft
 cruncher			34ac8197-0401-4af2-ac60-a436c3e22871.png	Solar Software
+curse of rabenstein		ecfe5a3a-209c-4dc7-90a4-a9745613e110.png		poly.play
 cuthbert enters the tombs of doom		f7fe85d3-e331-4874-a054-efbebad24aaf.png	8e8cc8a2-3336-4d1c-83a1-21308bbe121d.png	Microdeal
 cuthbert in space		0ff2bb91-b5eb-4c1b-82ad-bd88e0ba0504.png	4daebf4f-65fb-4786-97a4-4e87441c7f32.png	Microdeal
 cuthbert in the cooler	e03de761-3be1-43fa-a651-669e6a63b873.jpg	09bcb9a9-83aa-4917-9fae-2543a33e72ad.png	2ef40a86-0026-4127-b9dd-0cd8b05a2e97.png|c6352477-1adb-40bc-a724-fb763235106a.png	Microdeal
 cutthroats	b2d16c42-ade8-4362-93e9-7c3259d2496b.jpg	4475a843-2e46-4838-848c-14fb1fc4c3e6.png		Infocom
 cyborg			63776fad-7acd-4f74-ab42-ad7c1fac5280.png	Rino Marketing
 daley thompson s star events	r2_740326f8-2397-45dc-bf50-280a2734e991.png		502567a5-f61a-45a8-882b-dbcf0b228684.png|a6b6aa2c-4c51-4030-b62c-14afdd2f44c8.png	Ocean Software
-danger zone			88113324-0d8a-4aeb-8bf0-5de1584dc543.png	Codemasters Software
-dark tower			e1e7ced8-cbbf-4fcd-9a4d-9ac5c9e6ad35.png	Melbourne House
+danger zone		df14a70c-ad5d-4b9c-8e79-b34f126002a6.png	88113324-0d8a-4aeb-8bf0-5de1584dc543.png	Codemasters Software
+dark tower		86e8f7e1-86e5-4102-b4b5-ef07fc770248.png	e1e7ced8-cbbf-4fcd-9a4d-9ac5c9e6ad35.png	Melbourne House
 death or glory		cdd27336-156f-447d-99cc-344aae1fda34.png	0726af79-09d1-4721-8852-5f50752186c4.png|1408a24e-129b-4727-a04f-fc14cbb3aa41.png|262b6c07-4957-4fb0-92a4-f9115aed80ee.png	CRL Group
 death race 16			de2d209b-2d24-4056-a3f0-1a4d67171027.png	Atlantis Software
 death race c16			de2d209b-2d24-4056-a3f0-1a4d67171027.png	Atlantis Software
 death river			7c0ef94c-3cc0-4b9d-8655-44b6cfbcfe0d.png	Optyx Software
 defence 16			d9bc13b3-95b2-4dad-96b0-80e9d7e1040a.png	Probe Software
 delta 16			53c82c6d-f7f3-4679-b78d-3f2a6d68f729.png	AmerSoft
-demolition			690d3de1-2445-4018-b20a-be127ae2599c.png|8e3151fd-690a-44e2-b902-0c0123b219c6.png	Anco Software
-denis through the drinking glass			88a7c7d2-b979-433f-89c9-6adc9e359635.png	
+demolition		86e79163-c573-436a-a8b9-a013389e4b35.png	690d3de1-2445-4018-b20a-be127ae2599c.png|8e3151fd-690a-44e2-b902-0c0123b219c6.png	Anco Software
+denis through the drinking glass		ef74a3ce-6837-40bd-a167-07e3022a4bae.png	88a7c7d2-b979-433f-89c9-6adc9e359635.png	
 diagon			090c1733-529a-44d1-89aa-f5049af9a756.png	Bug-Byte Software
 diamond mine		c01e3b1a-676c-4b1f-aa44-5afb1135b214.png	abc69ba8-69cf-48e6-967b-eb261621fc92.png	Blue Ribbon Software
-diamond mine ii			a0fdd482-ac08-4a78-bfb4-58657ed972ba.png	Blue Ribbon Software
+diamond mine ii		11b18867-c071-41dd-b249-1c7ad51676b3.png	a0fdd482-ac08-4a78-bfb4-58657ed972ba.png	Blue Ribbon Software
 ding bat			5cde07c9-ff8f-4066-90f2-47f685fac488.png	Mastertronic
 dingbat			5cde07c9-ff8f-4066-90f2-47f685fac488.png	Mastertronic
 dirty den			2ce0b67e-636b-48a4-aebc-c4df4e11e12f.png|c18415f2-501c-4c62-bba7-a7cd8e240409.png	Probe Software
@@ -196,13 +198,14 @@ dizasterblaster			a86ea4b1-c795-4816-9de6-b71a241494db.png	Americana Software
 dizzy dice		47951bc4-0e69-415b-ada6-51ae0081554c.png	56b1625c-10a7-4a7e-a3f4-7a590bcc99d1.png	Players Software
 dork s dilemma		673282da-03cf-4a0e-aa64-54ac67cb36d2.png	a7d98943-d89f-44bc-8d85-a24c19252ba7.png	Gremlin Graphics Software
 dr margo			db3b018f-5593-4d7a-ae9c-b0c9876c93d2.png	
+draughts		91fc4d46-6879-4edd-b796-cabd388a823a.png		
 driller		7aaa35d4-236c-4957-b32f-0d0995a91c30.png	79a2558c-ad4b-4f2f-9aef-a93fd66a9053.png	
 droid one			33ae1d35-9519-4d69-9f0b-a23a307633c1.png	Bug-Byte Software
 emerald mine		bd17908a-1d18-4518-bdab-3f04706686f4.png	65882baf-b113-494c-8b67-c3ef969fa419.png|cc35873c-2af7-47e8-9a84-0cbd8f3bb8df.png|fb23ed28-7b94-4929-b153-272395ebbc13.png	Kingsoft
-emerald mine ii			697c2cae-58ea-437b-8d5c-eae9e4f75f20.png	Kingsoft
-enigma			46c57305-1466-43d0-8041-d22250bfad28.png	Commodore Business Machines (UK)
-escape from pulsar 7			45416962-318c-4e3e-b213-902ad546a3e2.png	Adventure Soft
-european games			638d1caf-8abb-452c-b5e2-dc94dffbb892.png	Tynesoft Computer Software
+emerald mine ii		bd78d98a-d8cd-4ceb-bc5d-3c4b33690d7f.png	697c2cae-58ea-437b-8d5c-eae9e4f75f20.png	Kingsoft
+enigma		a5d54f96-d944-41c4-9bda-7092be890a09.png	46c57305-1466-43d0-8041-d22250bfad28.png	Commodore Business Machines (UK)
+escape from pulsar 7		227df85d-d1fe-4e5a-b270-09b087e67c30.png	45416962-318c-4e3e-b213-902ad546a3e2.png	Adventure Soft
+european games		c2b81e57-975b-4011-843b-72ef1b68d99f.png	638d1caf-8abb-452c-b5e2-dc94dffbb892.png	Tynesoft Computer Software
 exorcist			011f90d6-716e-46b0-9ad2-8237b882c7d3.png|567b627a-ad08-4a95-8690-05767f535d13.png|5903e057-7409-4ca5-8071-ae5ea6bef4d4.png	Commodore Business Machines (UK)
 exploits of fingers malone			5991706f-271a-4b12-8779-3d95b33f27ba.png	Mastertronic
 fiends			48928fff-ea3c-481b-8472-25a5741bee10.png	Alternative Software
@@ -210,42 +213,46 @@ fighting warrior		2921c40f-fc62-4e6e-84db-5aabd5399597.png	000e0de8-05af-417d-a6
 finders keepers	r2_e81ccb25-ab6c-49bc-a010-8553765a0cac.png	631be4d3-849e-4a0c-87a4-677a5183d8af.png	5dd9a89c-6caa-4597-821b-3de969e150ac.png	Mastertronic
 fingers malone			5991706f-271a-4b12-8779-3d95b33f27ba.png	Mastertronic
 fire ant		288769e7-6570-4946-9e9e-7adc1ec7a4c8.png	64d7ecfa-b6b1-41eb-93d5-2b729f88ffa3.png|02a8634d-fb03-4d16-a754-41557348528a.png	Commodore Business Machines (UK)
-fire galaxy			ac903133-61e1-4237-b643-328d9aa4d349.png	Kingsoft
+fire galaxy		d0710a8e-066c-47d4-8377-698407a5ab73.png	ac903133-61e1-4237-b643-328d9aa4d349.png	Kingsoft
+fireant		288769e7-6570-4946-9e9e-7adc1ec7a4c8.png	64d7ecfa-b6b1-41eb-93d5-2b729f88ffa3.png|02a8634d-fb03-4d16-a754-41557348528a.png	Commodore Business Machines (UK)
+firelab			e32d22ea-dad8-4a0c-af4b-23adb0e41173.png	Tronic-Verlag
 flight path 737		e14518d7-8304-4649-bf12-a6d8bbed4698.png	d8bdb873-c010-4210-adcb-c291793ab3dd.png	Anirog Software
 flight simulator zero 15			d3bccd43-4817-4781-a2c5-1a25752b6e16.png	AVS
 flight zero 15			d3bccd43-4817-4781-a2c5-1a25752b6e16.png	AVS
 flight zero one five			d3bccd43-4817-4781-a2c5-1a25752b6e16.png	AVS
 football manager	r2_ab6695bc-ce1d-45db-bb0b-f9c5e4b99957.png	r2_1e9ecf6a-4b74-464f-8516-2fa5cfb32f15.png	2ae78dfd-7a79-468f-8243-0b59676ff68a.png	Addictive Games
 footballer of the year		4845e449-8f29-41ac-9434-6b7eb8cd1f4e.png		Gremlin Graphics Software
+formula 1	r2_11c21f18-b498-478a-8e58-a4fa425b671a.png	bd163197-5186-4045-b644-1381989241ec.png	32c37bbf-c811-4f4d-b1b4-077684409afe.png	Mastertronic
 formula 1 simulator	r2_11c21f18-b498-478a-8e58-a4fa425b671a.png	bd163197-5186-4045-b644-1381989241ec.png	32c37bbf-c811-4f4d-b1b4-077684409afe.png	Mastertronic
+formula1 simulator	r2_11c21f18-b498-478a-8e58-a4fa425b671a.png	bd163197-5186-4045-b644-1381989241ec.png	32c37bbf-c811-4f4d-b1b4-077684409afe.png	Mastertronic
 fortress underground		d4bf7e8f-9240-45b9-96ef-77063bda5f0c.png	3218e5c6-cd0f-48f3-a0f5-4d8e6bf6f89f.png|3788ace7-6311-4fbb-bc23-fb8324b03db9.png|7fe15746-670c-407a-a6b8-e26ca2c6388b.png	Kingsoft
 frank bruno s boxing	r2_7992932a-7e30-4c78-ae14-080e995ad872.png	20f5ce5e-06df-4445-9966-40b4a89e2729.png	01c3e474-9a8b-400f-9c28-d522849f2f2f.png|3a953fa9-ab93-4a00-8a38-6fedf866ec0b.png	Encore
 frank bruno s world championship boxing	r2_7992932a-7e30-4c78-ae14-080e995ad872.png	20f5ce5e-06df-4445-9966-40b4a89e2729.png	01c3e474-9a8b-400f-9c28-d522849f2f2f.png|3a953fa9-ab93-4a00-8a38-6fedf866ec0b.png	Encore
 frenesis		98d3a40d-7213-49f9-94f0-8ca7bd407d13.png	0228d39a-2b42-4afa-989a-b3e093f1c273.png|7960c01f-1997-4e3b-9295-8bbea7dced00.png	Mastertronic
 fury			502e20c6-ebf1-4b2c-a3d7-eb329fba9508.png|e521613d-e8d1-4265-a360-1ad74196886c.png	Firebird Software
 future knight		0efa88c0-923c-4d0b-9ca3-ae3b9b275c53.png	710ebc66-0d55-463f-9144-82547be0b489.png|e6688cbb-2517-4597-994e-03a4b9f7e50e.png	Gremlin Graphics Software
-future shock			8cbf5eba-ec19-4b93-8307-64aaa37b1764.png	Tynesoft Computer Software
+future shock		7523d02b-8c59-4ea9-82c1-f0afecf3e9b9.png	8cbf5eba-ec19-4b93-8307-64aaa37b1764.png	Tynesoft Computer Software
 g man		cc5c76d4-6146-4721-85a1-4759f42b5e30.png	6c2ce021-cacf-4ceb-a0aa-109eddffa840.png	Codemasters Software
 galaxions		6a203700-e174-4b7b-a20d-2036c10cbabb.png	af6995d3-aab1-431c-bcf5-2645984694d7.png|cb7a0310-ac96-4075-bcb4-4b9988f772c0.png|e0a0a453-0206-4570-af6a-20acb7dfa9ae.png	Solar Software
 galaxy		1a73d12e-9949-493b-950a-baa6ac5830be.png	3afdc020-a9a0-4750-a268-06aaf162144b.png	Kingsoft
 ghost town		5a3eba6a-bfc0-47ee-9d10-31a441e3bd1d.png	431bcac5-5449-4af8-a19e-4dff2316ca10.png|a4eab3fd-7805-49bd-8ba6-42c36e41030b.png	Kingsoft
 ghost town plus		9fd5bce6-91e1-40ad-919a-31d5b2e8e340.png	5461a145-549d-4533-a643-548f152c0047.jpg|678989eb-bf02-4093-af33-d0b7069a0e25.jpg	
-ghosts n goblins	r2_d046106a-9b0e-44e4-81be-07d5ec30c76b.png		4687358f-7173-4ce4-94d9-36747ac18288.png	Encore
+ghosts n goblins	r2_d046106a-9b0e-44e4-81be-07d5ec30c76b.png	ac76e55b-8693-4b82-b5b8-4f8a32a03d13.png	4687358f-7173-4ce4-94d9-36747ac18288.png	Encore
 gnasher			6ec8a762-9b4d-43d9-9419-b99610134a02.png	Yes! Software
 gold run		8f79ca9e-c62b-4549-9b04-b5bd286d7026.png	38820fca-e791-4030-8cc2-b423b8739a21.png|9183170b-49d0-48fd-b4d8-c74034b44e6d.png|9b9bec49-238b-4c86-a83f-b22609df5882.png	Macsen Software
-golden baton			4c743693-4839-4b04-83a6-84fdf5ae6be3.png	Adventuresoft
+golden baton		f7df70a3-d2be-465f-a000-d4dd5409e863.png	4c743693-4839-4b04-83a6-84fdf5ae6be3.png	Adventuresoft
 goldrush			962ca96d-ed3a-4419-9186-5ce37c7a5e38.png|effe4c91-64f9-4095-899f-53ee84a6e0cf.png	Firebird Software
 golf			c217ca04-508e-475f-a2e9-3533bf332a17.png	Yes! Software
 golf 16k			c217ca04-508e-475f-a2e9-3533bf332a17.png	Yes! Software
-grand master			bac91943-0824-4fe7-86c2-13547e46a504.png|eed77e9b-da22-4a8b-b986-477f4c00e1e7.png	Audiogenic Software
-grand master chess			bac91943-0824-4fe7-86c2-13547e46a504.png|eed77e9b-da22-4a8b-b986-477f4c00e1e7.png	Audiogenic Software
-grandmaster			bac91943-0824-4fe7-86c2-13547e46a504.png|eed77e9b-da22-4a8b-b986-477f4c00e1e7.png	Audiogenic Software
+grand master		4fe3190b-7710-48b5-92d1-f26b56fac001.png	bac91943-0824-4fe7-86c2-13547e46a504.png|eed77e9b-da22-4a8b-b986-477f4c00e1e7.png	Audiogenic Software
+grand master chess		4fe3190b-7710-48b5-92d1-f26b56fac001.png	bac91943-0824-4fe7-86c2-13547e46a504.png|eed77e9b-da22-4a8b-b986-477f4c00e1e7.png	Audiogenic Software
+grandmaster		4fe3190b-7710-48b5-92d1-f26b56fac001.png	bac91943-0824-4fe7-86c2-13547e46a504.png|eed77e9b-da22-4a8b-b986-477f4c00e1e7.png	Audiogenic Software
 green beret	r2_0f526eb6-79b0-42ad-8945-cf96bbfc6874.jpg	6fdf91e1-216d-401a-8146-999c6ddb0f1a.png	603e9c1c-9d01-4eb1-b4b6-8aff116cc1ce.png|66cca1c0-e1ce-4e6f-8a9e-0a16e2ef85f4.png|71024ffe-a1e9-454a-b66f-bd0bc86f5731.png	Imagine Software
-gremlins			b6533af4-ffa8-4107-81d1-f808be5b0b85.png	Adventure International
-gremlins the adventure	5c3a157e-c35e-4847-b835-a3d64ab4ebb1.jpg		b6533af4-ffa8-4107-81d1-f808be5b0b85.png	Adventure International
-grid trap			25a3a95b-6dc8-4be7-9783-fc47c48ad598.png	LiveWire Software UK
+gremlins		a7ce65dc-abdf-48df-91c3-c5f655899bab.png	b6533af4-ffa8-4107-81d1-f808be5b0b85.png	Adventure International
+gremlins the adventure	5c3a157e-c35e-4847-b835-a3d64ab4ebb1.jpg	a7ce65dc-abdf-48df-91c3-c5f655899bab.png	b6533af4-ffa8-4107-81d1-f808be5b0b85.png	Adventure International
+grid trap		58692dd7-774b-4b5a-ab77-0fd2faed5a11.png	25a3a95b-6dc8-4be7-9783-fc47c48ad598.png	LiveWire Software UK
 gridrunner			e448caf4-2339-4fad-91cb-f7fa268a393a.png	
-gridtrap			25a3a95b-6dc8-4be7-9783-fc47c48ad598.png	LiveWire Software UK
+gridtrap		58692dd7-774b-4b5a-ab77-0fd2faed5a11.png	25a3a95b-6dc8-4be7-9783-fc47c48ad598.png	LiveWire Software UK
 gullwing falcon			0cc48b40-59cb-4bf4-80c2-90fc34afa9bd.png	Gremlin Graphics Software
 gun law		79fd83b5-9401-4fbb-9f72-e9c2a31235f4.png	b886d2bc-1a61-4d4c-887a-0816a46b184c.png|e7d12e0b-727a-41f2-a37b-9176740ff420.png	Mastertronic
 gunlaw		79fd83b5-9401-4fbb-9f72-e9c2a31235f4.png	b886d2bc-1a61-4d4c-887a-0816a46b184c.png|e7d12e0b-727a-41f2-a37b-9176740ff420.png	Mastertronic
@@ -256,11 +263,12 @@ gwnn			3d174c1e-6384-4cfe-80da-27ea69444436.png	Mastertronic
 harbour attack		3858be09-06f0-451e-a766-7a05c6a8d234.png	342185de-f266-4517-8527-8c75689d3f7f.png	Commodore Business Machines (UK)
 harvey headbanger		c1cbff03-84a0-4b37-8da7-72f85b9a6b1c.png	98f42f39-d62f-487a-b4b9-b19c80d3798a.png	Firebird Software
 heebie jeebies			ca444b15-f777-47d9-8ec3-e33eca3d2333.png	LiveWire Software UK
-hektik			ed4a804d-1820-4e9e-9931-1f32dbe10e3f.png	Mastertronic
+hektik		15214f3c-d744-457d-a938-672f14fdf68f.png	ed4a804d-1820-4e9e-9931-1f32dbe10e3f.png	Mastertronic
 hercules		r2_0057f1f6-f724-4195-9a3c-4000df8c10cb.png	8efd37c5-4a1c-4e6e-b864-19901892968a.png	The Power House
-hide and seek			ca466593-37db-410c-ad67-2794540d97d6.png	Commodore
+hibernated 1 this place is death		b61e3bc4-bfb6-47d6-9705-c891b883434d.png		Puddle Software
+hide and seek		r2_19c1b0f8-cddc-4fc2-945c-7120ab7ec475.png	ca466593-37db-410c-ad67-2794540d97d6.png	Commodore
 hitchhiker s guide to the galaxy		1cc4c94c-016c-4ba6-99aa-9f023f280beb.png	aaf967cd-f32b-441c-bba8-fc44361408ff.png|d0159b1b-656f-4c85-a3e3-488aeed35ed0.png	Infocom
-hollywood poker			2d9385d5-c969-4869-95ab-b7b03c5dc418.png	Players Software
+hollywood poker		a95e4be4-0d3a-483c-aaab-2187ccf168ed.png	2d9385d5-c969-4869-95ab-b7b03c5dc418.png	Players Software
 hopp it			95c6f825-3d90-4b54-a606-1f12b9f4160a.png	Tynesoft Computer Software
 hoppit			95c6f825-3d90-4b54-a606-1f12b9f4160a.png	Tynesoft Computer Software
 hulk	501dddda-ef98-416f-ade4-10bbadeb09a6.png	c0b737a3-beec-4fff-9a96-06b6d12e1a51.png	74b2b1a9-0ea8-4548-bad1-172664898724.png|dd2bf0d4-4413-42de-af30-fba020f9a869.png|ef4699c4-5505-4ce9-b879-fd6b89a973ed.png	Americana Software
@@ -268,50 +276,51 @@ hustler	63c25793-a7bb-46b7-aa82-65c115238f3c.jpg	09306015-d850-474c-9e17-e3e6402
 hyperforce			0f164a20-2ac5-4755-8a92-91f20af801e5.png	Ariolasoft
 icicle works		37dfc407-3094-45c9-bf90-b14c44638c0f.png	627241c4-71a5-4265-a7cd-0d1838e9f655.png|eaacae77-bf48-4de0-ac8c-9ed33e53a74a.png	Commodore Business Machines (UK)
 ifr			31dfc909-0813-4a3f-b9d4-632d36421cd2.png	Academy Software
-ikari warriors	r2_e9f3b27e-1572-4c49-9921-8f6b2a88b95f.jpg		b607d96d-35ec-4cf8-982a-77b7e8f80538.png	Encore
+ikari warriors	r2_e9f3b27e-1572-4c49-9921-8f6b2a88b95f.jpg	782a5978-8f46-4128-b069-460048a498ab.png	b607d96d-35ec-4cf8-982a-77b7e8f80538.png	Encore
 incredible hulk	501dddda-ef98-416f-ade4-10bbadeb09a6.png	c0b737a3-beec-4fff-9a96-06b6d12e1a51.png	74b2b1a9-0ea8-4548-bad1-172664898724.png|dd2bf0d4-4413-42de-af30-fba020f9a869.png|ef4699c4-5505-4ce9-b879-fd6b89a973ed.png	Americana Software
-indoor soccer			f664fc06-fe17-4d4c-bec0-b57518c7d7d7.png	Alternative Software
-indoor sports			1403048b-5176-4297-b5a1-2af391a4bdb0.png|574164a1-e305-4db2-92b9-6a2cfd1641a9.png	Tynesoft Computer Software
+indoor soccer		26e3e48b-9e26-4616-8dcb-feec9a46164c.png	f664fc06-fe17-4d4c-bec0-b57518c7d7d7.png	Alternative Software
+indoor sports		929b3f08-16be-4a87-b6fc-df63fe770d3b.png	1403048b-5176-4297-b5a1-2af391a4bdb0.png|574164a1-e305-4db2-92b9-6a2cfd1641a9.png	Tynesoft Computer Software
 international karate		97e6b581-5813-4067-bb0f-480a91bd5cc4.png	4debdbef-0687-4c51-9743-a5c7968e59c7.png|667bbaa7-8602-4c1f-bbbc-2ed31eeae6da.png|82363cf9-90fa-406c-aca2-5820ad433bf7.png	Endurance Games
 into the deep			89988b6e-e4ee-4d5b-8ed1-40ccf9e6335d.png	Firebird Software
-invaders			6903ebc3-f6df-4616-9b61-0f759c39c269.png	Arcadia Software
+invaders		r2_017a8f42-a3ab-4397-bf36-0a69c166b8a3.png	6903ebc3-f6df-4616-9b61-0f759c39c269.png	Arcadia Software
 invasion 2000 a d			31d89717-db39-406b-9c43-a5aadb570d80.png	Solar Software
 jack attack		r2_0bf795d4-cc2c-4dbb-9bf8-efe175c1347e.png	7f2ec0d5-b87c-4a54-a95d-573f1c212a52.png|856c4800-2e84-479c-82f1-0b3f425efffd.png	Commodore Business Machines
-jail break			a310483c-21c2-41a1-8db3-6f948441654a.png	Bug-Byte Software
-jerusalem			aebcc5ee-8b01-4e4f-bfec-dc1eec5a886d.png	Microdeal
-jerusalem adventure 2			aebcc5ee-8b01-4e4f-bfec-dc1eec5a886d.png	Microdeal
+jail break		r2_ad78c7e5-01d6-4194-ace0-61764f231398.png	a310483c-21c2-41a1-8db3-6f948441654a.png	Bug-Byte Software
+jerusalem		069a3590-ad90-4637-876e-6d9747ab8194.png	aebcc5ee-8b01-4e4f-bfec-dc1eec5a886d.png	Microdeal
+jerusalem adventure 2		069a3590-ad90-4637-876e-6d9747ab8194.png	aebcc5ee-8b01-4e4f-bfec-dc1eec5a886d.png	Microdeal
 jet set willy	264ab48d-42ff-44a2-a7f8-0eaf87840b45.jpg	41ef04fc-d24c-4bbf-a0df-9e63f27a98b0.png	39fd811c-cea4-4c35-8a6f-99738f7ff1a7.png	Tynesoft Computer Software
 jet set willy ii		a4387b57-5bda-4287-9d7d-79073ea7eb61.png	27672a86-8132-4cdc-b5c0-bce9655e1c77.png	Tynesoft Computer Software
 jetbrix			5e004156-0ab3-4b0f-ace3-b0fda8b5d0b5.png|bee2ba1e-8cbd-44c5-a57a-df119947e9ca.png	Gremlin Graphics Software
-joe blade 2			6fb00bad-1355-47db-a424-39238a80b700.png	Players Software
-joe blade ii			6fb00bad-1355-47db-a424-39238a80b700.png	Players Software
-joey			13cdd90a-674b-40a4-b211-09275e1396bd.png	Blue Ribbon Software
-jump jet			87d5e9ac-80da-416c-972a-47cebcf75abe.png|a2a1625d-0913-4013-879e-099f42b5be66.png	Anirog Software
+joe blade 2		6ee6f0d7-b587-44ed-ab46-f22e63226866.png	6fb00bad-1355-47db-a424-39238a80b700.png	Players Software
+joe blade ii		6ee6f0d7-b587-44ed-ab46-f22e63226866.png	6fb00bad-1355-47db-a424-39238a80b700.png	Players Software
+joey		41d3041b-f889-4571-a07f-533ce8ec85a8.png	13cdd90a-674b-40a4-b211-09275e1396bd.png	Blue Ribbon Software
+jump jet		dd675fb6-8555-41f4-9620-b32f9158641b.png	87d5e9ac-80da-416c-972a-47cebcf75abe.png|a2a1625d-0913-4013-879e-099f42b5be66.png	Anirog Software
 jumper			4441b73d-7fe0-405f-9410-c7acb8e35d3a.png|4620fddc-79a6-4d42-9559-6d2489d7332a.png	BKP
 kaktus		38a39dc5-825b-4a77-b7f7-3a4159f627f7.png	2c278761-4d3c-426d-a9a2-ab387e87519d.png|9b78e56e-a36e-4f14-a501-6346af03e066.png|b3fb3566-4497-4df2-a997-b7bbcca95c05.png	Audiogenic Software
 kane		750f405c-74c7-4bb5-be84-f32cf13e940c.png	066e5f74-b707-4dc4-88cf-410a1ae93bb1.png|451a4f5a-b1d2-420c-8f51-58f2ff8ec665.png|a2dbd1d9-e85a-4489-a3a5-323438283d8c.png	Mastertronic
-karate king			686ce1ff-6e1a-423f-9c1d-a01a3ba3518d.png	Kingsoft
-karting grand prix			b1a41015-901b-4ef8-8c97-b914680bbb83.png	Kingsoft
+karate king		dde9a866-4832-482d-8fd9-3133a98c417d.png	686ce1ff-6e1a-423f-9c1d-a01a3ba3518d.png	Kingsoft
+karting grand prix		adecf2d0-974d-4e62-9216-5db4d906fcbf.png	b1a41015-901b-4ef8-8c97-b914680bbb83.png	Kingsoft
 kikstart		b65095cc-62ff-4577-92f9-433f98dcc695.png	bcf7292f-5c13-493c-ac6a-2be3f490a9ff.png|d771aa69-d8aa-4d7b-a418-65925469ed5b.png|3835a628-34dd-40c7-99a2-cc01f8d606f3.png	Mastertronic
 kikstart off road simulator		b65095cc-62ff-4577-92f9-433f98dcc695.png	bcf7292f-5c13-493c-ac6a-2be3f490a9ff.png|d771aa69-d8aa-4d7b-a418-65925469ed5b.png|3835a628-34dd-40c7-99a2-cc01f8d606f3.png	Mastertronic
-killapede			f862a29b-1e57-40a3-b966-294ef00eb561.png	Players Software
+killapede		b3e8d5ab-ff49-4463-88ff-dc8c1a29db88.png	f862a29b-1e57-40a3-b966-294ef00eb561.png	Players Software
 king size			41484262-e433-4192-a2ec-ecad54bc9ed4.png	Robtek
 king size 50 games			41484262-e433-4192-a2ec-ecad54bc9ed4.png	Robtek
-knock out			2ff87573-0137-4ab0-b268-f0a3595b96a3.png	Solar Software
-kung fu kid			57d4bbee-c32f-4803-92f5-689928c3d888.png|bdfdeb5d-1c6a-489b-afa3-e189b3e6e3c3.png	Gremlin Graphics Software
+knock out		9885b775-9d6a-4c0d-a497-fa10fa6fa3cf.png	2ff87573-0137-4ab0-b268-f0a3595b96a3.png	Solar Software
+knockout		9885b775-9d6a-4c0d-a497-fa10fa6fa3cf.png	2ff87573-0137-4ab0-b268-f0a3595b96a3.png	Solar Software
+kung fu kid		cf33e3c9-5628-4091-80e9-2b0b03bc1fe6.png	57d4bbee-c32f-4803-92f5-689928c3d888.png|bdfdeb5d-1c6a-489b-afa3-e189b3e6e3c3.png	Gremlin Graphics Software
 land it		1dabcf6b-5472-40bc-b83d-60fd67994771.png	b42811c7-fa63-4d63-9c62-7d3d242dce17.jpg	
-las vegas			92a287a1-ec38-4571-8975-2b74b70a26eb.png	Anirog Software
+las vegas		53b0eeb3-895a-442a-abb6-bad383132267.png	92a287a1-ec38-4571-8975-2b74b70a26eb.png	Anirog Software
 las vegas video poker		6a9d8423-c8c4-4f51-bb78-5c69171917b0.png	79f95a22-af74-4d80-a484-7dce281861d0.png	Entertainment USA
 lawn tennis	743fced1-9035-4f2c-a30a-cb5b1490c172.jpg	0d17856e-bb9f-48ac-81ab-6248a9b73747.png	14bb29e4-853a-4d77-80bf-1564608262b2.png|3f4b40bc-2308-45f1-a0e4-0aa1afe24c94.png	Tynesoft Computer Software
 lazer 900			d0f14b5c-0871-4aec-8477-8c4f183b621e.png	Yes! Software
-league challenge			e87f2db3-da1f-4319-ace0-3cb6994683c3.png	Atlantis Software
+league challenge		6250353d-60f3-4d2d-9c74-e7ba08ee689b.png	e87f2db3-da1f-4319-ace0-3cb6994683c3.png	Atlantis Software
 leaper		r2_76a705cf-8621-4e87-a31d-df2bcbab63cb.png	02cc7e3e-5dc2-4197-a03f-1883d7cb3ab0.png	Bug-Byte Software
 leapin louie			1eb13ffb-dd2f-42e4-8ed2-19ff9c132adc.png|58f37c2a-e148-4fa9-81ff-0ef2ae130c0f.png	Audiogenic Software
 legionnaire		a69f31ed-8b9c-4343-b6f2-b249f1bc1e74.png	0295a806-552a-44f1-ac6b-5a2d1f18a5e2.png	Kingsoft
 lemmings			af7cea2a-62d0-4a09-a1d7-26155c562ccb.png	
 letter match more or less			bb47cda7-b093-4f9a-851a-61ae239e17e0.png	Commodore
 letter sequences long and short			919ac876-c2a6-46a3-a588-0f64dc93932e.png	Commodore
-liberator			c38c614e-a33f-4f89-b229-cd5c3e6a8225.png|cd44fe33-faac-480a-83fc-ea7a8d6e3827.png	Alternative Software
+liberator		3bcb63cb-aab2-449d-92d1-a2b9339676da.png	c38c614e-a33f-4f89-b229-cd5c3e6a8225.png|cd44fe33-faac-480a-83fc-ea7a8d6e3827.png	Alternative Software
 loco co co			a20e0585-6058-4ec3-bdc1-ea551512665c.png	Illusion Software
 loco coco			a20e0585-6058-4ec3-bdc1-ea551512665c.png	Illusion Software
 locomotion		r2_d2d7c3f3-7039-4e96-a65f-7dfe4beb2653.png	62a1e7ed-0142-461d-8b3f-648c3d156326.png	Commodore Business Machines (UK)
@@ -323,21 +332,23 @@ magicians curse		5bd0f9e7-5f29-4161-b63c-06eb4df61fd7.png	456ab338-3739-4cbb-8db
 mail trail			5509374f-a9ed-4ea2-9c12-e2b723101adb.png|567803f0-fb86-4187-a211-b0eb813a6a69.png|c86185ad-cc65-4b08-8cd6-00bc2bae984e.png	RazorSoft
 major blink			7386618f-d6dd-4313-b875-ea3e69d01cd1.png|c00e6ce3-feb9-42b8-8f3b-338b3d42e3ff.png	CRL Group
 major blink berks 2			7386618f-d6dd-4313-b875-ea3e69d01cd1.png|c00e6ce3-feb9-42b8-8f3b-338b3d42e3ff.png	CRL Group
-maniax			88573cb4-2c13-4b8e-9a74-77d117442b6a.png	Kingsoft
+maniax		d57379e7-5676-4a6c-a646-a5709b7926c6.png	88573cb4-2c13-4b8e-9a74-77d117442b6a.png	Kingsoft
 manic death chase			2fcae670-0c22-47c8-8589-442743426298.png|df9bcdd5-eb2f-4b78-a212-d3ad04134abd.png	KnightSoft
 manic miner	r2_124e8857-1af0-4340-aea5-3e200ee44500.png	167dab5b-c8aa-489c-9ca0-4c42aa216a5f.png	59bfb375-0c0b-4b00-aed4-aae87cf130a4.png	Software Projects
 mansion adventure 1			bec30bfa-e364-47aa-857c-d7b9d82bfd1d.png	Microdeal
 master chess		1190d7e9-14a5-488f-bf91-74f79bf57009.png	1ec64ca2-5877-4054-810a-c257a6d8f920.png	Mastertronic
+mastermind		6c41d9f3-7080-40d4-93c0-8540efe93627.png		
 math games and word problems		r2_bfc0322e-c747-40b8-a13f-eca8895c2f67.png		Commodore Business Machines
 matrix and laserzone			20584baf-18ad-4e22-88cf-533924fc3946.png|d92425a8-a9a7-481b-b926-145841074ecd.png	Ariolasoft
-mayhem			7cf39b0c-7e72-46f6-9160-0b3f96a724f6.png|e639b45f-72bc-4ef6-a4dd-6ec26d74f944.png	Commodore Business Machines (UK)
+mayhem		4987ada9-f380-459b-977e-992937dc0dd5.png	7cf39b0c-7e72-46f6-9160-0b3f96a724f6.png|e639b45f-72bc-4ef6-a4dd-6ec26d74f944.png	Commodore Business Machines (UK)
 mega zap			0e6f7c76-3b08-4055-8d29-4296284c5614.png|1198e839-5ed3-4a97-9e2b-5d146f1644e2.png|6587b2d4-4545-4953-9eed-71c1881dcb8b.png	RazorSoft
 megabolts			c09a1421-e4f9-46fa-b1a5-517dd26f6778.png|cfd365f8-b76c-44e1-9126-d55f81044dc8.png	Mastertronic
 megazap			0e6f7c76-3b08-4055-8d29-4296284c5614.png|1198e839-5ed3-4a97-9e2b-5d146f1644e2.png|6587b2d4-4545-4953-9eed-71c1881dcb8b.png	RazorSoft
 mercenary		d2b88a29-925e-4308-8a3e-13d46066319f.png	d20abc3d-d6d1-4a9c-89ec-93a3dcbd0466.png|d4a1659d-946d-4b1a-812b-4839cd727b81.png	Novagen Software
 mercenary compendium edition		ab61c528-31c7-4541-8625-45f19f89222d.png	8a69a7a3-cd0a-491a-a170-697a2240d7bc.png|a6c2378d-a8ad-4b30-b3ba-6740737f8dc1.png	Novagen Software
-mercenary escape from targ the second city			1f83335c-b221-477d-8cb8-adb96e952561.png	Novagen Software
-mercenary the second city			1f83335c-b221-477d-8cb8-adb96e952561.png	Novagen Software
+mercenary escape from targ		7878a5c8-e4b9-4af5-a87e-299454b2b23d.png	1f83335c-b221-477d-8cb8-adb96e952561.png	Novagen Software
+mercenary escape from targ the second city		7878a5c8-e4b9-4af5-a87e-299454b2b23d.png	1f83335c-b221-477d-8cb8-adb96e952561.png	Novagen Software
+mercenary the second city		7878a5c8-e4b9-4af5-a87e-299454b2b23d.png	1f83335c-b221-477d-8cb8-adb96e952561.png	Novagen Software
 meteorite			41820908-1ae8-41f3-9911-e0e358e4a453.png	Solar Software
 mind benders			6af64550-40b8-44d1-98a3-2350befa1060.png|6c16a385-3512-475e-9601-8cb4cf02b129.png|f9900646-c7a4-48ef-8526-da81a831d9eb.png	Commodore Electronics
 mindbenders			6af64550-40b8-44d1-98a3-2350befa1060.png|6c16a385-3512-475e-9601-8cb4cf02b129.png|f9900646-c7a4-48ef-8526-da81a831d9eb.png	Commodore Electronics
@@ -350,39 +361,40 @@ moon buggy		a9251ac8-e2bb-4909-a643-854f2355545c.png	82040b1a-749e-4ad7-9bbd-3c1
 more adventures of big mac the mad maintenance man		eea24e84-24f2-4ddb-94d0-c45c16adaf6f.png	a51b8ae1-0d10-42c9-aa03-258769bc06f3.png	Mastertronic
 mount vesuvius			2d6eed93-0b25-44a9-9ddd-3300cfd8abc4.png|882375ea-2776-4278-97bc-642f332655c1.png	Tynesoft Computer Software
 mr puniverse		3b37e011-fbfb-4047-97a0-7c998bbd3230.png	e699c604-7a77-4e77-a8c3-25f941037531.png	Mastertronic
-munch it			f85476dc-e318-4cbc-8c09-46761e2fa740.png	Tynesoft Computer Software
-mushroom mania			1aa095da-00a0-4b27-b66b-79a1fb616c1b.png	Arcadia Software
+munch it		5ebfff44-e552-4495-8ca1-91f9d341acb0.png	f85476dc-e318-4cbc-8c09-46761e2fa740.png	Tynesoft Computer Software
+mushroom mania		4f3e744a-55aa-45b0-a532-07f42743beeb.png	1aa095da-00a0-4b27-b66b-79a1fb616c1b.png	Arcadia Software
 my little pet			e27b94f3-2cbe-4628-9162-29bbf0d46285.jpg	
 myriad			4242cb70-9db0-430d-93c8-0c9a18b77ad7.jpg	Atlantis Software
 myriad 16			4242cb70-9db0-430d-93c8-0c9a18b77ad7.jpg	Atlantis Software
 netrun 2000			716fc950-e569-48e2-9a98-e13042720821.png	Firebird Software
 ninja			42e4ad1a-17a7-41d1-a4e9-4ddeed99e307.png	Dotsoft
-ninja master			aaa939d9-d63d-4a7e-aff0-bad01944a1d2.png	Firebird Software
+ninja master		a03fb90b-a150-49d9-9ed0-d21c00bb4096.png	aaa939d9-d63d-4a7e-aff0-bad01944a1d2.png	Firebird Software
 ninja the quest for the statue			42e4ad1a-17a7-41d1-a4e9-4ddeed99e307.png	Dotsoft
 number builder			17b9ea1b-2795-481f-93b0-6349c8c93936.png	Commodore Business Machines (UK)
-number chaser			0f8cfb14-87aa-43fc-804a-db6c92a570aa.png|39ddef95-c5c3-483f-94a6-50ef6c7a9eca.png	Commodore Business Machines (UK)
+number chaser		53769888-b097-4209-a5f0-b144c31e436c.png	0f8cfb14-87aa-43fc-804a-db6c92a570aa.png|39ddef95-c5c3-483f-94a6-50ef6c7a9eca.png	Commodore Business Machines (UK)
 oblido			6289cbcc-d5b4-47ed-bbd7-9a0fcedcd27b.png|adc59b1a-fae7-40c3-adc8-119f9fd9951b.png	Mastertronic
 olympiad			704b0df4-383f-4e91-bb04-3dcc460befc9.png	Tynesoft Computer Software
-olympic skier			1899d9fa-2c74-4311-979c-c5b9d9047aa0.png	Mr. Chip Software
+olympic skier		6aa5b5cf-0766-450e-ba3e-bcbba965aeff.png	1899d9fa-2c74-4311-979c-c5b9d9047aa0.png	Mr. Chip Software
 on cue	r2_fbd368bf-f04c-42d6-b406-400d07378da5.png	15601395-aef8-48a3-a9a6-0a456aa59daa.png	16db5127-a317-4cb9-884f-b6aae4c70631.png	Mastertronic Added Dimension
 one man and his droid	0a41fe3d-ef51-475a-a8a5-6879b1dbb81e.jpg	r2_1d2ebfcf-7214-4a8e-a58c-b3b9a84cb058.png	0199cbec-4f48-48a4-bcd2-f175a1eec154.png|738497a6-15ca-4aa0-96dd-e8111d300dd9.png	Mastertronic
 operation hawaii			59d0c069-2bf9-456a-b049-64fcc12fa54a.png	Golden Games
 operation red moon			a3433871-d3ae-43c6-ae5e-207e2de5430e.png	Yes! Software
-out on a limb			7c073951-0bca-4e52-b5e0-4f12e0149c05.png	Anirog Software
+othello		22519b61-70fc-4666-a72e-de59795d0e05.png		
+out on a limb		94094eb6-baf1-49ec-a4b7-5af3289fad6c.png	7c073951-0bca-4e52-b5e0-4f12e0149c05.png	Anirog Software
 p o d proof of destruction		4567ac0a-9410-4e31-93f9-a64b45bf242b.png	04f3f384-52ee-4220-b943-cb738bd0053b.png|c7688493-91c8-48a5-b68e-972f59e4bc08.png	Mastertronic
 pacmania			97fc489d-e224-4906-aaee-bdf89f2a68c3.png	Mr. Chip Software
 pancho			6cb6e03a-7bce-4501-89af-e59da0edff6e.png	Commodore Business Machines (UK)
-panic penguin			0b98f96e-23f4-4757-9695-3b925cb24ed4.png|eb3576c7-a293-41ba-90e4-c1123ee2e82c.png	Tequila Sunrise Software
-panik	r2_4e40ec68-571a-4958-ab13-341eeae6baa6.png		b0048d04-f617-4ecf-a5ef-7e70b594db56.png	Atlantis Software
-panik 16	r2_4e40ec68-571a-4958-ab13-341eeae6baa6.png		b0048d04-f617-4ecf-a5ef-7e70b594db56.png	Atlantis Software
+panic penguin		237119ab-8ea6-4c42-a856-5fec86f73a4b.png	0b98f96e-23f4-4757-9695-3b925cb24ed4.png|eb3576c7-a293-41ba-90e4-c1123ee2e82c.png	Tequila Sunrise Software
+panik	r2_4e40ec68-571a-4958-ab13-341eeae6baa6.png	f902fce2-ab9f-4499-a222-25118a5d211c.png	b0048d04-f617-4ecf-a5ef-7e70b594db56.png	Atlantis Software
+panik 16	r2_4e40ec68-571a-4958-ab13-341eeae6baa6.png	f902fce2-ab9f-4499-a222-25118a5d211c.png	b0048d04-f617-4ecf-a5ef-7e70b594db56.png	Atlantis Software
 paper boy	bde14d7c-6d7f-4e59-acc2-174ae312e443.jpg	076c28fd-2052-4bb7-8e41-923b761df544.png	be643ad6-caa6-4eb7-aac4-ba5f9817102b.png	Encore
 paperboy	bde14d7c-6d7f-4e59-acc2-174ae312e443.jpg	076c28fd-2052-4bb7-8e41-923b761df544.png	be643ad6-caa6-4eb7-aac4-ba5f9817102b.png	Encore
-pasta blasta			fb75d4eb-295f-4a03-92c7-563f00d80396.png	Arcadia Software
+pasta blasta		6ac0c0e1-e120-452c-b699-e87b87f4267f.png	fb75d4eb-295f-4a03-92c7-563f00d80396.png	Arcadia Software
 petals of doom		18db4e6f-cf72-4894-b7e4-4beda20a2cdc.png	ce06cc86-413b-4fbb-98b1-c6c297e74af2.png	Gremlin Graphics Software
-petch			0b98f96e-23f4-4757-9695-3b925cb24ed4.png|eb3576c7-a293-41ba-90e4-c1123ee2e82c.png	Tequila Sunrise Software
+petch		237119ab-8ea6-4c42-a856-5fec86f73a4b.png	0b98f96e-23f4-4757-9695-3b925cb24ed4.png|eb3576c7-a293-41ba-90e4-c1123ee2e82c.png	Tequila Sunrise Software
 pets rescue		2e0ea15e-3665-47b0-b793-6f8384ce6b53.png	1213baf3-b2f4-44af-a7c5-c66d2e686a11.png|6d7d3e22-7d0f-4f85-8616-ad5e08521986.png|c71be6b9-adfa-424a-95d5-4d5edd263e7c.png	Psytronik Software
 phantom		r2_340bd8db-6c1a-4acb-9578-3a607e1c7c42.png	836f236b-592d-4341-a228-6044aa906ad0.png|e62aedfd-5053-4b17-a04f-8ec36614c374.png	Tynesoft Computer Software
-pharaoh s tomb			de5b74ec-cc33-4053-a50f-482c9c4eccaa.png	Magnificent 7
+pharaoh s tomb		65763ad4-8564-43ee-9864-357e066594d3.png	de5b74ec-cc33-4053-a50f-482c9c4eccaa.png	Magnificent 7
 pheenix	8bc8e637-c36b-4570-bbc5-aa726baaa0b5.png	3b77d9ab-f141-4f14-bbbd-698251a12758.png	41a3faa0-59c5-4596-985b-f0455ac3a73f.png|a62f8990-d5e3-42d0-9b9d-da6729504023.png|c312692f-b0fd-413c-9fe0-61d7a653983f.png	Alternative Software
 phil s adventure		84e6f679-4f0a-4637-962b-ef83ed48ae0f.png	bc3c9636-515a-482a-b377-1c6630478ab2.jpg	
 pin point			21b06a8d-f85a-440d-b226-1d3591a9b72e.png	Anco Software
@@ -394,10 +406,11 @@ pizza pete			11d17d45-3431-4043-833c-41429fd59a0c.png|63496d64-89a0-42fc-90fb-37
 planetfall		04491279-af56-4bd4-b771-0c521790ce69.png	652fca89-7a69-4a92-a89f-a76e03daddff.png	Infocom
 pogo pete			1b4ad53f-907d-40e3-9c2e-23e1f7b9354c.png	Tynesoft Computer Software
 pottit			17c5c1ac-513b-4d9a-8bda-e03b6315f541.png	Romik Software
+power ball		4a95a512-46ab-4079-9990-3acf1873632d.png	0c4dae3f-5ac8-44dc-be27-44ea13f1fadf.png|8581f504-b07a-41a9-995e-dbe3b6c48734.png	Mastertronic
 powerball		4a95a512-46ab-4079-9990-3acf1873632d.png	0c4dae3f-5ac8-44dc-be27-44ea13f1fadf.png|8581f504-b07a-41a9-995e-dbe3b6c48734.png	Mastertronic
 project nova			aaa18e0c-9f37-4160-95a4-71b4c9720022.png|b4de5bb4-095e-4377-aa79-d265c9b53acc.png	Gremlin Graphics Software
 prospector pete		56f300b6-51df-40c1-9e4e-28dc28517887.png	18458c6a-38f2-497e-be72-b9c61e29d533.png|9aa70a72-ba53-40a7-9025-0de2c4008557.png	Mastertronic
-punchy			7486babe-325a-493c-a3ce-a0244607714e.png	Commodore Business Machines (UK)
+punchy		046fac78-0868-48e4-9d4c-5383b4d5ba29.png	7486babe-325a-493c-a3ce-a0244607714e.png	Commodore Business Machines (UK)
 purple turtles		bd1e4a3c-f486-40f6-b87b-4da2dae8bb58.png	50859f8d-32a3-4e0f-8d57-e60c48ccbad5.png|9c04f7bf-fe8a-4909-9950-a11e34e8400c.png|e93c359f-9dda-4aac-b1da-969d6e559bca.png	Commodore Business Machines (UK)
 questprobe featuring spider man	b97934ca-24c0-4808-a1cb-24ab65fb8087.png	33ca51e6-ec3e-42f9-afab-63cf26773c70.png	c170486c-95be-4381-a877-43b69ee1e18a.png	Adventure International
 questprobe featuring the hulk	501dddda-ef98-416f-ade4-10bbadeb09a6.png	c0b737a3-beec-4fff-9a96-06b6d12e1a51.png	74b2b1a9-0ea8-4548-bad1-172664898724.png|dd2bf0d4-4413-42de-af30-fba020f9a869.png|ef4699c4-5505-4ce9-b879-fd6b89a973ed.png	Americana Software
@@ -407,19 +420,19 @@ raider			65d5678b-bd7d-4ee1-945c-3ebd0f0f73fc.png	RazorSoft
 rambo			aa2804b1-04b6-4784-a583-9a8da7a33f10.png	Visiogame
 rambo 16			aa2804b1-04b6-4784-a583-9a8da7a33f10.png	Visiogame
 reach for the sky			fda8d5d1-4860-4109-bb98-855fc05de68a.png	Gremlin Graphics Software
-real stunt experts			5429e2ce-2d2a-45dc-9e09-c136cc889f00.png	Alternative Software
-real stuntman experts			5429e2ce-2d2a-45dc-9e09-c136cc889f00.png	Alternative Software
-reflex			bc28afab-1cb5-43b9-b55d-07b8783e0559.png	Players Software
+real stunt experts		3b66b531-72e0-4dd5-a6b6-744657b5c083.png	5429e2ce-2d2a-45dc-9e09-c136cc889f00.png	Alternative Software
+real stuntman experts		3b66b531-72e0-4dd5-a6b6-744657b5c083.png	5429e2ce-2d2a-45dc-9e09-c136cc889f00.png	Alternative Software
+reflex		3508e1bf-b747-455c-84de-8b10ba659099.png	bc28afab-1cb5-43b9-b55d-07b8783e0559.png	Players Software
 rescue from zylon			2bea6906-01f5-448b-87de-341695b9b9a0.png|75ebbcab-0236-471a-8440-6ca2a03ca45f.png	Gremlin Graphics Software
 return of rockman			b72a86c5-6a81-4f9a-aa51-19517b45f2b1.png	Mastertronic
-rig attack			548bf6dc-aa34-4eb6-9cb6-6edef6b7e884.png	Tynesoft Computer Software
-robin to the rescue			fef4a90c-ded3-4a63-a2e2-24e8f1dd7bec.png	Solar Software
+rig attack		6a9a814c-4af9-41d9-be23-018cb0dd2c4b.png	548bf6dc-aa34-4eb6-9cb6-6edef6b7e884.png	Tynesoft Computer Software
+robin to the rescue		99d3a5cb-f0ea-429e-893f-9bf34c22a848.png	fef4a90c-ded3-4a63-a2e2-24e8f1dd7bec.png	Solar Software
 robo knight			2f6404db-6120-44f2-a966-f1268120c01f.png	Americana Software
 rock alley			de601d11-1dc4-417f-945e-7519e76e1456.jpg	Street Games
 rockman		13c86aab-f94a-4c47-bb11-1ed5898f32aa.png	4f7d06ba-856d-49ce-9ec0-bca4c6951dff.png	Mastertronic
 roller kong		176c9739-9d9c-4947-8fd1-7b6b0c8a56a6.png	87a73731-88f5-463e-841a-5d8e0d8c3075.png	Melbourne House
 roni 21		46077f2f-32ec-4f9c-990a-0d69107e3bf1.png	9260b000-b853-40f8-a642-058c8bb7530e.png	Unisoft
-room ten	233c1bcb-4f83-48e7-865d-d051cedbf5c5.jpg		fe83800c-3a7c-4bb0-99e6-31ddb817cc03.png	CRL Group
+room ten	233c1bcb-4f83-48e7-865d-d051cedbf5c5.jpg	26214b18-a4a5-4a94-bf25-36f0b64d5ca9.png	fe83800c-3a7c-4bb0-99e6-31ddb817cc03.png	CRL Group
 rooms of peril		673282da-03cf-4a0e-aa64-54ac67cb36d2.png	a7d98943-d89f-44bc-8d85-a24c19252ba7.png	Gremlin Graphics Software
 rug rider			551306c4-db95-4f90-8855-6b1a682dba23.png	Pacific Tri Micro
 runner		eaee73a2-10ab-4327-8969-e07fc0a784e0.png	ed116506-c59d-49ab-ad69-7be5cf26aed8.png	Firebird Software
@@ -438,41 +451,43 @@ scooby doo	43ca96cb-4294-47cb-87bd-941ce1a6b15c.jpg	352f9f6f-370d-4d05-9d67-844a
 scott adams scoops			15808c86-d090-419b-a9e3-59988242b9fb.png|45ebaa93-26cd-44a0-9a15-2c270676a920.png	Master Games
 scramble		b40ddf6f-18fb-48c3-903a-5d8e2680a1a1.png	e7eab794-137d-402c-a0e8-c8630984a36d.jpg	
 scramble arcade		b40ddf6f-18fb-48c3-903a-5d8e2680a1a1.png	e7eab794-137d-402c-a0e8-c8630984a36d.jpg	
-sea strike			ac6f147f-9e8f-4d54-8536-10794f03e371.png	RazorSoft
+sea strike		050d841e-e62b-4aab-a350-28f7bda16b7e.png	ac6f147f-9e8f-4d54-8536-10794f03e371.png	RazorSoft
 sgt helmet zero			e596b3cb-6d8e-4848-996c-18e44e431237.png	Assassins
 shark		9dc017e2-ee43-4a25-95d1-cf2163dfccbe.png	5434dc2e-be2f-4eac-a72e-635a47a45651.png	Firebird Software
 shark attack		9dc017e2-ee43-4a25-95d1-cf2163dfccbe.png	5434dc2e-be2f-4eac-a72e-635a47a45651.png	Firebird Software
 shoot it			609f742f-d864-49c5-9ec7-ec41b5bc6366.png	Tynesoft Computer Software
 sir knight			f2ada843-0756-4647-9d3e-285d13c97272.png	Tynesoft Computer Software
-skramble			11f60490-f9fe-46a5-b35d-6a3e67a6f35f.png	Anirog Software
-skull island			47e67cc3-63d9-42dd-9516-7767f1177a21.png|e9e36991-22f4-4053-9ce6-9085f2da8a33.png	Dotsoft
-sky hawk			43fae98c-b739-48a1-93d0-8aeb75764486.png	Bug-Byte Software
-skyhawk			43fae98c-b739-48a1-93d0-8aeb75764486.png	Bug-Byte Software
-slippery sid			r2_b5af8c99-a4c0-4a69-b22f-4211b4906a65.png	Citisoft
-snooker and pool			68329c16-64d9-4f49-bbe3-ca7ea3a8af1b.png	Gremlin Graphics Software
-soccer boss			0639eb74-2b26-4099-b2ed-bf4255875038.png	Alternative Software
+skramble		2bb7e530-c2d2-434b-85e9-2fcddde5f277.png	11f60490-f9fe-46a5-b35d-6a3e67a6f35f.png	Anirog Software
+skull island		a5ca0271-fa17-4afb-8073-6bb1b0395da8.png	47e67cc3-63d9-42dd-9516-7767f1177a21.png|e9e36991-22f4-4053-9ce6-9085f2da8a33.png	Dotsoft
+sky hawk		67118a26-c202-49ed-9c50-a7802325a11b.png	43fae98c-b739-48a1-93d0-8aeb75764486.png	Bug-Byte Software
+skyhawk		67118a26-c202-49ed-9c50-a7802325a11b.png	43fae98c-b739-48a1-93d0-8aeb75764486.png	Bug-Byte Software
+slippery sid		2c59c176-3b61-4612-9b46-0fb117fe9dfd.png	r2_b5af8c99-a4c0-4a69-b22f-4211b4906a65.png	Citisoft
+snooker and pool		a8fec652-1482-4a45-8413-421d153b3e42.png	68329c16-64d9-4f49-bbe3-ca7ea3a8af1b.png	Gremlin Graphics Software
+soccer boss		92213230-8694-4465-98d9-db9cbc745ced.png	0639eb74-2b26-4099-b2ed-bf4255875038.png	Alternative Software
+solitaire		2d9b2a8d-3e7d-4fe7-8c72-9f673b630eb9.png		
 solo			238d875c-15f5-4f7e-8f90-ebeeff2a28d3.png	Bug-Byte Software
 sorcerer of claymorgue castle		7cdcbdf2-f6ef-481d-becb-446f80da729f.png	a8f1fde8-bf63-42b6-bd4e-7c05fc3760f6.png	Adventure International
 space escort			a50a0f35-9281-4c0e-8e90-af9ad75effee.png	Atlantis Software
 space fiends			48928fff-ea3c-481b-8472-25a5741bee10.png	Alternative Software
 space freeks		72bb19da-e3e1-4739-a70a-8ec215050768.png	3d7508d2-6aaf-4497-a4f1-43134ce46544.png|d623fa6d-3b32-40d7-b487-65cd22d55647.png	Solar Software
-space invaders			6903ebc3-f6df-4616-9b61-0f759c39c269.png	Arcadia Software
+space invaders		r2_017a8f42-a3ab-4397-bf36-0a69c166b8a3.png	6903ebc3-f6df-4616-9b61-0f759c39c269.png	Arcadia Software
 space mission			89988b6e-e4ee-4d5b-8ed1-40ccf9e6335d.png	Firebird Software
-space pilot			ec8e241d-9043-4038-83ed-25ed5dc4aa8a.png	Kingsoft
+space pilot		a5566f3a-552b-4e83-b1a1-81f78fb7dda0.png	ec8e241d-9043-4038-83ed-25ed5dc4aa8a.png	Kingsoft
 space sweep and invaders			a10be0bf-cbc4-4ae0-b709-f906c56dfd3a.png|a3c0f683-9bea-41ff-9ea3-8dee3aa735e1.png	Commodore Business Machines (UK)
-spectipede			16558562-736a-4666-98d7-9bd854efd95f.png	Mastertronic
+spectipede		3d81f381-27f2-457e-b741-6a4c6426d300.png	16558562-736a-4666-98d7-9bd854efd95f.png	Mastertronic
 speed king		c807b28e-e976-4055-87b1-49ddcee5d8e7.png	05f3baaf-b493-49a6-b446-b79e9005a47b.png	Mastertronic
 spider man	b97934ca-24c0-4808-a1cb-24ab65fb8087.png	33ca51e6-ec3e-42f9-afab-63cf26773c70.png	c170486c-95be-4381-a877-43b69ee1e18a.png	Adventure International
 spiky harold		d74ad0dd-8d31-4129-8e4f-92765a80d624.png	3a612dce-ee5c-48dd-a61f-7cacdba73350.png|dbf04de1-1723-4a67-9546-6e57697cfff6.png	Firebird Software
-split personalities			df6c3834-b06a-487e-a86b-754846f42c8e.png	Domark
+split personalities		b3e5841e-581e-42e3-b5dd-425fb3649a2d.png	df6c3834-b06a-487e-a86b-754846f42c8e.png	Domark
 splitz		4adf36a6-9524-4c75-823a-341f0f48aa6b.png	1745121a-a08b-48e4-9d84-7bbdbb2488ab.png|474d7dc0-3885-4dc7-9a84-cd30bb974b4e.png|4df91208-8443-4877-b656-d27cc70da5d4.png	The Power House
 spore		04004131-660a-479d-8286-90607bf08724.png	6aae142e-90d7-41b8-b682-7e11ac98d44b.png	Bulldog Software
 sprungbereit			95c6f825-3d90-4b54-a606-1f12b9f4160a.png	Tynesoft Computer Software
 spy vs spy	b576edb8-2f2d-4bf5-83da-727b03f422a5.jpg	2f79c1d5-a5c1-4c46-a895-4d79dc49e15d.png	97708e65-c1e3-47dc-b1cd-eec5b93dda2a.png|9d230e3b-4af6-47e7-b236-f3e3476cac52.png	Tynesoft Computer Software
-sqij			4575ed9c-420f-40a7-a482-bd15b194e0b4.png	The Power House
+sqij		b3c1c646-954d-47a8-8fc7-2f5272f930eb.png	4575ed9c-420f-40a7-a482-bd15b194e0b4.png	The Power House
 squirm		5becdda0-cfe9-461a-830e-07c98202d19b.png	1d74a025-4a27-438a-9351-2db3c5ae2b0d.png|20a0c31f-8e48-4066-8e19-c57d4c6409be.png|26336360-86c6-41e0-9ffb-8a631d4c1159.png	Mastertronic
 star commander			0a84bc41-4ee3-4038-b0ae-4d9037c9e06a.png	Anirog Software
 star force nova		d4c0d170-2a19-4690-b70d-ec399daa708f.png	064d5ed1-db39-4d07-b467-46b667dc86e3.png|eaa0909c-9c2e-4fb9-94bb-d0e08655e99b.png	Mastertronic
+star trader		2230f3b7-d80d-4aad-939d-871ead255bef.png		
 starburst			45045973-acd7-4cb2-bf45-96e857ec367e.png|4726b78b-8ead-4656-b97b-2d852082437a.png|542bbfc5-0e9c-4fc2-bdf5-821f64ef0cf4.png	Ariolasoft UK
 starburst a walk on the wild side			45045973-acd7-4cb2-bf45-96e857ec367e.png|4726b78b-8ead-4656-b97b-2d852082437a.png|542bbfc5-0e9c-4fc2-bdf5-821f64ef0cf4.png	Ariolasoft UK
 starcross		da7222e6-9a6e-4ce5-8a95-216f56e59863.png	d352780c-2165-4f44-b260-a62ce87ee81b.png|fc55aeb9-589d-49bd-99a7-2122258a7ca6.png	Infocom
@@ -485,82 +500,86 @@ storm	r2_00791b62-9149-40dd-925d-6dfe31e6d6fb.png	4d512114-e095-4ad7-b09f-71db58
 strange odyssey		5a971dff-3f2f-4e3a-bc94-384688ca35c5.png	5c4c020e-de62-4f6e-8ece-4bbcda4f0c7e.png|a3ebf141-3dcc-4824-b080-a62918a940da.png	Commodore Business Machines
 strawberry fields			ddf4540d-5583-45c7-9d6d-23dc2ea120ef.png	EMAP
 street olympics			d2830dd7-3c68-452f-bcc9-c28b4c00b9cc.png|eb32c575-ce03-4536-83ff-cac174f3757e.png	Mastertronic
-strip poker a sizzling game of chance			32a7631a-fa12-47c4-b50e-d56bcfd63075.png	Anco Software
+strip poker		r2_c6bf21ec-fb4a-452f-aadb-042fcb5ecacd.png		
+strip poker a sizzling game of chance		r2_c6bf21ec-fb4a-452f-aadb-042fcb5ecacd.png	32a7631a-fa12-47c4-b50e-d56bcfd63075.png	Anco Software
 strip poker ii plus		79e79f26-8279-45df-9872-f9b785e1e1e2.png	295fa96a-a27f-448d-9c9f-1838913e3c15.png	Anco Software
-suicide run			9e56206c-6276-42dd-87be-b8f5d978108d.png	Solar Software
+suicide run		b5f4f95b-25a5-4127-9392-b205f41a059c.png	9e56206c-6276-42dd-87be-b8f5d978108d.png	Solar Software
 summer events			4b7ccc90-6c03-40f1-b4ea-eeb58470bc14.png	Kingsoft
-sun star	34c7a764-11e3-44b8-a646-69df4095cc82.jpg		9bfaadcc-a8df-4df1-86ea-5b88a8d47025.png	CRL Group
-super gran			7544a99a-d290-41aa-9c74-25e31dd5076c.png	Tynesoft Computer Software
-super gran the adventure			b78f0be6-7938-4535-8560-2d77e19d5edb.png	Tynesoft Computer Software
+sun star	34c7a764-11e3-44b8-a646-69df4095cc82.jpg	8b62ea8c-e4b5-4d0c-9174-8f55516a4baf.png	9bfaadcc-a8df-4df1-86ea-5b88a8d47025.png	CRL Group
+super gran		0033c7c1-cb1f-4e52-b7d2-de4a18ee05a6.png	7544a99a-d290-41aa-9c74-25e31dd5076c.png	Tynesoft Computer Software
+super gran the adventure		8dc7b5c8-35ab-4fc0-8fb2-66a44bbe00d7.png	b78f0be6-7938-4535-8560-2d77e19d5edb.png	Tynesoft Computer Software
 superman the game	r2_55ca8eee-e06f-416f-9164-a5566094246f.png	cea9451e-a7c2-47b4-9ea2-f90618bb21cc.png	6425beee-dc43-422a-a334-ca12b96e197e.png|64bbc4ee-f0a7-4c16-8d41-7f6b14a18fcc.png	Prism Leisure
 survivors		1ddd0421-cf96-49a3-bb9a-c7d24bebc3b4.png	abf204a4-9e11-4f7b-afba-42f91307ce1f.png|e9affe2e-dba2-4e98-a176-8d7aba3813b0.png	Atlantis Software
-suspect			e82a9ec1-5876-4b89-b54f-249bbcef1e96.png	Infocom
+suspect		3410ad8e-b47a-47dd-9467-f3eac34a8418.png	e82a9ec1-5876-4b89-b54f-249bbcef1e96.png	Infocom
 suspended		bdcb368f-e387-480e-a562-dc5787f0baef.png	b7ccb312-c624-418b-afbc-72bceb3e9a96.png	Infocom
 suspended a cryogenic nightmare		bdcb368f-e387-480e-a562-dc5787f0baef.png	b7ccb312-c624-418b-afbc-72bceb3e9a96.png	Infocom
 sword of destiny			d6156743-0842-40ef-ad25-7abf056695b0.png	Gremlin Graphics Software
 tablets of hippocrates			b249fcb0-5bfe-422b-81b1-43c32ac4ff3f.png	Fawkes Computing
-tank attack			3d5400d6-8181-4fa4-8abb-1c5042ce31af.png	Solar Software
-task force			6dc14bcb-73ae-4577-baf1-e22f46bc92fc.png	Players Premier
-taskforce			6dc14bcb-73ae-4577-baf1-e22f46bc92fc.png	Players Premier
-tazz			0298db02-8720-4261-8847-bc25cc81ab9b.png	Bubble Bus Software
-ten little indians			735d7152-f01a-414a-a361-c1ce53900a12.png	Paxman Promotions
+tank attack		e4de1b03-cb2c-482b-a15a-859c0e19d9df.png	3d5400d6-8181-4fa4-8abb-1c5042ce31af.png	Solar Software
+task force		caaca99b-6f00-41b4-b4ce-8683131116ee.png	6dc14bcb-73ae-4577-baf1-e22f46bc92fc.png	Players Premier
+taskforce		caaca99b-6f00-41b4-b4ce-8683131116ee.png	6dc14bcb-73ae-4577-baf1-e22f46bc92fc.png	Players Premier
+tazz		0b1d2124-3efb-4875-bb43-2ea1e3836961.png	0298db02-8720-4261-8847-bc25cc81ab9b.png	Bubble Bus Software
+ten little indians		570ad696-975a-4be2-8d55-607b1437ad03.png	735d7152-f01a-414a-a361-c1ce53900a12.png	Paxman Promotions
 terra cognita		51765c6e-1580-4f58-a978-5b8a48e433fe.png	e4d960d6-c706-4ecd-b1c9-166b3356dd39.png	Codemasters Software
 terra nova			d8b659ed-cf7d-4a51-a64a-b6fb746cd3cc.png	Anco Software
 thai boxing		b07872e9-0d59-4e72-8fa9-94cf152c2eff.png	33036772-7fc6-43f3-ae39-7b28e8891891.png	Anco Software
 thermo nuclear war games			01de3a26-0b80-4c22-bace-29167b4eb591.png	Dotsoft
 thrust		ab03ad01-4ec9-495e-b5ff-79c33e437185.png	bdb55dd2-4829-40bc-ac6a-1c9efce1c573.png	Firebird Software
-time machine			aabb52c1-b81d-4548-ac5c-706166d48963.png	Paxman Promotions
+tic tac toe		r2_c65720dc-c383-4626-9a6e-94cbeb6e0856.png		
+time machine		c7feae7d-a9d8-4eac-9e6a-013fb2aebe9f.png	aabb52c1-b81d-4548-ac5c-706166d48963.png	Paxman Promotions
 timeslip		r2_5ef53f6b-829c-4851-bb50-700c96292343.png	8f39ad40-af3e-46d0-a7e2-07e3896ec3d7.png	Byte Back
 tom thumb		c64c2247-5071-4f4b-8a9d-b2a3f519f944.png	be20e21b-839c-4048-b8e2-a55748f4a428.png	Kingsoft
 tomb of tarrabash			6fc85916-862a-415d-a0e9-1338e74670cc.png|b0b28dc1-0d20-40fa-a3bf-8338d4f740ac.png|c8e067fb-efa8-4470-a0a0-7299922ceff0.png	Audiogenic Software
 tomcat		2bc912e4-a626-4dba-bc25-129504e9d04f.png	170dab8d-912a-4f29-b818-5223c553f2ac.png	Players Software
-torpedo alley			e29ccc3d-7d20-4e43-8929-325fffa7a340.png	Firebird Software
+topo dracula		43868c23-151b-4398-af45-ee1c1bee8e4f.png	ed0d2617-344b-4746-b84c-aed730a82e09.jpg	Time Traveler 79
+torpedo alley		35e80328-197b-4cbe-b302-abd6f61510a4.png	e29ccc3d-7d20-4e43-8929-325fffa7a340.png	Firebird Software
 torpedo run			61335bb5-8256-4af0-b4a4-cc3d6c0fc106.png|7e97367f-f955-488d-9ba5-be3a074d6830.png	Citisoft
 torpedorun			61335bb5-8256-4af0-b4a4-cc3d6c0fc106.png|7e97367f-f955-488d-9ba5-be3a074d6830.png	Citisoft
-tower of evil			60bb0b99-5786-4c82-b0f4-af47829cfee6.png	Alternative Software
+tower of evil		37c808dc-edf3-4af0-8b56-79fd7e9fbd2c.png	60bb0b99-5786-4c82-b0f4-af47829cfee6.png	Alternative Software
 trailblazer		30d3327d-c441-4535-ac2d-b8d794adb648.png	9fdcbb27-508c-4f27-b20a-615d84870f6f.png	Gremlin Graphics Software
-treasure hunter			fa6db0f0-c85a-44af-86a0-b6a1a6674df3.png	Solar Software
+treasure hunter		r2_adb4148e-3b3d-4d27-a9f6-20961bdfadce.png	fa6db0f0-c85a-44af-86a0-b6a1a6674df3.png	Solar Software
 treasure island		r2_0d04c654-c2da-453d-8870-cfd1bfd9d78d.png	0cefd355-7148-4840-b0a8-49ac67d39693.png|770e18f2-901c-4144-bf92-a706b146c372.png|eb4e116f-69b5-43a4-a78e-f86bae18b189.png	Commodore Business Machines (UK)
-trivia u k			72b9ca19-813b-40ba-9a23-5d61dd8cf8d7.png	Anirog Software
+trivia u k		c69952f4-1e54-4b43-889f-dbcb74ab7c2a.png	72b9ca19-813b-40ba-9a23-5d61dd8cf8d7.png	Anirog Software
 trizons			92795bf0-942d-4801-ac39-83bde5f5d4bf.png	Bubble Bus Software
 tube runner		d3330941-2f27-4622-b9a0-486ceca3b7e8.png	ac5c4ed8-c38a-48e1-bfde-132e8513cc4d.png	Gremlin Graphics Software
 tutti frutti		ac41afc1-f902-4a5d-a170-17508861f0bf.png	96c201fb-93a6-4d8b-85bb-2aaedf9276c1.png	Mastertronic
-twin kingdom valley			bafd5ec5-29ca-4c27-b27e-b2662aedf00d.png	Bug-Byte Software
+twin kingdom valley		25d6a56c-cb86-4078-98dd-79f217ce2ef6.png	bafd5ec5-29ca-4c27-b27e-b2662aedf00d.png	Bug-Byte Software
 tycoon tex			fdac269a-8580-4b8e-9b19-cab5284fbc0e.png	Gremlin Graphics Software
 typing professor			4760281d-a076-41a2-8341-8c3f3f3188e5.png	Commodore Educational Software
-ultimate adventure 4			549d3a80-7557-4330-9ab0-3c5a82e0aa43.png|650e7e26-efdf-44b1-af4d-61b6d6fe83ea.png	Microdeal
+ultimate adventure 4		5bec1309-f446-468f-850c-5b12248ba57a.png	549d3a80-7557-4330-9ab0-3c5a82e0aa43.png|650e7e26-efdf-44b1-af4d-61b6d6fe83ea.png	Microdeal
 uxb			9bf6190c-b317-4338-814a-df1815e869b4.png	Commodore
 varmit		595ea95a-a895-401f-a500-cf311e467e56.png	c80aa062-3730-46dd-8e04-2b898333f121.jpg|ce6d251a-ddfb-4b0b-a489-acb64f581f4e.jpg	Players Software
 vegas jackpot		r2_99fbb6af-add7-4fb5-a32c-89d49d5bcb4f.png	20408797-cdc4-4ca4-9df9-662bdb52787c.png|6d1c85b4-2b3e-473c-94f5-dfc61327595b.png|eaf1aa2c-3f41-4df1-874c-eeccfb9c049d.png	Mastertronic
 video classics		r2_fc72afbc-d2a3-48b8-8fca-497f51dfa0a4.png	6c7cd00e-5937-4bf9-a637-fe54485991c2.png|b653fab0-e998-4360-b5ee-136e480461b5.png	Silverbird Software
 video meanies		10a74a1e-f4f9-4c43-81f4-6202fa52ea2f.png	182d52c6-32ba-4302-a4e0-71e1a693bfdc.png	Mastertronic
 video poker		6a9d8423-c8c4-4f51-bb78-5c69171917b0.png	79f95a22-af74-4d80-a484-7dce281861d0.png	Entertainment USA
-viduzzles			8edd550b-70d2-4935-ad6d-33c326b395f0.png|a9e89ff8-6e00-41e7-953c-47bba51a8762.png|ac1444bd-5cdd-4c7d-a266-52b028ac5c30.png	Commodore Electronics
+viduzzles		7d97b36b-58c1-4177-9aad-3bd208311e09.png	8edd550b-70d2-4935-ad6d-33c326b395f0.png|a9e89ff8-6e00-41e7-953c-47bba51a8762.png|ac1444bd-5cdd-4c7d-a266-52b028ac5c30.png	Commodore Electronics
 vigy zz alex			a1cde81d-378d-4f73-b59e-aa0d29bd4f90.jpg	Novotrade Magyarország
 voidrunner hellgate			b4ae2ae3-643b-4b2e-942a-d16806d5903f.png|dea796d6-4258-4e93-bab6-f3ca8910a515.png	Ariolasoft UK
 vox			4b3dbef8-1dd6-4f61-9a0f-1f672dfab2fa.png	Tynesoft Computer Software
 waffenslinger			2adeede1-9866-4821-8c82-48f2cd64c423.png|861ab9b6-f792-4031-813c-c63b80f4c999.png|99d2f1db-ae18-46e6-962b-6a6e1b592382.png	Tynesoft Computer Software
 water grand prix			05057ae8-889e-4ed5-9e80-9f2cec4810a9.png	Tynesoft Computer Software
 water grandprix			05057ae8-889e-4ed5-9e80-9f2cec4810a9.png	Tynesoft Computer Software
-waxworks			5d5dc5ee-fd0c-4372-840f-92725069769c.png	Paxman Promotions
+waxworks		de70a317-82a5-4cd3-b4a6-cb07aff02306.png	5d5dc5ee-fd0c-4372-840f-92725069769c.png	Paxman Promotions
+way of the exploading fist	r2_4af61b02-ac35-4dc2-b62c-44ab1ccf1406.png	6b7468aa-4e8e-4480-92f4-f597c8f33ed3.png	7e48e210-69e7-4deb-99c7-1382f8888fa1.png	Melbourne House
 way of the exploding fist	r2_4af61b02-ac35-4dc2-b62c-44ab1ccf1406.png	6b7468aa-4e8e-4480-92f4-f597c8f33ed3.png	7e48e210-69e7-4deb-99c7-1382f8888fa1.png	Melbourne House
-way of the tiger			3b9dfe98-002a-464a-ac92-cd2f77d05a72.png	Gremlin Graphics Software
+way of the tiger		2a991c22-ef58-42ab-a25f-cb13b3dc77bf.png	3b9dfe98-002a-464a-ac92-cd2f77d05a72.png	Gremlin Graphics Software
 what s next letters and numbers			76846ef0-29c4-42d1-95db-5c8e7e1711be.png	Commodore
 what s next letters what s next numbers			76846ef0-29c4-42d1-95db-5c8e7e1711be.png	Commodore
-who dares wins ii			19a8a3cd-4dc1-4a2d-a05f-fb8b579373e6.png	Alternative Software
-williamsburg adventure 3			9716fd58-7a98-4f0a-a73d-ca32c2d45737.png|c4fb2cf5-ce7a-48c1-8c93-298ac62d0c40.png	Microdeal
+who dares wins ii		d9fd7e78-f6fa-48fb-a63a-35a8955df7c8.png	19a8a3cd-4dc1-4a2d-a05f-fb8b579373e6.png	Alternative Software
+williamsburg adventure 3		r2_5c8c2672-e4f4-4e5a-bff6-a5d2bd5602e5.png	9716fd58-7a98-4f0a-a73d-ca32c2d45737.png|c4fb2cf5-ce7a-48c1-8c93-298ac62d0c40.png	Microdeal
 wimbledon			b87951b5-0077-4d16-950f-72e2762653c1.png	Gremlin Graphics Software
-winter events			2188357a-a2b1-406d-9ca4-6c67b6ba2d56.png	Kingsoft
-winter olympiade			2188357a-a2b1-406d-9ca4-6c67b6ba2d56.png	Kingsoft
+winter events		r2_3f88a551-6c15-4d63-8a28-f9d69d419d5c.png	2188357a-a2b1-406d-9ca4-6c67b6ba2d56.png	Kingsoft
+winter olympiade		r2_3f88a551-6c15-4d63-8a28-f9d69d419d5c.png	2188357a-a2b1-406d-9ca4-6c67b6ba2d56.png	Kingsoft
 winter olympics		51eb9887-c589-4997-832f-f3647601130d.png	189ae92b-f421-4ad3-9013-9f98b71cba82.png|26a0174b-76ab-46e2-aae1-677bc67da0b2.png	Tynesoft Computer Software
 witness		959c6ad0-05a3-4b3c-9bad-c9c1ebde6c21.png	b1e7d4e8-9b53-4223-a710-1729b6d55d37.png|bd84e270-f10a-4737-abfd-7275c0b24359.png	Infocom
-wizard and the princess	f5247baf-be3c-4afc-a1ae-e4a9a23417e9.jpg		9f47547e-6be9-40c6-853c-97c8941c27cf.png	Melbourne House
-wizard of wor			1b756784-f1e0-4210-8fb8-eddac66692f8.png	
+wizard and the princess	f5247baf-be3c-4afc-a1ae-e4a9a23417e9.jpg	271d1b61-3546-4bcf-8785-677cdb5d50aa.png	9f47547e-6be9-40c6-853c-97c8941c27cf.png	Melbourne House
+wizard of wor		482c490e-f67d-40bb-a0b5-383fb9f13b4b.png	1b756784-f1e0-4210-8fb8-eddac66692f8.png	
 wizard of wor classic			1b756784-f1e0-4210-8fb8-eddac66692f8.png	
-wolf pack			36a06e2d-914e-4df0-87fb-9bb395a16367.png	Illusion Software
-world cup			0ad2bd59-2838-4beb-900f-e9b0d1a103bc.png	Artic Computing
-world cup carnival			2ec3a943-64f6-4d72-9524-e867d90f3b02.png	U.S. Gold
-world series baseball	r2_b158d0a6-7c4d-4b1e-8a12-73454a8428c8.png		7b6bae1a-7f18-432f-9439-81bf139dc9f8.png	Imagine Software
+wolf pack		r2_4832ba0b-95e9-4b41-8d7e-5fa11a5e9737.png	36a06e2d-914e-4df0-87fb-9bb395a16367.png	Illusion Software
+world cup		02e7c243-40ec-413c-a910-8adbd098de93.png	0ad2bd59-2838-4beb-900f-e9b0d1a103bc.png	Artic Computing
+world cup carnival		614d6479-0a37-46cd-8d69-00036c0aae53.png	2ec3a943-64f6-4d72-9524-e867d90f3b02.png	U.S. Gold
+world series baseball	r2_b158d0a6-7c4d-4b1e-8a12-73454a8428c8.png	2fe96124-1d86-4f6d-a076-1eef97cc86f8.png	7b6bae1a-7f18-432f-9439-81bf139dc9f8.png	Imagine Software
 wu lung		bda00e76-4c98-4003-8020-9469133b5eca.png	b0d0fbd1-f5b2-43f3-b40d-a1c5a19b16b8.png|d91215ab-d70e-4e2a-a317-93b60a725cc5.png	Computer Soft Jonigk
 xadium		7914cfb0-6bf4-41ea-a478-8a11effc0a7e.png	ee18f56b-a10f-48f5-b38b-d55635f5d0df.png	Mastertronic
 xargon s revenge			6e37974e-65f7-4a64-bcad-f92c00b61074.png	Gremlin Graphics Software
@@ -575,7 +594,7 @@ zap em			1c707693-eff7-4339-9c1e-ee8a0fd3b3dc.png	Tynesoft Computer Software
 zapp em			1c707693-eff7-4339-9c1e-ee8a0fd3b3dc.png	Tynesoft Computer Software
 zip			3be3426b-9f35-4c42-b4f8-39e635b3288a.png|91b01499-88a9-4b92-ae9d-3d28eda22a47.png|98703f03-19fd-40d5-81ba-b6b74cacb67b.png	Bug-Byte Software
 zodiac		ae4777b5-1b2a-491a-811d-9d2b45d315c1.png	ab76f325-ffd5-43b4-a1f7-3e809d089941.png	Anirog Software
-zolyx			7b12950a-b3a5-451d-a4ba-97aa888eae06.png|9c0aff9f-d243-4ca2-b2c4-9c5d493474dc.png	Firebird Software
+zolyx		82f8ee26-0a8d-40f6-938b-947cb40d4a02.png	7b12950a-b3a5-451d-a4ba-97aa888eae06.png|9c0aff9f-d243-4ca2-b2c4-9c5d493474dc.png	Firebird Software
 zonal control			65218afe-d49c-40e3-8d34-6ee8ea7e9966.png	Paxman Promotions
 zone control			65218afe-d49c-40e3-8d34-6ee8ea7e9966.png	Paxman Promotions
 zork i	a38aaa8a-3643-4521-9794-847fbac412ea.jpg	be26d8b9-530c-4316-b2ec-99138e144b01.png	0da74eb5-8d72-4914-a4b8-7a9264f94802.png	Infocom

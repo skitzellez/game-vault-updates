@@ -1,0 +1,369 @@
+3 d maze		7c43dc1d-e6a4-429d-8085-f21df40e070f.png		Impact Software
+3d deathchase		7af1bb71-1219-4c2c-8cbd-b9b53953bfa3.png	047314d7-acc5-46e9-9b68-14d207afd1b4.png|ab5eee22-b60c-4ef0-8515-6f9a4c10ebec.png	Cronosoft
+3d lunattack		5dde974c-b67d-4b10-bc93-a48b46109a8c.png	c2a80140-47d6-42f1-95dd-499956b39133.png	Hewson Consultants
+3d oxo			0ac937a0-753d-4068-83f6-5b0f6fe35b87.png	Oasis Software
+3d seiddab attack		de5f2112-6ab1-4b1e-9a52-5dda012d6dad.png	2a6ab516-42d8-4c10-b2c1-e297bd05d564.png	Hewson Consultants
+3d space wars		44abd132-851e-4e6a-b28a-8b969d17f86d.png	7155d3fc-141f-4e7a-8f46-dc6c8c862056.png	Hewson Consultants
+6809 express		c46126e8-3b18-4899-bb07-5c082015ecbf.png	d67513e2-9190-407d-aefa-3870a6e1910b.png	Quickbeam Software
+747 flight simulator		cac61fc5-c899-4b72-9088-9411afea50f3.png	635ba0fd-3b31-483f-b37b-029f4ccae116.png	DACC
+8 ball		9428496b-8b92-44ba-8c39-ff6fb28c8ffe.png	f20b5d38-b5c3-42cc-a3fc-b98f14dd3c57.png	Microdeal
+a contar		a1786609-b81f-4918-81b7-9b99caf5f8e7.png	1a069575-73e2-43eb-9cd6-8ebf63224d11.png|771c20ec-a195-4985-85c0-3cd837db4180.png|9dcc454b-0080-4e47-aabc-c596ce582c66.png	Eurohard
+ace high mk 2			r2_187833ef-876c-49a5-a538-aa2586e0fd30.png	Tudor Williams
+adventure 1 adventureland		55c27d9f-3cd9-4359-9fab-0b6a1d68c9d1.png	57dc084d-ef89-4848-b933-16b113f95312.png	Adventure International (UK)
+adventure 200			233aeadf-df3d-435f-b87f-11474435fd3e.png|d36448f3-50f9-4ec1-8be1-00b1f0888135.png|ff1ed58b-1657-4945-bedc-008c65cd9a3a.png	Foilkade
+adventureland		55c27d9f-3cd9-4359-9fab-0b6a1d68c9d1.png	57dc084d-ef89-4848-b933-16b113f95312.png	Adventure International (UK)
+airball		8ef0509c-4945-4f80-9c10-9c2ec27b7cba.png	2403a4b8-ca96-4114-a635-63e3997f6720.png|r2_1b666867-9af2-4755-8710-2b37ec49053d.png|r2_a3acec59-cd84-4e01-8700-8cf461dc5359.png	Microdeal
+albert and the monsters			r2_c9ec61ad-918a-41ff-9233-5800c3b6c617.png	Algray Software
+alcatraz ii		r2_f878d261-ef36-44c5-8e2a-cd9f0b6e817c.png	850327a8-b1f3-489d-9008-621f72923f96.png	Microdeal
+alien oddessy			82104a47-da72-47c4-9d1a-7c980be08344.png|a3cb3ae4-7086-4404-b57a-dc5283491be9.png	Bamby Software
+aliens			4cededab-24ef-48d8-bd8e-60dbe345fd16.png	Wizard Software
+alto mando objetivo invasi n		5c4c88be-7685-4f70-97eb-cf802efe7545.png	887a71ee-f25d-4e77-8b10-b170be5e1608.png	Romik Software
+amazing			035aa6fa-2acf-4b0d-9e61-b03d07606af6.png	Bamby Software
+and all because		df2f7a39-6441-4470-a9bc-1c044f88e953.png	0528dfb7-1448-4085-b59b-409279958764.png	B & H Software
+android attack		7c0cd817-96f6-418c-802d-4bdaee1ce259.png	05b53ad8-6ff4-4bf7-839c-4475f3388fb5.png	Microdeal
+android invaders		a5e4484f-a0ed-4dae-a34c-32d468bdc494.png	ad48fa4c-ab4f-4549-9587-733b5377ac43.png|c3ad70fd-d0e1-467b-9375-3877251c532c.png	Lyversoft
+arcadia		d0cdae92-467b-4f9a-a4a3-c341a9fc59c4.png	13cb1ad5-4e39-4a83-9561-e8c3d4421478.png	Imagine Software
+area radar controller		r2_bde590c9-4702-4804-92c1-26ae0d36e8db.png	806da5a2-bd1d-48f1-b7af-bfaad11a21c1.png	Software For All
+astroblast		c8d13751-900e-44a5-a39e-cc4d3764f21d.png	3e70b109-ede4-475d-98c5-884060e46607.png	Dragon Data
+athletyx		4e11f616-0774-41cd-9af5-d1652f0b3cbc.png	de97dce2-94d2-4178-b8a0-ded4d508c0f2.png	Microdeal
+avenger		4ee67dcd-bde0-4d7e-9fea-1d58a09ac173.png	9763d19d-530f-4e60-be9d-a9e025f9c04f.png|f1e8fa09-d54c-4993-aa15-b22cc3b99799.png|fa40521d-6e8d-476b-8aa5-42bb0bbfb018.png	Krypton Force
+b c bill		d30b9682-946d-46b2-a2ce-87e2be48d9af.png	ecc5f961-45c8-45a2-997d-f60b50e9210d.png	Imagine Software
+baccarat		8de70029-6035-4ae2-93af-b22980a52ba3.png	1da58b90-5a27-4e67-a57e-d8e34f2c52cd.png|7f833bd0-3578-4440-b97a-d4c12c13150c.png	Cable Software
+back track		207eb586-b5dc-4470-816e-abd18f5ca662.png	2d59027d-78b7-4cee-af48-41ce930e0cc2.png	Incentive Software
+backgammon		ec945e72-b9b3-4566-abf2-97140ef04c4d.png	fb40c66d-30c4-4f26-b913-9f5184aa492d.png	Microdeal
+ball dozer		4e557360-8820-4a05-a629-5fafc554ff8b.png	75fe5351-ba74-49b8-bee4-456d4a134011.png	Orange Software
+balldozer		4e557360-8820-4a05-a629-5fafc554ff8b.png	75fe5351-ba74-49b8-bee4-456d4a134011.png	Orange Software
+bandito		ba1814ab-09a7-4313-8f37-52896072b2ef.png	1ad3e197-3fc5-459e-9320-84e61e5dfcbb.png|8313bffd-da3f-4de2-92d3-a0bac9bb5df9.png|b969c413-b778-4383-ad23-4037c4e78bb0.png	Pocket Money Software
+barmy burgers		r2_4e9ff09d-db2d-460b-a8f1-4c0f4dca5999.png	7f4f2c7d-db52-44f6-ba34-f4d06afa4e40.png	Blaby Computer Games
+bc bill		d30b9682-946d-46b2-a2ce-87e2be48d9af.png	ecc5f961-45c8-45a2-997d-f60b50e9210d.png	Imagine Software
+beam rider		a0090f75-f3f7-402d-b385-9b763dbcdb2d.png	08af4669-856b-4aeb-b38d-64cb0388731b.png|74c1e0bf-8450-4fce-b4df-a13c21bc7ade.png|8125a927-0674-4575-be26-5e54326babf8.png	Microdeal
+beanstalker		9640d6d0-6b2d-4a04-9649-bb53579bffb7.png	deee0a39-412a-4c68-84aa-3685639dcff6.png	Micro Vision Software
+bells		f7103d93-e51e-423d-a761-d284ccb3ff29.png	d310fbef-0c52-40dd-88d5-0476b8b4dfa8.png	Blaby Computer Games
+berserk		f7fdb442-3f40-4014-b640-f2b656f58836.png	8d155da7-cac2-4f98-abbd-035c4aa9d244.png	Dragon Data
+beyond the cimeeon moon		67a41f05-299a-48f9-b173-4b1ac668792e.png	5f9112da-2f6c-4cf0-8f34-6f8a31a27edb.png	Dragon Data
+black jack		cef12bfb-5e8f-485b-9ee6-1a8ce0ddf72a.png	5ed4e870-be63-4c52-86cc-660611c44ddf.jpg	Datasoft
+black sanctum		aba11b67-10f1-45ec-b1d9-cf44de1e4cc2.png	5c848984-f8f5-47bc-8c3a-dacd9f1d8d89.png|c567109b-3276-4d15-978e-5e1d76b7dad6.png|e8d2251f-b4c9-425d-8145-9a5a19b9647f.png	Dragon Data
+bloc head		650bdac5-3ab9-468c-9b45-e99e59c3d9cf.png	e4b1e917-bab7-43fb-b133-b4a5e2736b9c.png	Dragon Data
+bomb			aa11e69d-2e62-4e64-9b9d-c1c160b92ec3.jpg	Dragonfire Services
+bonka		18227103-230d-4ecd-92b8-3c291fbce0ec.png	b7cddab0-81a7-42af-8fed-2db67b7b8adc.png	J. Morrison (Micros)
+bopswizzle			0bc2338a-37e9-41ba-be75-dcd74d8961d5.png|3778f42f-6a72-42f6-b497-d56316dbf187.png	Bamby Software
+boris the bold		70c7596c-080d-491d-b079-0155abefb133.png	efb08675-3429-4000-87ed-eebd8dd201a0.png	Blaby Computer Games
+boulder crash		r2_5e7e80f0-c0fd-48fe-a6b0-7738dcf0c1bf.png	82332431-0057-4908-b0e1-61376938d8ed.png	Blaby Computer Games
+bubble buster		4f8be388-9c57-4113-a2d4-90f719f473d5.png	4c2216e0-d70c-4cf8-822d-033b5a0389db.png	Pocket Money Software
+bug diver	r2_59a6449a-2474-4f14-8c66-739c05f567e0.png	c90fec90-c0c8-4464-81cc-f413c0481518.png	2073d4e2-9143-4902-a506-6b747b627748.png	Mastertronic
+bumpers		69be21e7-cb4d-4435-9d51-e459705cda4d.png	3d86d357-e593-4aa6-aaf5-69374cc33d86.png|8ac6f269-20a1-465b-be93-b5128b53a7d6.png|f1d5eae8-e39c-42ef-967d-00487ae790b6.png	Dragon Data
+buzzard bait		da11e21d-a3a3-45f6-9554-2097720c7a35.png	6677fdfd-8bea-44e4-8925-62a796b1d892.png|b0d602a3-032a-4c20-8f7e-0dbbbc8a8d6e.png	Tom Mix Software
+calixto island		72a59a55-d6a7-44fe-9126-57d542675491.png	7266537a-85ad-4741-8b04-dc6934db192d.png	Dragon Data
+cap			846f579a-0512-46f0-b634-5c9eaf57a006.png|eeb400d9-e5c0-418f-b75a-fad52b27ecfe.png	Vidipix
+cash man		e1b594ae-326d-413b-9be5-d197c6324d17.png	3ecfe6e6-0fc2-4f97-a34b-806b739de195.png|c3b1b10d-d096-47ac-b1d3-7f38f23f0a2f.png|cae6f17b-1d93-4745-b750-3de63e2a9a27.png	Microdeal
+cashman		e1b594ae-326d-413b-9be5-d197c6324d17.png	3ecfe6e6-0fc2-4f97-a34b-806b739de195.png|c3b1b10d-d096-47ac-b1d3-7f38f23f0a2f.png|cae6f17b-1d93-4745-b750-3de63e2a9a27.png	Microdeal
+cassette 50		f62d2c94-b3bb-444f-8633-bf62cedd18b1.png	9cd0d78c-a8c7-4ae1-8769-28b7f36ad921.png|f4c8a4da-71ca-4a3f-bce2-3d6cd6732079.png	Cascade Games
+castle adventure		r2_9242be87-80bf-4fb9-93ed-e9f3d7399867.png	3c793a08-dc77-4966-b78a-c1fd40a4e26a.png	Virgin Games
+castle attack		r2_1c9d07bf-a3bd-465b-9ca0-c2bf697275e5.png		M & D Systems
+cave fighter		0f44d643-59f8-47fe-b3ae-3ee2c00e11ab.png	701f7a1a-47f3-4eb2-bc1c-78036bafcc1e.png	Cable Software
+cave hunter			d23230ed-f565-4d40-9463-5bc06ddb2bf7.png	Dragon Data
+caverns of chaos		r2_9ba1c86c-267d-4a4a-b610-1d64faf826be.png	f3511618-7b79-4444-a950-469a005a874b.png	Blaby Computer Games
+caverns of doom		a1e13c22-9251-40ce-b26f-afc7303d2a72.png	d1592d5c-6666-42f9-ae82-d464a8f69970.png	Microdeal
+cells and serpents		ee1576f3-d718-48ee-a66b-b0881e1cd8f0.png		ASP Software
+chambers		52ac71f2-b09f-42c2-b007-4480e7e8c290.png	3995d8b5-8b56-446c-bba5-593a7249fc14.png|b0980fb5-c81c-4238-bc43-91515c042320.png	Microdeal
+champions		r2_cb50d4b1-3f55-466a-b28a-178e80ea0a98.png	7617e1b4-c494-48fa-8782-e42b2301f92b.png	Peaksoft
+chateau		r2_de1a75f9-f505-438d-be52-74eb6efd1483.png	2506b7b5-dd2e-4088-aba8-13d2c17a86ac.png|b4c6c8af-5693-44c0-92f7-0fc3bef87f7a.png|c7f841ad-7e9d-4a5d-aff7-98b882a14685.png	Gem Software
+chateau of gold		r2_de1a75f9-f505-438d-be52-74eb6efd1483.png	2506b7b5-dd2e-4088-aba8-13d2c17a86ac.png|b4c6c8af-5693-44c0-92f7-0fc3bef87f7a.png|c7f841ad-7e9d-4a5d-aff7-98b882a14685.png	Gem Software
+chess		b55d8607-038b-4e0c-ab81-3d894b3f91d2.png		Dragon Data
+chocolate factory			4b2865c9-f25c-4e4d-a255-dbd9d2b90c27.png	Minits Ltd
+chuckie egg	r2_1f8c9c65-ac70-41a3-b0bb-3109b4c744d2.png	727398bc-3076-4de9-90f3-a92119f7162c.png	ca4f5568-54c2-4092-bcdf-20ab57fc0848.png	A&F Software
+cimeeon moon		67a41f05-299a-48f9-b173-4b1ac668792e.png	5f9112da-2f6c-4cf0-8f34-6f8a31a27edb.png	Dragon Data
+circus adventure		8555c583-a62a-477e-94af-b16933bfc27d.png		Dragon Data
+city defence		286750b2-2fed-4baa-918b-568659be99de.png	2579d273-4def-42e6-aae8-50bc0cbd29de.png|2f17265b-6cce-437d-9249-c941e2e5acbf.png|808ebf67-544f-481c-bcba-f3acc57216ef.png	Shards Software
+color planet invasion		d8371ef8-8ef1-481f-bbca-93aed66a2322.png	b0975f96-1b06-41a4-833d-51b375ebd7bc.png	Microdeal
+color zap		05a812a5-52c7-4e04-bc66-76272ee5fd01.png		
+combat air patrol			846f579a-0512-46f0-b634-5c9eaf57a006.png|eeb400d9-e5c0-418f-b75a-fad52b27ecfe.png	Vidipix
+copta snatch		r2_dd025f7d-a1ca-4018-a39f-1e9aa4a1dbea.png		Blaby Computer Games
+cosmic clones		7323b68b-7dba-47ff-b4f0-5ac2f1007d00.png		
+cosmic cruiser		3a6788b3-c2e2-41d4-b25b-a176a329c574.png	99ed010b-0e8d-42a7-9803-999f44a8add1.png	Imagine Software
+cosmic invaders			488d1deb-4ab7-4c14-aca8-071eceae81f0.png	Dragon Data
+cosmic zap		05a812a5-52c7-4e04-bc66-76272ee5fd01.png		
+counties quiz			e2c3ef96-3594-4d48-98c8-59e02b58d8b5.png	Croft Soft
+crash		b4488050-d8ba-4fcf-a723-b90b9ca6ecd0.png	d4f54196-c4e6-4612-8356-8c444d4747ea.png	Microdeal
+crazy painter		0b2a1cb4-03dd-4899-bb76-bab878cc2b4a.png	97ce2e17-6337-4c58-a2f0-8a2f8cb5d635.png	Microdeal
+cricklewood incident		762ca129-1410-4cd7-8797-a37bb2021b0e.png	3fe9f44f-1508-4aeb-98ca-aa86581d19e0.png	Salamander Software
+crossfire		efcf4ea4-fed5-402a-9da6-a7b98c572860.png	7e25de95-73d0-4b70-86ff-6205ec8e06e5.png|897a008e-032e-4d82-b9a5-80a4eb5b4820.png|8c464a76-4b52-407e-ab47-d4a5b2b0dc7f.png	Sunshine Books
+cruising		efcf4ea4-fed5-402a-9da6-a7b98c572860.png	7e25de95-73d0-4b70-86ff-6205ec8e06e5.png|897a008e-032e-4d82-b9a5-80a4eb5b4820.png|8c464a76-4b52-407e-ab47-d4a5b2b0dc7f.png	Sunshine Books
+cruising on broadway		efcf4ea4-fed5-402a-9da6-a7b98c572860.png	7e25de95-73d0-4b70-86ff-6205ec8e06e5.png|897a008e-032e-4d82-b9a5-80a4eb5b4820.png|8c464a76-4b52-407e-ab47-d4a5b2b0dc7f.png	Sunshine Books
+crusader		8caab8e1-25dd-478e-a0e1-079078f82b64.png		
+crystle castles		6aeb0b4d-a586-4ba2-8626-41ab45802d0d.png	3fdbad79-09a0-4f66-9922-023b9e19b99d.png|8a99961e-2fe4-4400-ab65-5b0b6fa25228.png	Spectral Associates
+cuthbert and the golden chalice		8e45fe97-4be9-4c91-a931-d2885b09d05c.png	5116165c-3613-41ab-acc0-79f0b873430a.png|b9e2286c-e4b2-4ec5-a1fe-9aa40f757dd3.png	Microdeal
+cuthbert goes digging		69611a78-b2ef-4437-99f6-4daae76c32ff.png	1bc0887d-eeaf-4af0-912e-d5808d11f361.png	Microdeal
+cuthbert goes walkabout		91c5389c-3684-4c58-bcaf-fd1d3c03a964.png	30c3d240-33de-42ea-b4d2-159103f79ce0.png	Microdeal
+cuthbert in space		d7f764a8-69e7-4d07-8fec-b0563ee6760a.png	33ff29b6-d59b-4c34-97ed-3fdedfd326eb.png	Microdeal
+cuthbert in the cooler		46f39214-4212-44f0-8d43-9956d4050943.png	b2a500c4-b5a9-4ce1-9313-2aa121f197eb.png	Microdeal
+cuthbert in the jungle		c63d5f3a-3b88-4ac7-bf65-b73fc2f44e8d.png	6488dc84-13b3-4f90-a7a7-5105df92e72b.png	Microdeal
+cuthbert in the mines		5a674ea0-928e-4b9a-bda2-b7dda2c0f8fc.png	37d4e26b-375b-4530-85df-a30b75366b81.png	Microdeal
+cyrus chess		b55d8607-038b-4e0c-ab81-3d894b3f91d2.png		Dragon Data
+dan diamond in fishy business		4c897403-6ca2-48be-8927-479dd9524e87.png		Salamander Software
+dan diamond is lost in space		1dee7064-daef-4048-b6a7-b1711447c57f.png	3f744e55-dc31-487e-a2d4-41a42db98cfb.png	Salamander Software
+danger island			69fe642a-b36b-4057-a49b-3fac39b9ba90.png	
+danger ranger		549ed1c7-06e1-4888-a1a0-dcb5c5a87d9a.png		Microdeal
+dark pit		8b78b170-1adb-4e85-aa42-6f4097dde6d7.png	b09a2f68-d15c-4843-9908-8529b40aabd6.png	Microdeal
+dark star		56cf27be-d4c2-42b6-8af9-11a0e8dd5552.png	07c527e5-6bd4-4be0-b581-8502c8ae4994.png|43c56488-0eee-49f7-b848-da2ed063e0ad.png	Design Design
+data fall			d115aa66-c24d-42ac-b2a1-b83988ddb052.png	Pocket Money Software
+deadwood			91ae33f6-685b-4f26-bf2f-3913af488c6f.png	A&F Software
+death cruise		ca4a9970-78e2-4c0e-ae72-f9d2e0b34151.png	3707821e-7727-4cfe-a010-e0bd982d9d42.png	Virgin Games
+death mines of sirus			e1144368-8333-4c89-ab53-deaee43f9c6a.png	Phoenix Software
+death s head hole			d9dd9555-f194-40db-b2cf-74f8a6fa69ca.png	Peaksoft
+defense			78fe97d1-aad2-4c7d-a6d7-1b2493c3ba5d.png|90b3731c-2e47-442b-86e3-f595749717e4.png	Microdeal
+demolition derby		834932f6-e062-495d-b542-062121f517ef.png	d3e76a13-e119-49b3-ae12-d7fc267b3886.png	Microdeal
+demon knight		33afc9de-e7a3-47de-8c71-86d490758967.png	36f09f5e-fcd0-417a-8948-c284938a0c18.png	ASP Software
+desperado dan			502058a9-480c-48cd-8aa4-de9d2d44dd1a.png	Blaby Computer Games
+desperado dan and his amazing escape to freedom			502058a9-480c-48cd-8aa4-de9d2d44dd1a.png	Blaby Computer Games
+detective		2280e667-9755-46ca-957a-4d3c1d3324d4.png	a676e988-e1f2-4af3-bcdf-f6a6974fd933.png	ASP Software
+devil assault	r2_7ac8e04c-43a3-42d0-9fad-4ae087298b10.png	791dc317-a14f-490a-9203-b3268a4a4aaf.png	37f81910-fd52-409f-a32f-d78318c62544.png	Microdeal
+devil s triangle		3f8035c9-c3fc-4c29-ad5c-c41ffc63851d.png		
+dodo		d2b71ac8-f9a7-40d4-943f-a730b5097895.png		
+dominoes			81ff0433-2644-4b1b-8d4c-e298cd9c5a9b.png	Oasis Software
+don t panic		8838a1dc-54cd-47dc-bcfe-d229064743c1.png		
+donkey king		08f40e88-154a-43f2-85aa-532b6ff10c7c.png	0481b47d-21ee-4bb3-90ca-3ad6eb5957cf.png|812766fb-9069-456c-9f9c-51d08d1c4a87.png	Microdeal
+doodle bug		a3a444c4-e340-4a04-bfda-8ef6a051682c.png		Dragon Data
+downland		ba3f863c-5c26-42f4-a7ce-9dd6585c3520.png	56995d3a-050c-4cbf-af5a-cdbab8dd91f9.png	Microdeal
+draconian		95133b05-20ca-44ea-a3fa-2ae400d36e4d.png	b8c2cba0-88dc-4e51-a657-9b05462beae6.png	
+dragon chess			23e6dbd3-5eab-49e4-a2c4-d40694925de8.png	Oasis Software
+dragon golf			30c75308-8959-4bc8-91fb-ce67eebe675f.png	Gem Software
+dragon hawk		7e69d5c9-c314-4fde-a40d-ef6a431bb7b7.png	0a36044e-f1d3-4875-8c87-ead5d9f9cfbc.png	Microdeal
+dragon invaders		37c16b6b-5438-48cb-abd9-dbbae2506055.png	683d5a71-d862-480c-b3c2-976601830394.png|9156eab7-7d32-469c-b780-96230cf445bb.png	Microdeal
+dragon mountain		b32fc712-71ad-435b-b4f9-d8a0eaa56500.png	1be7b3ec-95b0-4deb-95f0-d7a9c7d90ba0.png	Dragon Data
+dragon selection one		4ce7c204-5f0d-4497-89e6-9e57a7145d55.png	30a7dcfe-28c6-43f6-b16e-92d9096ec4fc.png|35cf1a4f-3a83-46a6-85eb-9adc3262dbb7.png|87fb57b9-69fd-49db-a408-c59c5113d3f9.png	Dragon Data
+dragon trek			46757779-1f9c-4ffa-805f-72dcea439dd4.png	Salamander Software
+dragonchess			23e6dbd3-5eab-49e4-a2c4-d40694925de8.png	Oasis Software
+dragonfly ii			20c06a9d-01d2-47c5-abca-c751a20d1717.png	Hewson Consultants
+dragrunner		e2bef2af-4f6e-4f45-a167-c9521206d72c.png	5dd4d3bc-7cc8-4329-b6ea-6590da085fac.png	Cable Software
+dream machine			6e52a046-0b82-4258-8055-ba7238032269.png	Broomsoft
+droids			6f12c038-7c2a-4dc5-91a4-d8f3c29f8d0a.png	J. Morrison (Micros)
+drone datatank			13f3b1e6-5150-4729-a6bc-1a4348fbd7b4.png|2d258478-e519-4aba-b0e3-97430bf0f680.png|b56e5683-bab7-462c-be3f-9b004278ad3f.png	Cable Software
+eddie steady go			2724ac58-d5f5-464b-9f09-cb47b85544f0.png	Incentive Software
+eight ball		9428496b-8b92-44ba-8c39-ff6fb28c8ffe.png	f20b5d38-b5c3-42cc-a3fc-b98f14dd3c57.png	Microdeal
+electron			a5356e7e-0ef9-4844-a79e-f3fdad7a8190.png	Tom Mix Software
+empire			19ea79fc-42b7-423d-92d3-e4014a93e572.png|a53b9dff-1123-40ac-9986-1b85fceda9e2.png|fcea9118-8430-48f2-908d-22d4f780d013.png	
+eno stalag			4efb16fc-cb1a-4fe8-99e8-53edbe2b1214.png	Dragon Data
+everest			2e79efee-4c80-4bed-931b-1c3dbbf81820.png	Salamander Software
+f trun 4 games in one			9612989f-ce8a-44ba-93b9-6ee4d54cbb4b.png	Blaby Computer Games
+fabrica de chicles			4b2865c9-f25c-4e4d-a255-dbd9d2b90c27.png	Minits Ltd
+face maker		r2_7d265433-ad25-4f04-aa5e-58fd93b82c18.png	eef187c0-ed06-4ef4-b565-d7710e982e18.png	Dragon Data
+facemaker		r2_7d265433-ad25-4f04-aa5e-58fd93b82c18.png	eef187c0-ed06-4ef4-b565-d7710e982e18.png	Dragon Data
+fairground fantasy			69709c46-e539-44fe-8b95-d84c7108fd87.png	Abrasco
+fantasy fight			da6a01ce-afa8-4fa7-8792-b3563ad91fce.png	Cable Software
+final countdown		3ac93c7d-b60a-4c41-87ee-d1dd06010fc4.png		
+fire force		5f050f5d-6fa9-4132-bc66-9edc8e3afd74.png		
+fishy business		4c897403-6ca2-48be-8927-479dd9524e87.png		Salamander Software
+flag		eba5f13f-d2cb-4191-af00-3dc19a88d236.png		
+flight		5431afbd-84cf-48db-a55c-03870d82ebab.png		Dragon Data
+flight simulator		83cdcd0d-6a20-4f53-a908-d26777652cf3.png	204d9960-7b1f-4cad-a85c-d4709f5befc9.png	Personal Software Services
+flipper		120f6934-b4dd-40b6-ba58-6a1d6637700b.png		
+football manager	r2_1eaf6495-ca8f-4cdf-bec2-36d7dd5c7710.png	r2_2faef721-eda8-4345-972b-50be6f8a38e9.png		Addictive Games
+franklin s tomb		451ba273-d06a-4178-a3f1-8acff0ee4703.png	3ab466ef-c18c-4037-a019-eb37631b3382.png	Salamander Software
+frogger	0bc6c1a5-47f3-41b3-a004-8883f79e3312.jpg	a36374ef-a817-4e8f-ab61-5a967fb1a03a.png	dd52ecdd-8c1c-4d81-832f-e0c2bbf1ffc7.png	Microdeal
+froglet		c9ae001e-799a-49d2-8bba-1998f9996f7d.png	4cee308b-d69f-47e0-8208-30eca3b9accd.png	CRL Group
+fruity		eb55ced5-5317-4a46-b8d4-af83bb017a32.png	0d581245-6a18-43ef-9c76-885ade095978.png	Dragon Data
+fury		8fe85322-7f4b-4284-9a0a-3592307c2ffe.png	4a772eea-c701-486c-be6b-74ffd7fd6af5.png	Microdeal
+g is a job		af71cb94-6105-4730-8ae8-988a9375aba9.png	85e10739-7303-4257-8a62-1e815a896909.png	
+galactic ambush			d1fbf7b4-8825-41b0-a829-a72a0a39a8f1.png	Microdeal
+galagon		6220643c-6527-4252-833c-8655891ff9d2.png	bd1ee4e4-d091-41a5-b7b3-c93b8423f672.png	Microdeal
+galax attax			448c6edc-4b50-474d-af75-d79d196a32c8.png	Dragon Data
+games pack i		45409c21-0095-496f-b202-f90a2aa6e0d1.png	0f7f4e42-0be6-45f0-9669-875c4b7e0094.png|62b5a69c-8d9f-4260-94e4-6b9eda344167.png|a30b551b-c4db-4226-b8ad-7537a6df651c.png	Gem Software
+ghost attack			810586b9-98ca-49d9-8188-0fd9b4347223.png	Dragon Data
+ghost town		0af5f89f-6e96-4db0-898f-e11befc8e17c.png	365f90fc-cb47-4672-95fc-b951f75bb682.png	Adventure International
+glaxxons			bfa17eee-ea9d-4bcd-9c9a-984e1954d7fe.png	Microdeal
+golf		79930bef-e345-40c7-bd81-93687ca5bf6f.png	62aa668f-f26a-4baf-b6ef-fea185e15505.png	Salamander Software
+grabber		3547744a-91fa-4e85-9f4a-21a98f9acc43.png	064d726d-5574-4e2f-9b73-bc006ba03b91.png	
+grand prix		60fb5bef-799d-4cd6-ad16-0cfb45b198da.png	02e309c0-0cde-430b-9e87-1d9beb1e4c14.png	Salamander Software
+grid runner		e182a795-fe6a-4257-9c90-fac6363a263e.png	ae7b01d2-a5ea-49dc-bfb2-869cdc4ed327.png	Salamander Software
+gridrunner		e182a795-fe6a-4257-9c90-fac6363a263e.png	ae7b01d2-a5ea-49dc-bfb2-869cdc4ed327.png	Salamander Software
+halcon		6cf2f4d1-d55b-4672-a1a1-0ca0c0c1add4.png	da692916-6d34-4d12-942c-5c460b9a9b69.png	Cibercomp
+handicap golf		d8ebf45b-8e52-4771-b6d0-e37cd93d6b75.png	449c2720-85b8-4353-b608-cb4b7fa78ea4.png	CRL Group
+hareraiser		9e20b32f-3ca6-4253-bf5a-a2ed3b205582.png	279855c4-6b13-4dc2-8c8d-2a9fedee0533.png	Haresoft
+hareraiser finale		9e20b32f-3ca6-4253-bf5a-a2ed3b205582.png	279855c4-6b13-4dc2-8c8d-2a9fedee0533.png	Haresoft
+hareraiser prelude			2f4f2602-43d5-44d1-8600-fdfb68fb4c27.png	Haresoft
+home base			946edaad-0ce0-49f0-8770-343d5ed2457d.png	Cable Software
+horace goes skiing		6e0fd2cd-9c0e-4e5f-8216-bbbbea4a8de0.png	7f80cc59-2235-4a0a-a18e-94316b0ffa42.png	Melbourne House
+hotel on mayfair			0eb4c646-e9c9-4051-9dde-db1494df8dfa.png	Datacom
+hunchback	703d0ce3-b32e-4e06-871d-a048c70a8eb4.jpg	55a415f1-cf3c-40a5-bd77-56a593108fa1.png	117e1e09-9512-4b85-91b6-056eb0111420.png	Ocean Software
+hungry horace		fa1b1a36-6da8-4f60-b025-e7e3b264edc1.png	9fef31ea-956c-4b15-8529-9889c034146a.png	Melbourne House
+ice castles		6aeb0b4d-a586-4ba2-8626-41ab45802d0d.png	3fdbad79-09a0-4f66-9922-023b9e19b99d.png|8a99961e-2fe4-4400-ab65-5b0b6fa25228.png	Spectral Associates
+ice master		f3747b6c-919e-4955-ba09-54410cc5dd31.png	32222e3b-b049-4451-a351-75dc12a16d1d.png|a43b78ee-0981-4221-8a70-f28f2230ca19.png|fd907b27-2ee2-488d-bd25-f3678c7a12d7.png	Arcade Animation
+intergalactic force		cd1b20cb-fe35-48d6-af8d-a361eb6eff7d.png	98112834-8631-4e9f-a5ca-084cfb8c1abb.png	Microdeal
+invader cube			0ac937a0-753d-4068-83f6-5b0f6fe35b87.png	Oasis Software
+invaders revenge		dd9e78b2-ab53-437d-bf46-8118b96c7ea5.png	c902cee6-cb1e-4fb8-bd14-02f07f54da73.png	Microdeal
+islands adventure			241128b6-293b-46c7-b33b-cf3bf31b6169.png|e42ff819-7df9-4e6b-8122-41348256ef6c.png	Nicks Software
+jerusalem adventure 2		069a3590-ad90-4637-876e-6d9747ab8194.png	f18b1a0e-72ac-454e-8a36-4c52c0899d34.png	Microdeal
+jet boot colin			a1c4daa7-6f84-4546-9b58-22916f0f7994.png	
+jet set willy	53c4aed5-3950-4b06-8bba-d02ea4c9542e.jpg	83c3f5b7-9869-46ce-a709-e6fbf74fce0f.png	2d81be98-c718-42e2-9e6a-1d04d970fc05.png	Software Projects
+johnny reb		feb7c76e-fae3-4b7f-a5e1-6ff7608e7c6b.png		
+jump jet		58595c3e-64bb-4a4c-94dd-7fb3d8bd995a.png	58caeeb1-57a8-449c-a617-88ad85f40294.png	Dragon Data
+jumpjet		58595c3e-64bb-4a4c-94dd-7fb3d8bd995a.png	58caeeb1-57a8-449c-a617-88ad85f40294.png	Dragon Data
+jungle search		e2c4c807-d771-4bbc-860e-ee458c675a34.png	de4fed58-32b5-42dd-b2f4-1ced16c4075d.png	Omega Software
+junior s revenge		946950c4-ed4b-4c67-98bf-7d30e7dbbd63.png	7baf97e6-991b-45d1-b677-637e8f0484a7.png	Dragon Data
+kamacarzy			fb9ed1f9-b448-4719-9c6e-05842e35b24c.png	Blaby Computer Games
+karma carzy			fb9ed1f9-b448-4719-9c6e-05842e35b24c.png	Blaby Computer Games
+katerpillar 2			975be75c-2992-4ee9-bd5c-3868430138bc.png	Tom Mix Software
+katerpillar attack		3ff4f448-5a1c-4166-a1a4-812ebe11f6c2.png	30c7bf1e-f27f-4fcb-9663-0046f85e8d57.png	Microdeal
+king		08f40e88-154a-43f2-85aa-532b6ff10c7c.png	0481b47d-21ee-4bb3-90ca-3ad6eb5957cf.png|812766fb-9069-456c-9f9c-51d08d1c4a87.png	Microdeal
+kriegspiel		bbb4d500-5dd7-42e5-99fd-e142ca64dcf3.png	bf4f61f1-84b1-4839-9768-7f2af2dc37ea.png	Beyond
+laser run			50041a9d-f668-4f02-9cc0-fef22e7ae3c5.png	Blaby Computer Games
+laser zone		abdc45db-8967-4c48-bff2-19fbe142e27e.png	7ce9add8-8112-4c30-b602-d7c6345378ec.png|c918f1e1-9fce-4637-a5e0-8567e22f58a0.png|d51eb904-a312-4fa7-bb06-7ab28a925b61.png	Salamander Software
+laserzone		abdc45db-8967-4c48-bff2-19fbe142e27e.png	7ce9add8-8112-4c30-b602-d7c6345378ec.png|c918f1e1-9fce-4637-a5e0-8567e22f58a0.png|d51eb904-a312-4fa7-bb06-7ab28a925b61.png	Salamander Software
+lazer zone		abdc45db-8967-4c48-bff2-19fbe142e27e.png	7ce9add8-8112-4c30-b602-d7c6345378ec.png|c918f1e1-9fce-4637-a5e0-8567e22f58a0.png|d51eb904-a312-4fa7-bb06-7ab28a925b61.png	Salamander Software
+leggit		7d0c94b5-c89c-43a1-8f19-c70182b40741.png	30d40dc4-3386-4e12-a8b7-45c1d5bd55cc.png	Imagine Software
+lift off with space shuttle		1f650f57-91d4-485b-ac98-d21671fe6981.png		Microdeal
+lion heart			ba4d50b2-1571-4c39-ba16-3226e0177780.png	Peaksoft
+lionheart			ba4d50b2-1571-4c39-ba16-3226e0177780.png	Peaksoft
+lost in space		1dee7064-daef-4048-b6a7-b1711447c57f.png	3f744e55-dc31-487e-a2d4-41a42db98cfb.png	Salamander Software
+lunar rover patrol			148e6297-0f34-4b1d-98ae-5ed4f738a758.png	Microdeal
+mac dougal s last stand			87851b85-955e-4347-9d95-5e166f4ce813.png	Blaby Computer Games
+macdougal s last stand			87851b85-955e-4347-9d95-5e166f4ce813.png	Blaby Computer Games
+madness and the minotaur			5f99ae40-02cd-4a43-8f02-9bd68226193f.png	Dragon Data
+mandragore			0106ff00-8a27-4f81-93d8-8f5f348e2e73.png	Kouga Software
+manic miner	r2_db0cc265-c1bd-48a1-8222-80723be0ab38.png	r2_e30a9c74-29e3-4dc8-ae2c-9ef2abc9e327.png	e40ce95f-a4f1-49ee-9107-3b1813deb19b.png	Software Projects
+mansion adventure 1			8b7e0625-f385-479c-848c-d2843dd97f70.png	Microdeal
+mansion of doom		54be9a8a-bc46-45e5-ad84-52e235a1a1be.png		
+meteoroids			8f32c5e6-45c4-4ef0-bbdc-6c269ab7a888.png	Dragon Data
+micropoly			62612049-8656-4f33-9c24-5334339d77d2.png	Temptation Software
+mined out		7cd4f603-f994-457f-a2b5-d79f3a28035b.png	54bfe7c6-411c-47a2-a728-9e44ccca2c4d.png	Quicksilva
+mission 1 project volcano		dc4bd3fd-9310-43a2-8120-66336f295802.png	53c8934e-58e6-4b0c-a0a6-9c6442600b87.png	Mission Software
+mission attack		r2_cde9487e-c081-4898-98c6-6216a358e598.png	39305632-7231-4033-8396-ff5ec8f53b1c.png|3fac5866-82b1-4c5e-a633-ab1c8d7dc120.png	Blaby Computer Games
+monster mine			fe3b177a-b105-4dd6-94b3-56db6ddffd27.png	Gem Software
+monsters			e40b3ee6-e1d9-468c-aafc-42ab8c1a0776.png	Softek Software
+monsters and magic			62cfa251-e15c-4fed-bf50-ec414a9033a7.png|8134372d-27c9-4127-abb6-5cc5f842b8ad.png|345c943a-1d72-409c-baad-e26b23f38aa3.png	Dragon Data
+monstruds y magia			62cfa251-e15c-4fed-bf50-ec414a9033a7.png|8134372d-27c9-4127-abb6-5cc5f842b8ad.png|345c943a-1d72-409c-baad-e26b23f38aa3.png	Dragon Data
+moon cresta	r2_4bda63b4-4804-49ad-a51a-a74627ac7b75.png	3975531b-306a-4ea1-bd19-64d98cc2be3f.png	c5090e42-34db-48a5-a81a-96c69ad6d20e.png	Incentive Software
+moon hopper			292bb0e2-a391-4f08-98a6-80d1cf61a45a.png	Dragon Data
+moonhopper			292bb0e2-a391-4f08-98a6-80d1cf61a45a.png	Dragon Data
+morocco grand prix			80ff7106-5d5d-45b6-9104-0831056a45ad.png	Microdeal
+movie producer			6c281272-f557-4fa2-ba48-93533c074268.png	Silly Software
+mr dig		a1731f6f-c1aa-4f26-b3a1-bd3469de8ead.png		
+mud pies		e13aad32-942b-4fd0-b52e-4806d812173a.png	f0931030-8c80-4ab0-866f-afa2f0fb1af7.png	
+mystery of the java star		7634f125-ed83-443a-83ce-f69e5098bea0.png	7666452d-6811-4fee-a063-b296e5f6acef.png	Shards Software
+nerble force			63bf8f59-aaff-4cb8-ae16-248fbfcbf7ac.png	Dragon Data
+nightflight			d29f4c91-9154-47a7-b4f8-1cd66118642e.png	Salamander Software
+north sea oil		d15447ab-b52e-498c-86ec-4a149d206137.png	1dfedcc5-cdf6-40fe-8a3e-7800c3343fd8.png	
+number puzzler		7458c85f-0ce3-4bfd-9d37-9a600e83203e.png		
+official frogger	0bc6c1a5-47f3-41b3-a004-8883f79e3312.jpg	a36374ef-a817-4e8f-ab61-5a967fb1a03a.png	dd52ecdd-8c1c-4d81-832f-e0c2bbf1ffc7.png	Microdeal
+operation safras			a2708718-f7c5-4652-82b5-339029391e39.png|cb0a98e8-fbd3-49e7-af27-264ddffcaf39.png	Shards Software
+ossie		44aba8b4-25f8-42be-bb86-477a971b8582.png	ceed2ec7-8aaa-4f19-92be-22663bd12fda.png	Peaksoft
+othello			e994a700-7e08-4575-b331-529092be1f17.png	Oasis Software
+pac droids		a9d4f5f7-e152-475e-819c-1e3d65e0a8fe.png	ab246598-a10f-4087-ada4-4fc4aca7a3d9.png	Programmer's Guild (UK)
+pacdroids		a9d4f5f7-e152-475e-819c-1e3d65e0a8fe.png	ab246598-a10f-4087-ada4-4fc4aca7a3d9.png	Programmer's Guild (UK)
+pedro	r2_f3f95b7a-01c3-49e4-b551-661d2393891e.jpg	7cabfd24-90a7-4e5e-bba1-215fd7493f49.png	09110472-3d84-4c0e-bc4c-94baf7125642.png	
+pengon		r2_c43789eb-b538-4245-901e-82039ff3690a.png	ce36e8ed-6111-4a34-a42b-2a7ed661707a.png	Microdeal
+perilous pit			1120b759-2333-4943-8425-d2d7335fb5fd.png	Blaby Computer Games
+pettigrew s diary		cd3e7ef2-8b1d-4347-bb20-350ffe50e23d.png	844a1eb7-76b0-42cb-8327-769f71548cdd.png	Shards Software
+pettigrews diary		cd3e7ef2-8b1d-4347-bb20-350ffe50e23d.png	844a1eb7-76b0-42cb-8327-769f71548cdd.png	Shards Software
+phantom slayer		a89ca752-2b00-49c7-bead-c203adafe4c9.png	7c4d3b79-7984-419b-9b63-3171450a3d6b.png	Microdeal
+photo finish			1d9138cf-8cab-412b-85dc-3313859f94b3.png|88561827-5b6e-4427-9628-3a1ed7806ce6.png	Peaksoft
+picture puzzle		06cfe1af-f34c-431d-bb3b-c96c8d1b8759.png	021a99d6-b3c7-4d00-ac24-4391e083ba40.png|r2_b5366e24-a3ab-4ac3-b1ad-ece80a8d8d1f.png	Lyversoft
+picture puzzler		06cfe1af-f34c-431d-bb3b-c96c8d1b8759.png	021a99d6-b3c7-4d00-ac24-4391e083ba40.png|r2_b5366e24-a3ab-4ac3-b1ad-ece80a8d8d1f.png	Lyversoft
+picture puzzles		06cfe1af-f34c-431d-bb3b-c96c8d1b8759.png	021a99d6-b3c7-4d00-ac24-4391e083ba40.png|r2_b5366e24-a3ab-4ac3-b1ad-ece80a8d8d1f.png	Lyversoft
+pimania		06599187-909a-455f-814e-99dbedf5ced8.png	c7a9f5e5-b03a-49ee-b292-832452b2799c.png	Automata U.K.
+pinball			ee094372-209e-45e7-960d-493495dc8359.png	Microdeal
+pirate adventure		54209fa1-2ddb-4325-9232-ac1a1c037667.png	f5f8282a-938f-4027-aa19-8d1081cca2e8.png	Adventure Soft
+planet invasion		d8371ef8-8ef1-481f-bbca-93aed66a2322.png	b0975f96-1b06-41a4-833d-51b375ebd7bc.png	Microdeal
+poseidon adventure			638263f1-f684-4d0e-ab60-a79422bc0e23.png	Dragon Data
+pub crawl		f01c2dc1-0084-4fdd-ba6b-93ad360d9ad5.png		
+pyramid of doom		f939bac4-75c8-404f-83ee-99be7ad033ba.png		Adventure International (UK)
+quest		64fa3191-3a73-4868-b10a-f623739c5ffd.png	4416220f-20fa-41d9-96fa-2a2ef32a36d3.png	Dragon Data
+questprobe featuring the hulk		e658f92b-2eb0-4c1a-bb05-f619828bcb20.png	3625d71e-ecd7-43e9-9ddb-e63458780ad7.png	Adventure International (UK)
+racer ball		951b275e-b5a0-4b8b-89b3-72abb044f633.png	f9c543c5-3c28-423a-a91d-ab9762aa7847.png	Microdeal
+raiders			2e7e73b8-12f8-47c3-9748-b4bdbb7667d9.png	Blaby Computer Games
+red meanies			5a64c2f0-7a58-4b0c-b8c2-d7eab8d28ceb.png	Salamander Software
+return of the ring			e7248ce0-a250-4968-92c3-07d675694bca.png|abaa711f-b80e-4987-beaf-863bbb039f95.jpg	Wintersoft
+ring of darkness		4425afff-ce37-4a7e-a6c2-3f4fa3fd6d9c.png	4c9485ef-295f-4ca4-a594-6b8d2cdea3b5.png	Wintersoft
+robin hood		8d8c6043-8875-4d16-a8c0-af415fd37d1f.png	c1c7c0d0-30cf-4a4f-b753-8f95eff63f04.png	Pocket Money Software
+rola ball		b89929ad-34fa-4dee-9198-41264e8aac9e.png	a0a6e04a-ec67-4233-897f-17e57677523b.png	Starship Software
+rolaball		b89929ad-34fa-4dee-9198-41264e8aac9e.png	a0a6e04a-ec67-4233-897f-17e57677523b.png	Starship Software
+roman empire		6add869c-e2b4-4540-8ebd-54a7c790f55d.png	53b3394e-4315-402c-a684-fea25dc561ec.png|c6022a9a-426f-4587-bccb-cffbab7ef980.png	M.C. Lothlorien
+rommel 3d			fd27137b-2255-4fc3-9a48-b29e81d5c468.png	Microdeal
+rommel s revenge		2e6400a3-2a59-4d87-8462-21697ec0eb66.png	60de6e48-6de6-4dc3-a277-64c1fcf4425d.png	Design Design
+ruby robba			8d7e4392-911f-4b87-b25a-fedafdd95e89.png	Blaby Computer Games
+s a s			44dd025d-e072-49a2-a386-1a6085d75d1f.png	Peaksoft
+sas			44dd025d-e072-49a2-a386-1a6085d75d1f.png	Peaksoft
+savage island part i		26ff0fff-91b6-488f-94be-d6c701cae45b.png	ccfaa036-9b14-41d0-8cac-1be813a42ed1.png	Adventure International (UK)
+savage island part ii		8e7db6e7-ee9f-4b4b-9ee5-76ac6d34d9b6.png	ace3e256-ab98-4e8f-bb9c-42a19bdd932c.png	Adventure International (UK)
+savage island part one		26ff0fff-91b6-488f-94be-d6c701cae45b.png	ccfaa036-9b14-41d0-8cac-1be813a42ed1.png	Adventure International (UK)
+savage island part two		8e7db6e7-ee9f-4b4b-9ee5-76ac6d34d9b6.png	ace3e256-ab98-4e8f-bb9c-42a19bdd932c.png	Adventure International (UK)
+scanner 13			7e7923f6-977f-4c8b-a698-df1ad535ad20.png	Bamby Software
+scarfman		0c765e76-5cfe-4fda-b700-e85d2b8d55ed.png	38564060-c1fc-488a-a6be-3de2bb739d4f.png	Microdeal
+school maze			7688e8a2-78e0-49d5-8518-18006e97ead2.png	Dragon Data
+screaming abdabs		ef0851c9-3100-41cb-b047-f6fbca18c7cc.png	602e10d8-5969-4717-a90c-c03e204d3ac0.png	A&F Software
+sea quest		c95df330-315d-4f64-aafc-5fb9d41f673e.png	e1924c6a-065b-4abf-a6f3-76901b252d0e.png	Dragon Data
+sewer rat raiders			2e7e73b8-12f8-47c3-9748-b4bdbb7667d9.png	Blaby Computer Games
+shaolin master			a27a27ef-a7b0-46ee-8d8b-f2d0158af7d4.png	Quickbeam Software
+shape up			0f0975c2-957f-43f2-a098-6897feb4b6b0.png	Dragon Data
+shark treasure		9016f81c-66fa-4cb3-88fe-a25a2caf6e4a.png	46cfea57-c5f4-43a4-b619-9b3041f98d37.png|71eff257-8722-4292-ae52-0c948217e782.png	Microdeal
+shock trooper		0d1ad986-4bd3-4e0f-8af1-f911f8119989.png	e9eefc63-6d08-415b-be67-46cce55c36a5.png	
+skramble		faaf1a2a-bedf-4e97-a83a-ac046c6ca5b6.png	35ffdf1e-bc11-4a9f-9bc8-4052533dc166.png|fa747423-040d-4bd7-928d-2ceb6164468c.png	Microdeal
+space fighter		ac5ccabe-24fe-46e1-b631-dbd06909af7c.png	e2b1b561-deaa-496c-8540-d6674beaccaa.png	Microdeal
+space mission		0bb85db5-dbae-4bc2-9924-fbfb08b1157a.png	ed2e8761-fb14-4932-b163-e887183ae8c7.png	Gem Software
+space raiders		87d9fe97-4027-45fc-bcd5-fbc2752f9a6a.png		Microdeal
+space shuttle		1f650f57-91d4-485b-ac98-d21671fe6981.png		Microdeal
+space war			58b73b54-9285-4b53-83de-70d9bb6a8db4.png	Microdeal
+space wrek			19ca343c-b0d0-4212-9a62-684d09e06641.png|2e2e2415-f89d-44ff-84a9-da21fbbda959.png|7bc3de40-1372-47d7-ad3a-3d26e8cc57f7.png	Microdeal
+speed racer		0827ea78-3c1f-4d1c-8cf5-f2e5a106a7a4.png	1ed06332-70eb-423a-b009-816e6ba744bc.png	Microdeal
+st george and the dragons			886fac08-00a0-4812-855c-0dac1429b7e3.png	Computer Rentals Limited
+stalag eno			4efb16fc-cb1a-4fe8-99e8-53edbe2b1214.png	Dragon Data
+star fighter			070871a9-1395-4078-a27f-7589ffaf94f5.png	Dragon Data
+star jammer		b6d6547c-35cc-471d-8f40-1a507f91a63f.png	5e9c2bd7-5767-46bf-91ec-198e14ea96c2.png|ee6bd89c-7bdb-4adf-9aa1-f19c33b16240.png	Salamander Software
+star trek		c6183e19-1b5d-47ae-9e26-d44fc58e70f0.png	8f50e856-0dbe-42e6-b4e5-269b4968a49a.png	Personal Software Services
+starfighter			070871a9-1395-4078-a27f-7589ffaf94f5.png	Dragon Data
+starjammer		b6d6547c-35cc-471d-8f40-1a507f91a63f.png	5e9c2bd7-5767-46bf-91ec-198e14ea96c2.png|ee6bd89c-7bdb-4adf-9aa1-f19c33b16240.png	Salamander Software
+starship chameleon			5aa1a3b3-3e47-4f21-85ad-448d43ff5c19.png	Dragon Data
+startrek		c6183e19-1b5d-47ae-9e26-d44fc58e70f0.png	8f50e856-0dbe-42e6-b4e5-269b4968a49a.png	Personal Software Services
+storm		8f6cb26e-a917-49e9-8e0b-bca5ea42c531.png	1da312ba-6184-4c64-b1d8-f569dbd5c648.png	Microdeal
+storm arrows			b89d04d2-c9b5-408f-8d06-bcc5d9441dcd.png	Dragon Data
+strategic command		5c4c88be-7685-4f70-97eb-cf802efe7545.png	887a71ee-f25d-4e77-8b10-b170be5e1608.png	Romik Software
+sultan s maze		r2_58112a5a-ed4e-4594-a038-0067b4207c49.png	362870bd-88f2-4f18-82fb-b5e7acc729fd.png	Gem Software
+super lander			16fe0a6f-9bf1-45ec-99ee-1926d296727b.png	J. Morrison (Micros)
+super spy		1bdac4c7-617d-4738-88b5-00848da804ad.png	4262af54-db62-4589-8c0e-cdedcb2060f5.png	
+sword and the sorcerer		19b78213-b32b-45e4-9533-9f8fd3287563.png	04b31939-0f1a-4e66-bea9-f8cf926c3efe.png	Blaby Computer Games
+syzygy			20b49555-e30c-4361-a0fb-29774811a3ea.png	Microdeal
+talking android attack		7c0cd817-96f6-418c-802d-4bdaee1ce259.png	05b53ad8-6ff4-4bf7-839c-4475f3388fb5.png	Microdeal
+tangle wood		4898ed8d-c675-4aa0-a78a-1ec9889cc691.png	0add0e0a-55d3-4d55-942a-bbe69d0d2065.png	Microdeal
+tanglewood		4898ed8d-c675-4aa0-a78a-1ec9889cc691.png	0add0e0a-55d3-4d55-942a-bbe69d0d2065.png	Microdeal
+tea time		8ac9ec2c-69f1-4171-9696-df8a5502453f.png	e7422edb-8125-4eba-8ca3-835829b78598.png	
+tee off			446e0a5d-dab8-4351-a453-1781f43b4271.png	Dragon Data
+teee offf			446e0a5d-dab8-4351-a453-1781f43b4271.png	Dragon Data
+temple of zoren			7401fc04-1768-47cd-8363-a210ed44cdd5.png	Dungeon Software
+tiger grand prix			09f7be6a-75d3-4b48-a595-6fd28a67001e.png	Tiger Software
+tim love s cricket		16b7500d-92e0-42ed-a4ef-446e862afee2.png	70f45982-6d6b-4dc1-8c84-1c4a35ecfa52.png	
+time bandit		7d18ca67-9a19-4717-b481-71a57c49aa75.png		Microdeal
+total eclipse		5dc02f81-bae1-4275-adcf-39b15848113f.png	d61f1b72-2b20-4819-9a1c-47c03e9bb6f3.png	
+touchstone		7d164189-676c-4f42-9019-1ca207387b74.png	5c77faa2-96a1-4e6b-a4ad-136a3a42081d.png	Microdeal
+trace race			33658249-3f0c-422e-afac-03efdcf0c63b.png|d6aaae40-29f0-4f8e-9a13-4a7bad9b0526.png	Cable Software
+trace racers			33658249-3f0c-422e-afac-03efdcf0c63b.png|d6aaae40-29f0-4f8e-9a13-4a7bad9b0526.png	Cable Software
+transylvanian tower		347d513c-bf34-4d55-915b-5bd1605b532e.png	28df644a-f70c-4a93-ab77-c299369b1ba7.png|4e8aa7b3-bbaf-4900-83e4-c72818a5f6d7.png	Richard Shepherd Software
+trekboer		709173d3-1132-4b83-a7df-49d2a15bc3b4.png	974b5e06-cc81-4485-b146-2bd53e2a4e8d.png	
+trivial crosswords			19b7764e-6cbc-4620-a120-a22aab6d5d0b.png	Quickbeam Software
+trun			9612989f-ce8a-44ba-93b9-6ee4d54cbb4b.png	Blaby Computer Games
+tube way army		f4acbe57-99cc-4266-b11c-1d45153bbf8c.png	516e82ba-9bb4-467d-8053-4bfb8c80fb02.png	Crystal Computing
+ugh		6426becd-7ec6-457c-b4db-7a77b6f2e2b1.png	f0b007b0-8c39-4429-ac03-d8a9e8d00193.png	Softek International
+ultimate adventure 4		5bec1309-f446-468f-850c-5b12248ba57a.png	83a24e51-826a-4d92-b110-3cb3bb08cb02.png	Microdeal
+ultrapede		c1a1282a-e996-413e-bea7-0e797fcb112c.png	689c4534-9a16-420a-85b1-07a9335e2522.png	Softek International
+up periscope		502470b1-6184-46e4-8a23-361490075a2d.png	d40941d3-198a-462b-be52-3bbee8ba2fcc.png	Beyond
+uxb		f15409ef-f9a7-48d0-a2f7-a31c8b078b2a.png	a94c7a06-f81f-4926-9deb-e85482b84efc.png	Virgin Games
+vegas jackpot		r2_33e580a5-0fbc-43ad-9422-964ade4bc6a0.png	9c2eb35f-8c52-47f7-a1bb-647529eb050d.png	Mastertronic
+viking		67521b91-280a-4e7f-afe1-e181f4fe78aa.png	094f4f34-63d5-4bc2-b98c-6b30f75ae78c.png|9ae02a0e-be48-4160-915a-fd98cfa3b837.png	
+volcanic dungeon		111cb86b-5d6b-485b-87b5-6f05cf7cb907.png	fa196537-0b42-48cc-a964-0aa0e4835c9d.png	Carnell Software
+vulcan noughts and crosses		a86543cc-d93a-45fa-ae5b-3a9b9b30b124.png	4f271b99-fcff-4dba-8a2e-4c88654437de.png	
+vultures		bff3e860-6a13-4478-9b72-018a10583c65.png	5224a5c5-8225-44cb-a711-a306787fe778.png|a0aca9c6-cc1e-463a-bce6-8d66235b10cd.png|b9219695-27c0-43d5-8ddc-b9fe843c68e5.png	J. Morrison (Micros)
+warlord		df86f548-c217-4528-807b-78208e597d80.png	53a5bd08-d56f-4e58-ad30-f4fd0feb45fe.png|560402ae-e98d-4bf7-a178-ba5045558767.png	M.C. Lothlorien
+waxworks		3f81917a-d396-4bd2-b8ad-0e495c98f5d9.png	303f91c8-a34f-4014-8a6c-a3d5bbcc7d57.png|f38db791-eeeb-4174-8f8e-cfaadb4d8927.png	Channel 8 Software
+whirlybird run		5859775c-f48e-4685-a1dd-77b2de4801a2.png	1427d339-7676-499b-9e15-b4738c6c0ddc.png|6840058c-09ac-450d-8f59-8be165605b4e.png	Dragon Data
+white barrows		r2_cb8307cd-f162-4303-b95b-90646dc9d26e.png	ae69831c-76bc-47a5-ac5a-17f347d6024b.png	ASP Software
+white crystal			69cfd6f9-66b4-47c1-ab1b-b4edcd1a305f.png	
+williamsburg adventure 3		ee4bd945-a602-4b4b-aae6-9c01bea696f3.png	a365107c-1c1b-484e-a9a6-bf41fcb9cf68.png	Microdeal
+wings of war		5a8e70d9-098e-455c-bbab-ed9c37e88e8c.png	2772c069-8dc5-444f-921d-422e06b24ffd.png	Salamander Software
+wizard war		bed8643d-42f0-4f08-a871-c4ef1ed60a67.png	bf9fe029-3dae-4d00-acd8-b1c55030b9bd.png	Salamander Software
+wizards quest		e32c230d-74ba-4440-8971-90173ce15999.png	6005cb36-99ff-40f3-b25e-de8f15aeff08.png	Microdeal
+words words words		cd0ff258-8ca8-46b5-872f-076600d27f0b.png	c6082fef-0e4a-489f-b873-8bc8104d1de5.png	Dragon Data
+worlds of flight		4f473811-abb5-4778-b687-97932ff4e4dc.png	63b42af3-e86e-4012-b879-24631c1eb358.png	Microdeal
+zak s son		bf3ba197-d716-420d-8104-0b4645dfee0e.png	b8d8a839-a085-4645-ba66-7b7a12301658.png	Cable Software
+zak sson		bf3ba197-d716-420d-8104-0b4645dfee0e.png	b8d8a839-a085-4645-ba66-7b7a12301658.png	Cable Software
+zorakk the conqueror		9bdd616a-1772-486d-bcbc-f0b2fa4ea2dd.png	bee79bb5-4e29-42f4-b7a4-f60927c77347.png	
+zotoka		97c64227-15ae-48b0-a406-0087adcf38fa.png		

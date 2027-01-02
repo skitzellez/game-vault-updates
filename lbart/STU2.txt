@@ -1,0 +1,43 @@
+asteroids			461cc8ee-6a1f-42b7-8f5f-3458d7af8032.png	Paul Robson
+baseball	r2_aadb5483-5da5-40ee-b193-8354ad7e95f9.jpg	9992ab52-e0aa-4bc6-9432-03993e4ea5f2.png	7f00ae68-2160-44b5-9251-86451597eadc.png	RCA Corporation
+berserk			553f0eec-41e2-4bc8-96be-80bf9477894a.jpg	Paul Robson
+biorythm		6636189c-4afd-40da-8d2d-99f990db4571.png	6635fa28-c133-4048-8057-7862e441af9b.png	RCA Corporation
+blackjack	r2_74b85f80-fea2-4aa0-bd44-86b1ec7888aa.jpg	662d0141-7058-45ab-a6cd-3e9ae2dbc957.png	6bf21bd7-ca57-4201-aecf-e9303f07b2ab.png	RCA Corporation
+climber			203573d6-5bf1-4f57-9745-acc6694f5f5d.png	Lee Romanow
+combat			3f4dd9b0-bbd1-493e-b716-8b1d43dce81a.png	Paul Robson
+concentration match			68288737-b671-4884-8d59-8855aa1e52bf.jpg	Hanimex
+fifteen			53812429-ce4f-4950-9272-b421bf0aac38.png	Lee Romanow
+four sports			72c69d7c-4848-40b5-b078-d5e0fa33d471.png|8fc7f44f-756a-4af0-9b63-cd5388eb0f10.png|c46b69a5-7f85-4fb9-92ec-3f8307706a31.png	Paul Robson
+fun with numbers	r2_b0268d4d-0095-4655-bedb-dd451def6ce5.jpg	57a02224-7e88-4590-b1bf-b1c3a3bc15bb.png	6a82ac91-5278-4028-bcc9-138526c17772.png	RCA Corporation
+grand pack			abef20bd-d807-4da8-bdf7-c8e2f10b2638.png	Hanimex
+gunfighter moonship battle	r2_fe1581c2-9d4b-44ef-abd1-2965f9f80888.jpg	fe51c114-db7a-485f-a410-875bd150c188.png	0d036430-a146-49f5-acc8-95a64bb7bf08.png|8f4a6e7b-fb52-4b15-bf71-21fd5484eeb4.png	RCA Corporation
+invaders			76ef81c9-fbd7-49fe-9ece-d53d68c0111e.png	Paul Robson
+invasion		r2_6192eed1-1e28-4401-a0dd-63b72df3b9e9.png	1558393d-87ec-4fed-9f80-32eb853a125d.png	Lee Romanow
+kaboom	r2_a4744e8f-91e2-409f-92a9-e9f667337f74.png	r2_64c49dd0-cf8a-41ac-916b-7a1d2daa0676.png	d6ac506d-991c-4b8f-81de-170b0b98a1f2.png	Paul Robson
+krieg der sterne		r2_d3aa7010-352e-4b3a-9db0-79735628a802.png	330348e9-29d2-4b98-9acc-8db4a2cbc898.jpg	Hanimex
+math fun		8e6b3517-7c08-416f-9342-f41145150dcd.png	e78fcf1f-c69f-4d79-acc0-8be3b0701327.png	RCA Corporation
+outbreak			a4fd3555-43e1-4b3e-a338-be0287bcdb6e.png	Lee Romanow
+pacman		340c29bc-204a-467f-b613-65fa7c93d05e.png	1b77a3c5-cb4e-4342-a2d1-1c2e16f35cb9.png	Paul Robson
+pinball			6fdaee4e-8fa3-4cc3-aa9b-d46f717d088f.png	Hanimex
+rocket			4e23fa5d-528d-4187-ba47-0b7029b62778.png	Lee Romanow
+scramble		cedc3e01-e08c-4dfe-afc9-4c5c9d4ea4b4.png	61b3158f-c681-44e3-95fa-7da8fa5c4b57.png	Paul Robson
+space war	r2_c1090e80-536d-4dfa-bff5-8aad7bffaf9b.jpg	f9d39959-4cc0-4efe-b4d9-983eaf5b27eb.png	fb9518c1-aa59-48af-be8c-e2ab6389d6d4.png	RCA Corporation
+speedway tag	r2_79a41d79-fa46-4f0f-8504-4ee6c6472e72.jpg	07437d93-8bfa-438d-9b8a-754e700ebabf.png	4a2ca1c2-42ae-4525-a7b9-ae3727e5c7a0.png|d0b02a99-2a98-46dc-b916-e73f1b2d878f.png	RCA Corporation
+star wars		r2_d3aa7010-352e-4b3a-9db0-79735628a802.png	330348e9-29d2-4b98-9acc-8db4a2cbc898.jpg	Hanimex
+tennis squash	r2_e89a3c02-b6b6-4bbe-a97f-6c072d8ae2b5.jpg	da0961b3-1370-4c30-80de-2e5e440775b4.png	4d4fbe05-fa96-40cc-83bb-f0d83ed8f1e0.png|e9f293fc-d383-448f-a712-d76314d1ac65.png	RCA Corporation
+tv arcade 2012			35d8ffa9-f7ee-4bb0-bc99-dccd11c9d775.png|3b3c2d61-585e-4f4f-b151-0e2ae00368ed.png|4cfda517-df22-4d69-a31d-9a9aafb83eaf.png	Lee Romanow
+tv arcade i space war	r2_c1090e80-536d-4dfa-bff5-8aad7bffaf9b.jpg	f9d39959-4cc0-4efe-b4d9-983eaf5b27eb.png	fb9518c1-aa59-48af-be8c-e2ab6389d6d4.png	RCA Corporation
+tv arcade ii fun with numbers	r2_b0268d4d-0095-4655-bedb-dd451def6ce5.jpg	57a02224-7e88-4590-b1bf-b1c3a3bc15bb.png	6a82ac91-5278-4028-bcc9-138526c17772.png	RCA Corporation
+tv arcade iii tennis squash	r2_e89a3c02-b6b6-4bbe-a97f-6c072d8ae2b5.jpg	da0961b3-1370-4c30-80de-2e5e440775b4.png	4d4fbe05-fa96-40cc-83bb-f0d83ed8f1e0.png|e9f293fc-d383-448f-a712-d76314d1ac65.png	RCA Corporation
+tv arcade iv baseball	r2_aadb5483-5da5-40ee-b193-8354ad7e95f9.jpg	9992ab52-e0aa-4bc6-9432-03993e4ea5f2.png	7f00ae68-2160-44b5-9251-86451597eadc.png	RCA Corporation
+tv arcade series gunfighter moonship battle	r2_fe1581c2-9d4b-44ef-abd1-2965f9f80888.jpg	fe51c114-db7a-485f-a410-875bd150c188.png	0d036430-a146-49f5-acc8-95a64bb7bf08.png|8f4a6e7b-fb52-4b15-bf71-21fd5484eeb4.png	RCA Corporation
+tv arcade series speedway tag	r2_79a41d79-fa46-4f0f-8504-4ee6c6472e72.jpg	07437d93-8bfa-438d-9b8a-754e700ebabf.png	4a2ca1c2-42ae-4525-a7b9-ae3727e5c7a0.png|d0b02a99-2a98-46dc-b916-e73f1b2d878f.png	RCA Corporation
+tv arcade v speedway tag	r2_79a41d79-fa46-4f0f-8504-4ee6c6472e72.jpg	07437d93-8bfa-438d-9b8a-754e700ebabf.png	4a2ca1c2-42ae-4525-a7b9-ae3727e5c7a0.png|d0b02a99-2a98-46dc-b916-e73f1b2d878f.png	RCA Corporation
+tv bingo		7edcb8d8-7008-48ae-afc0-26fb405fe09f.png	954b0066-cc29-4754-a0d8-80760eeb3220.png	RCA Corporation
+tv casino i blackjack	r2_74b85f80-fea2-4aa0-bd44-86b1ec7888aa.jpg	662d0141-7058-45ab-a6cd-3e9ae2dbc957.png	6bf21bd7-ca57-4201-aecf-e9303f07b2ab.png	RCA Corporation
+tv casino series blackjack	r2_74b85f80-fea2-4aa0-bd44-86b1ec7888aa.jpg	662d0141-7058-45ab-a6cd-3e9ae2dbc957.png	6bf21bd7-ca57-4201-aecf-e9303f07b2ab.png	RCA Corporation
+tv casino series tv bingo		7edcb8d8-7008-48ae-afc0-26fb405fe09f.png	954b0066-cc29-4754-a0d8-80760eeb3220.png	RCA Corporation
+tv mystic series biorhythm		6636189c-4afd-40da-8d2d-99f990db4571.png	6635fa28-c133-4048-8057-7862e441af9b.png	RCA Corporation
+tv mystic series biorythm		6636189c-4afd-40da-8d2d-99f990db4571.png	6635fa28-c133-4048-8057-7862e441af9b.png	RCA Corporation
+tv school house i		f269ab5e-5f96-4f50-a7d2-e94830254446.png	cf1f71b7-2c5f-40e9-a91c-011e7e24aedf.png	RCA Corporation
+tv school house ii math fun		8e6b3517-7c08-416f-9342-f41145150dcd.png	e78fcf1f-c69f-4d79-acc0-8be3b0701327.png	RCA Corporation

@@ -1,0 +1,35 @@
+baseball		r2_21d8a185-3e39-43ad-93e0-5865b6eb8cd1.png	29ea2376-e50d-4ceb-bb50-f041b347f53c.png	Tomy
+battle fighter		r2_e179512f-2b23-4578-8718-31a32f56410a.png		Tomy
+bermuda triangle		34937bbb-3da5-4246-bb85-3cf12e518f3d.png	2a4766b4-b50b-47b8-ad18-b1f2322c4e51.png	Tomy
+bomb man		r2_279bc662-a9f2-4740-9633-d5e61d13ba91.png	78586a14-0fcb-4880-9953-43c58b53e5c9.png	Tomy
+car azy racer		17b3e388-8aba-4a71-ac10-d4a414746231.png	22ca9769-ec51-4bbe-97ca-fe1f0d200f63.png	Tomy
+cave crawlers		18c29d41-e298-44ef-8949-df47d198d670.png	057f6329-be56-4a2c-85ce-53d625f0b10d.png	Tomy
+cracky		r2_8479694c-625e-4511-a9d7-52f2e87cf2b3.png	c558cdde-5b61-48cf-8ddd-1585fcdef5cd.png|d5e28661-97e2-460c-a6c3-2d2dc00b45d2.png	Inufuto
+deep six		c958aa98-066c-4b78-adc7-00bed7645b2b.png	e200a9f1-f05d-4da3-ab6a-a9c5767bf15c.png	Tomy
+donpan		r2_94e4dc83-099d-4adb-bf88-9a65afde2ad1.png	d33f5f95-9ac7-4487-8692-41b4c8abb7be.png	Tomy
+frogger		r2_87547677-ce41-48ed-8975-3ec50ecdacdc.png	a546c3d2-9870-43fd-af27-42d5a7fb9700.png	Tomy
+gattang gottong		73da1efd-d2f8-4f29-bf6e-4b57112073a8.png	26238ba5-61a2-4014-bdb3-81459f46edc6.png	Tomy
+hyperspace		35d4b4ab-a399-449d-bad6-2248879dc3fd.png	66b5d67a-9478-4f3d-b9a3-8dc8ede756d7.png	Tomy
+jungler		836b7c8a-f4c4-4a78-a7fa-0353b2c31a17.png	d6bf2872-0ce7-4414-a239-0013406b13f4.png	Tomy
+loco motion		73da1efd-d2f8-4f29-bf6e-4b57112073a8.png	26238ba5-61a2-4014-bdb3-81459f46edc6.png	Tomy
+marine adventure		c958aa98-066c-4b78-adc7-00bed7645b2b.png	e200a9f1-f05d-4da3-ab6a-a9c5767bf15c.png	Tomy
+maze patrol		18c29d41-e298-44ef-8949-df47d198d670.png	057f6329-be56-4a2c-85ce-53d625f0b10d.png	Tomy
+mickey athletic land		r2_f412b424-b183-4861-892d-25aa162b0d2f.png	fd9c48eb-585e-4683-84cc-d6e2b7ee6c74.png	Tomy
+mickey mouse jungle daiboken			d30bf51f-7489-47cc-9e94-934e3e2e7b5b.jpg	Tomy
+mission attack		r2_cde9487e-c081-4898-98c6-6216a358e598.png		Tomy
+monster inn		r2_4afba9b5-ebea-4def-b69e-34700075caee.png	71e79a09-d7d7-4852-bd99-e6243dff5e51.png	Tomy
+mr do		r2_cf4dc140-c2ea-44de-8d80-5f3bf0465756.png	d80631f0-bca7-4006-8581-4f91ced0d80d.png	Tomy
+mystery gold		r2_95911c66-0a84-4419-8df9-e0d6fa4477ce.png	e2de9f20-a5a2-4c12-b473-49bedd900b7e.png	Tomy
+night flight		r2_760cc063-5f5c-46ef-9f49-71ec7888e418.png	64156df0-dedf-4dee-a4ad-b9c7af168887.png	Tomy
+pooyan		91d6fee5-18c0-49f1-8a10-a000a08bbea9.png	1a23e4a7-4dc0-43a5-85b5-37d7ffec846f.png	Tomy
+rescue copter		r2_cb53eebe-354e-43fd-8655-c372a252f900.png		Tomy
+saurus land		r2_d73c6e63-310f-4c15-85e3-5002f18e920d.png	1fc8871a-380f-4b3f-98a9-46cc59980818.png|37b2d151-4265-4a18-a6b5-1f44c6d77bca.png|538f25a6-aa75-4aed-bcda-b6a6628de4a0.png	Tomy
+saurusland		r2_d73c6e63-310f-4c15-85e3-5002f18e920d.png	1fc8871a-380f-4b3f-98a9-46cc59980818.png|37b2d151-4265-4a18-a6b5-1f44c6d77bca.png|538f25a6-aa75-4aed-bcda-b6a6628de4a0.png	Tomy
+scramble		68d05c44-877c-4a1f-8187-0b739fbb82a5.png	eed9f89a-24b5-4219-9a6e-78b283b54446.png	Tomy
+super bike		r2_ce39422f-194b-4c54-afc7-fa5c28ab4ebe.png	f7658dcf-14af-41c1-9bdb-18c51d51e824.png	Tomy
+torpedo terror		34937bbb-3da5-4246-bb85-3cf12e518f3d.png	2a4766b4-b50b-47b8-ad18-b1f2322c4e51.png	Tomy
+traffic jam		1eab3a46-77a3-4c46-8bfd-38ee3783b820.png	063cc67d-e991-44ed-a3c5-35b18cba1161.png	Tomy
+triple command		r2_fbaefd52-e139-4a6f-9e61-48862b77a04e.png	36b96483-6380-4666-b7cd-4252a7bbeae9.png	Tomy
+tron		35d4b4ab-a399-449d-bad6-2248879dc3fd.png	66b5d67a-9478-4f3d-b9a3-8dc8ede756d7.png	Tomy
+turpin		r2_78949833-da91-4824-9948-d9a68ee0d43f.png	b6642ddc-52d8-43b2-b4df-331a54d0d0ac.png	Tomy
+yonin mahjong		r2_adb4e1c0-d8fe-4f67-a3f1-4b236aabff3c.png		Tomy

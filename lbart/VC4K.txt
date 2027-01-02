@@ -1,0 +1,67 @@
+air sea battle		8db1c060-bd1f-4f60-a223-1f061dee0bbc.png	89011005-4efb-438f-97c9-3f78430bf4f3.png	Interton Electronic
+backgammon		2e6d67b5-8d24-499f-a53f-edc49bf644a8.png	4da31a47-e3d0-4489-b864-41e0307d6402.png	Interton Electronic
+blackjack		f33859d9-47a6-4e85-97f5-1c923160651b.png	d2006812-9ecf-4b43-bd7b-69938fe00af7.png	Interton Electronic
+bowling and ninepins		066722d7-c166-4ce7-8e3c-b356e609a97f.png	84c44562-dd98-4c5d-97e6-b77f43253aab.png	Interton Electronic
+bowling ninepins		066722d7-c166-4ce7-8e3c-b356e609a97f.png	84c44562-dd98-4c5d-97e6-b77f43253aab.png	Interton Electronic
+boxing match		55c88de4-778d-4c56-a8d6-3bc8511823d8.png	0c3d0a37-7c47-4c6a-80b0-61e1ce7a71fa.png	Interton Electronics
+canabalt			9df7df42-8bb9-4eb1-9fff-087247605dfc.png	
+car races		d4cfbbb7-3128-4e8b-a26b-befc1b4791fb.png	0a7b1704-4a99-4ed9-9623-eb914b14684c.png	Interton Electronic
+casino		499ba7b2-a5f2-47e7-944f-b9f2c0019bd7.png	6af70119-1297-4409-b80f-32330add2b05.png	Interton Electronic
+cassette 18 boxing match		55c88de4-778d-4c56-a8d6-3bc8511823d8.png	0c3d0a37-7c47-4c6a-80b0-61e1ce7a71fa.png	Interton Electronics
+cassette 18 boxkamp		55c88de4-778d-4c56-a8d6-3bc8511823d8.png	0c3d0a37-7c47-4c6a-80b0-61e1ce7a71fa.png	Interton Electronics
+cassette 18 match de boxe		55c88de4-778d-4c56-a8d6-3bc8511823d8.png	0c3d0a37-7c47-4c6a-80b0-61e1ce7a71fa.png	Interton Electronics
+cassette 23 flipper		f1b78be1-5bed-4726-a956-b2bbbcf29982.png	5145ab30-7e8b-4e18-bbe9-0efcdf832670.png	Interton Electronic
+cassette 23 pinball		f1b78be1-5bed-4726-a956-b2bbbcf29982.png	5145ab30-7e8b-4e18-bbe9-0efcdf832670.png	Interton Electronic
+cassette 36 backgammon		2e6d67b5-8d24-499f-a53f-edc49bf644a8.png	4da31a47-e3d0-4489-b864-41e0307d6402.png	Interton Electronic
+cassette 7 air sea battle		8db1c060-bd1f-4f60-a223-1f061dee0bbc.png	89011005-4efb-438f-97c9-3f78430bf4f3.png	Interton Electronic
+chess		1dab72ac-dc18-4533-ac8b-e38dc456aa5a.png	b80e166a-604a-43a8-9a07-f13fdc37d51d.png	Interton Electronic
+chess ii		31a7bd72-8c6e-4e27-bc65-4f53c3dbb4a8.png	b19b17a6-9d45-48bb-91e9-9c080f8c2576.png	Interton Electronic
+circus		16f09256-9009-4e4c-afc8-7055d3b0de5c.png	b89e893d-11ad-429f-bca5-678bfd5dad7d.png	Interton Electronic
+cockpit		fd55cad9-b062-433d-acb0-d3db1c26533c.png	9a6ab33a-aa43-4862-abc5-4765c38a69fd.png	Interton Electronic
+computer challenge		1ac33012-4e27-4d0d-bfcb-abe4e0ed4e62.png	be213a02-d60f-4a2b-b287-ebc322d506dd.png	Interton Electronic
+crazy crab		fd1fb2b3-5ed7-4cc2-b594-48f296bb9a9a.png	c969a96f-83f2-49ef-b991-d414231ecfb6.png	Voltmace
+draughts		0b21ae6e-1873-434d-9286-9db141a8775e.png	acc44fbe-f03a-4dd9-85e6-922ba413d93a.png	Interton Electronic
+electronic pinball		f1b78be1-5bed-4726-a956-b2bbbcf29982.png	5145ab30-7e8b-4e18-bbe9-0efcdf832670.png	Interton Electronic
+flappy bird		e2c81606-5853-4e9d-8fc5-90329a3c8e85.png	4e5e1928-1524-46cc-850b-92623d883761.png	
+four in a row		1ac33012-4e27-4d0d-bfcb-abe4e0ed4e62.png	be213a02-d60f-4a2b-b287-ebc322d506dd.png	Interton Electronic
+golf		7e47fefc-af76-41e4-aaa1-2f95bd487922.png	9d3994ff-ef1d-4b72-9ccc-ca7520f741fe.png	Interton Electronic
+head on			50f34ca6-3c2a-4c1b-9f75-cba95b671767.png|936a0678-cbde-4349-9634-6d244c8b6eef.png	Acetronic
+hippodrome		d5694578-e63f-4d75-bf87-99c643313a00.png	8feb3596-b905-43ee-97bd-54e7aca7f45b.png	Interton Electronic
+hunting		e8f1ecd5-1163-4d7b-920d-5f33442b957a.png	0e14bbee-53b4-48c9-aa42-c123cf9921ec.png	Interton Electronic
+hyperspace		464e8b5d-da04-4c63-ab2a-727dbdb91ead.png	a09792cc-079f-4d6f-96ac-8ddce1254884.png	Interton Electronic
+intelligence i		a724d5e6-394d-48bb-95af-df4145fc32c8.png	31344eb7-67e5-42b2-b902-7cd8d2c00d4c.png	Interton Electronic
+intelligence ii		1ac33012-4e27-4d0d-bfcb-abe4e0ed4e62.png	be213a02-d60f-4a2b-b287-ebc322d506dd.png	Interton Electronic
+intelligence iii		9bbce8c6-861e-42d2-8a96-ba8532d0dc4e.png	3c9a59bc-cdd6-4f74-94a0-8c0ef1a59799.png	Interton Electronic
+intelligence iv attack		606fb257-a4f9-48ef-99de-2f7970fe3062.png	a2fcdcd3-094a-4b2a-8aa7-51e5374daa1f.png	Interton Electronic
+invaders		d086d6fd-d4c9-438b-b036-779f2984de72.png	32033844-fda5-4aff-ad93-880920e0e2a9.png	Interton Electronic
+labyrinth		a724d5e6-394d-48bb-95af-df4145fc32c8.png	31344eb7-67e5-42b2-b902-7cd8d2c00d4c.png	Interton Electronic
+laser attack			51cf904c-0778-4051-8abc-2fa228a370de.png	Fountain
+leapfrog			1bf632ed-0206-4a37-ab9b-5f0c55750e25.png	Voltmace
+mastermind		9bbce8c6-861e-42d2-8a96-ba8532d0dc4e.png	3c9a59bc-cdd6-4f74-94a0-8c0ef1a59799.png	Interton Electronic
+mathematics i		bcbc3516-a0bd-4546-aa91-93d7feadbcac.png	5ac721a9-8e3a-43b0-99bc-36a1528f43fd.png	Interton Electronic
+mathematics ii		9a63f4d7-f02d-4034-a3a4-e0b02ffe2fbe.png	59ec961e-1b56-4909-a57e-cd2022f38cf2.png	Interton Electronic
+melody simon		30228b3b-6d6d-4707-b044-0cb2f5aadc16.png	9f62cbde-7a2f-4e42-bd55-c1010c4bbf31.png	Interton Electronic
+memory flag capture		5e1d2b4b-7abe-46ea-bd2b-05837555064d.png	af7a4572-dbe9-43ac-88ad-8638c0114620.png	Interton Electronic
+memory i flag capture		5e1d2b4b-7abe-46ea-bd2b-05837555064d.png	af7a4572-dbe9-43ac-88ad-8638c0114620.png	Interton Electronic
+metropolis hangman		35863320-41eb-4c0e-ba14-577235350b57.png	689cd8f8-294d-4449-9e85-57ec40cf2e20.png	Interton Electronic
+monster man		19de50d9-1a68-46a8-94d3-22e8fcad5822.png	0b4a7d36-d7ed-457f-a3fa-faf52707d577.png	Interton Electronic
+monster munchers			593053ac-c1d9-4982-847b-f57cd165aea3.png	Rowtron
+motocross		2208671b-c5ef-455e-84e5-2a90639110cf.png	8d9ee62d-84d6-4820-a33b-e452767a9a2f.png	Interton Electronic
+munch and crunch			2d46b725-adce-450d-8c26-8ac5b320cd2c.png	Voltmace
+outer space combat		353ca05a-8f4d-4a68-b1b7-bfd8eeed797d.png	850b25a9-e3f2-42ad-8291-de1fa927e2b6.png	Interton Electronic
+paddle games		b8b113c2-f10d-4c91-9327-fc66f9936354.png	3f9c0f10-b256-4141-bd5d-813b21c7af11.png	Interton Electronic
+pinball		f1b78be1-5bed-4726-a956-b2bbbcf29982.png	5145ab30-7e8b-4e18-bbe9-0efcdf832670.png	Interton Electronic
+planet defender		63b4b9b7-d0a2-44d5-b537-77a2d03e349f.png	11361748-b9d4-4215-803e-1d489c016cef.png	Radofin Electronics
+reversi		606fb257-a4f9-48ef-99de-2f7970fe3062.png	a2fcdcd3-094a-4b2a-8aa7-51e5374daa1f.png	Interton Electronic
+road race		d4cfbbb7-3128-4e8b-a26b-befc1b4791fb.png	0a7b1704-4a99-4ed9-9623-eb914b14684c.png	Interton Electronic
+shooting gallery		e8f1ecd5-1163-4d7b-920d-5f33442b957a.png	0e14bbee-53b4-48c9-aa42-c123cf9921ec.png	Interton Electronic
+soccer		06dba13a-6c31-4575-b900-40bd9632f37b.png	175f1a35-2fab-4151-be3c-be9594260193.png	Interton Electronic
+solitaire		f0865e9e-3a95-4151-b82a-b500f12ec7bf.png	8507872b-d500-42f1-b48b-0f1d0d95fd10.png	Interton Electronic
+super invaders		8d20b5a5-cd33-4ba9-8558-a7d4764514bd.png	597c36fd-8356-4221-a182-cb226d2acf3a.png	Interton Electronic
+super knockout			738add53-a922-4602-b2fd-0e4422e84a73.png	Acetronic
+super maze		a724d5e6-394d-48bb-95af-df4145fc32c8.png	31344eb7-67e5-42b2-b902-7cd8d2c00d4c.png	Interton Electronic
+super space		b195288e-0d0b-48c4-b46d-811bb6b6675c.png	76b1edc4-c5a5-4222-ad5a-70370a98a708.png	Interton Electronic
+tank battle air battle		e2074f07-8d12-4dee-8d28-c8cfb10731fa.png	53dcfcb5-7b45-46df-8c4a-0175c2dd163f.png	Interton Electronic
+tank plane battle		e2074f07-8d12-4dee-8d28-c8cfb10731fa.png	53dcfcb5-7b45-46df-8c4a-0175c2dd163f.png	Interton Electronic
+tetris			5e841c4d-4505-4d12-8e8f-61672df40cdb.png	
+winter sports		03323834-7f57-4a0f-88a1-2ad71de96be7.png	fbc323a0-1faa-4638-8c63-a6aa63b3fec9.png	Interton Electronic

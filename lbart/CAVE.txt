@@ -1,0 +1,4 @@
+cave story	r2_0e42e83d-9724-4b9e-a988-0859f2aec2dc.png	9fa62700-9310-4402-ae77-0cd1fce993dd.png	r2_01ec7d7d-e0ae-4708-a734-a2cadf1d13d1.jpg|r2_36b50652-5f00-4652-828c-af607b06c5d1.jpg|r2_396fe7f3-c7ca-4f2c-a39f-8af5bf8cac4f.jpg	Nicalis
+cave story plus	r2_0e42e83d-9724-4b9e-a988-0859f2aec2dc.png	9fa62700-9310-4402-ae77-0cd1fce993dd.png	r2_01ec7d7d-e0ae-4708-a734-a2cadf1d13d1.jpg|r2_36b50652-5f00-4652-828c-af607b06c5d1.jpg|r2_396fe7f3-c7ca-4f2c-a39f-8af5bf8cac4f.jpg	Nicalis
+cave story s secret santa		41d9ace0-d4b1-4f7e-b94a-835e1baab5f9.png	8ac657a3-63db-4e98-8f2b-afe81c950f96.jpg|970ae13f-0a3d-41d4-8c84-1e9db8764e4d.jpg|9dd9f7b6-5aed-4838-8e02-01a76833d9a5.jpg	Nicalis
+doukutsu rs	cbad8d5b-26ec-45d2-ba85-34f27a1e5b39.png	467fb2ee-1eca-4189-85f7-248dc0f23d4e.png	0fa8d400-48ea-423b-854b-3f065312d8e6.png|170577ec-b036-40b7-a401-57cce997802a.png	

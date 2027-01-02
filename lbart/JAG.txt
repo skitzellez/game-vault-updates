@@ -1,3 +1,4 @@
+air cars		1c203dcc-afe1-4284-a442-e63ab14b7d05.png	cf534feb-ce97-4c77-bc0e-5b29ef4acb9b.png	B&C Computervisions
 aircars		1c203dcc-afe1-4284-a442-e63ab14b7d05.png	cf534feb-ce97-4c77-bc0e-5b29ef4acb9b.png	B&C Computervisions
 aircars 94		694013b1-8e37-4dc9-9b1b-0d93e8f56f05.png		
 alice s mom s rescue	53540a41-2108-47e1-afd0-ab8e9afb1075.png	eb3c8e64-020e-46d8-ab57-c5145bfe38bb.png	50af9b7e-b03e-4e2f-8ebf-821cd10237d7.png|5812bfe2-71d7-411c-9866-060b636b2354.png|ced80147-b3d5-4bd5-9907-1b01743ff09f.png	OrionSoft
@@ -14,11 +15,13 @@ attack of the mutant penguins	r2_3627c243-eb57-4e47-809c-6de862f2e278.jpg	ec20e6
 baldies	r2_485e66b0-e14b-46be-90a7-1850e963da50.jpg	d1740a99-3cbb-473f-95ec-01b8683ec5f5.png	02e55a18-82a2-4847-9d45-a7a82bcdc5e6.png	Atari
 barkley shut up and jam		3be38053-d0e0-4a58-b772-6888dccf9dac.png	454e20e5-042c-42ac-9761-e9fddb492823.png|4856776e-224d-4135-82ee-578fd13b684f.png	B&C Computervisions
 battle morph	r2_e4adaf7c-792c-4309-b6f7-a1c7d645d652.jpg	04898dfe-1bf5-4992-874b-279a4fd5f9d5.png	cad1edfc-5f89-4342-9c18-6555699c31e6.png	Atari
+battle sphere		8c273d31-20b8-4d56-8f06-2a34683f30e5.png	26fd50c8-e56e-4453-b652-337e696aeb2d.png	ScatoLogic
 battle sphere gold	r2_69a67093-04fc-4c13-ae64-3009ffcec751.jpg	dac96aa5-aac9-4b24-92f8-d7f9828537d2.png	cbd65ca8-88aa-4929-8263-157f1b1e5b98.png	ScatoLogic
 battlemorph	r2_e4adaf7c-792c-4309-b6f7-a1c7d645d652.jpg	04898dfe-1bf5-4992-874b-279a4fd5f9d5.png	cad1edfc-5f89-4342-9c18-6555699c31e6.png	Atari
 battlesphere		8c273d31-20b8-4d56-8f06-2a34683f30e5.png	26fd50c8-e56e-4453-b652-337e696aeb2d.png	ScatoLogic
 battlesphere gold	r2_69a67093-04fc-4c13-ae64-3009ffcec751.jpg	dac96aa5-aac9-4b24-92f8-d7f9828537d2.png	cbd65ca8-88aa-4929-8263-157f1b1e5b98.png	ScatoLogic
 beebris		c72a8706-660f-482d-aa52-906fe3d7940d.png	25e2b78c-fb6b-412f-b1ec-70a7b02f1f84.png	
+birth of the phoenix		5397a58b-bc99-4993-83ed-6a43f4557591.png		
 black ice white noise		8b5be85c-e56b-4f29-b92d-f616805d636b.png	f3a5f31c-e993-4e05-af52-4d81e402004f.png	
 black out			348192ad-b454-439e-aa9a-1214d5e122c2.png	
 blue lightning	r2_1334764d-9e41-4e77-abfc-5c7d74abe20c.jpg	07f42355-7c5a-4cd9-a019-193274c0c9c6.png	r2_1f9e9f30-12c2-46ae-ade0-b4d5b4105108.jpg|r2_37c254f2-01c7-4b3b-a7b3-3c43f375d0a8.jpg|r2_5a2c99d1-d3ae-4997-a006-7bace1cd2133.jpg	Atari
@@ -37,13 +40,17 @@ classic kong	r2_f5b62f77-abdd-4311-93b1-98b4b44c0035.jpg	r2_06f934ab-25f1-4a5b-8
 club drive	r2_beec22a8-58fe-404c-8506-4f495d9fdf08.jpg	de018b12-28eb-4c4a-8723-84b5b6a5036a.png	0b407fd4-efec-4d27-bfbf-08727dc3ecca.jpg|fc3f21b0-6054-429e-8643-fa5cab440c48.jpg	Atari
 custodian		4e41bc9c-c217-4c17-9973-5148e27d202f.png	6a11c0ef-4b59-458f-88d4-60c4bf124f1c.png	Piko Interactive
 cybermorph	r2_70bf3547-9ac9-4a12-a13d-60daa2901254.jpg	97ea3a93-d9f1-420e-b83a-4538495888d9.png	1d54023a-6030-45e7-8996-3d75a0c80e2b.jpg|b9b5774d-fff7-48cc-81ae-7bfd2a7661b2.png	Atari
+cybernoid ii the revenge		c4acb447-b76e-4933-a100-b960b7718f77.png		Reboot
+cybernoid the fighting machine		db23fcd9-ee01-4d95-b50a-c7da4c871548.png		
 defender 2000	r2_37fbac56-fc8a-44f8-865f-2f482ffe7b4c.jpg	e6b840c0-0297-4b45-9502-4f2047fb164c.png	41cb32ec-c436-41c1-ada2-1acfc9f64cbe.png|6a0b10f4-2898-4618-b207-22b19059115a.png|f8c6ec62-cf88-4478-a67f-bb90f5dba087.png	Atari
 defender of the crown	14f0a82a-64cd-4bca-bc1d-bfa2c94aaea3.jpg	c287ae3b-d082-47e5-84ae-475585b3eedd.png	b9de992d-73ee-4cdf-8808-b1d6a9d58b35.png	AtariAge
 degz		67f85d16-ea2d-45e9-a7e0-9b0680361815.png	8ddb7105-b30c-4742-abf1-9b55e1ea5c38.png	Reboot
+demolition man		41b4c28b-e871-4ea9-8b5d-ddbdd0ac5857.png		
 diam jag		339926e2-a6cc-4945-b8eb-82961163cc4e.png	e94d43de-7daf-460e-aa31-f8ce019d36a1.png	
 doom	f61ffd45-baf8-432a-861d-085aad4e6eef.png	9115d44e-df87-4c8e-85e5-3d62d264f022.png	24d164c4-d9c7-4c35-bba2-4f84b6a91247.png	Atari
 doom evil unleashed	f61ffd45-baf8-432a-861d-085aad4e6eef.png	9115d44e-df87-4c8e-85e5-3d62d264f022.png	24d164c4-d9c7-4c35-bba2-4f84b6a91247.png	Atari
 doom ii		r2_21700c11-5ead-45dc-94cd-6dafce0cb974.png		
+double dragon v	9de3ec3a-a21e-4eef-8ef9-06eea3ba1056.jpg	r2_ad21decd-61e5-4088-8cee-cfa6c61526d7.png	87922afc-cf44-4a78-8ef7-b990102a9225.png	Tradewest
 double dragon v the shadow falls	9de3ec3a-a21e-4eef-8ef9-06eea3ba1056.jpg	r2_ad21decd-61e5-4088-8cee-cfa6c61526d7.png	87922afc-cf44-4a78-8ef7-b990102a9225.png	Tradewest
 downfall		f3c0fad6-63b6-4040-a5bf-eafbb003a59d.png	2ebd6d36-3833-4155-91be-9780834583a5.png	AtariAge
 dragon s lair	6cc5f084-fb2b-422e-b570-2fc2030477d4.jpg	49f5b547-6790-446f-b6ee-a0d990be5443.png	9417f174-a6b6-4050-9ff4-55eae6ac003a.png	ReadySoft
@@ -106,6 +113,7 @@ myst	bce1a8d0-f52a-4714-8711-24c08bff8011.jpg	18724299-20f9-4a90-8629-e00b7909cf
 myst demo	46974c69-919c-48cc-a0d3-0651462b9b98.jpg		63ddff16-42e3-4a97-a87f-3d79cc951ddd.png	Cyan
 native		6f6ac75b-02c6-4c62-97fb-4262327a5254.png	29dcf82b-6202-436c-8486-cb9cce0a6dc8.png	
 nba jam t e	02645096-f7d9-43bd-b450-43ed6042cb76.png	7981efab-4223-4807-be00-2921f85adfbc.png	09ab676f-920b-457e-a66e-8dbf612e196a.png	Atari
+nba jam t e tournament edition	02645096-f7d9-43bd-b450-43ed6042cb76.png	7981efab-4223-4807-be00-2921f85adfbc.png	09ab676f-920b-457e-a66e-8dbf612e196a.png	Atari
 nba jam tournament edition	02645096-f7d9-43bd-b450-43ed6042cb76.png	7981efab-4223-4807-be00-2921f85adfbc.png	09ab676f-920b-457e-a66e-8dbf612e196a.png	Atari
 out of this world	b350052b-de80-46a2-b99e-931c45b716de.jpg	e65ce168-9358-47c0-82ec-1ec61c0f70e1.png	9fa15297-9577-4b9b-95d5-94006734f67b.png|259308cd-6936-430f-b037-64b2ce658b3b.png|a11eca65-6fa6-421a-a710-3df9476d6277.png	Retro-Gaming Connexion
 out run		b435b969-08bd-404d-9ece-66cc868a8991.png		AtariAge
@@ -144,7 +152,7 @@ space war 2000		22583b7a-b85e-46d1-8eab-b5302c784349.png	3529c4b5-d8d3-448c-9d0f
 speedball 2	8549b2a4-c1a8-41cb-928a-47963a236dd7.jpg	50239e30-e6fd-440b-b3e4-3c3e76733fd5.png	0ac7c7e5-8921-483b-aa13-8145ecade83d.png	AtariAge
 speedball 2 brutal deluxe	8549b2a4-c1a8-41cb-928a-47963a236dd7.jpg	50239e30-e6fd-440b-b3e4-3c3e76733fd5.png	0ac7c7e5-8921-483b-aa13-8145ecade83d.png	AtariAge
 speedster ii		r2_af0626a2-5f7c-41e5-9c9c-a20e394c0a6d.png	r2_d7ef074a-8c2c-4ea9-8bd4-15de81f5a4f4.png	
-star fighter			16884b33-e7c9-47c4-ae73-ff9f68432b20.png	
+star fighter		r2_ab8ac4ca-f23f-4860-8d2e-9a3a3f9ee54b.png	16884b33-e7c9-47c4-ae73-ff9f68432b20.png	
 stunt car racer	r2_3b0c1ef2-d49e-422a-ae9c-8bda5ec020d9.jpg	5e08070a-9424-4feb-be87-d391de762bfd.png		AtariAge
 super burnout	r2_3ce53337-4784-4e75-9d4b-d9d16be5d054.jpg	3ab67511-13d8-4182-9de1-ee27cfb81e36.png	3cecc0cd-1a25-48e5-b83d-493bfe59bbf1.jpg|87036b57-d9f1-46ab-835c-e16db93980c8.jpg	Atari
 supercross 3d		aa3ed877-9c7d-4ce2-9668-bb587a719779.png	fa0d922a-315d-4708-b717-138294f2803c.jpg	Atari
@@ -175,7 +183,7 @@ virtual light machine		d2abd41b-9475-4809-8ccd-f017ec572123.png	a3fc4d73-e185-46
 virtual vcs		c2f6fca6-e1e8-4f89-819b-18478e119e14.png	77985a40-beab-4f12-aa26-ac10a9d6d41b.png|b093586e-b2af-45fb-84c3-fbbe937e9733.png	
 vlm		d2abd41b-9475-4809-8ccd-f017ec572123.png	a3fc4d73-e185-46e5-b4e5-5ef67c481058.jpg	Atari
 white men can t jump		309c6321-a716-4713-a81e-bd143e203ce5.png	286115f7-b10f-4fff-b88c-c60938fa9679.jpg	Atari
-wings of death			r2_c2d56964-8591-4c0c-9a94-48c8e31d68d9.png	Songbird Productions
+wings of death		r2_64ed1498-1163-44ca-8b6b-bf64c13c2c39.png	r2_c2d56964-8591-4c0c-9a94-48c8e31d68d9.png	Songbird Productions
 wolfenstein 3d	7146b731-1827-464c-ba91-38da40aa3cea.png	047f55f7-0971-4627-a20b-93f1a375fe92.png	3f5f46bd-bc0f-42dc-b485-7770bc9a11f6.jpg|92efbca5-2ce3-4730-af39-146251a64267.jpg	Atari
 world tour racing	r2_f84d9415-b4cb-4020-acdb-b8327a95f091.jpg	28071299-5eb0-4d16-9c73-ec82229edb8c.png	67b33bc3-c25f-4381-ad6d-07f0fe6f6dfa.png	Telegames
 worms	d1491626-3fe4-44db-8663-d071f83c7c69.jpg	7868ff07-ba56-4b21-add8-f0c726769de1.png	22847885-b082-491f-9a71-d7dc195e71a4.png|dfa2a4cc-0e12-443a-8506-dfaf9205d60d.png	Telegames

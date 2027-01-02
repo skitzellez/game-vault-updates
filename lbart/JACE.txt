@@ -1,0 +1,102 @@
+3d maze		13c8842e-321e-40bd-a327-0533daad919a.png	da955b79-d022-44b0-87e2-c7ee6b60ca11.png	Ricardo Fernandes Lopes
+3d monster maze			6814d93b-1f26-4bfb-bf59-74ecb7271f6d.png	Cronosoft
+3dmm			6814d93b-1f26-4bfb-bf59-74ecb7271f6d.png	Cronosoft
+ace avoider		ab820024-6484-45dc-9d17-312622747290.png	687e6538-d676-4584-8910-c5632570adc9.png	John Sinyard
+ace case		1566036c-ebe6-4f6c-abea-0cf37ca8c2ac.png		
+ace invaders		8c2290c4-b968-4e56-99fe-5c73ce7e326e.png	6f3ce52c-69ca-4540-bf29-6454c2581eb9.png	Hi-Tech Microsoft
+ace invasion		2de4cbfe-ac2e-476c-b734-8ad15bbcbd1f.png	044873a6-17eb-4241-9852-bccacf99d81e.png	Titan Programs
+ace mines		6a903ad7-596e-4f0e-aa9f-647af5dbfe43.png	0c7dac98-b558-4ba1-8433-28ef822005ea.png	Ricardo Fernandes Lopes
+ace star		3501971d-97df-480d-8769-5ca0d58879d5.png	6921c7bd-dfe9-4f74-baa6-f5eed2d97a46.png	Jupiter Ace Archive Team
+ace vocab select		42335a5e-3939-4719-8eda-cd582f449be1.png		
+acevaders		r2_e0c1aab9-f37b-497b-8602-873fd0f2779e.png	91c2d166-2012-4f28-b38e-b7ef76916457.jpg	Micro Marketing
+adventure a planet of death		8a682e72-ba53-4102-b3e5-87fa3bc884a7.png	b0820e3c-b59c-4d72-8bdc-e584d9918331.png	Jupiter Ace Archive Team
+alien defender		383db642-9df6-4fe7-b129-d54416209052.png	e0ba99cd-651d-459f-b701-51965e341aa9.png	Boldfield Computing
+alien swarm		68e8e4b8-15d5-4f57-8eee-6319b70bfe30.png		
+amazing maze		c8028309-2ec8-492e-987b-70e1986a41d8.png	48d5ae4e-c280-44c8-849f-7456d9885dfa.png	Boldfield Computing
+astrian descent		923ef177-955e-451b-bd2c-bb7fbaad1614.png	8e95f31d-c9a1-435a-b258-e2fb7a7c0d7c.png	
+atic raid		bceffe52-2dc8-4cbc-b543-982436750dd7.png	1cf51ee2-2a90-4373-b81e-8ec04b2f504c.png	Boldfield Limited Computing
+black island adventure		a0a0244f-a501-4c81-ae19-e5a23a782b28.png	e74638ed-adec-4284-ba46-b7af1ca2aa46.png	Boldfield Computing
+bomber		5b58dea6-8107-4a81-bf0f-eee93e8e05da.png	3b3e736d-2b97-4b67-b1fb-31b1de854344.png	Paul Robson
+breakout		73121077-ba18-4ccd-8a7a-48a9b3d7d872.png	adeb3411-6868-4d9a-b7b5-44d2d9a776ab.png	Hamsoft
+callisto		e6731d19-7d95-49bc-978e-8c409405a714.png	2cb126c7-da0b-4c98-81fe-04d38de08246.png	ACS Software
+cavern attack		27bb070c-2cd3-4933-9b6b-7bad1c749c5b.png	441e98c6-b89f-4847-8c30-f61356da1fb6.png	Hi-Tech Microsoft
+centipede		48e0730f-986c-4fba-866c-d4faf96e5ab1.png	9d335d20-c8c2-4973-903b-eab5e1353a06.png	Boldfield Computing
+champs de mines casse briques		b496b5b3-ae2e-4270-86c6-cad01f3553e5.png	ac69fd7e-4ea1-43b0-9568-d7cdfc94cc2c.png|f7ad32b1-4e5c-4274-afe8-1833c59d2dc0.png	Ere Informatique
+chase		283132d8-f933-4841-b4fe-b33df46ef799.png	098162c6-7f1d-4b6f-8946-2535efcb03e8.png	
+chess		83c53f6e-7f6a-4a4b-9c7b-6c79198f0a9b.png	44ad354e-fb1b-4da1-8815-2d4383a6bb44.png	Boldfield Computing
+cygnus		e03c57ca-2b73-4bf9-92d6-d78abec5006d.png	90a775a6-6586-46ad-9031-ab7e6d68383d.png|d27ba059-f0a6-48d3-a38d-6b654b013dea.png	Boldfield Limited Computing
+dessin cargen		23789d29-241f-4777-86f7-98c6f2f94c2d.png	77f9d280-f4fe-46e1-af88-67ddda3e2a2c.png	Ere Informatique
+divn		d50c18db-1149-4336-bb0d-bfb45b13c982.png	50c505c2-7154-4af0-8815-c674684521f7.png	Ricardo Fernandes Lopes
+dodge		117f72d1-d90d-4a4f-98fd-02e963387e93.png	779bd3e7-7df3-46b0-ba5e-2a6254a4c554.png	Brian Bates
+dot man		a43ca6ec-1ae4-4445-8831-aafcc5c0a429.png	07f8a907-5f47-4ace-bcdf-43e472e3b4cf.png	Micro Marketing
+dotman		a43ca6ec-1ae4-4445-8831-aafcc5c0a429.png	07f8a907-5f47-4ace-bcdf-43e472e3b4cf.png	Micro Marketing
+duckshoot		0969afe2-87fb-4b95-860e-f0315afe1b48.png	2e61fae8-0663-4abf-a193-d42d2e25a131.png	Micro Marketing
+elusive recluse acesnake			e2309ada-a08f-42cc-afba-b6c22150185b.png|c9974d44-6f1a-4afb-ad38-ac1df2a5ed4e.jpg	Stusoft
+factorials		58b840d8-0efd-4dec-af8f-c266c1f04cf2.png	f7366eba-0f48-42a0-aab9-eb8365f32159.png	Ricardo F Lopes
+firebird		59525426-8679-4ff0-9875-675f5f6dd1a6.png	686151aa-63e2-40b7-9622-2020f6c409f2.png	Voyager Software
+fish flutterer		8a856955-2433-455d-82a0-9c7965644b1a.png	469b8100-64b1-462d-ad83-21cda5239640.png|8135c408-28bb-4d47-9965-032a570836ba.png	Jupiter Cantab
+five compact games		4cc4e4cc-f0e5-4e36-a6bf-ef423bd12c89.png	a6b3abf3-daac-4b1b-bdd6-fedcd48f6141.png	REMsoft
+frogger		0f0756af-a55a-44fd-b103-42ab3c4ea587.png	0e7c95f0-44de-4c60-90f4-40c78f3f1fce.png	Boldfield Computing
+fungle monster		126a10fb-b1f0-4b28-a15b-1bf47f59dd5e.png	6e57b5e3-f2f6-47ce-a4b2-143eb93389db.png	Voyager Software
+games tape one		93ca1bb2-cbfe-4aae-84b1-c52a02afe6f9.png	b71d518d-8c38-4f23-9140-0d0b81f72fb8.png	Voyager Software
+games tape three		30aaaaff-6e27-47f4-9d18-17538bad318b.png	544c7517-5b6f-43e2-a7dd-5c666b9cdc43.png|5f28acf1-6f32-4c7f-bdf0-67be4a13ec2e.png	Voyager Software
+games tape two		9b844577-ab11-4822-86e9-85da5042015b.png		Voyager Software
+gobbledegook		af76f417-9918-4f74-814c-2f90590ae383.png	a7a8c6a2-9cb3-4c38-8512-573129f397c7.png	Jupiter Cantab
+grandprix		90cea6d5-edfd-4189-bae0-c628f7e0e2af.png	79a8b2cd-d7c9-470f-a33a-61741f0d638f.png	
+graphic exercises		6e3399d3-f662-4c3c-b001-ba4a13da873d.png	cfc8f0fd-1b0b-43d5-b43c-affbe00254f9.png	
+greedy gobbler blowing up the world		7ff20b4c-53e5-4133-a0dc-4cfb941acfed.png		Jupiter Cantab
+green cross frog		a04cc6e9-8e0c-4a96-8ede-f9494ade6aed.png	69c5f41b-a687-479d-94f7-a2149f51d7e8.png|ed2c2876-8c0f-4272-a52f-ae255d7471a0.png	Hi-Tech Microsoft
+guessing game		3f00fdfb-7eed-489a-a20a-fd1f737f517f.png		
+invaders		632fd9c4-35e3-4840-9df3-144c7941ec6e.png	60c76695-b98a-47cf-9492-d7e2310df3b4.png	John Kennedy
+jumpman		4d14dbdb-e86f-40cb-88dc-e0323f1f7b33.png	810f0393-14de-4a0c-9345-e85948cde406.png|ce045d3e-2218-46f8-b80d-ae5b0f5d4ab5.png	Callisto Software
+krazy kong		0b715063-d840-4961-ac2b-ccdb07d1cb94.png	0608c3fb-77b0-470f-ab67-378e12077623.png	
+life		da34a4b3-907e-4f16-a8e4-90d817563545.png	64cec1dd-cac6-4a84-bddd-690006fec8f7.png	
+life v2		41b7fab5-f926-4139-8dc4-84d53ed439e9.png	b6600fd9-1633-41f0-aece-ece66fbb6d3e.png	
+life v3		c3a8e1d4-2421-43c8-a6c4-e02865d2300d.png	cdc85fcb-b28a-44cd-961a-d67ebc7cf0cf.png	Dutra de Lacerda
+light racer		f9c118d1-db1b-4d41-80e5-867a616407ad.png	43fcc820-5e0c-41e6-a564-df4f155fcbc5.png	Brian Bates
+loader		27a00d99-a879-456e-b5e8-7e0cbcc40b1e.png		
+lunar lander		78e1f498-12fc-4234-8c48-7980e1c11f1f.png	d7770c18-1320-4928-9cb9-6ce168e3390d.png	
+memory stars		7f110bb2-5710-4cfc-b601-8b11b920d9e8.png	69bb411d-b491-4f86-8800-4aefadeff69e.png	Hi-Tech Microsoft
+meteor		33914a32-b770-4882-9466-7717e0d7a94f.png	r2_76a484a3-057e-4718-828c-b6fe818292d5.png	PCW (Popular Computing Weekly)
+meteor racer		4f1b37f7-37ea-4952-9d83-d24c18653782.png	892458a7-a1ee-4512-9f02-0e77597c2555.png|5dd5e4a6-c3b4-4d01-842b-ef35cf7c6bd4.png|ea50010d-49ad-457d-b847-a23a1949fc86.png	Forth Dimension
+meteors		81593761-dd45-4afa-9b30-02dd64d1c969.png	45cf555a-9e90-459d-8706-26f8f9301c13.png	Plasma Software
+micro maze		2597c92d-10db-4f2c-898c-28dde10456b9.png	a251c52d-a9fb-4247-9be5-0e9065639c74.png	Hi-Tech Microsoft
+minefield		8fe7ee58-fc28-47fd-970b-b9ae340eef9d.png	08d5d81d-f892-4fa9-8ef4-47c62f630fa7.png	
+missile man space fighter pilot		b27875f8-9820-4c86-8c28-f48eb40f3e55.png	47cda7b5-312a-4de6-883b-d550a5e484bb.png|8344ba40-dbcb-4f7d-bf05-0595d9aa86da.png	Micromega
+moo hangman		b8b9ea58-a7ca-4e26-bd8a-b5dfeec4ba83.png	11b7a2c1-ec29-4d7a-929f-25969a66c31c.png|83d47502-56fd-4d44-ac1a-0e79f3367c67.png	Jupiter Cantab
+moon buggy		c8078e85-e527-4986-a831-4e416e5b8067.png	e86f58f4-38ce-4931-bb20-71f8903f1073.png	Plasma Software
+morse code tutor		0086a516-eeb2-430e-ad1a-c1232dee74e4.png	55513239-24fb-4acf-aeea-e5c24fee5d97.png	
+music		94f04cd3-41fa-4559-8da7-4977bae07627.png		
+othello		b4dbefe8-1a14-4876-830b-89dfd518751d.png	8ddd8c74-f938-4e75-808f-0f7389b150f3.png|90e7b6dc-cbbf-4815-9920-ff2b88a33d4c.png|fc29f8b5-0d44-4383-8061-131d5e2a4d48.png	Jupiter Cantab
+overtaker brands hatch		r2_528d89c2-a64a-45e2-ac75-7fb7e117be50.png	0dd1e18e-e144-4a9f-a2bb-9a31de8c720a.png|ce2f9ae1-6e51-44be-a12f-ebc730b5074b.png	Micromega
+owler		b89cd934-929a-4c0f-b8ac-a9926784a084.png	6a8c2e3c-ef01-4a33-b485-90cc582ac8f9.png	Callisto Software
+planet of death		8a682e72-ba53-4102-b3e5-87fa3bc884a7.png	b0820e3c-b59c-4d72-8bdc-e584d9918331.png	Jupiter Ace Archive Team
+puzzle and bombs		a59c3627-cb0f-4faa-8f29-740d5e88522c.png	40b275ac-673f-48f0-8c29-d16c917aeec3.png|e7233e72-ec41-4fb5-81db-c2cf7d1f64e0.png	Boldfield Computing
+puzzle bombs		a59c3627-cb0f-4faa-8f29-740d5e88522c.png	40b275ac-673f-48f0-8c29-d16c917aeec3.png|e7233e72-ec41-4fb5-81db-c2cf7d1f64e0.png	Boldfield Computing
+quick draw		72806c06-0fc9-4cf7-838c-e87f76a700ae.png	b5ed7300-bfdc-43e5-8561-bca913c88b32.png	Brian Bates
+quick draw practice		b74257a7-8c68-4193-8d42-04984e702e8f.png	0988cccd-c712-49fc-aed7-0dd9597bf4c0.png	Brian Bates
+robo hench		c891f155-d727-4bc3-9dc7-eab7a903346a.png	023962b7-469d-43fc-a906-981b59fa640b.png	Plasma Software
+robohunt		a0df9d8f-ac65-4723-a20c-e016b08a815b.png	b093684a-f252-4b82-9d93-9510d0504519.png	Plasma Software
+sallors hornpipe		520fa2ed-2bb9-449e-a26f-f1672d57e76d.png		
+sam and the time bombs		d1c06faf-a3ce-43be-b519-c22e0773443b.png	a449a759-a718-41ac-8b48-8207bdab06df.png	Plasma Software
+scrambler		aeaab7c0-2691-4000-a942-e8c653eb5b0d.png	4c9a18c5-5908-4f8a-899b-0c7b54294b12.png	
+security		9ce43621-a557-4035-aa0c-41b34f6e1a61.png		
+snake superbat		da7038a5-eaef-40f3-9afe-4cda80125dcd.png	0d4ccbce-5af7-4e1f-84a5-8954ffd6ec52.png|709049ea-3edf-4795-bc8b-c3de0f131b33.png	Waylandsoft
+sokoace		3387ef91-ffd2-4851-963a-8598c1acf966.png	450ddf7d-e05e-4aa8-86e9-96e5dcc645ee.png	Ricardo Fernandes Lopes
+sokoace map editor		e35aa5f1-2a5c-4469-afe5-abc7502d4061.png	550ad3b5-f09f-4952-997d-a4cb02691303.png	Ricardo Fernandes Lopes
+space battle		c8e22d6f-0d1a-49b2-9adf-8d0fc4e8bb71.png	e7476243-7292-4d18-aa28-d941c7c2d1d6.png	Hi-Tech Microsoft
+star trek		ea138d2f-955b-4948-aad8-28f3f128780a.png	18f57f1a-12e3-4773-86b1-5ad47731b9d7.png	Plasma Software
+sudoku		9534e5aa-9a16-4eaa-bc5d-98607ac973ce.png	7f3c76a4-9dce-4825-8a33-ad08deadfdfc.png	Ricardo Fernandes Lopes
+swamp monsters			3857cc40-fb53-4c74-89b8-36d0ccc16e2f.png|7536743d-07a0-40e4-95dd-fe4b29119366.png|9a1b6e9c-56a0-46e0-836b-573c47bf8af1.png	Micro Marketing
+tank battle		109e88ca-a3c0-4d77-9a34-b6ec88255303.png	6fc253f8-05df-44ea-86b0-776f3455aa98.png	Plasma Software
+tetris		47558439-53d3-436a-8a4d-ffc1ddb13946.png	62329f8c-3cf6-45a6-b1f4-e07285646ebe.png	Ricardo Fernandes Lopes
+titan defender dual duel		8f35836a-82ce-4f0d-8f24-a968ade96944.png	230684f1-7e79-415c-a501-0c970964eae2.png|6368e109-ff6c-4e37-8408-3f27cbcdc916.png	
+towers of hanoi		ee3884e6-c13a-45db-a20d-63df745eb3d0.png	a562608b-8101-46af-9e1e-74d2d3720b59.png|e76bf7a9-9a02-4006-920b-bb06bf72345e.png	
+triple pack		8c448e51-db4e-41e1-bdcc-5bf5bc7d7269.png	0eed6e87-7e12-4f35-8011-761f3e40bbc8.png|9d1ddbb6-7c60-4066-bdc2-8158f7aab395.png|ef14b7d9-31c8-4153-81ec-c3b2b328a7bf.png	Boldfield Computing
+turbo		30999bf5-6c9c-4242-8900-7eb51a0a32d1.png	d879dd3f-4843-4b55-b535-b14f38b19873.png	Plasma Software
+tut tut	r2_ea11a1a9-ccef-4f07-9ab8-aac4afd8dded.jpg			Cronosoft
+valkyr life		0ac57835-7b97-4aca-b1fb-96581569a15a.png	42a8353d-12ac-4dd5-ba4e-5e0c9c350d8a.png	Stusoft
+words		37acf04f-1a8a-49f1-8eb7-4a74d40ab05f.png		
+wrd		1f527969-0920-4d18-9f46-b097b4ed902b.png	16d56e2c-524f-46b2-b6d1-bc4953b31453.png	Ricardo Fernandes Lopes
+zapem		8216b391-62eb-4d1d-8430-cee318852681.png		
+zombies and potholes		88bbe2e8-6b36-4ff3-b643-9c68a512d203.png	b83bffd6-de01-4ed3-b753-14dcb16ad91b.png	Jupiter Cantab

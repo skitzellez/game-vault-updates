@@ -1,8 +1,15 @@
+2048		b7d3744e-f775-4ee2-bcbf-6aa509d7de73.png		
+formula 1		bb1b1df5-8384-4e28-a38e-051da3f1586a.png		
+game of life		f8fa0c09-eefe-4dd1-97a1-2dcf32e5bee6.png		
 it s corn			91cdddf0-7c20-4b36-8790-1dac1fd12065.png	
+maze		88aef04b-25d9-494a-8468-6ccb0e5c07c5.png		
 miku 15			918f3a4f-3cb5-41c5-b0de-7b8b8917154d.png	
+minesweeper		09151a67-b5c2-4a71-982d-0da53a037f67.png		
 minigolf			109b026f-3bc7-4a69-9ec2-508ec778a2cf.png	
-pong			b68e5f5d-bb43-4cc4-b975-1df161078e24.png	
-sokoban			8a3227ca-3371-472f-b4bd-5bf5bc1fb394.png	
+pong		df85196b-86f7-4dd2-8dc4-4b9850269716.png	b68e5f5d-bb43-4cc4-b975-1df161078e24.png	
+snake		8a397589-153a-45df-a50b-0b36d748df30.png		
+sokoban		r2_677b797c-d21c-497d-9b12-8f607d5f7f9a.png	8a3227ca-3371-472f-b4bd-5bf5bc1fb394.png	
 totally not sumo			9ee6ff99-e540-4fc1-bf9b-ad973baad3e9.png	
+train		634a2151-f598-4cfe-99cd-0eb08268d19e.png		
 wloku			4faf2452-3fe5-44b3-b12d-2b074435d756.png	
 zoop zoop bee adventures 7			2c422074-185d-41dc-8196-361ca26702d9.png	

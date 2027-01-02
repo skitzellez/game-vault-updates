@@ -4,6 +4,7 @@ animal basket		d2892908-e7ee-404e-96fb-9f83b6d8f05d.png	5f8a3bb7-4f32-4011-acde-
 block pong pong		0881e470-bd9a-499e-a37c-fc40ab5b1814.png	1ac693ab-bc95-4bfa-8c0b-60113c6a6996.png	Sammy
 blokpong		0881e470-bd9a-499e-a37c-fc40ab5b1814.png	1ac693ab-bc95-4bfa-8c0b-60113c6a6996.png	Sammy
 chase 1929		66f4d652-1e64-42db-a5c1-a8d463b28b7b.png		
+club kart european session		4208c84b-1b37-4485-9bde-a7dd7681f6b2.jpg		
 demolish fist	r2_41ca31cb-ae68-437e-95af-785ad479e9e1.jpg	r2_31e5c963-3b5a-43c6-b348-5f5a37be6c03.png	31cbe0d2-4daf-4457-abc2-9ddd8a141818.jpg|348cd5dc-3475-43fa-8cec-1206253f7bfb.png	Sega
 dirty pigskin football	7762a731-6de9-4f58-b403-d719be7e6937.jpg	31115546-b439-4186-a963-c54a3db81bd0.png	08786b50-4bc7-4ec8-9f11-942267c672cf.png|b9320441-8f83-4e77-9d05-25ddc54db140.jpg	Sammy
 dolphin blue	r2_010482b4-2548-4ff5-b32d-83dbeb2797d4.jpg	9f445962-2016-49a5-bf85-1525a15aaad2.png	2d330280-c957-4b67-b576-df1ca5324259.jpg|66bc9701-7f15-48e8-8521-cbf8b0f3f84b.jpg|be70ba1f-0fbf-44af-8531-28b2d618a020.jpg	Sammy
@@ -45,4 +46,5 @@ sega bass fishing challenge version a	30db727a-d035-492a-98bb-215177c96d15.jpg	0
 sega clay challenge	6faa33bc-840a-4fdd-bfde-6490d7517c5f.jpg	210dded2-7a9f-409e-b9c0-f586057cb4ed.png		Sega
 sports shooting usa		8fe75867-3b31-4fea-b77c-b0009ee67f9d.png	r2_bcc2d052-e008-4234-aa1f-79d11cf66070.jpg	Sammy
 sushi bar		6eded98a-795c-4a39-a1c2-d4d7d0bf382a.png	444dbec3-6afa-4d55-89b9-921c635c13ba.png|b693ab64-7bd0-4091-af27-b5504123e14e.png	Sammy
+sushibar		6eded98a-795c-4a39-a1c2-d4d7d0bf382a.png	444dbec3-6afa-4d55-89b9-921c635c13ba.png|b693ab64-7bd0-4091-af27-b5504123e14e.png	Sammy
 waiwai drive		ef312927-15cd-4eea-ba0b-3b811fae67a0.png	b944b927-634e-4b8c-af35-23151d5af4b8.png	Sammy

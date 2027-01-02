@@ -1,0 +1,64 @@
+action bowling			915a578e-e404-44b7-8cab-a0be0f82a91a.png	J.T. Staley
+adventureland		afbdf733-226b-4f4e-a4a7-968702c664f0.png	1c38fb2e-314f-45da-a7f2-03ca64f16346.png|96566dfe-b576-4c62-9750-6e2d1f1f3619.png	Creative Computing Software
+air traffic controller		4761df9e-221e-41bd-b08a-7d1ce32b5b82.png	87271c20-58ba-4587-8703-36c16cb66731.png	Creative Computing Software
+airmail pilot			eca62f9b-5311-4088-97d2-814f3973b3f8.png	Exidy
+amazing maze		5eea1d88-aa7a-4009-8a89-2405f752abae.png	761aad7e-3996-4c10-b010-a7bfae1d9fea.png	Exidy
+armored patrol			38872462-8d2f-4b0b-89b4-96e7d8f287f3.png	Adventure International
+arrows and alleys			51d54e5b-4a64-4921-9cc9-276855ca239e.png|82ef453f-6bdc-46d7-bb3d-457c9d8c1a5b.png|d00a6260-8060-452c-b172-5cafa5b7c2c6.png	Quality Software
+astro attacker			23fb6f92-9bc7-4bd5-9aae-d22becf9974f.png|3c39eddc-41de-4c4c-8669-a2852a169219.png|4cb02a96-17ea-449e-9611-b173d73f0623.png	Global Software Network
+blackjack		ae08678a-235b-46c7-a186-fc2af125e60d.png	ec74cf54-8335-4cf9-8408-786a2db0d725.png|8def58e9-0fec-4ee0-9672-271923a5c6c8.png|b98f2b89-82d2-4b9c-8ca9-29ea31656b17.png	Dick Smith Electronics
+breakout			d6f9ab86-5da2-45f3-850a-27b31dad98a5.png	Exidy
+checkers			c0d1fc5d-1c82-487d-9247-fd2a99c58937.png	Creative Computing
+chess			8375b617-0994-49b4-a1ad-1e7acf1c47ba.png	Exidy
+chomp			5b0e68d8-2a17-4808-ab98-a3227d641784.png|abde8239-9181-405c-8aaa-c8e73d513c18.png	Global Software Network
+cosmic fighter		805a3db6-1816-4eb8-a02e-1ec7c10d79f5.png	84f42a9a-e8f0-4c9e-b69c-c71bc11a59fd.png	Big Five Software
+count		6b9dba6c-19d1-4d15-a0c5-331f07501b08.png	d47375cd-486e-41dc-921a-224ae0ce5619.png	Sensational Software
+cybernetic pool			16d2bf6c-35f8-44e5-954f-fc59669bbe85.png	Exidy
+defender			1bd0333b-a5fb-4b6b-b195-77ded2d71902.png|1fac3bb9-365e-4437-9dc1-eb94c3339ddb.png|29f9f5fd-696b-4d69-920f-9a89a3e8c08c.png	System Software
+defense command		63e6f0ac-5157-4524-815d-a469deaea40b.png	c9855cdb-10d1-4757-b802-9eba25bb42c8.png	Big Five Software
+fast gammon		28bc589a-c9d5-4db2-be1f-6c5dd1b4fec7.png	0066a3ea-07b6-479a-b58f-58798ef5282a.png	Quality Software
+galaxians			1fb0b80d-3640-4c4b-8cd4-f714a2123441.png|39209dfb-cbb3-4b50-92f9-05680c8e3376.png|6307efcc-ee4d-407b-be51-e5061a5a8bc0.png	System Software
+galaxy invasion		1da4f1b6-094f-4757-8770-f8949fd646cf.png	81d3959c-74fb-4749-9391-1ff43ede29b3.png	Big Five Software
+ghost town		r2_e654e079-70f5-4c17-b583-59b329b26c0f.png	c3a364c6-e8ba-4b41-be3e-00a4375d2311.png	Adventure International
+grotnik wars			1cf8aadf-b91a-4e9a-b10c-089986647203.png|34e1daff-5434-426c-837e-8243f4a89602.png|44286de6-138a-48fb-a2f0-713714a7b004.png	System Software
+head on collision			7a83a027-f202-43be-8784-00ef4dc887bc.png|b0d746e3-3594-4287-acf8-98245dea2ce6.png|e28e83a0-5ef6-4685-b699-caab5d510951.png	Quality Software
+home run			fc970b85-9916-4a9e-9045-9b0395bd7c68.png	J.T. Staley
+hunt the wumpus			92b2df42-481a-4aba-b371-dc38802a028e.png	Duncan Craven
+interceptor			1a8f3313-ae56-4a6c-9a87-e51ba9634daa.png|8a813774-b66c-49fd-81c0-9637cbb01a78.png|93c399ca-7953-4a00-9b44-4a95a380b6a2.png	System Software
+kadath			1b9f889d-ec1e-4e62-8b6a-73d4853b2957.png|71e67115-b144-4405-8337-29fb3d35a9d3.png|df6bf12c-4856-4d9b-934f-7962f6b7e50b.png	Self-Published
+killer gorilla		fcc6e8a0-3f5e-448a-9546-96b2f53da9e6.png	bc206858-0f5a-483e-8b46-739b9b6043e3.png	Displayed Video
+kilopede			0b7aece6-1354-4511-ab70-211098efb401.png|2c5e3c16-8992-45bd-bf02-d4348d638d84.png|5b394762-0ecc-4552-be22-8d423a10d3dc.png	System Software
+lander arcade			9938629a-f322-4af8-990a-d398c4e93585.png	System Software
+lazer fire			838ff968-3c4b-4fcd-b5d1-81e8b08f2597.png	University Software
+lem			8606bdf9-14fb-4400-86e1-b0d30f3a270c.png	Dick Smith Electronics
+magic maze			79ec735f-1783-43a8-b813-8d1265228146.png|b8ba47af-8960-409b-a28d-07359f6aa305.png|ddfb3d93-616e-434f-9d30-40fb55f65a86.png	Quality Software
+martian invaders			53a5e56d-1628-4111-a53b-2c72840ff3f5.png|5ca717d0-5d8e-405a-bf69-38c18ae67c4b.png|d30c8a28-839b-45bb-a077-49d0d23a8322.png	Quality Software
+meteor mission 2		b402288a-c763-4928-a015-46b4dd5cc861.png	60b70e36-751f-49eb-9662-84fb0c676c4b.png|a11de439-0e80-4959-ac5a-42e34f467a2b.png	Big Five Software
+military encounter			0bb45f8f-4e06-429b-8c00-84c40023194e.png|5bae30c6-7895-4351-9746-6689193bbd8c.png|97410525-1cd5-4e11-a49d-2d1144be16f5.png	Global Software Network
+mission impossible		256c2d98-a5de-41a8-ac45-6e8f6aba6b23.png	a87d2a3c-5bd3-4e1e-b5c4-f7a38af0bc86.png	Adventure International
+munch			2b34da35-ad2f-42a2-a2e9-cfc649e9ec05.png|5c7efa40-b448-4892-8577-8216f7bfd0e3.png|a9cc33a8-fa43-4ad7-b69e-82dbbb42ce56.png	System Software
+mystery fun house		r2_4050284f-6339-4b63-96c8-680ba78c996e.png	2fe21b96-f074-46d0-9cf6-c8c4fa5a77a8.png	Adventure International
+nike ii			36879ad4-7ec3-4548-a7ec-2c6fac3d2e28.png|5391766e-9949-4e7c-b604-d2859d5641c6.png|63929f87-cc7a-4526-839d-d06f4383a7a6.png	Quality Software
+orb of halucidon			944d2c86-006b-41c8-8521-053dd7bf0c07.png	Dick Smith Electronics
+pie lob			1abc3864-11dc-4523-b25b-12b2f1509300.png	Creative Computing
+piranha			9cf888ee-9eeb-48e3-8166-9a4115a62e00.png	
+pirate adventure		2d9b45fe-4516-4313-b7d0-d23eec5db631.png	28bd2271-e3e7-4fc9-952b-cc13d5f1be78.png	Sensational Software
+pyramid of doom		fbfef4e6-3fe7-4b76-9705-d575991a1592.png	1dbea806-b1b8-4997-ac58-be7ef000bb38.png	Adventure International
+qubic			9ac0cf7f-ccd2-459e-b2cb-450c22a73d6d.png	Exidy
+racetrack			1800b643-81f9-4acb-b59a-f87375d6bf0b.png	Quality Software
+reversi			b549d754-841f-4112-8e85-0fafa4910335.png	Exidy
+robot attack		8853013d-4a93-456d-abaa-1d491a1fe0e5.png	815cf1a4-ebfe-41be-bc7c-fcfa842b3583.png	Big Five Software
+salvo			47d63500-4a7a-4a49-823d-435ecf55af2e.png	Staley's Sorcerer Software
+snake			e9a2bf3f-62ad-4deb-a36a-4c05f8ef74c9.png	Exidy
+sorcerer invaders			3f9c350b-f59b-49f8-9542-a70a7f8c0865.png	Exidy
+starbase hyperion		r2_e871e9f4-8aa0-427e-8070-b133b60ec8e7.png		Quality Software
+strange odyssey		10a25874-d493-42f5-aeb6-deee331eb06c.png	2253af90-5e60-4411-9da2-258a41187f7c.png	Adventure International
+sub			b3c40224-04be-4de0-89c3-5fe8ed76ea41.png	Staley's Sorcerer Software
+submarine hunt			ece7d95a-7c93-4d21-a6c9-93aa9829c851.png	Exidy
+super asteroids			fe5a2922-c1a2-4f85-b75e-ff89d0f1a01b.png	System Software
+super star trek			95a2503e-bd9b-4157-9b0f-548644cc668b.png	Sorcerer's User Group
+tank trap		r2_649e32f1-981e-43d1-8949-d979f0960f44.png	51ebf5af-bc0c-42c2-b7b6-93b2429574c1.png|f6154792-281a-4367-98e2-6183830f0343.png	Quality Software
+tank trap iv		r2_649e32f1-981e-43d1-8949-d979f0960f44.png	51ebf5af-bc0c-42c2-b7b6-93b2429574c1.png|f6154792-281a-4367-98e2-6183830f0343.png	Quality Software
+touchdown			93c5e187-d864-4baa-a012-67961009b280.png	Staley's Sorcerer Software
+voodoo castle		766ff606-a0cb-4c08-9144-4a984f51bc23.png	3b4d28b5-64c4-436b-b08e-aad29c4a9a89.png	Creative Computing Software
+yahtzee			5076a7ef-eecc-443c-a821-318bd76e2449.png|8b36c3ef-4d15-496a-9087-d779fef6045e.png	Dick Smith Electronics

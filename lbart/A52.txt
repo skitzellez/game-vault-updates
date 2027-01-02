@@ -3,8 +3,9 @@ activision decathlon	r2_6f5be198-4537-4b2c-a425-d8ab1e43318a.jpg	e681593f-2af1-4
 adventure ii		b39cf349-b36e-4b04-9b31-a0ad941547d5.png	025ed322-12e6-48b4-b82a-e6b2b77da172.png|cf0e5a5b-c91b-4c36-8864-9c4a1e34bf13.png|e0c75df0-fc3d-4a50-aeb7-35c5b9b8b9a0.png	AtariAge
 ae		23d5a787-3673-419e-9f7d-a3e2bad38c07.png	8ea15f2a-bea0-49a2-ba0f-d598259b965a.png	
 analog collection		f2f998d6-1029-4d2f-8702-44fbd7095df7.png		Stargunner Ken
+archon		13ab06ba-edef-40e9-a809-85a936aebffc.png		
 archon the light and the dark		3050b9b2-dcc9-4f4a-8e58-d717a39c04f0.png		
-ascend	r2_7bdbe710-edee-421a-afae-0c91939237ce.png		2655bdf1-3e84-4151-9550-01154cbf8071.png|67462aeb-e43d-467d-ac87-c8a1fa13473e.png	Inufuto
+ascend	r2_7bdbe710-edee-421a-afae-0c91939237ce.png	r2_366d56e7-edc8-4abf-89f7-5c45fbbf0fdb.png	2655bdf1-3e84-4151-9550-01154cbf8071.png|67462aeb-e43d-467d-ac87-c8a1fa13473e.png	Inufuto
 asteroids	fc3d6816-d62d-42c5-b053-854b9f1e0a95.jpg	eac5c59a-329e-47bb-952b-03190407ed85.png	c7e62259-0c61-4e2a-8f58-1c1186856e02.png	
 astro chase		4cbb5a80-9df8-4c3e-a511-142b03f9f74e.png	4adb3cd6-8cbf-46c2-b24b-5efb01bca562.png	Parker Brothers
 astro grover		608a134f-e298-456f-8995-c2450810a6b9.png	22417000-87e9-4876-bfe9-59855cd97510.jpg	Atari
@@ -15,8 +16,10 @@ b c s quest for tires	cede9d18-dbf1-4c32-81c6-3747cb23b1da.png	ff634e36-072c-440
 ballblazer		b8ef26f2-270c-4536-ba7c-dc6e82f3d011.png	2ad731c5-e2f5-4be3-a4a8-53cf2fbeb5fb.png	Atari
 barroom baseball	35e76aa6-af04-4701-9192-f85b7de761be.jpg	r2_7590ad57-ccca-4359-9b93-76f24d0cb2f3.png	39f83053-bf4e-4205-b34f-07bfc6b9ce60.png	Atari
 battlezone	56940536-a695-4b77-99aa-2f082676e5a3.jpg	80981b20-90eb-43e6-9a78-81644fbeca66.png	64514e8f-4858-42b1-b3ae-e7d019200517.jpg	
+bc s quest for tires	cede9d18-dbf1-4c32-81c6-3747cb23b1da.png	ff634e36-072c-4404-ae27-86b6a4ba50e9.png		Sierra On-Line
 beamrider	r2_3c7f4ee9-4e37-4d4e-9bae-78b918e8d687.jpg	561e676c-674f-498a-9e16-54d93184f644.png	9e138cff-c4d2-465b-ae5d-529b0e4bbea8.png	Activision
 beef drop		34f53d72-af4b-4a2d-8c04-401b151c0494.png		AtariAge
+beefdrop		34f53d72-af4b-4a2d-8c04-401b151c0494.png		AtariAge
 behind jaggi lines	bbe9d31b-99fe-4cd1-8fee-915a57090e4e.jpg	667096c2-8672-4365-9c15-e3c7c3d1f8f9.png	8c7e4d77-9560-4683-9626-389221d76808.png	Atari
 berzerk	9c91e4ff-83f9-431e-aa70-30a37cddc55d.png	53c4831a-739a-4355-9beb-dbc5e089da0b.png	50f918c0-685f-4f27-9f7c-ced1d8cc5884.png	Atari
 black belt		93c11869-dce8-4eae-9e3c-093f4c7a2077.png	1e27f2e3-dfa0-43e2-a809-fd5aac27e832.jpg|27dff4ff-ef56-47bc-82e4-5c41036af0d2.jpg|3cd406a5-39fc-44ac-827f-3d519ecdb956.jpg	
@@ -33,6 +36,7 @@ captain beeble		35b307c7-c792-4218-8a60-c388fb1ed11f.png	d788ae91-572a-43bd-a456
 carol shaw s river raid	a20b4334-49a8-4609-84d3-d3cfb2f88927.jpg	018002f7-6613-499c-af89-e7d4f9405a60.png	804f2ae7-48aa-48fb-835e-ffba9e54216e.png	Activision
 castle blast		4929f9c2-aab5-460e-aa1e-a9924a5ebde0.png	41f0f3fe-311f-4a33-8cbc-69f9f4b9dcce.jpg|868c2599-edf5-4fbf-92f8-7b52747ca5b0.jpg|9e424a80-b9ed-40d2-ba92-3555727efb56.jpg	Ronen Habot
 castle crisis		a1419192-75bf-462a-99a3-2a1f50dc2fd4.png	400802d7-0a1a-449c-9b7c-bf1018a6108c.png	AtariAge
+caverns of mars		e4d7d5ce-b049-4980-b9f9-f591dcdcf385.png		Atari
 centipede	fcdbfe08-a084-4e3e-9261-945a10fefd38.jpg	0e06bee2-f585-4369-a0d7-e961229cad0f.png	d9f61f92-174c-4bfc-a989-84e09d42dff8.png	Atari
 chicken		bda29b18-1212-41e5-ae69-e6a90d2d7094.png		
 choplifter	6c14af35-866f-4b80-9712-5399279b3be5.png	ebe9f95e-3f3f-42d5-8c9a-8d9fba04e3ee.png	bab38628-f190-415b-8e36-f00c5cb7cdd4.png	Atari
@@ -48,6 +52,7 @@ defender	916d4007-f4b7-4ee9-8721-32bbe854e626.png	8c3100b4-f898-45da-a5d5-3cb5e9
 demon attack	d54e766d-c1bd-4b40-ae23-00d4850f8578.png	c9436ae7-7a86-4ed6-ac49-d6a4f2a0cf72.png		Imagic
 dig dug	223e2814-63eb-42f9-a3ec-14670e2aaded.jpg	453fb600-b728-4b33-a1f0-0e381b09bfa2.png	fa67a6b0-cdb7-4442-b145-fc458092056c.png	Atari
 donkey kong	e0fae8c7-d4d6-42e2-88a6-6f10b526a94d.jpg	4b20a329-8cfc-484c-b0fd-d93c2d2243fe.png		
+donkey kong jr	ccbc2e26-e85c-434b-b71e-b51595893d7f.jpg	76ff9281-0c99-43a4-83fb-8757cacc6539.png		Atari
 donkey kong junior	ccbc2e26-e85c-434b-b71e-b51595893d7f.jpg	76ff9281-0c99-43a4-83fb-8757cacc6539.png		Atari
 dreadnaught factor	r2_414b0ccb-fb60-4dd0-8a97-65ed5871548f.jpg	30be75d2-4a55-472f-8d5f-440a8b891355.png	11043ab1-da7f-452f-87c1-b0131439a86e.png	Activision
 final legacy		d5530c9c-941f-45bf-82f5-6e8cafb99c44.png	16872b9e-270e-473e-bf67-d950965c5d75.jpg|9b778b26-78fe-47ec-8bd5-9f4481277ab0.jpg	Atari
@@ -72,11 +77,14 @@ heli commander		r2_0f60ed9d-a287-4cb6-97c0-a59c2a55c596.png	r2_aab51474-0e7a-497
 ice cream ike		57367444-4409-46bb-bc2b-941c5f1fde03.png	4d7d2ac1-01c0-4369-b42b-a730591ccebc.png	Video 61
 intellidiscs	adfec0cb-40b0-42a4-8547-176e96b37450.png	e267dc36-7a2d-4d8f-abbe-ddae4cdcbf3a.png	b16579f7-8b5d-4a03-894f-e7d39d099bd7.png	AtariAge
 james bond 007	23969e97-a8e5-41c5-bd3e-2c47caf1a783.jpg	024566c5-39c0-41a2-a7d1-9b101a53adbc.png	02144705-4561-496c-bdd4-7461f4372b58.png	Parker Brothers
+jawbreaker		7a6f1318-253a-43fd-b4b7-fed9ea448178.png		
+john anderson s rally speedway		r2_3eab8795-db0e-4cd3-b3a8-ec3606c35d3f.png		Commodore
 joust	111e2387-864e-4689-9329-df3be97cad20.png	6d2ed991-1570-480f-97ba-b02c5a51ad58.png	0d8a0ce5-f136-4b4b-9dd4-920b9b3e8eea.png	Atari
 jr pac man		1173b8e7-d879-4ca2-9841-9a8fd865c8e9.png	1de3841f-afee-4e22-bd13-6e30a58d9b9b.png|9e97a723-9641-47e7-9ae6-d3c10a3bfb26.png	Atari
 jumpman junior	r2_ae3fa616-2519-4650-8dfd-2f3af85c011f.jpg	f5e6b38b-2761-4a64-b5a7-280b7cd0ea0b.png		Epyx
 jungle hunt	955817ec-e72e-4ca9-8113-08ba98a3dc8a.png	ab93378f-53dd-4975-a275-5a489248a28e.png	c23a1168-b429-4c9f-bd73-5a20ffb271b3.png	Atari
 k razy shoot out		a8bd5be8-c948-47d5-b11a-12b348ef64b2.png	27edfaf4-20f3-4e0f-a82e-6ddd8c139c2f.png	CBS Electronics
+k razy shootout		a8bd5be8-c948-47d5-b11a-12b348ef64b2.png	27edfaf4-20f3-4e0f-a82e-6ddd8c139c2f.png	CBS Electronics
 k star patrol		r2_8a156714-c36d-4029-8dc1-a8751304c7c3.png		CBS Software
 kaboom	r2_97641fce-4a62-4977-8eb6-4c19320e6d28.png	fc431347-81dc-4eaf-b331-445f432aba21.png	507e5b0a-db2c-43fe-97a9-7d5050c80d70.png	Activision
 kangaroo	fa3efa5c-e591-42d2-8676-0ca07d4f3265.jpg	1d7ed2e8-0318-479e-8601-03e39c69a006.png	7e4f9478-ad8f-466d-8fa0-d07c96ca1ff4.png	Atari
@@ -90,6 +98,7 @@ mario bros	d62fe42b-3da4-487e-b464-5f2ef7e3e04c.jpg	e0d8f41a-ab87-4d62-90b4-08bf
 meebzork		527ae71c-9f16-432b-b8ce-08dc8965522a.png		
 megamania	r2_12612dcb-8467-43c4-b6ab-72c056a6dfd2.jpg	1a4b0674-d3b9-47eb-9854-5addbf3eb4a0.png	58b2a913-ce88-4b28-b1f5-78b256c0be85.png	Activision
 meteorites		79a44690-a121-42be-a6f0-501aba8de1d6.png	d8c4ab45-b9d3-456c-a0d3-688f8a4cc126.png	Electra Concepts International
+micro gammon sb		1a9e643c-64bc-45a8-81e9-f01357ffd303.png	a47001b4-04fd-447a-a274-b3404126517b.png	
 microgammon sb		1a9e643c-64bc-45a8-81e9-f01357ffd303.png	a47001b4-04fd-447a-a274-b3404126517b.png	
 millipede	f47675d2-5e3a-4f0b-ae28-4ebe535fd1ca.png	113aa586-218e-4d0c-b420-b514d9a2aa76.png	83df9e9a-24c0-49d0-b8eb-d8b363351663.jpg	
 miner 2049er		43b002cb-2006-401b-bd16-caee801f2c9e.png	81e9b8cc-ec52-43cc-a4f6-ddfb0ef05fef.png	Big Five Software
@@ -115,6 +124,7 @@ pitfall ii lost caverns	b0054089-b3d2-438e-a0c5-684d1c78dd19.jpg	c21a31b5-d1f4-4
 pole position	61c3d566-8cb0-40ba-a499-758251fabd0c.jpg	516cf3df-d8fe-4eea-aac9-141aad42207d.png	d0a6e1f9-4723-43c5-a830-7a8efa305629.png|d3a4017a-d014-4c3b-ac67-ad72480542c0.png	Atari
 popeye	04268c45-a91e-46b0-a4dd-94aea4f0e556.jpg	26076b4f-cc95-40c6-b8dc-59e3e41cb860.png	96409a8f-cb9c-476c-ba1a-2dbbf1e94e3a.png|23fc99f2-682a-4114-bd7a-e1e6449259ed.png	Parker Brothers
 q bert	7a7bb90d-bab9-4db4-897f-f4194442aa5f.jpg	e8efdc22-dbc4-495e-a2b5-f133d33e2436.png	994768c2-f331-4786-b178-dc9f036e2b29.png	Parker Brothers
+qbert	7a7bb90d-bab9-4db4-897f-f4194442aa5f.jpg	e8efdc22-dbc4-495e-a2b5-f133d33e2436.png	994768c2-f331-4786-b178-dc9f036e2b29.png	Parker Brothers
 qix	add10ca2-abc0-4728-b3b2-20bc6c219958.jpg	8545d070-1f8c-43d1-9dee-cd895e5d1b6e.png	b334e541-6156-4aad-b8a6-b05e91152f9a.jpg	Atari
 quest for quintana roo	r2_5ff7a946-a341-40fe-a082-0b120c4410a6.png	r2_051d6807-d257-47fb-af4d-020e6d8da66d.png	345c20cf-2a6c-40a9-a7a2-4a37ba683899.png	Sunrise Software
 ratcatcher		ecd47740-de85-4d0b-af09-8e9971d906b8.png	ba3bb317-4705-458f-adee-03a238947e93.png	AtariAge

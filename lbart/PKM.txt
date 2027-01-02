@@ -2,6 +2,8 @@
 bat trip			c8e60dba-93f2-4112-b9e3-123ee64974ab.png	MGNS8M
 cortex			7e36e885-d2f5-48ea-a96c-35a0be553913.png	
 deathtrap			de3a04e9-e11a-4e6d-b0ba-e85b806a9ae0.png	
+flappy bird		8c1a785b-e1ea-4399-8ef7-6a90270b54c8.png		Jhynjhiruu
+flappy bird mini		8c1a785b-e1ea-4399-8ef7-6a90270b54c8.png		Jhynjhiruu
 frank the fruit fly			cc219f0c-bf53-45af-b090-43d56c8145e5.png	
 franky the fruit fly			cc219f0c-bf53-45af-b090-43d56c8145e5.png	
 galactix			2bb9ce3a-4011-4919-ba9e-4cb3b61dec5a.png	
