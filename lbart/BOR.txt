@@ -102,7 +102,7 @@ dojo crasher		0d918910-90e8-4ce9-8f24-ffe6d39273dd.png	a95cced3-49ec-400b-8b4f-c
 doom ultra violence		75739c5f-97d1-4226-98df-24fc5c230498.png	adb999a3-962a-4507-99c6-fdf6222531e0.png	
 double dragon 3 the rosetta stone		a6099303-f577-4e87-b469-d175d3dcf46f.png	b14ab17c-627a-4900-adab-7be64fd232c2.png	
 double dragon 4		ee719d48-a023-40cf-b7e7-aaf2b021220e.png	5cd3f567-6d09-42e4-b108-332a8e541a76.png	
-double dragon advance		64c15377-e135-44fb-b620-1ffde2174cb2.png	185fe741-6f08-4f78-b41d-858b16f27c40.png|758c5f7e-f530-4acd-ae16-4a25af40cc50.png	
+double dragon advance	r2_533a8e10-987e-4adb-afb5-6508bacfadd3.jpg	64c15377-e135-44fb-b620-1ffde2174cb2.png	185fe741-6f08-4f78-b41d-858b16f27c40.png|758c5f7e-f530-4acd-ae16-4a25af40cc50.png	
 double dragon bangaihen			3653ebc0-be7e-4812-912b-b9866184dbf2.jpg|6867fd40-6295-4f3b-9dda-c3536b28ef4a.jpg|72c9d88d-addb-4bee-beb9-58b79a975fd4.jpg	Ripfire
 double dragon bangaihen dc			3653ebc0-be7e-4812-912b-b9866184dbf2.jpg|6867fd40-6295-4f3b-9dda-c3536b28ef4a.jpg|72c9d88d-addb-4bee-beb9-58b79a975fd4.jpg	Ripfire
 double dragon enter evil forces expand			32351d97-cc7e-4c6c-b27a-1708341fa885.jpg|57d474c5-84d1-453b-9daf-4073d5c5b6fc.jpg|5d6559f1-18d9-4a32-9d1a-2b6922a2e4e4.jpg	
@@ -488,7 +488,7 @@ x men guerra dos clones		bdec70ba-02e5-4100-b729-f5a377243aef.png	df135dd3-a56f-
 x men hunt for mutants		83555833-dc95-4221-ad1f-4a25e3f2a1f6.png	a6bc6853-46c6-4435-89ee-82e9b0b8bd0e.png	
 x men hunter for mutants		83555833-dc95-4221-ad1f-4a25e3f2a1f6.png	a6bc6853-46c6-4435-89ee-82e9b0b8bd0e.png	
 x men mutant apocalypse	fc403d23-efef-4e30-bb0a-54a988fcf8e7.png	8d17949d-f879-420b-ae95-29c6111b44ac.png	ab1f3291-2edb-4420-9a51-6889fe293faa.png	
-x men the arcade game			r2_02c04c3f-3bfc-47aa-af1f-43e182e13a64.png|r2_176ea55d-5769-4436-8b75-5b49f448bf0e.png|r2_23ac640e-8003-48f7-8e4a-4c1a359374ca.png	Ripfire
+x men the arcade game	a9f77ef8-b75c-4531-9ae5-cc18a9bdf792.jpg		r2_02c04c3f-3bfc-47aa-af1f-43e182e13a64.png|r2_176ea55d-5769-4436-8b75-5b49f448bf0e.png|r2_23ac640e-8003-48f7-8e4a-4c1a359374ca.png	Ripfire
 x men vs street fighter		463addd7-ff30-46a8-b328-5259da9f6a76.png	60a5ab91-4fea-44b9-8a68-3d6b5d29ef6a.png	
 x men vs street fighter galaxy clash		463addd7-ff30-46a8-b328-5259da9f6a76.png	60a5ab91-4fea-44b9-8a68-3d6b5d29ef6a.png	
 zombi west			275cf2e7-284d-4c12-9f9b-6c4948b09d07.png|3d1a9c44-880e-4c7f-bf45-7da01572bec0.png|4646fb1a-5471-42bd-b249-c6713bf18daf.png	Heat Games

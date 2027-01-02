@@ -17,9 +17,9 @@ bakumatsu roman dainimaku gekka no kenshi tsuki ni saku hana chiri yuku hana	dd0
 bakumatsu roman gekka no kenshi	c1e3044e-cebd-4efb-9196-a0619527069c.jpg	d5917a29-858a-47df-9e68-6fc9e9d6f5cb.png	67245d55-5ac5-497f-bd30-1665ab23665b.png	SNK
 bakumatsu roman gekka no kenshi the last blade	c1e3044e-cebd-4efb-9196-a0619527069c.jpg	d5917a29-858a-47df-9e68-6fc9e9d6f5cb.png	67245d55-5ac5-497f-bd30-1665ab23665b.png	SNK
 ban ban basut zu		cacbf429-42b6-4321-830d-eb4129f3710e.png	3d7bc381-d334-4606-a778-7235b9a60bf0.png	Neo Conception international
-bang 2 busters		cacbf429-42b6-4321-830d-eb4129f3710e.png	3d7bc381-d334-4606-a778-7235b9a60bf0.png	Neo Conception international
-bang bang busters		cacbf429-42b6-4321-830d-eb4129f3710e.png	3d7bc381-d334-4606-a778-7235b9a60bf0.png	Neo Conception international
-bang busters		cacbf429-42b6-4321-830d-eb4129f3710e.png	3d7bc381-d334-4606-a778-7235b9a60bf0.png	Neo Conception international
+bang 2 busters	6bf8c8cd-3bb2-4e08-a580-67521282229a.jpg	cacbf429-42b6-4321-830d-eb4129f3710e.png	3d7bc381-d334-4606-a778-7235b9a60bf0.png	Neo Conception international
+bang bang busters	59383818-9412-4df3-99b6-3b394df90369.jpg	cacbf429-42b6-4321-830d-eb4129f3710e.png	3d7bc381-d334-4606-a778-7235b9a60bf0.png	Neo Conception international
+bang busters	59383818-9412-4df3-99b6-3b394df90369.jpg	cacbf429-42b6-4321-830d-eb4129f3710e.png	3d7bc381-d334-4606-a778-7235b9a60bf0.png	Neo Conception international
 bang2 busters		cacbf429-42b6-4321-830d-eb4129f3710e.png	3d7bc381-d334-4606-a778-7235b9a60bf0.png	Neo Conception international
 baseball stars 2	c7642d39-0d07-40ad-82bd-de5c18cdb8aa.jpg	5f242145-e3b8-4c80-9d05-743ffd1c424e.png	f85cf056-9302-42c2-aa3f-42543add931d.png	SNK
 baseball stars professional	fa5a0a9c-8d7d-4e4f-b883-7027680bd382.jpg	4967d094-6985-4d14-9d09-6f9a28e9c38e.png	8d5e4a71-e28d-410e-808e-2181143ee632.png	SNK of America
@@ -47,7 +47,7 @@ fighter s history dynamite	ca72d722-87ae-47b9-ad75-b26ab4e1bf81.jpg	7d4ccfd4-bfd
 fighter s history dynamite karnov s revenge	ca72d722-87ae-47b9-ad75-b26ab4e1bf81.jpg	7d4ccfd4-bfd4-4f00-81de-5b2f52a54924.png	4821e69d-edab-453c-b983-a8894a0a3f83.jpg|b8734dce-e5f0-4506-a827-6f0cf445755a.jpg	SNK
 fire suplex	48453b66-c49d-43b6-820c-bec721bbbaa8.jpg	af2aecbf-a262-4beb-b411-a1931747a97e.png	180480b7-b9e0-4054-98fb-7fe2d1d02b90.png|62e559d1-e9eb-4033-89b6-3da06e471d37.png|cdd2a3a6-398a-44b1-8d0c-cc6f5f016a9c.png	SNK
 flying disc game windjammers		89c28a85-e053-480b-9f42-e7eee885c787.png	377b656e-a264-4840-9540-e8331426c440.png	SNK
-flying power disc		89c28a85-e053-480b-9f42-e7eee885c787.png	377b656e-a264-4840-9540-e8331426c440.png	SNK
+flying power disc	584a0148-2436-40d0-b501-2fe292acad4b.jpg	89c28a85-e053-480b-9f42-e7eee885c787.png	377b656e-a264-4840-9540-e8331426c440.png	SNK
 football frenzy	ab08228c-1677-4ce5-8456-c14b46f3a0eb.jpg	256146b5-6410-4dab-8644-d257c863165d.png	1a6a16de-37a1-43b5-8534-6902dbbe3b5e.png	SNK
 fu un mokujiroku kakutou sousei	255dff0d-6170-4a17-8f11-92a8bcab5f3a.jpg	e6cb4fa0-7deb-4909-b325-71d0b5371409.png	14248ac7-567b-469d-a607-f2932ed336a3.png	SNK
 futsal 5 on 5 mini soccer	cbd4639e-4c7a-453a-a52c-900dd5adcbbf.jpg	r2_2877a571-488b-482c-948e-af322c970dd6.png	d55743dc-d026-4708-8b59-0f07286f5206.jpg|1e021930-cca8-4f38-a683-fc9087667170.png	SNK of America
@@ -204,11 +204,11 @@ tsuukai gangan koushinkyoku	0ff20381-ed51-4dec-a2fe-82f7b564770e.jpg	d246c604-4f
 twinkle star sprites	8af6aa09-36a2-450b-9873-830a1198ecc3.jpg	2060965e-87e2-4820-b6bc-0be1318a8780.png	d62ce311-6e05-48dd-86a5-f85975f57a3e.png	ADK
 viewpoint	1fc043b2-fec6-4c71-af72-b300f8033e58.png	87338305-6330-4e3e-ab7b-ebf4520e69be.png	70dce583-1e6e-4f4a-855b-558fdef2b92f.png	SNK
 voltage fighter gowcaizer	e54b43e0-4e46-4158-a1c1-b923420faa17.png	65e4fcab-e9c3-466a-b7e1-d5331b58368a.png	43afde2c-775d-43f1-8408-b02dad269c11.png	SNK
-windjammers		89c28a85-e053-480b-9f42-e7eee885c787.png	377b656e-a264-4840-9540-e8331426c440.png	SNK
+windjammers	584a0148-2436-40d0-b501-2fe292acad4b.jpg	89c28a85-e053-480b-9f42-e7eee885c787.png	377b656e-a264-4840-9540-e8331426c440.png	SNK
 windjammers flying disc game		89c28a85-e053-480b-9f42-e7eee885c787.png	377b656e-a264-4840-9540-e8331426c440.png	SNK
 world heroes		8a3a31bf-c8fd-430b-96d9-e2886c130e3e.png	85c7d9bd-c60e-4bfb-adf3-b5488aa1ced8.png	ADK
-world heroes 2		c7990ad1-4790-4bdd-ba01-b741fd47b3f1.png	f9204ef4-71a1-4ebd-bc07-e0b608c3496f.png	ADK
-world heroes 2 jet		123e60e5-bfa6-4545-b9a9-a980afca20f4.png		SNK
-world heroes perfect		f8ec03b7-3837-4856-b1fb-e4ab299b6929.png	b605e644-0a06-42ae-a285-0d62a4fe810f.png	SNK
+world heroes 2	07fd5229-f462-47db-8857-c50b286ce9a2.jpg	c7990ad1-4790-4bdd-ba01-b741fd47b3f1.png	f9204ef4-71a1-4ebd-bc07-e0b608c3496f.png	ADK
+world heroes 2 jet	4e797012-e52e-4fe8-b132-1e21fb4ffd13.jpg	123e60e5-bfa6-4545-b9a9-a980afca20f4.png		SNK
+world heroes perfect	11138d30-9688-4c6a-93e0-993b8ef7902c.jpg	f8ec03b7-3837-4856-b1fb-e4ab299b6929.png	b605e644-0a06-42ae-a285-0d62a4fe810f.png	SNK
 xeno crisis	757a181a-9565-4751-bbf2-11b1d42716eb.jpg	bf95c24b-2df9-402a-972c-a36cbdf4a34b.png	f4d53f08-26c6-4947-b328-60e8ab5b029a.png	Bitmap Bureau
 zintrick		0f71e38f-1674-4ab7-98af-e095b604a14a.png	684c139b-ee0b-4117-a98c-2c5de9c6b640.png	SNK

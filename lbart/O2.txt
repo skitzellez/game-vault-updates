@@ -58,7 +58,7 @@ course de voitures autodrome cryptogramme	r2_a6e804b6-1f33-43fb-863f-4d24f1a181a
 crazy chase			12b3a10d-4c3b-45d9-8f30-a45cfbcb965c.jpg|96565eb8-6e1e-477d-aa39-f741c2899342.jpg	Philips
 criatividade		0d29098e-21ee-4dad-a03b-3be7801c5814.png	77107036-28ab-44e9-8de0-7a0eee1ba907.png	Philips
 dam buster			2baea8c6-8639-453d-aa1c-5b8160eb0e9a.jpg|afb1f47f-6d67-413c-8371-09a0abdad354.jpg	Philips
-demon attack		b1c10953-543d-4469-bb79-48e7bf17707b.png	r2_edf0ef30-3014-4290-bc78-e8da85e6c4e2.png	Imagic
+demon attack	r2_bf56a7dd-0100-4351-bec7-c4a3e15c99e2.jpg	b1c10953-543d-4469-bb79-48e7bf17707b.png	r2_edf0ef30-3014-4290-bc78-e8da85e6c4e2.png	Imagic
 depth charge marksman		dea23d5e-15c9-41a3-95df-6d5141ccb3a3.png	r2_6e65b805-a169-4fab-869a-d92487268123.png	N.V. Philips Gloeilampenfabrieken
 desafio chines		deebe157-1cd7-4d5b-a342-f602e44b3880.png	r2_27f869ac-c903-4c67-9ab4-c12b7449db2e.png	Philips do Brasil
 didi na mina encantada		b03a172b-4a0d-4659-90c6-df727bc7dc6e.png	c47d6395-c301-4d94-bc61-4af5388cb167.png|64a35eae-c3e7-4d97-a94a-148f2aa6093a.png	North American Philips Consumer Electronics
@@ -208,7 +208,7 @@ speurtocht naar de ringen		c7ed0dda-7c60-43a5-b3c4-287c6fc451d6.png	a3c57e77-e38
 spider man	6ac53db6-fd3a-4c43-9113-76a2831f12b3.jpg	ebdc994a-08d5-423e-bb72-7b05ae2cf971.png		
 stone sling	r2_ac5b7fc1-a280-47dc-9a72-2e4a9377f41d.jpg	f723bae2-0ea6-4ab9-8839-9c128e18920e.png	r2_d90ec495-0fd2-4a44-8402-3bdc78b748de.png	Magnavox
 super bee		ca5584a6-b3aa-4c55-a153-4fafca0d07cb.png	298f8bc8-216e-4b54-95d2-1eaf1b8233fc.png|9c6737fc-2cac-4ccc-aad9-136b3fdd51fe.png	Philips France
-super cobra		edf2c295-99a7-4185-a800-0b73fa445471.png	f84c7956-8edc-4f02-8002-634ff78c5f64.png	Parker Brothers
+super cobra	a5453799-6404-4c4f-9690-6cdf878b4680.jpg	edf2c295-99a7-4185-a800-0b73fa445471.png	f84c7956-8edc-4f02-8002-634ff78c5f64.png	Parker Brothers
 syracuse		fd0b5ab7-2691-4ff9-962c-66473b445730.png		Jopac
 take the money and run		65b78558-84df-48a1-b26b-62deda2aa4c4.png	29b907f6-f705-42ff-bb08-920b529b722f.png	Magnavox
 telegrafista			r2_845cacd5-e46f-4030-b574-ce67a3a8a270.png	Philips do Brasil
@@ -219,8 +219,8 @@ tidsk rsel racerl b ordg tteleg		0adfb8f9-3fdb-4df5-827c-5fb95b8f09be.png	32bd19
 tortues			eecff648-5788-414e-a23a-fdfa07f9491c.png	Philips
 trans american rally		07184156-8616-439d-89fd-324f935d76da.png	3d9ae9f0-504c-4371-994e-a1bf30606b41.png|4ebe1039-5460-4a0c-87fa-0ca4969788d1.png|6d632948-8206-4cff-a305-ceaf8c1b95c6.png	Philips Export
 tresor englouti le		9cb6c8ee-cf9b-4447-98fa-c11207abfadd.png		Jopac
-turtles		42f0369a-047a-47cd-84a1-c02c0fe3c0f4.png	3e9fbe8e-9d04-45be-b75e-380940593b94.png	North American Philips Consumer Electronics
-tutankham		83da5e55-3e27-4a89-a7df-7767754b3ec8.png	5fe5fd0d-d1d9-46e3-ab1d-4c4e036a9617.png	
+turtles	d2b3a036-63c8-453e-b4bb-6d4bce42bbdf.jpg	42f0369a-047a-47cd-84a1-c02c0fe3c0f4.png	3e9fbe8e-9d04-45be-b75e-380940593b94.png	North American Philips Consumer Electronics
+tutankham	r2_9a7393f5-7283-4f99-b090-7cf58e12e946.jpg	83da5e55-3e27-4a89-a7df-7767754b3ec8.png	5fe5fd0d-d1d9-46e3-ab1d-4c4e036a9617.png	
 type and tell		05248b37-523c-4689-94be-38183b196a3e.png	r2_d25bd30c-2153-4cff-8b3d-139835f5f456.png	Magnavox
 ufo	r2_078aac30-9033-483e-ae97-6c23e473e7a9.jpg	r2_e53946e0-68ad-4994-834e-4788b52c64e0.png	f1eeca52-2381-4776-80a8-a139aa7c0898.png	Magnavox
 verkehrsspiele 1			r2_de93059b-82cf-4393-8d2f-c5a44cecbfe8.png	Philips Interactive Media

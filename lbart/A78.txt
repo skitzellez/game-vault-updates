@@ -9,7 +9,7 @@ alien brigade	43984036-8628-4dea-b34c-1dfb7bd8ef82.jpg	ba993f49-aa33-4cd6-9331-0
 alpine avenger		r2_bb718512-b035-44f0-a622-4fc18203ac7e.png	53709c6f-2c15-4e15-ace2-ea1f2e9216ae.png	Maximus Games
 animal keeper		92ab2b6b-0f89-4a5c-91c6-71ebe6b4a054.png	b91ab832-b3ea-49fa-b40f-4f4d4f24333d.png	Video 61
 apple snaffle			3833fe84-2576-474e-9fac-ea1eb412628f.png	AtariAge
-arkanoid		4413a8f2-7752-406a-a0c5-fd4556537d21.png	71194e63-f6a0-4d5e-ad45-687be4caa06a.jpg	
+arkanoid	r2_380ec00c-4ae2-401f-ae60-7a6f7f01d8c8.png	4413a8f2-7752-406a-a0c5-fd4556537d21.png	71194e63-f6a0-4d5e-ad45-687be4caa06a.jpg	
 armor attack ii			500ddf80-f4ce-4106-a3af-ba754fe29ece.png	AtariAge
 asteroids	66b03e97-a616-400e-8820-26ccf3f63d8f.jpg	802403b9-fe09-485e-8a46-d3593461bb19.png	34c28255-2513-460c-99c5-df108780a3bd.png|c1ee8736-41e6-432b-8c72-b49a168854df.png	Atari
 asteroids deluxe		3eafadc4-3e63-4a6b-ad1f-9b0f5873f027.png	f4129b38-cc9f-4593-9c89-ed20fe3cb0bd.png	AtariAge
@@ -26,7 +26,7 @@ beef drop ve		f1d28cfb-8cc8-4e1b-a64d-4c710aa25db0.png	ef849590-6923-4f5f-8745-a
 bentley bear s crystal quest		423a8bef-ddf1-4bb7-9fbf-17e55b2ef717.png	7ba56f96-657d-43bd-a603-156c7564825b.jpg|80ac83a5-9627-4505-87ed-d3e9702fcf48.jpg|f1d3350d-299a-4975-8624-d60ba5dd02b9.jpg	AtariAge
 berzerk		r2_9d8a09f7-a73f-4b61-af4f-ac252819438d.png		Atari Interactive
 block em sock em		r2_b3511a4c-069d-4a8d-9345-a347a508857c.png	d32390d7-0345-469f-9032-04a8b229e7ba.png	John Hancock
-bounty bob strikes back		r2_098cf838-4fd7-459a-91b2-fa05c13072cb.png	r2_ffce3719-e447-4e4f-a6ba-cfc178278478.png	Atari Interactive
+bounty bob strikes back	54ca747e-5e53-45f6-9a2c-d30b375a9b3c.png	r2_098cf838-4fd7-459a-91b2-fa05c13072cb.png	r2_ffce3719-e447-4e4f-a6ba-cfc178278478.png	Atari Interactive
 cat man galaxian 2		5b0e581a-b6c0-401c-8166-c648417f2dad.png	ed124a3a-22b9-40db-b19b-5fd7b14ceec3.jpg	
 caterpiller		5b0e581a-b6c0-401c-8166-c648417f2dad.png	ed124a3a-22b9-40db-b19b-5fd7b14ceec3.jpg	
 centipede	b4d141a5-d1cf-4889-a4a6-aed3ee2bff2a.jpg	cda37577-ef11-4b50-b2bc-722872065da7.png	2ab20e41-dbee-4629-93e1-8af631a38586.png|7992fccb-75f5-4d7a-bc54-8686c1c35439.jpg	Atari
@@ -48,7 +48,7 @@ dig dug	532e2c21-8755-4911-abdb-9dd419579826.png	496cf249-61bc-4a74-9def-33ee00b
 donkey kong	27e8884f-76a5-4043-9bb9-2a99a0e1dcb5.png	26579793-2220-4bd0-9b84-6791761209bd.png	e7252aad-a16f-4071-97e4-c2bd3fc1e47f.png	Atari
 donkey kong jr	ccbc2e26-e85c-434b-b71e-b51595893d7f.jpg	87a1bb40-2bbd-43c1-8bef-608540fc53a9.png	85049cd3-62d8-4c4e-aff4-e7a0168107a4.png	Atari
 donkey kong junior	ccbc2e26-e85c-434b-b71e-b51595893d7f.jpg	87a1bb40-2bbd-43c1-8bef-608540fc53a9.png	85049cd3-62d8-4c4e-aff4-e7a0168107a4.png	Atari
-double dragon		ec092008-3c23-4e67-b453-0b688edf55e8.png	151c6d3d-4f90-4bee-8bbb-00ccc6515063.png	Activision
+double dragon	945730a7-ef5a-40ab-bcd4-e1ff03a93d7c.jpg	ec092008-3c23-4e67-b453-0b688edf55e8.png	151c6d3d-4f90-4bee-8bbb-00ccc6515063.png	Activision
 dragon s cache		r2_4b86dd4c-2cba-49d7-9452-8d2a580e6806.png	3c9c25cb-16f3-47e2-8e7d-dce8e289bf28.png|68348b7c-82bd-49dc-92d2-22ae09e4d347.png|8afd7673-4b71-4e62-8dd6-bdc7a1d1e719.png	AtariAge
 dragon s descent		r2_c4ded83f-bb69-4003-ad7a-8d4d8ba990ba.png	9d6fbcb4-1f6a-4bfb-9eb9-af7f21ee9388.png|a07a5cb7-e8fc-45cf-9ab3-066b2dc8d189.png|e74ac89e-1b07-4fb6-86c7-a826ba337f41.png	AtariAge
 dragon s havoc		r2_1dd8d76c-7aab-4e26-8984-b593ba09cb35.png	r2_3efa41fb-88d1-4e05-9dac-83d245e26a1a.png	AtariAge
@@ -121,7 +121,7 @@ popeye		r2_a990c4ee-3f18-466f-9608-54dae419a315.png	43cea693-5bb5-4509-a48f-9c55
 popeye 7800		r2_a990c4ee-3f18-466f-9608-54dae419a315.png	43cea693-5bb5-4509-a48f-9c55487c79d3.png|r2_1d09891d-02b6-4706-95fc-9c43e471824f.png	AtariAge
 putt 18 miniature golf		8994ccb7-03c4-46ca-95e5-e89d0c5dc1ed.png	eacc45b4-7c2c-4a8f-91dd-848a190702d8.png	Video 61
 rampage	6360b7b7-2a4c-4166-8c63-7a5268c0690f.jpg	c36321f6-4c49-4cb8-9ce5-ffddfad938b4.png	02f9dd72-16a5-4c7f-aab6-0d3e02f67c76.jpg|340a74c4-52c1-42bd-b02a-1078dc68cf87.jpg|37a79c40-5b01-42f5-96d7-aa2110d6be27.jpg	Activision
-rampart		e7414b7f-3c0c-432f-bc04-a73fa0704213.png	6e5bd5c2-864a-42e5-b8d2-1f5b31a7dc67.jpg|72864feb-772e-452a-9944-475af8e5c80f.jpg|7ec7fe2e-d9c7-4f13-9d7c-410fbd16b0e3.jpg	
+rampart	e0775722-75b2-4054-b339-5d7d19a24bf1.jpg	e7414b7f-3c0c-432f-bc04-a73fa0704213.png	6e5bd5c2-864a-42e5-b8d2-1f5b31a7dc67.jpg|72864feb-772e-452a-9944-475af8e5c80f.jpg|7ec7fe2e-d9c7-4f13-9d7c-410fbd16b0e3.jpg	
 realm of no		5e07bb7a-59d7-43a1-a586-df25a6189214.png	6dd6a49c-da8b-49e3-bee2-d9a38834cad4.png	Video 61
 realsports baseball	e201e222-59af-4f77-a8e6-9c7e592dbdd9.png	fc2ec815-297f-435e-a821-350278a51c6e.png	d5824020-2c2b-4a40-8b06-2bb44257ce7d.png	Atari
 rescue on fractalus	f1e404a1-5feb-4a05-b8b0-ebde090721e8.jpg	9aff4e72-e2b5-4aad-9b22-f9063660a17e.png	1d7cf48f-3b1f-4bf8-83af-0c8ece2440bc.jpg|231365c7-b8fe-4f68-b630-5575e52ba8d2.jpg|377145d1-0f12-4e2c-9ccf-1c8a60963e38.jpg	
@@ -172,4 +172,4 @@ wizard s dungeon		r2_7f5e3574-51de-42c1-bc14-27ff8932e8de.png	r2_625217c1-9f73-4
 wordle			a6d44cd2-7b33-4dc7-9795-c7c5f170ecab.png	
 worm			fb6bcee3-1fc1-4307-8d4a-c37a0ac65fcd.jpg	AtariAge
 xenophobe	172d67e2-26f4-40d6-8bb8-91c59c10c75c.jpg	1fe1c92e-e1e0-4bd6-8fe2-c0be9e9b5571.png	0f19f01a-bdd4-457f-9fff-2f2eca5c6762.png|25a8749b-51bd-4781-b842-6be37aea4785.png	Atari
-xevious		3ceb8226-09f2-4bef-a7c7-40f77f4226e5.png	0197f9c3-ae6a-4874-a17b-a5fa37403d7e.png|2d0939a7-4dfb-400b-94c5-5b64029290f4.png|91dfc3b0-0711-47d5-898c-c8c46d687731.png	Atari
+xevious	852c0ca5-8b6f-47b8-a525-26ff67b73007.png	3ceb8226-09f2-4bef-a7c7-40f77f4226e5.png	0197f9c3-ae6a-4874-a17b-a5fa37403d7e.png|2d0939a7-4dfb-400b-94c5-5b64029290f4.png|91dfc3b0-0711-47d5-898c-c8c46d687731.png	Atari

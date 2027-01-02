@@ -1,4 +1,4 @@
-1		a1880680-1ffc-489b-9bca-869fa96a1b67.png	1280496d-79f4-4382-a6cd-92843d68619a.png|b5967647-ceb6-4478-bf03-6ef02fb526ee.png	Capcom
+1	08be1a27-faff-4abe-b4ce-6efe78f90f11.jpg	a1880680-1ffc-489b-9bca-869fa96a1b67.png	1280496d-79f4-4382-a6cd-92843d68619a.png|b5967647-ceb6-4478-bf03-6ef02fb526ee.png	Capcom
 1 2	r2_dc052b54-2b47-443d-a980-da2d8bb16936.jpg	f24a3778-f009-441e-b458-c1b25e8cbd8b.png		Kool Kizz Amusement Works
 18 wheeler american pro trucker	222b2c37-8a5a-46a7-9800-dd533240a56d.jpg	3d3ffe71-b3e1-4b77-9884-1b658022487b.png	464531da-4464-43a4-ad42-e3e81e156aa9.jpg	Sega of America
 2	r2_25aa1b81-0a43-4683-a39f-37436a90b972.jpg	be2d173d-0300-493f-8655-876f33881e80.png	24e1862c-6514-4051-92c5-5b0ced4ab089.jpg|44a8994b-dbde-4154-a111-bb838b27832f.png|7cf5c0e4-04b4-4c9c-b0ee-be04cf3faace.jpg	Sega
@@ -19,10 +19,10 @@
 4x4 evolution	0e092db6-331c-4803-aab4-4ac8ac7a0461.jpg	304cb943-54e3-4736-b62d-e21cb11037e0.png	r2_0ea25cd9-689d-4fd3-9f2d-2f175c516f49.png	Gathering of Developers
 4x4 jam		c5b3b18c-56d5-49fc-800f-091341e8f0b0.png	4f1d5535-c059-4fed-a9fb-4e996fd05e8f.jpg|b0d6e9f1-cabd-476e-b43a-8e7fd91a905d.jpg	JoshProd
 5		a06fbb66-6099-4605-87c6-48ef0237c4ca.png		Capcom
-6		7f626b1d-449a-42b4-b6d9-0f994ab9c6b1.png		Capcom
+6	850ef9d1-867a-4296-a564-2cba3b8b6cf3.png	7f626b1d-449a-42b4-b6d9-0f994ab9c6b1.png		Capcom
 64	r2_98b8cc78-667c-4b33-942c-ce3c0839e5cd.jpg	r2_3d2ee8c4-682e-4e1a-a911-417149976b4d.png		jnmartin84
 6pk		279d33ed-d37a-430d-a190-ffcb312e230b.png		Koei
-7		3d34c5cd-87b2-4b14-b82d-3b8dc4e0fcdd.png		Capcom
+7	4297519c-cdf6-4f17-8349-db6e0889f129.jpg	3d34c5cd-87b2-4b14-b82d-3b8dc4e0fcdd.png		Capcom
 90 minutes sega championship football	049cb737-29ed-4c9f-a968-2224ac8f9d13.jpg	86859adc-71cb-4070-bac3-d7f5bf0b4ce5.png	9775e60b-197f-4b31-ab3e-39b49206f172.png|ed8f4017-3484-442e-9159-7ee62b8bddc0.png	Sega Enterprises
 a	71080b1e-7e34-4aa0-9194-8f6a05e77378.png	d4b04ac5-f4a5-48f7-98db-79b8cd47c124.png	1e442c4a-d15a-4bda-a264-78b54e32133b.png	Sega Toys
 advanced daisenryaku 2001	r2_ef7b42bb-5535-4aee-9cdc-e17b9383fa5b.jpg	087d889d-07b2-4e49-ba13-a2cfa1468989.png		Sega Enterprises
@@ -43,13 +43,13 @@ after wasureenu kizuna		2da733f7-ec9f-4996-a015-05c43a06ceaa.png		Pionesoft
 agartha			17049d4e-17fa-4e10-9d78-19c8c2997003.jpg|2a64d790-728a-43bf-a5e4-0df6d46730d5.jpg|48340759-1cfc-419a-a142-63db3d06487c.jpg	
 aggressors of dark kombat	89f30c42-74e4-4732-92d7-e608bff046c3.jpg	fa8b2b34-97d2-4284-93d6-3c8b5da7d99b.png		
 aikagi hidamari to kanojo no heyagi		fda00383-bdf0-4774-a1bd-55ee799f582e.png	r2_643db4c9-61f1-4c81-a850-07638de8ea84.png	NEC Interchannel
-air		r2_ca748e45-de44-41a2-9b22-a7e2c0e0dd2c.png	r2_6b5d0c4f-19dd-4961-a49b-8583f0664ce5.png	NEC Interchannel
+air	deb76f0c-da2c-49e3-97d9-4e68ac771567.jpg	r2_ca748e45-de44-41a2-9b22-a7e2c0e0dd2c.png	r2_6b5d0c4f-19dd-4961-a49b-8583f0664ce5.png	NEC Interchannel
 airforce delta	r2_3f29f71b-8955-40c8-b41a-17f09dccd6f1.jpg	0a7bcb77-b3c9-48ee-aaac-4bbe2aaf4abb.png	r2_92f2f7e5-de90-45e7-8bc0-6265f0274b88.png	Konami
 akihabara dennou gumi pata pies		cb7e694b-a7dc-4404-89b4-ddca58481b10.png	273cadcf-1d2a-4301-aafb-713b554e9f00.jpg|339a49b6-e230-4ef7-a764-e5f7269673b5.jpg|7b24e138-470a-4b69-896c-8d3b9ea2fa00.jpg	Sega Enterprises
 akihabara dennou gumi peta pies		cb7e694b-a7dc-4404-89b4-ddca58481b10.png	273cadcf-1d2a-4301-aafb-713b554e9f00.jpg|339a49b6-e230-4ef7-a764-e5f7269673b5.jpg|7b24e138-470a-4b69-896c-8d3b9ea2fa00.jpg	Sega Enterprises
 alice dreams		c2d6271f-f3aa-48ea-aec4-ef3a06bd0661.png	19515dd8-6ea3-43dc-86ac-c8c6c0fa119a.jpg	Alice Team
 alice dreams tournament		b2f842fb-62f5-44bd-8b3d-3a6b61b600d9.png	7753ea65-71b9-4a97-a491-64d86cd68f6a.png|918518c8-374a-4239-83b5-00980a93630c.png	Alice Team
-alice s mom s rescue		9ea31094-9ba9-4c1f-9626-27c700b046c9.png	c4bf3c1e-476e-4463-9417-a6dfe55b3bcc.png	HUCAST.net
+alice s mom s rescue	53540a41-2108-47e1-afd0-ab8e9afb1075.png	9ea31094-9ba9-4c1f-9626-27c700b046c9.png	c4bf3c1e-476e-4463-9417-a6dfe55b3bcc.png	HUCAST.net
 alice sisters		56a45d34-1fff-44be-8a53-2cc80fe93d06.png	25381df3-7549-4321-9699-dba5ec6b713b.jpg|65bf09fb-101d-4554-a89e-7fcfcd6b3318.jpg|f5b271cf-fffd-4842-9015-178dfa7a53ff.jpg	JoshProd
 alien front online		923462a9-ed86-4b7b-88c6-811be061ccbd.png	a17c6a77-8023-4c7b-add3-f0690d5cd622.png	Sega of America
 alone in the dark the new nightmare	b2278035-8b1c-4134-aed5-60271ef35efc.jpg	aca7e97f-5bf1-49ae-821b-c7346025576d.png	r2_0da675d1-65e7-4b7d-880f-ee3b69cd6818.png	Infogrames
@@ -85,15 +85,15 @@ bakumatsu roman dai ni maku gekka no kenshi final edition	05641c19-2d95-460c-b38
 bakumatsu roman daini maku gekka no kenshi final edition	05641c19-2d95-460c-b38f-500be4934c06.jpg	c3c95639-e3ac-4e9d-bfc1-483550ddd456.png	398ca5d3-b308-4458-aaf0-2a8a0d641d0f.png	SNK
 bakuretsu muteki bangaioh	28878943-a331-4672-b11e-2b189f3bcda1.jpg	54d9b757-8943-4d23-925f-4c04ffecae6f.png	2bbf8e05-3917-4b95-a094-f5ea06755452.png|470b6c0a-bbfc-4533-ac6a-65d2c34c856c.png	Conspiracy Entertainment
 baldr force exe	r2_785e4800-ba12-4e64-b4ad-214deec1e544.jpg	ba320bff-5570-44a3-86e5-b77afeeb6a73.png	a3215b7b-a73a-4636-83b4-eaf72581ff6d.jpg	Alchemist
-ball breakers		2c5757da-c41e-4213-80e1-4e489fefa627.png	2a0c61b5-ff1f-4fa1-9849-bc35c373acf2.png	Take-Two Interactive Software
-bang bang busters		afa70c81-7b6c-4a48-a503-6845e8dc38a8.png	r2_482f44f3-d749-4a59-b536-64929f055ac5.png|r2_a15ef453-85da-448c-875e-a705150a53e0.png	JoshProd
-bang busters		afa70c81-7b6c-4a48-a503-6845e8dc38a8.png	r2_482f44f3-d749-4a59-b536-64929f055ac5.png|r2_a15ef453-85da-448c-875e-a705150a53e0.png	JoshProd
+ball breakers	ce6873af-5c99-417a-847d-c92bc3c0dc9e.jpg	2c5757da-c41e-4213-80e1-4e489fefa627.png	2a0c61b5-ff1f-4fa1-9849-bc35c373acf2.png	Take-Two Interactive Software
+bang bang busters	59383818-9412-4df3-99b6-3b394df90369.jpg	afa70c81-7b6c-4a48-a503-6845e8dc38a8.png	r2_482f44f3-d749-4a59-b536-64929f055ac5.png|r2_a15ef453-85da-448c-875e-a705150a53e0.png	JoshProd
+bang busters	59383818-9412-4df3-99b6-3b394df90369.jpg	afa70c81-7b6c-4a48-a503-6845e8dc38a8.png	r2_482f44f3-d749-4a59-b536-64929f055ac5.png|r2_a15ef453-85da-448c-875e-a705150a53e0.png	JoshProd
 bang gunship elite	r2_3c7b994f-3cbf-4545-8683-bb2d52f2dd9e.jpg	d783cab4-8a38-4906-bb1b-27efd539d120.png	r2_bfef92be-3375-43d1-a683-2a0787fc6f47.png	Red Storm Entertainment
 bangai o	28878943-a331-4672-b11e-2b189f3bcda1.jpg	54d9b757-8943-4d23-925f-4c04ffecae6f.png	2bbf8e05-3917-4b95-a094-f5ea06755452.png|470b6c0a-bbfc-4533-ac6a-65d2c34c856c.png	Conspiracy Entertainment
 baseball stars 2	e0ac052e-9733-4236-b42a-6a2532b53c7d.jpg			
 baseball stars professional			r2_972817a0-9684-4c20-b7fa-770bbe9e5658.png	
 bass rush dream ecogear powerworm championship		f87be082-ecfe-4724-8099-5d955d672981.png	370815ab-22be-4465-91f6-fab38176f5f4.jpg|57d9ae61-ad3c-4c24-954c-a8f1298cb6d4.jpg|78a96c07-72ae-4fb5-8a32-5bda5906d2d3.jpg	Visco
-bass rush ecogear powerworm championship		f87be082-ecfe-4724-8099-5d955d672981.png	370815ab-22be-4465-91f6-fab38176f5f4.jpg|57d9ae61-ad3c-4c24-954c-a8f1298cb6d4.jpg|78a96c07-72ae-4fb5-8a32-5bda5906d2d3.jpg	Visco
+bass rush ecogear powerworm championship	4ae697f9-7bf6-4353-80db-a5877ba21e80.jpg	f87be082-ecfe-4724-8099-5d955d672981.png	370815ab-22be-4465-91f6-fab38176f5f4.jpg|57d9ae61-ad3c-4c24-954c-a8f1298cb6d4.jpg|78a96c07-72ae-4fb5-8a32-5bda5906d2d3.jpg	Visco
 battle beaster	r2_79371774-6e9a-48ae-b23e-e339e97844d8.jpg	efabbad4-1853-4ed7-a68b-78a2b1bb2676.png		Studio Wonder Effect
 battle crust		313d7a7d-a509-402e-9927-dc36b3347079.png	26d65b2e-6cbd-437b-bca2-804529d52efc.jpg|73731486-7879-4f69-a2b5-1920512387a5.jpg|92f70f2d-249a-4bad-9351-1ee97bb99306.jpg	JoshProd
 beats of rage		34ce7dce-fbd3-490a-9608-367d9adddf89.png		
@@ -168,7 +168,7 @@ castlevania collection			29d0b9c3-3890-41f9-a23f-e9143ffd3685.png|388f3926-07ea-
 castlevania resurrection		0d9035b2-f520-4d76-93cd-6825264c6044.png	131246eb-4441-43bf-a8bb-faa57d9501a0.jpg|23786a10-77ae-4f11-bed9-faeec8457f39.jpg|72101823-0f69-47bf-95ca-c56e33c0126f.jpg	
 castlevania ultimate collection			29d0b9c3-3890-41f9-a23f-e9143ffd3685.png|388f3926-07ea-4d17-a5cc-c076178af6e3.png	ShindouGo
 cave story	3eb1a9c0-4195-478c-80f1-48fa9e3bfdae.jpg	264144f4-cb7a-4dd0-80c7-ca32ed01255d.png	58a87eac-eb5e-416f-9210-2ae1bef080a7.png|5f5268c3-d5a4-425b-b35c-d776d38133cc.png	Studio Pixel
-centipede		cb189fd1-b869-4e50-9b1b-17870c595c45.png	1eacd3c4-51dd-4cc1-8933-83474e95f1ce.png	Hasbro Interactive
+centipede	3fb1ed69-03b1-445a-8220-58ab7246032a.jpg	cb189fd1-b869-4e50-9b1b-17870c595c45.png	1eacd3c4-51dd-4cc1-8933-83474e95f1ce.png	Hasbro Interactive
 championship surfer	r2_a0a82629-0364-4cc4-8b03-00f1212e55d1.jpg	b3edbf83-57bd-49a4-9b0f-3f74f1dbfad3.png		Mattel Interactive
 chaos field	r2_1f49f61a-b1f4-45ee-9a1e-ad1a023756a1.png	fe5aef50-d265-40c2-b854-c1e94f6e0f82.png	24625c21-5100-42ed-81aa-0ea282f6ab2d.jpg|2ad46050-9692-417e-a75a-118a9ffb2a41.jpg|6eda3c8a-0713-411f-a4ee-6e24a07a7e2a.jpg	Sega
 charge n blast		2c64a671-5781-4141-b052-8aa41f0a87ee.png	813a39ba-d623-46b9-9103-51c9f5aa45c3.jpg|b48aa9d3-458d-4b03-a39e-aabdf1d47a13.jpg|c64b37b5-ad73-48c7-b694-55e0f75699af.jpg	Xicat Interactive
@@ -205,7 +205,7 @@ culdcept 2	r2_1191a94b-1477-49ad-80e9-7e2eb81a2811.jpg	a7402857-58db-422f-9ed4-5
 culdcept ii	r2_1191a94b-1477-49ad-80e9-7e2eb81a2811.jpg	a7402857-58db-422f-9ed4-52bdbac8092e.png		Media Factory
 culdcept second	r2_1191a94b-1477-49ad-80e9-7e2eb81a2811.jpg	a7402857-58db-422f-9ed4-52bdbac8092e.png		Media Factory
 cyber lip		4e7fdfc9-c62d-46c9-a5f0-749243059c35.png	7e507c15-dae3-4f48-bf71-234108fce775.png	
-cyber troopers virtual on oratorio tangram		741ed463-432c-4688-8384-22e5b58059dd.png	e57dd36a-e371-4add-b866-99f30ee7833e.jpg	Activision
+cyber troopers virtual on oratorio tangram	25c522b2-b118-48d2-994a-22c564dfc935.png	741ed463-432c-4688-8384-22e5b58059dd.png	e57dd36a-e371-4add-b866-99f30ee7833e.jpg	Activision
 d 2	268d9b5b-8082-48b2-90b5-419dc7f6718e.jpg	8429249b-0779-4a22-9b75-cc9a1ba54755.png	5f5670b2-f8be-4696-a280-a4c573d3bb32.png|819c3bd2-7714-4248-ac6b-bfd3e64fdbef.png	Sega of America
 d 2 shock demo		608b0dc2-922c-43ab-93f7-493da79b09b9.png		Sega of America
 d no shokutaku 2	268d9b5b-8082-48b2-90b5-419dc7f6718e.jpg	8429249b-0779-4a22-9b75-cc9a1ba54755.png	5f5670b2-f8be-4696-a280-a4c573d3bb32.png|819c3bd2-7714-4248-ac6b-bfd3e64fdbef.png	Sega of America
@@ -309,7 +309,7 @@ ecco ii sentinels of the universe	48a73ffe-2838-49eb-b480-e40089099f24.jpg	f95f0
 ecco sentinels of the universe	48a73ffe-2838-49eb-b480-e40089099f24.jpg	f95f00b5-66f7-48b2-86b3-5d18d6e03445.png	420360ed-398e-4b58-99a6-a881da7fde5a.jpg	Sega
 ecco the dolphin defender of the future	r2_9aaeb28c-a0ec-401a-96f2-ce2caac491d8.png	5f37f5a8-9b67-4838-b7fc-e53dd0e352f9.png	3494369d-3361-4d3d-a694-15324d4ff64d.png|f1ddf663-2b26-4378-a2cd-0cd27c5f225a.jpg	Sega
 ecco the dolphin ii sentinels of the universe	48a73ffe-2838-49eb-b480-e40089099f24.jpg	f95f00b5-66f7-48b2-86b3-5d18d6e03445.png	420360ed-398e-4b58-99a6-a881da7fde5a.jpg	Sega
-ecw anarchy rulz		65cea040-25ec-4f6e-902a-d3b2630f1baf.png	c50dd416-ca98-4612-91b1-77e78f0851de.png	Acclaim Entertainment
+ecw anarchy rulz	d1c1bbb5-1214-483d-9737-91efd8598b8c.jpg	65cea040-25ec-4f6e-902a-d3b2630f1baf.png	c50dd416-ca98-4612-91b1-77e78f0851de.png	Acclaim Entertainment
 ecw hardcore revolution	16857521-4a25-4265-bb86-c4a2db9654f5.png	ce749606-e2ba-41eb-88ef-30e8d152dfb5.png	801fe3d6-4fba-4265-85be-57befdb90b74.png	Acclaim Entertainment
 egg elemental gimmick gear	3504758f-98c4-425f-bd04-684300cf2b6a.jpg	5e904ac7-37a9-4d30-8ce2-a0f4dbad9cf2.png	f886d186-cb91-4df7-bbe6-f0d34537ca70.png	Hudson Soft
 eighteen wheeler american pro trucker	222b2c37-8a5a-46a7-9800-dd533240a56d.jpg	3d3ffe71-b3e1-4b77-9884-1b658022487b.png	464531da-4464-43a4-ad42-e3e81e156aa9.jpg	Sega of America
@@ -344,7 +344,7 @@ espn international track and field	dae18972-8893-402c-b46a-d2aa1d381716.jpg	cc2e
 espn nba 2night		8ef3a000-be1c-478c-912a-84d378506a11.png		Konami of America
 eternal arcadia		5d9c7bb5-775a-470e-a2f1-d6a655babe51.png	f9fa67c7-2143-4445-9900-8bf69601e201.jpg	Sega
 eternal arcadia kuuzokuban		5d9c7bb5-775a-470e-a2f1-d6a655babe51.png	f9fa67c7-2143-4445-9900-8bf69601e201.jpg	Sega
-european super league		5f75104e-ada1-453c-a65d-231faaaf4c23.png		Virgin Interactive Entertainment (Europe)
+european super league	121991e9-4347-43f7-941d-804706a98718.jpg	5f75104e-ada1-453c-a65d-231faaaf4c23.png		Virgin Interactive Entertainment (Europe)
 eve zero kanzenban ark of the matter	cde5e67e-b57c-452c-9a06-8092878c6419.jpg	d33f6bb7-36da-4dda-9191-d1f4f4ffb96f.png	52dfadd8-fafb-46b2-9082-247a8428ee11.jpg	NetVillage
 ever 17 the out of infinity premium edition		96d4cda8-cd7d-4098-b28b-265d25058b35.png		KID
 evil dead hail to the king	90b5a581-83ab-4b41-bab4-815562ea9bbe.jpg	ad67bd89-3d46-4184-8841-c12dca975233.png	9269dd0f-b5fa-4a51-b1d9-73b6a551639a.jpg|d2b299f3-b576-4469-b59a-f6cd0299f188.jpg	THQ
@@ -367,8 +367,8 @@ fast striker	r2_7846b77b-4ca2-416d-b745-564b9ea6bfde.jpg	a0d8545b-c83d-4e0b-83a4
 fatal fury 4 mark of the wolves	0148cfe3-6c75-4b70-8ea3-0e30542cd7bb.jpg	c1bbe783-b37e-4dda-a68b-9db45419e22c.png	8c6aa7e5-9f63-4c75-b755-69f9e24ce608.png	SNK
 fatal fury mark of the wolves	0148cfe3-6c75-4b70-8ea3-0e30542cd7bb.jpg	c1bbe783-b37e-4dda-a68b-9db45419e22c.png	8c6aa7e5-9f63-4c75-b755-69f9e24ce608.png	SNK
 feet of fury mobile tactical dancing action		6f4bd9de-f35e-459f-83d2-9f7ffcecd2d8.png	0c45adfa-dc9f-4793-ad38-a842dbd5cb15.jpg|b8194fa5-c55b-4990-a817-5e80ae8f3d77.jpg|dc3e3dad-235e-4cf5-9690-9c8a389bbbe7.jpg	GOAT Store Publishing
-fighter s history dynamite		r2_8d3794e0-0187-4059-9077-d311a91a101c.png		
-fighting force 2		fc01d001-125c-4308-86a0-1cb6f6698396.png	eed020e6-5b53-42ef-a7af-28a5424f4eba.png	Eidos Interactive
+fighter s history dynamite	34eb9e65-0b47-40b4-aab3-bfc8eb81b5dd.jpg	r2_8d3794e0-0187-4059-9077-d311a91a101c.png		
+fighting force 2	r2_6228f077-e6dd-4f68-aa55-097e27bc7704.jpg	fc01d001-125c-4308-86a0-1cb6f6698396.png	eed020e6-5b53-42ef-a7af-28a5424f4eba.png	Eidos Interactive
 fighting vipers 2	3e74b203-05ce-42e8-88ff-0e8c7b10566e.jpg	2e3d0334-8f68-44a9-82af-70fa5be12763.png	4c674345-abe8-4d55-bd26-a44607e64311.png	Sega
 finding teddy		73d72a60-c5c3-40c3-883c-4b1ba09e9732.png	d2cec72e-143e-452f-9eb8-bffe5bd93cae.jpg	JoshProd
 fire pro wrestling d		29a1c61b-9eac-4693-89d0-3e32e6ff7923.png	f81d05c8-6834-4205-98ef-bb770ee19cb8.png	Spike
@@ -411,20 +411,20 @@ get bass sega bass fishing	13fb1efa-ec2b-4a30-8c0e-4958f562e7b3.jpg	a1f3133d-f3d
 get colonies		e834e5be-f8e4-4440-aa01-cd6139e2d880.png		Sega
 ghost blade	2f84784b-99ca-4797-93fe-e1901b19a746.jpg	3c393522-2dea-4160-bda4-5856eaf7db45.png	d69761e0-e6ce-4ebd-a08a-d189a96e3bb7.jpg|6959cf89-b0fd-4719-b606-145651b020ab.jpg	Hucast Games
 ghostlop		5d6c2ed1-27aa-4c11-9d4a-4b60464cd78b.png	f6d798e3-6ed5-443d-ae3d-ba60791a552d.png	
-ghosts n demons			92ac5e7e-4aa6-4ade-839e-9f5291b34ae6.png|9970218e-4fd9-405a-b461-c8701d7bab3c.jpg	
-giana s return		6f766f41-46a4-4fb6-b70c-722ba716ce45.png		RetroGuru
+ghosts n demons	r2_522c5b70-74c3-4c01-a4b6-a282ebe1837c.jpg		92ac5e7e-4aa6-4ade-839e-9f5291b34ae6.png|9970218e-4fd9-405a-b461-c8701d7bab3c.jpg	
+giana s return	r2_a0018844-681f-4b22-bca6-9e81615e9097.png	6f766f41-46a4-4fb6-b70c-722ba716ce45.png		RetroGuru
 giant gram 2000 all japan pro wrestling 3	44f2f6b0-94bb-4f5c-89bb-fb8e6549bf4a.png	f9979e7d-4e56-47ae-aeb4-9b91250f0fa0.png	9008a704-899f-47a8-b067-36e023379569.jpg|a1f5a298-6311-4e30-a157-60ac78b58063.jpg|b19079c7-3a13-42a0-9177-63155f88240f.jpg	Sega
 giant gram 2000 zen nihon pro wres 3 eikou no yuusha tachi	44f2f6b0-94bb-4f5c-89bb-fb8e6549bf4a.png	f9979e7d-4e56-47ae-aeb4-9b91250f0fa0.png	9008a704-899f-47a8-b067-36e023379569.jpg|a1f5a298-6311-4e30-a157-60ac78b58063.jpg|b19079c7-3a13-42a0-9177-63155f88240f.jpg	Sega
 giant gram all japan pro wrestling 2		4d35512d-9a4e-4bec-92f8-7761ed00342f.png		Sega
 giant gram zen nihon pro wres 2 in nihon budoukan		4d35512d-9a4e-4bec-92f8-7761ed00342f.png		Sega
 giant gram zen nihon pro wres 2 in nippon budoukan		4d35512d-9a4e-4bec-92f8-7761ed00342f.png		Sega
 giant killers		8abf671c-bc9d-4b76-9db9-a5da690d052c.png		On-line
-giga wing		92c10b9b-fbfe-4553-b37e-3460e0ee1b49.png	bb5b8065-ef77-4e6f-ad54-5acb3f00e3a1.png	Capcom
-giga wing 2		0e09afe6-99d3-45a4-9029-7d0dfad5277b.png	7ab98d9d-a887-4050-bde1-4b3ff2624b6c.png	Capcom
+giga wing	r2_07fbc40c-4b5c-4218-9e25-e1b6132a9a17.jpg	92c10b9b-fbfe-4553-b37e-3460e0ee1b49.png	bb5b8065-ef77-4e6f-ad54-5acb3f00e3a1.png	Capcom
+giga wing 2	r2_6f23d7f4-0544-4ab8-a67f-d44b3ffd67b4.jpg	0e09afe6-99d3-45a4-9029-7d0dfad5277b.png	7ab98d9d-a887-4050-bde1-4b3ff2624b6c.png	Capcom
 gigantic army		6bffff60-0d70-4e3d-ab60-43e1e5afda69.png	7a0280e7-d6df-48ea-8f53-525ed037ea1b.png	PixelHeart
 gigawing 2		0e09afe6-99d3-45a4-9029-7d0dfad5277b.png	7ab98d9d-a887-4050-bde1-4b3ff2624b6c.png	Capcom
 gk giant killers		8abf671c-bc9d-4b76-9db9-a5da690d052c.png		On-line
-gladmort			66a6c6d4-c62a-4719-8fa3-19ba6460f63f.jpg|a0bea34a-e404-43e4-b8e1-7249877a934f.jpg	PixelHeart
+gladmort	r2_51658884-4161-4fe4-a1f9-1c27f3d61e50.png		66a6c6d4-c62a-4719-8fa3-19ba6460f63f.jpg|a0bea34a-e404-43e4-b8e1-7249877a934f.jpg	PixelHeart
 godzilla generations	4a4a993a-8127-4b9d-8b59-d7266bbaf9fc.png	f9bc4705-2c0a-4a4e-a037-eb875e477eca.png	2fbb8214-ddfe-4b01-a62c-ec16a02539f7.jpg|429f21cd-e4f0-4bc5-95ef-f795c4d3a676.jpg	Sega Enterprises
 godzilla generations maximum impact		26e5d6b1-4328-4b50-89c9-a7f4b87ff75f.png	b9242090-581e-4e88-99a9-9167c3d84d79.jpg|ce3e7ffc-b65e-4fb8-8c8e-ffd6a2f04483.jpg|d50b9a5f-6279-41ea-a904-c4ba6e7722cf.jpg	Sega Enterprises
 golden axe		656642fe-cc3b-48b6-aa1f-172602918d60.png	60b6aa4b-9431-47d4-a1bd-c82d12465934.png	
@@ -520,7 +520,7 @@ jahmong		ad598eaf-0c0d-4c0e-91d8-128792a64791.png		Visit
 james and watch arm		612ba82a-aee4-4027-9df9-7cbd2df71d6d.png		Ben Lancaster
 james and watch tooth cracker		5d6470a5-ad97-457a-afba-ce7d9481f367.png		Ben Lancaster
 jazz jackrabbit	r2_c9ec860a-06f9-4873-816e-ed2538ff5bed.jpg	a996ec23-ecda-4a37-be98-1b13a4659d2a.png		PDRoms
-jeremy mcgrath supercross 2000		5e05e0a3-d654-42aa-b09f-1315180699b2.png		Acclaim Entertainment
+jeremy mcgrath supercross 2000	r2_7d7e2ea3-9aec-4956-a178-424d4c4c3d17.jpg	5e05e0a3-d654-42aa-b09f-1315180699b2.png		Acclaim Entertainment
 jet coaster dream	r2_ebc957e8-3e3e-43c1-9061-ca952ea766b6.jpg	deecd703-1d07-4ab7-98c1-98c436ad1f15.png		Xicat Interactive
 jet coaster dream 2		2cb67fc3-ce57-4efa-b056-412ae471e25c.png		
 jet grid radio	11b61cfa-4ab7-432a-9ea2-ae0fd3ea4bee.jpg	fd836d7f-176e-4ac4-b242-89004a62a394.png	18f74e05-1cb6-401f-ab44-5e574ff0d97b.jpg|4174bbf5-8ce3-4e80-8fff-a2b6426869a0.jpg	Sega
@@ -545,7 +545,7 @@ kenju		883ccc51-bcf3-4111-b101-f6d56e84e827.png	7a66b9f9-ce85-43d3-ae97-e93946ef
 kidou senkan nadesico nadesico the mission		4d55ed04-3e37-49ce-b9a0-024028a5b2ad.png	3b3d3aec-dcd1-4d00-90de-b844c0597318.jpg|8a1b616d-929c-4bae-942f-82f605602beb.jpg	Entertainment Software Publishing
 kidou senshi gundam gihren no yabou zeon no keifu		86e3a146-265e-4993-8b18-9aa77ea9b17c.png		Bandai
 kidou senshi gundam renpou vs zeon and dx		48c720e4-d427-46c5-9612-14cf01a6d4f7.png		Bandai
-killer loop		a48f5c2d-3c60-4b47-9538-719710257e5c.png		Crave Entertainment
+killer loop	r2_87370878-46f5-4447-81da-b2ecdb36a70a.jpg	a48f5c2d-3c60-4b47-9538-719710257e5c.png		Crave Entertainment
 kimi ga nozomu eien		7dbccb97-f51c-46bf-a799-297751602f96.png		Alchemist
 king of fighters 2000	8b06dfb9-9591-4b9d-9297-534310834621.jpg	a56f8479-008c-48d8-8992-18f1467452b1.png	e913de39-31fe-4906-b86d-af808b0c92e0.png	SNK
 king of fighters 2001	85fbc314-52e9-482b-b4b2-95735dd08f03.jpg	5f53eb9c-a8f2-4e55-96df-c1f490521a5d.png	3b7a288d-218a-4cf5-9b71-92dd73e248ba.png	Playmore
@@ -568,7 +568,7 @@ kita he photo memories		cb991af1-30ca-4ff4-916c-d962b3cc4ca4.png
 kita he white illumination		0def4bb0-83bb-45bd-8b8c-43b94d28922f.png		Hudson Soft
 kitahei gold	r2_1488b2ce-3edd-431a-8c27-5700640a82e0.jpg	99a4a68f-d18c-4a1b-ac28-715fb48bdfca.png		NetVillage
 kiteretsu boy s gangagan		4e62f90e-26a5-42d4-a815-b3d0b7eec1f3.png	fbe272ea-991b-4665-aff2-d8e694dceb79.jpg	Sega
-knights of valour the seven spirits		r2_34318ea7-537b-446a-94aa-d351a9c78372.png	357c12f1-9b2f-456e-a36b-7a79e8b7197c.jpg|4a2db2b4-14ce-46fa-8abf-151f246c1977.jpg|7567aa42-ea10-4d02-b541-4fdffefc580e.jpg	Sammy Studios
+knights of valour the seven spirits	r2_f64ce2ab-ab42-4994-9421-7a6b12baafc8.jpg	r2_34318ea7-537b-446a-94aa-d351a9c78372.png	357c12f1-9b2f-456e-a36b-7a79e8b7197c.jpg|4a2db2b4-14ce-46fa-8abf-151f246c1977.jpg|7567aa42-ea10-4d02-b541-4fdffefc580e.jpg	Sammy Studios
 kof xi	e24540a2-9ce2-4b2f-b8c1-c9faaa881471.jpg	8dee90c1-2df0-4c97-96a2-58f85637f61c.png	08723740-a5b6-42e0-88ea-2a123d0d5f15.jpg|44b65212-f376-4d55-a59e-30a1003b71ca.png|5b54a283-455e-4fdd-b79f-d991fe922c8d.jpg	
 konohana 2 todokanai requiem		7e88aa26-6aca-45da-a47e-2e05af710641.png	703c5b3f-2bd3-42a4-bd1a-1bcfe3f3f618.jpg	Success
 konohana 2 todoke kanai requiem		7e88aa26-6aca-45da-a47e-2e05af710641.png	703c5b3f-2bd3-42a4-bd1a-1bcfe3f3f618.jpg	Success
@@ -581,7 +581,7 @@ lake masters pro dreamcast plus	r2_959aa2b9-ae46-432d-9db3-700ebec0f0d0.jpg	b1c9
 langrisser millennium		a69ec485-c696-48ec-8288-e04106e5e7fe.png		Masaya
 last blade	r2_6adb23c9-97fa-431d-9c6f-81db6cc6e256.jpg			
 last blade 2 heart of the samurai	05641c19-2d95-460c-b38f-500be4934c06.jpg	c3c95639-e3ac-4e9d-bfc1-483550ddd456.png	398ca5d3-b308-4458-aaf0-2a8a0d641d0f.png	SNK
-last hope		23cd0d22-edb3-461d-945c-faff3897880f.png		RedSpotGames
+last hope	r2_27708154-6f1f-4a82-9a0f-93070330b46d.jpg	23cd0d22-edb3-461d-945c-faff3897880f.png		RedSpotGames
 last hope pink bullets	r2_6fb6fde8-0b05-427d-9117-e32eb17a6c2a.jpg	r2_7d4b4203-a52b-4b20-9b6c-36ab3fbe94c0.png	4b31710d-06c6-4249-bc5f-8b7fd1a5e605.png	RedSpotGames
 le mans 24 hours	a02606c6-fc1d-4a87-9efd-fcbaf38233a6.jpg	47e401ff-e75a-4cc9-a38a-909ccfed2941.png	6a00f733-4d8f-484c-b5fa-8f811f548648.jpg	Infogrames
 legacy of kain soul reaver	6360590c-2f3e-442f-bfa3-f15e51afce9c.png	3bdaaf2b-09ae-4f79-97b9-5ccae1197684.png	7127346c-a52a-4087-97f5-c9fe65dcda18.png|768bc9b1-8305-41b3-9b30-bc5ce853c151.png	Eidos Interactive
@@ -618,7 +618,7 @@ marvel vs capcom	06a77c7e-74a6-4177-bbf0-136435462e60.jpg	37ad9ed3-d1b2-46cb-8ea
 marvel vs capcom 2	08e844d5-ac9c-4cdc-9fff-5fb0dc5ec577.png	ffbb1215-22d3-4394-8df7-2ae281333c36.png	47d148f4-69bc-45b3-800c-46cd303b8028.png	Capcom
 marvel vs capcom 2 new age of heroes	08e844d5-ac9c-4cdc-9fff-5fb0dc5ec577.png	ffbb1215-22d3-4394-8df7-2ae281333c36.png	47d148f4-69bc-45b3-800c-46cd303b8028.png	Capcom
 marvel vs capcom clash of super heroes	06a77c7e-74a6-4177-bbf0-136435462e60.jpg	37ad9ed3-d1b2-46cb-8ea3-f2844822352f.png	63ede21d-5a69-4bed-829b-384e30c04c86.png|a1ba56c4-6bf0-4f59-95a7-b08cbb83c427.jpg	Capcom
-mat hoffman s pro bmx		ebead5b6-78bd-4c48-8d1a-ce4ae1b036ef.png	4f6c4615-1234-4148-a81a-24297317b63c.jpg	Activision
+mat hoffman s pro bmx	66906955-28bd-465b-a637-b5932ae5af65.jpg	ebead5b6-78bd-4c48-8d1a-ce4ae1b036ef.png	4f6c4615-1234-4148-a81a-24297317b63c.jpg	Activision
 max steel		e26fa95c-a5d5-40c8-859c-d4266e653eba.png		Mattel Interactive
 max steel covert missions		e26fa95c-a5d5-40c8-859c-d4266e653eba.png		Mattel Interactive
 maximum pool	985f5b9a-28c0-4e09-b7a7-dfdbe09067b4.jpg	5c3a48b5-0d4e-4b1f-a490-2e912ea4d7d3.png	ae317fc0-7654-4678-b6fc-bc71bfa18512.jpg	Sierra On-Line
@@ -634,7 +634,7 @@ metal slug	r2_55cf489b-49c7-41e0-aea5-da936d8b5c0b.jpg	r2_d5806796-521a-443a-961
 metal slug 6	90871311-4e74-45cf-aa0d-af162be25e03.png	29f71a7d-341d-431e-84d6-f74ead95cd0c.png	0face16b-e602-4480-80e0-989a8fa4808f.jpg|3afb95d5-9b42-4002-b68e-a1b6d0e2b93b.jpg|924a07f9-e461-45c2-8f2a-b5e4e2919c6c.jpg	SNK Playmore
 metal wolf		cc5846e3-250b-44aa-bd2d-5c79ab179926.png		Princess Soft
 metropolis street racer	8d187c9c-d0a3-4b16-b202-7b949a54761b.jpg	a3dcb45c-2311-4edf-b0ab-3a3bfd47ea4d.png	6b4db4d8-c052-4b19-880e-4c4921c2630e.jpg|cfd1ac22-7b38-454b-bb9e-e45b939a3899.png	Sega
-midway s greatest arcade hits volume 1		8e110cc8-5ec0-489a-b4a9-1bdcfd97d22a.png		Midway Home Entertainment
+midway s greatest arcade hits volume 1	070fe79c-b3e8-4502-9559-b0e4dc4d8ffd.png	8e110cc8-5ec0-489a-b4a9-1bdcfd97d22a.png		Midway Home Entertainment
 midway s greatest arcade hits volume 2	75752e1f-0acc-498d-b8b0-d322acf65417.png	69754070-bf74-4c97-acce-60c1e63c500d.png		Midway Home Entertainment
 milky season		e76f6255-1e68-4a59-8042-6d58a6e6e8a9.png		KID
 millennium racer y2k fighters		839b2cb0-af48-403e-b307-1a1d0491d410.png	r2_4dc551ed-42fb-4bf4-8cf4-d3d094a26e0b.png|r2_75673a20-d0b0-4a54-9210-578453ed5762.png|r2_a78e3401-41a8-4eaa-8e8b-bd45177ed1e8.png	
@@ -646,12 +646,12 @@ missing parts 3 the tantei stories		49388f73-cf08-45d8-9222-6677590e8397.png	6a7
 missing parts the tantei stories		e340f590-45f6-462b-b89e-0b3bc32f6ba6.png	89161233-5139-4587-b1a1-16962d59677c.png|be0c8ba2-6406-4217-9bd7-513100d0b838.png|bede10b0-1fae-4a2d-906f-6b0558fe0c14.png	Fog
 mizu iro		488f29ab-34b3-4ea6-8d50-9d07a9356512.png		NEC Interchannel
 mizuiro		488f29ab-34b3-4ea6-8d50-9d07a9356512.png		NEC Interchannel
-mobile suit gundam federation vs zeon dx		14b3630f-8d84-4500-b955-2c1ef011c413.png	d46e0810-e82b-4795-b22c-b65c677c8d8c.png	Bandai
+mobile suit gundam federation vs zeon dx	c0f40afe-fe9d-494d-bc95-1bea207b5fa6.png	14b3630f-8d84-4500-b955-2c1ef011c413.png	d46e0810-e82b-4795-b22c-b65c677c8d8c.png	Bandai
 mobile suit gundam gihren s ambition blood of zeon		86e3a146-265e-4993-8b18-9aa77ea9b17c.png		Bandai
 moekan		d13907ba-3d2e-479e-b0b6-72a2a1f19810.png		Princess Soft
 moekan moekko company		d13907ba-3d2e-479e-b0b6-72a2a1f19810.png		Princess Soft
 moero justice gakuen	444311fd-1f7e-464d-9571-c36f49a43813.jpg	c6b7f080-3060-4846-88fd-de5b75f94063.png	6d68efd6-532e-4eef-b294-d30a22f00f8a.jpg|7586b0c9-3e36-47f9-b15d-7221d50b1b82.jpg|b86610c9-cf1a-4d8a-8c4d-1035fe12cd4e.jpg	Capcom
-moho		2c5757da-c41e-4213-80e1-4e489fefa627.png	2a0c61b5-ff1f-4fa1-9849-bc35c373acf2.png	Take-Two Interactive Software
+moho	ce6873af-5c99-417a-847d-c92bc3c0dc9e.jpg	2c5757da-c41e-4213-80e1-4e489fefa627.png	2a0c61b5-ff1f-4fa1-9849-bc35c373acf2.png	Take-Two Interactive Software
 monaco grand prix	r2_ac7e39fe-2ef2-4c48-9d3b-676cc9a58fa7.jpg	6bba868b-a0b0-418f-b66b-3da81827790e.png		Ubi Soft Entertainment Software
 monaco grand prix racing simulation 2	r2_ac7e39fe-2ef2-4c48-9d3b-676cc9a58fa7.jpg	6bba868b-a0b0-418f-b66b-3da81827790e.png		Ubi Soft Entertainment Software
 monkey ball	97b25136-12e9-4d4f-b36b-0df039827d26.png	3d33881f-079e-477f-bbfd-f523cb7ac9f5.png	95837c4a-033f-4601-8580-2c2b5e939e3e.png	
@@ -667,7 +667,7 @@ ms pac man maze madness	5655af6d-dbde-4b23-9130-af0a3464f63f.jpg	d774e0f5-87d4-4
 msr metropolis street racer	8d187c9c-d0a3-4b16-b202-7b949a54761b.jpg	a3dcb45c-2311-4edf-b0ab-3a3bfd47ea4d.png	6b4db4d8-c052-4b19-880e-4c4921c2630e.jpg|cfd1ac22-7b38-454b-bb9e-e45b939a3899.png	Sega
 mtv sports skateboarding featuring andy macdonald	r2_d29d1666-7db3-41d2-9a55-a62c6656f992.jpeg	93043053-a0c3-4233-96d1-d1e7ebbb04a5.png		THQ
 musapey no choco marker		192bf52b-e392-45a8-88a9-f3597d22c4f5.png	a0cb9946-249a-41a7-9253-6f0ccd6fccaa.png	Ecole Software
-musapey s choco marker		192bf52b-e392-45a8-88a9-f3597d22c4f5.png	a0cb9946-249a-41a7-9253-6f0ccd6fccaa.png	Ecole Software
+musapey s choco marker	2f7902bd-eeb4-4c46-9366-e0585bf75a47.jpg	192bf52b-e392-45a8-88a9-f3597d22c4f5.png	a0cb9946-249a-41a7-9253-6f0ccd6fccaa.png	Ecole Software
 mute crimson dc		r2_85abaab4-d0ea-4435-b1bd-0b2beb416778.png	6c89c611-5c1f-4ae8-aa61-7cf1a855d045.jpg|97b05472-80ba-42df-a39b-3d6d75dd84e9.jpg	Iced Lizard Games
 my merry may		90d7b558-5d1d-4e69-b6bc-d9194615c90e.png	e7cdf0b9-9822-48c8-a3ab-b710f2bb263f.png	KID
 my merry maybe		bd6fa270-5171-44b3-a9a6-016de4abfdbd.png		
@@ -683,7 +683,7 @@ nba 2k	r2_af156243-6cb3-4504-a9b3-018724ce06d3.jpg	749a113d-4ef9-49b6-9a89-ef9c5
 nba 2k1	0dee7998-acc7-4b6e-b294-e1548e8f2027.jpg	943e77b7-5f32-4d8f-ad67-690e49ce96ea.png		Sega
 nba 2k2	77cb8401-9ab5-4e4b-b7a9-a0a61310d4d9.jpg	a0d72e60-67e6-45e3-b7dc-0d5991ae4c78.png	5d48e6ce-702c-46e4-8751-27ff2d3bcc9a.png|d26f1f35-eb02-46b7-ac27-4357e157e3c5.jpg	Sega
 nba hoopz	d9eaa4da-3fda-4321-9855-daf5d9808c75.jpg	ad795bde-0c85-4370-934b-b4b602e38f63.png	fd913197-6070-4b7c-a3cd-a20ee2770bbd.jpg	Midway Home Entertainment
-nba showtime nba on nbc		4d03f4af-9fbc-4d14-9481-def00e1d4498.png	1df40f21-1af5-482d-909b-7b6cafc4e425.jpg	Midway Home Entertainment
+nba showtime nba on nbc	616ff791-9e33-4162-8ec6-466a760ab566.jpg	4d03f4af-9fbc-4d14-9481-def00e1d4498.png	1df40f21-1af5-482d-909b-7b6cafc4e425.jpg	Midway Home Entertainment
 ncaa college football 2k2		6428e4f9-d89b-4de7-93a2-09209ca1712d.png		2K Games
 ncaa college football 2k2 road to the rose bowl		6428e4f9-d89b-4de7-93a2-09209ca1712d.png		2K Games
 neo bomberman		d6556b49-8739-4a8f-a2fa-e6111c6ec31e.png	113fc824-b438-4233-9cb8-82bf877d8124.png	
@@ -740,7 +740,7 @@ nfl quarterback club 2001	3a3714fa-e8eb-4954-a41e-7ddfa943d1c3.png	0b034bc0-6c7b
 nhl 2k	r2_f606e1bb-ff3f-4906-822f-e66029fbb752.png	acc075cf-2906-40ba-83a3-66c5b1b03d0d.png		Sega
 nhl 2k2	r2_56a915bf-f0a8-4747-aca6-be1a593ae190.jpg	75299591-f889-47e1-a81b-0f182c9e3eb4.png		Sega
 nightmare creatures ii	8d69276d-2591-4b2f-a339-d56964e12a59.jpg	69a19871-9355-407c-b9d4-585db44265e9.png		Konami
-nightmare in the dark		9d6f7289-aff5-4a79-957a-32b903620516.png	a166ea5d-09b6-42ed-a6f7-f170c427cd35.png	
+nightmare in the dark	r2_961d0e8f-5deb-4af3-8df0-b7db8da2bd7f.png	9d6f7289-aff5-4a79-957a-32b903620516.png	a166ea5d-09b6-42ed-a6f7-f170c427cd35.png	
 nihon pro mahjong renmei kounin tetsuman menkyokaiden	r2_f1b17c95-2b40-4131-830c-6b4135efc420.jpg	c1b7883d-8c6f-43fa-8a2e-8b11b32bc46f.png		Naxat Soft
 nijuuei		81e14a3e-e493-4880-ab12-13ffd5287767.png	b135d420-a9db-49f6-8793-153e0f3b67a2.jpg	Princess Soft
 nijyuei		81e14a3e-e493-4880-ab12-13ffd5287767.png	b135d420-a9db-49f6-8793-153e0f3b67a2.jpg	Princess Soft
@@ -886,7 +886,7 @@ rhapsody of zephyr		9851d6bc-66a3-4264-96f1-df44d62024d0.png		SoftMax
 ring terror s realm	656b99f1-1165-4b84-bc98-97458adf3384.jpg	4de5bd9e-67e8-4462-b723-b304e42f423c.png	26bc38f5-bfc4-448a-90a2-aedafeab944e.png|r2_4379466c-6d9d-4b10-bb75-a134ea19f129.jpg|r2_6aa54fa8-0cf6-4f3f-a763-51041f5f13ca.jpg	Infogrames
 rippin riders	90ea8a0d-b6a3-4ae3-9f0d-510af245c113.jpg	9a133705-f727-42fc-833f-577e5a9b8dbd.png	00e8057b-316d-4efb-95a8-fb40f4ffb807.jpg|8f0deb2c-a36f-4ae2-a386-8d2a370edba4.jpg|b7c656ef-e255-424e-a6fd-eeb6c496af38.jpg	Sega Enterprises
 rippin riders snowboarding	90ea8a0d-b6a3-4ae3-9f0d-510af245c113.jpg	9a133705-f727-42fc-833f-577e5a9b8dbd.png	00e8057b-316d-4efb-95a8-fb40f4ffb807.jpg|8f0deb2c-a36f-4ae2-a386-8d2a370edba4.jpg|b7c656ef-e255-424e-a6fd-eeb6c496af38.jpg	Sega Enterprises
-roadsters		ee1ee345-846a-4e11-a942-4f34ddeb9ac1.png		Titus Software
+roadsters	r2_7ef81e5e-f5ea-4808-925e-80fd9e624ccc.jpeg	ee1ee345-846a-4e11-a942-4f34ddeb9ac1.png		Titus Software
 robo ninja climb			444d23aa-ee48-4d91-8b79-1092b99b0f89.png	gauauu
 rocketron		r2_8da264ab-c434-4da9-a611-9c2e50a57f59.png	1a039b05-1e4e-413e-8d9b-d3f146e3076e.jpg	PixelHeart
 romance of the three kingdoms vi awakening of the dragon		3ad60d34-0e05-4158-b0ac-c37c6a197b5e.png		Koei
@@ -1000,7 +1000,7 @@ shinseiki evangelion ayanami ikusei keikaku		e6a13ec3-0757-4596-9042-9951f0b6e1c
 shinseiki evangelion typing hokan keikaku		089885eb-044e-4d4a-b006-7c3d1d892f86.png	12a08925-6c05-49a3-95ed-ef1bd0983487.jpg|44715ba3-c4a3-4321-ad1e-c1205ccd067d.png|91b0f33f-9ca4-4eeb-b7a2-027cd3e0c979.jpg	Gainax
 shirotsume souwa episode of the clovers			b1b953fc-ab05-47b9-a289-4165c059abd7.jpg|f35c0e9e-cbbe-414e-98eb-73e2fc44928a.jpg	NEC Interchannel
 shirotsumesouwa episode of the clovers		e13a75e5-1dd1-4260-b1cc-de57a74152d0.png		NEC Interchannel
-shutok battle		478a0b4d-732a-46d0-ac00-993ea4496328.png	0d322478-cd5d-485b-85d6-4a3e7c7f12df.jpg	Crave Entertainment
+shutok battle	179e1d43-2e46-43c3-8a8e-ef257afbf9ad.png	478a0b4d-732a-46d0-ac00-993ea4496328.png	0d322478-cd5d-485b-85d6-4a3e7c7f12df.jpg	Crave Entertainment
 shutok battle 2		574c8342-f7f7-4352-ad7d-304a485c728c.png	087a72af-2a71-4e4e-95cd-1007fe41e201.jpg	Crave Entertainment
 shutoko battle		478a0b4d-732a-46d0-ac00-993ea4496328.png	0d322478-cd5d-485b-85d6-4a3e7c7f12df.jpg	Crave Entertainment
 shutokou battle		478a0b4d-732a-46d0-ac00-993ea4496328.png	0d322478-cd5d-485b-85d6-4a3e7c7f12df.jpg	Crave Entertainment
@@ -1142,11 +1142,11 @@ tokusatsu bouken katsugeki super hero retsuden		c9ad484a-1332-4236-b18c-1b0c6326
 tokyo bus guide	r2_2d5e8c40-cd09-49d3-8e8b-a7e5187fad98.jpg	4621a269-f9d3-4dd5-b180-61ba7682b03c.png	16c92228-0a05-4e2b-af20-7d6e43a24c1a.png	Fortyfive
 tokyo highway challenge		478a0b4d-732a-46d0-ac00-993ea4496328.png	0d322478-cd5d-485b-85d6-4a3e7c7f12df.jpg	Crave Entertainment
 tokyo highway challenge 2		574c8342-f7f7-4352-ad7d-304a485c728c.png	087a72af-2a71-4e4e-95cd-1007fe41e201.jpg	Crave Entertainment
-tokyo xtreme racer		478a0b4d-732a-46d0-ac00-993ea4496328.png	0d322478-cd5d-485b-85d6-4a3e7c7f12df.jpg	Crave Entertainment
+tokyo xtreme racer	bd9573e6-8dee-4ace-a02e-9eff2b3751c1.png	478a0b4d-732a-46d0-ac00-993ea4496328.png	0d322478-cd5d-485b-85d6-4a3e7c7f12df.jpg	Crave Entertainment
 tokyo xtreme racer 2		574c8342-f7f7-4352-ad7d-304a485c728c.png	087a72af-2a71-4e4e-95cd-1007fe41e201.jpg	Crave Entertainment
 tom clancy s rainbow six	2c08c7e0-b586-4d89-a8cb-5c8263972c72.jpg	6996f764-e6d7-43e4-a273-0898062e127e.png	2430b43b-3a42-49ff-8dd0-85bbf6c15380.jpg	Majesco Sales
 tom clancy s rainbow six incl eagle watch missions	2c08c7e0-b586-4d89-a8cb-5c8263972c72.jpg	6996f764-e6d7-43e4-a273-0898062e127e.png	2430b43b-3a42-49ff-8dd0-85bbf6c15380.jpg	Majesco Sales
-tom clancy s rainbow six rogue spear		55f213e6-ef5a-468d-998f-f8f0a1f9f518.png		Red Storm Entertainment
+tom clancy s rainbow six rogue spear	b470ab3e-caf0-4b69-a809-9727a4d07439.jpg	55f213e6-ef5a-468d-998f-f8f0a1f9f518.png		Red Storm Entertainment
 tom clancy s rainbow six rogue spear mission pack urban operations		55f213e6-ef5a-468d-998f-f8f0a1f9f518.png		Red Storm Entertainment
 tom clancy s rainbow six with eagle watch missions	2c08c7e0-b586-4d89-a8cb-5c8263972c72.jpg	6996f764-e6d7-43e4-a273-0898062e127e.png	2430b43b-3a42-49ff-8dd0-85bbf6c15380.jpg	Majesco Sales
 tomb raider chronicles	d536e7e4-31b9-458a-a7e9-ddfdb3ff4827.jpg	389dd31f-eb76-4cbb-9c18-ed15a09ecf84.png	08f1b8d2-d4dc-4179-874a-aeccb561ca21.jpg|679e79f9-0b29-4ef8-aab9-e0062807c614.jpg|ae92dc91-2854-4085-905c-d60cae119421.jpg	Eidos Interactive
@@ -1174,7 +1174,7 @@ triggerheart exelica	e9d8f40e-5b81-4ab2-9e8e-8548f234b9b2.jpg	4047ec3a-8cde-4949
 trizeal		05dd1fe1-b08c-4817-8539-84f7d8b34c19.png		Triangle Service
 tsuki wa higashi ni hi wa nishi ni operation sanctuary		626ec5b1-1a88-4859-a85e-4c55c5ce45e2.png		August
 tsuushin taisen logic battle daisessen	4a966499-4c8d-46ba-a09e-92433b9a35ba.jpg	7039105b-69fa-43d6-a59c-5782d2285b29.png	27c872f9-c127-48aa-b712-2dd777ffe50d.jpg|84131217-da8c-4ec8-85f3-9c19dd28f28b.jpg|9d09ecff-0b6b-4f6a-845a-7818f8008400.jpg	Fortyfive
-twinkle star sprites		05947736-9d42-4413-9cad-04e977975483.png	fba42c83-c206-4d6b-a9e5-333690e38b47.png	SNK
+twinkle star sprites	218894d7-fbff-4e12-a9f2-0924050fbb18.jpg	05947736-9d42-4413-9cad-04e977975483.png	fba42c83-c206-4d6b-a9e5-333690e38b47.png	SNK
 typing of the date		5aa6703b-d617-4482-bf0c-8e3754c22ad8.png		
 typing of the dead	r2_1fff249a-6a4c-42e6-8f39-7c0b10ecf69e.png	b0b6c5c9-c3e8-493b-90cf-3d089ddaae41.png	9e177276-40d5-4b0d-bdb4-7dc26419c094.png	Sega
 uefa dream soccer		b3e635b9-7abd-4d15-b0fd-baa01b2a6a51.png		Infogrames
@@ -1188,7 +1188,7 @@ urban chaos	b13a6813-1084-44d9-a3ff-8d31f65f8109.jpg	41db8a34-0f15-459b-bcaa-e6a
 us shenmue	14ccf005-0680-49e4-8eb2-203823a1c96a.jpg	32277bfd-696b-4e4a-90d7-148788623517.png		Sega
 utau tumbling dice		2c5088a2-5f63-4e8b-9dac-89c00d200997.png		Reindeer
 utopia cd loader v1 1			736d5c55-670b-447d-b1c5-6cec2392bb7b.png|90b9b7f0-91fa-4e49-a9ce-934827de8421.png	
-v lgarr the viking		ba0ad150-e312-48c8-998d-a4f2c7e4210a.png	466a9896-5d33-4f6c-9557-ee858e8156fa.jpg	Crazy Viking Studios
+v lgarr the viking	2349d429-919b-49c9-b4f3-be5f34b96341.jpg	ba0ad150-e312-48c8-998d-a4f2c7e4210a.png	466a9896-5d33-4f6c-9557-ee858e8156fa.jpg	Crazy Viking Studios
 v rally 2 expert edition	bc8e9194-d267-4656-893a-99e8b8a28ded.jpg	0f1d8ee1-abbf-4a6b-83eb-8d2dc622028b.png	e14b6c9e-c151-42a5-839c-b59d36d5d121.jpg	Infogrames
 vampire chronicle for matching service	r2_0372f20f-10ac-4edd-a3b6-770bc8078d43.jpg	3d118e6e-8939-4370-a40c-f2c7b26fc8f7.png	6d8a070e-3e73-40df-981f-f18a893d27f4.png	Capcom
 vanishing point	3262680a-66f9-47ef-85c0-41f33b7a1670.jpg	40f1aeef-3001-4c65-a83d-46ec64b9196a.png	0e862b42-2700-4a3e-8846-b4ddf388c342.jpg	Acclaim Entertainment
@@ -1209,7 +1209,7 @@ virtua tennis 2	3a87b0c8-890d-4d6d-b424-eabcb786ba54.jpg	eca1e6d5-5347-499c-bd59
 virtua tennis 2 sega professional tennis	3a87b0c8-890d-4d6d-b424-eabcb786ba54.jpg	eca1e6d5-5347-499c-bd59-df7bd2592f4c.png	ba850af2-73ae-4e4c-a96f-253fb98a5912.jpg|e5e5fc3a-02e1-4950-9267-804ca5d81f49.png	Sega
 virtua tennis sega professional tennis	00e22927-cd47-4000-bc17-1978bdce675e.jpg	ca216413-0b6f-4b29-b5c9-908e237e4568.png	18763110-21eb-4eb9-a429-8118c7d59833.png	Sega of America
 vmu backup cd	d6240425-0f11-4e37-837b-1b8f2456d2bd.jpg		1d2d1560-e223-463f-aee2-e67dcda051c6.jpg	El Bucanero
-volgarr the viking		ba0ad150-e312-48c8-998d-a4f2c7e4210a.png	466a9896-5d33-4f6c-9557-ee858e8156fa.jpg	Crazy Viking Studios
+volgarr the viking	2349d429-919b-49c9-b4f3-be5f34b96341.jpg	ba0ad150-e312-48c8-998d-a4f2c7e4210a.png	466a9896-5d33-4f6c-9557-ee858e8156fa.jpg	Crazy Viking Studios
 voltage fighter gowcaizer		3ceec888-9bb8-42cc-8a2e-e93e3976ce8a.png	0d9dfc5d-7745-449b-8693-511de1a94b75.png	
 voyny sakury	40335a35-5df0-40d9-abf7-1e7e8c7fc47b.png	50307408-9b0a-4eb3-96c4-e776b5123af8.png		Sega
 voyny sakury 2	02b1b0f8-495e-4c35-b2c0-a9013725ffec.jpg	25e8986f-351a-4483-b6c3-3832bffcc981.png		Sega Enterprises
@@ -1242,9 +1242,9 @@ worms armageddon	c990c3ee-ff80-4aab-91d5-ca1910e6ce44.png	77333d37-c7e8-4a06-845
 worms world party	1e1ecac6-54ae-4d82-b459-1101bda8574e.jpg	bd8a44c5-8605-4ae3-8b55-17d724ed2097.png	4876c8a8-4a63-4047-b1fe-9a1d402a4fa5.jpg|5f604068-4073-4dce-98a6-c4e00edb3d96.jpg	Titus France
 wwf attitude	ac84bb49-bc3b-4240-934f-b73d9f9bd9ee.png	47c74a76-a927-4853-99f0-c7050cf19a5d.png		Acclaim Entertainment
 wwf royal rumble	e1a87280-4bca-4fdb-a527-b2b9da497d80.jpg	aeda2ff8-bee2-49b3-a42a-b284907eda6b.png	416a4c5a-59a0-4235-8809-89a16dc18d67.png	THQ
-xeno crisis		af455cb4-146d-4411-b2bb-bac0eec6daae.png	3dbada70-d078-43de-853f-9397ad49ff00.jpg	Bitmap Bureau
+xeno crisis	b6f943b9-8db3-4822-869c-77cbdbd7fd12.jpg	af455cb4-146d-4411-b2bb-bac0eec6daae.png	3dbada70-d078-43de-853f-9397ad49ff00.jpg	Bitmap Bureau
 xenocider		4de84328-e26f-4137-9028-7bf175825bf5.png		WAVE
-xenocrisis		af455cb4-146d-4411-b2bb-bac0eec6daae.png	3dbada70-d078-43de-853f-9397ad49ff00.jpg	Bitmap Bureau
+xenocrisis	c7e189ac-450a-4a4b-9f2b-d1edfb61a546.png	af455cb4-146d-4411-b2bb-bac0eec6daae.png	3dbada70-d078-43de-853f-9397ad49ff00.jpg	Bitmap Bureau
 xtreme sports	220ae49e-3bdf-414f-9eb0-f13f6e41678e.jpg	6ff0e6cc-d2f8-4c7f-8213-77e448dcdf8d.png	0c3b37bb-4c8f-47b7-8a09-391c6197f524.png	Sega
 y nghu d zh n	40335a35-5df0-40d9-abf7-1e7e8c7fc47b.png	50307408-9b0a-4eb3-96c4-e776b5123af8.png		Sega
 y nghu d zh n 2	02b1b0f8-495e-4c35-b2c0-a9013725ffec.jpg	25e8986f-351a-4483-b6c3-3832bffcc981.png		Sega Enterprises

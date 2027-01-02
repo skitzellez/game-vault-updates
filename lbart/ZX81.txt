@@ -43,7 +43,7 @@ air attack			ab801821-0f2f-498e-b0da-c4b22daa1ef7.jpg
 air pipes			39a49c13-3cb5-4c66-a683-345dde6a5987.jpg	YRS
 air sea attack			d884a8ff-bb5a-4705-8884-35d9bd519055.jpg	
 air traffic control			8320521c-a4a7-46b5-9310-96a168422186.jpg	Hama Systems
-airline			r2_a8154654-73b1-4c0d-9409-7b87c1baaa13.jpg	Cases Computer Simulations
+airline	3c58c19f-9f11-4a99-b87f-aa7fe6f97f4b.png		r2_a8154654-73b1-4c0d-9409-7b87c1baaa13.jpg	Cases Computer Simulations
 alien			0590f0bd-9200-4787-ab4b-d0e001ded8a7.png	Personal Software Services
 alien dropout			2d56b893-c538-450e-a9db-bce46f41aa0e.png|833fa84b-eaed-45f5-a93f-02cbd389452b.png|8753fbb4-7ee8-4811-a286-4d85fa27b17f.png	Silversoft
 alien invaders			12e5edbc-0a6d-4e84-a098-f88cbdfd2b6b.jpg	Realtime Games Software
@@ -54,7 +54,7 @@ avenger			7db89290-3cb5-4253-b8b0-876d5bd02bb4.png	Abacus Programs
 backgammon			6be045d3-49d0-40f3-bd3f-d6db94629ce3.png	Sinclair Research
 bank robber			r2_cc261f5c-d2db-44a9-8a84-497d514fef34.png	Romik Software
 bigflap attack			5ba9b573-f6d0-402f-b9fb-47cf7e3e5a8f.jpg|7af026f3-5733-4ebf-a904-43e32b7a3659.jpg	Timex Computer Corporation
-black crystal			167b6b00-3dae-419a-be72-61680d6355d6.png|2d278f2f-3ed7-400c-b4d1-e98fb06f5946.png	Carnell Software
+black crystal	99743d2a-cdb4-4f86-8c74-cdbc40eadcc6.jpg		167b6b00-3dae-419a-be72-61680d6355d6.png|2d278f2f-3ed7-400c-b4d1-e98fb06f5946.png	Carnell Software
 black star			4fca18ee-7325-4459-beb9-233fa5d9db77.png	Quicksilva
 bomber			c61d04c2-66d7-41c9-8b6d-55d2e80c02f2.jpg	Mikro-Gen
 breakout			75cfe795-9378-4d69-bb5b-feb8372c442c.png|a919391e-efa6-4b4a-8794-dadc288ba2f1.png	CDS Micro Systems
@@ -64,7 +64,7 @@ byter			654f23d9-cb57-4da9-bc3f-a56dc1f8e4cc.png|bd690224-944c-4b1c-9dbb-92a273d
 can of worms			7838827a-6ac2-4dd1-b3f6-2c48ea0d5f1d.jpg|e0454ca6-7700-4c5e-8ee7-d1db62f25e03.jpg	Automata Cartography
 centipede		r2_af09147e-d1ea-431c-b923-98ba794b8a50.png	d93b2615-9fcf-458f-a626-fc11dbd4ee84.jpg	LLamasoft
 champions		r2_5d229682-8e68-4cbf-bc0d-422d9abf3ad4.png		Peaksoft
-chess			9520810e-89e7-4589-ad30-e838920c4d9a.png	Mikro-Gen
+chess	r2_8f5253ed-c809-42a7-8c81-baf3f2b489ed.jpg		9520810e-89e7-4589-ad30-e838920c4d9a.png	Mikro-Gen
 city bomb run			7f505ed0-3dfe-4d70-afd9-659179c6e374.jpg	Q Software
 city of xon			r2_e9f0a225-3c13-4525-b0ce-4323465b6dea.png	PleasanTrees
 city patrol			202f2f3e-e4da-4e09-bc31-01af55a6bf14.png	Sinclair Research
@@ -77,7 +77,7 @@ fantasy games			805af357-606b-4d5d-ba05-5278481851d1.png	Psion Software
 flight simulation	r2_d4ef683f-3962-4ae5-a389-65a4769bf607.png		3ab87bb9-18ab-4b83-bd47-e3019fe5e3ea.png	Sinclair Research
 football manager		r2_b1ebd501-3c64-4058-a992-2cdfae2def85.png		
 forty niner			2f4b6a0e-5f75-4e8a-82d8-bd98e52d886a.png|4f0b68d6-1ecd-4e7d-9409-27a8a569c1f5.png|6d0b5d99-b11e-4e22-9218-b0ae4c2e4c9b.png	Software Farm
-frogger		2fcbd016-be37-4929-9443-679964e73fb4.png	abd07bab-c2a1-43de-af76-1457bd0cad7e.png|be56c880-b823-4bbc-9483-f67a45522dbb.png|d81c1070-f164-4996-8ea3-28b1b70521a9.png	Timex Computer Corporation
+frogger	1ac97281-b79e-40cf-a6b9-8e6a9367b1de.jpg	2fcbd016-be37-4929-9443-679964e73fb4.png	abd07bab-c2a1-43de-af76-1457bd0cad7e.png|be56c880-b823-4bbc-9483-f67a45522dbb.png|d81c1070-f164-4996-8ea3-28b1b70521a9.png	Timex Computer Corporation
 froggy			c17b04a5-4325-4ab9-b7a3-e5babd6c7cf9.png	DJL Software
 fun to learn series music 1			r2_3cef47d4-3929-440c-8aa4-dae1d6f72f22.png|r2_cf88c694-c505-41be-bdbf-9c01c5d7c906.png	Sinclair Research
 galaxians			b6280687-7558-4efd-bc80-bd7d4e7758ca.png	
@@ -105,7 +105,7 @@ munchees			e658d598-4a3e-433c-ab2a-d44280949baf.png	Quicksilva
 muncher			a8ea8dd0-940f-4265-8cb2-c2030aa60bea.png	Silversoft
 music 1			r2_3cef47d4-3929-440c-8aa4-dae1d6f72f22.png|r2_cf88c694-c505-41be-bdbf-9c01c5d7c906.png	Sinclair Research
 octopussy			9ae32909-bb1b-42b5-a90b-a8863697d86e.jpg	
-oregon trail			a942f03d-dd2c-4f8a-9b90-42569531eb4b.png	Quicksilva
+oregon trail	r2_5638760f-5e5d-43b7-870c-e9943b706cd4.png		a942f03d-dd2c-4f8a-9b90-42569531eb4b.png	Quicksilva
 pengy			c5e2e536-0b46-4730-93ac-57a4d8a120e8.png	Fawkes Computing
 phoenix adventure			0c9f5622-d121-44ec-b639-997e1ff3aa1e.png|493d9b32-aaaa-4167-8444-12a1e0715dfe.png|57ef9c0d-bb4c-4303-ac6a-2c430b978645.png	CDS Micro Systems
 pioneer trail			a942f03d-dd2c-4f8a-9b90-42569531eb4b.png	Quicksilva

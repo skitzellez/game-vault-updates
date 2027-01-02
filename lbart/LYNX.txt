@@ -11,7 +11,7 @@ assembloids			b55b4b46-6536-48cc-bda5-ff4c8547000b.png	poly.play
 asteroides chasers			29844e85-2ca1-45ff-863c-1c7b1475f983.png|34bbfaae-bcec-4988-974a-2012e8d4756c.png|43922a1a-1d22-4efa-8baa-9b81792ed85b.png	Fadest / Yastuna Games
 awesome golf		9c96931e-5eda-47a7-bdac-8f5582a5666a.png	d536feb8-f985-478c-8295-0168d288b5c5.png|d9a1ca0f-a439-48bd-b58d-dae793a49b9b.png	Atari
 baseball heroes		1ba8ba0b-12fd-456d-ac83-30b7457b7d67.png	dd28219c-4fa7-404b-a502-d172894faa9b.png	Atari
-basketbrawl		bba1747b-8957-42e9-97de-ede5c2c9ebfb.png	2d572f4a-61c8-47b2-9cdd-70e88fa64e75.jpg|368d8ca3-e803-4473-9772-e8fc16132394.jpg|7198212c-60c5-47ab-aebf-b699d71655bd.jpg	Atari
+basketbrawl	8e8aa593-25c3-4f6f-9c7e-a06553f2cce8.png	bba1747b-8957-42e9-97de-ede5c2c9ebfb.png	2d572f4a-61c8-47b2-9cdd-70e88fa64e75.jpg|368d8ca3-e803-4473-9772-e8fc16132394.jpg|7198212c-60c5-47ab-aebf-b699d71655bd.jpg	Atari
 batman returns	0ce004fa-b1da-440f-9606-09fcf33c8e80.jpg	r2_05bc4aa4-60a4-46c5-9882-539f13e3e924.png	17df4cac-d596-4989-807c-beb876ceb300.jpg|2d77762e-d40a-487d-9233-d51ea605e928.jpg|9f350405-978b-442f-b907-324100247256.jpg	Atari
 battle wheels	r2_a19df518-263c-4f69-9666-d1a3db0e0a02.jpg	a8421b72-5752-48ec-9efc-94a5150050c3.png	197d1124-175f-4c5b-8bca-4dd873319e62.png	Atari
 battlezone 2000	r2_dc057887-8822-493d-b269-11f3f4ecce3c.jpg	2369cad3-2336-425c-b871-95dff15999b4.png	6285b5bc-1ef5-4fc9-b2cd-72370e47da05.jpg|8e487444-c052-4d7b-9106-25f8d0ebf16d.jpg|9eab8bb1-207e-49d1-8867-d8a398f8f47a.jpg	Atari
@@ -29,11 +29,11 @@ chip 8 emulator			27085692-b729-443e-9ec3-624f3ee55a2f.png
 chip s challenge	r2_392b1a12-e74e-4a7e-a5e4-298e14ed6eb3.jpg	4d2f340b-a2fe-41e3-8df2-4405e7a811b4.png	0fce9b9e-a24e-4408-8e6f-4f1b89c6059c.png|d32797fd-c25a-403e-94c9-74a7c309eb05.png	Atari
 conquest of zow		a1f2b1cf-2b48-4c76-86de-a2715c205093.png	7bc42571-57b3-49b7-ac8e-c9f736075151.png|cb83d58d-aa7d-44ea-8ab1-764fc1b803e0.png|e8c23c3b-8f27-4c21-9dd7-4e2bbc059485.png	
 critter championship		e6411eb0-8d21-4255-98fd-205be9b82957.png	ef63c5a7-727a-4862-a29f-5f7b7671db82.png	Yastuna Games
-cross bomber		22a93caa-95e9-4765-b43e-3507ed3640d2.png	30bad136-4c96-45f7-b4b1-c2ac19affb63.png	
-cross chase		1b85e707-c25d-440a-bdf9-866ee4c0d2ad.png	f8698704-e21e-4484-9c7e-48669c3015c2.png	Fabrizio Caruso
-cross horde		b8bdc450-5369-492e-9725-5a501a3c9ea4.png	c7dd9a00-0a63-4607-9e16-efa6e66cc7a9.png	
+cross bomber	r2_c8088ba1-e7b1-441f-a7c5-7544c0614ed7.png	22a93caa-95e9-4765-b43e-3507ed3640d2.png	30bad136-4c96-45f7-b4b1-c2ac19affb63.png	
+cross chase	fde26f85-b5a0-4d37-8bea-4640175254d9.png	1b85e707-c25d-440a-bdf9-866ee4c0d2ad.png	f8698704-e21e-4484-9c7e-48669c3015c2.png	Fabrizio Caruso
+cross horde	c7aeecb5-061e-463f-b075-f2814eabe8cc.png	b8bdc450-5369-492e-9725-5a501a3c9ea4.png	c7dd9a00-0a63-4607-9e16-efa6e66cc7a9.png	
 cross shoot		c0cdc4d2-21fe-417a-9822-218d498ce25c.png	f0287d86-1ac9-4ce5-9958-74724469ce39.png	
-cross snake		7653220b-1665-41f4-a218-4abcb2e52e56.png	9b4ab72c-8803-4539-bd0b-187d88602f29.png	
+cross snake	0e160540-9af6-427c-ab06-d6a82a920cf3.png	7653220b-1665-41f4-a218-4abcb2e52e56.png	9b4ab72c-8803-4539-bd0b-187d88602f29.png	
 crystal mines ii	r2_cabfba89-c304-4602-868b-edc4848fdf05.png	0585758d-eb70-4802-af20-b82103df1e04.png	ac4ce558-f22a-48a5-aa3f-daa0007e63a3.png|ff887bec-26a0-41fd-b37e-066641cf4824.png	Atari
 crystal mines ii buried treasure	r2_cabfba89-c304-4602-868b-edc4848fdf05.png	0585758d-eb70-4802-af20-b82103df1e04.png	ac4ce558-f22a-48a5-aa3f-daa0007e63a3.png|ff887bec-26a0-41fd-b37e-066641cf4824.png	Atari
 css traffic regulation			15571507-d65e-4693-a89b-1ec86dba5611.png	Yastuna Games
@@ -66,7 +66,7 @@ gordo 106	r2_4184c53c-ac0e-4ed9-a59e-9c4a6bb53ea0.jpg	3e8a6efa-2611-434f-9dd8-30
 gordo 106 the mutated lab monkey	r2_4184c53c-ac0e-4ed9-a59e-9c4a6bb53ea0.jpg	3e8a6efa-2611-434f-9dd8-306598a3ff7d.png	3e921a18-31d5-45ef-b246-f81b3cdf4a85.jpg|41c717ce-54c9-4358-8236-8e62921d9627.jpg|d06f8c40-d750-483e-a2ec-1ade5951eee7.jpg	Atari
 grogger			b4515549-f9d0-41ed-9e50-bd65b4842d2f.png	Ganksoft Entertainment
 guardians storm over doria			020279c0-5206-4244-bde0-0832faf5aca2.png	Telegames
-hard drivin		58969f87-5034-41a8-a016-0c3570cbd9c4.png	1ab47cac-da69-4270-b3b8-acb9177f697e.jpg|49b7d7ec-f05b-46e0-9e69-f4ec8ea91f38.jpg|51928e6d-d242-4546-be8e-5573ebbb5b03.jpg	Atari
+hard drivin	r2_35ce0d2a-b26f-422a-8197-ad7a647dcbe9.jpg	58969f87-5034-41a8-a016-0c3570cbd9c4.png	1ab47cac-da69-4270-b3b8-acb9177f697e.jpg|49b7d7ec-f05b-46e0-9e69-f4ec8ea91f38.jpg|51928e6d-d242-4546-be8e-5573ebbb5b03.jpg	Atari
 hockey	81b771ce-a80a-4974-9bd1-62f3d7bc62fb.png	1b8f6a7f-1370-4e3e-b4eb-c4a37f5310ab.png	1422e334-85ee-4761-af7b-dbac60241b0a.jpg|6385a2aa-79c8-4d9d-b2b1-ce25eecb36a5.jpg|64628cad-45e4-4436-ab3c-bc210ae4738b.jpg	Atari
 hydra	r2_f0958356-13ba-4b4e-a570-1498110e3c57.jpg	526f0aa8-fbc7-4820-a1d2-cfeda63094d3.png	01d9ba58-5b6c-4b0c-bb68-71af61e4b600.jpg|06df92e3-47bb-4339-bf1f-dbdac861e04f.jpg|0f435bf3-3257-4639-ab69-9012b0d89ee9.jpg	Atari
 hyperdrome		3cb947c4-1bdf-40d3-a8e4-bf3e8700f95f.png	37fc4f5d-2a1e-47b0-86ae-00b0fd7db96a.png	Telegames
@@ -79,7 +79,7 @@ krazy ace miniature golf		cb43a196-c63b-40cf-b11e-27c7bb8f69db.png	ec2c4959-8f0c
 kung food	r2_8872baeb-7eb3-4def-9ac8-4b8ec8e3d8bf.jpg	603c7b12-5ac6-45c1-9af7-19c87476dffb.png	5dff149d-fbd3-4419-8d5b-98f1246c5e0c.jpg|76cb7de2-0367-4e86-ab7b-26beaeaca50a.jpg|856f9532-70ea-4778-96b2-7c44c04aeb2d.jpg	Atari
 lemmings	r2_d1cc960a-1212-4a0a-935b-62150bf6c30c.png	caf8552a-03db-4224-8b58-f30c41a3c70e.png	39953b34-c901-4227-a757-894caf8d47a9.png	Atari
 lexis		39d35ea7-91c7-4504-abbb-a0e79402a7ff.png	0841877a-c28a-4dfd-9494-e29f968401ca.jpg|089f3797-5d96-41cc-9399-943391801ae0.jpg|0e1c73cd-ceb6-4fac-9432-a14674f720bb.jpg	Songbird Productions
-lode runner		05cf6bd1-1c92-4cb5-ac3f-09af269b67c3.png	03a53866-b77a-4388-922a-4e557490fa3f.png|b46766f3-c8dd-49d4-9aa4-e12b4068d748.png	Video 61
+lode runner	r2_00380474-6f80-4054-9252-4c9d54dc953f.jpg	05cf6bd1-1c92-4cb5-ac3f-09af269b67c3.png	03a53866-b77a-4388-922a-4e557490fa3f.png|b46766f3-c8dd-49d4-9aa4-e12b4068d748.png	Video 61
 loopz		a4421bcb-d376-438b-a721-b7e9e335b379.png	9fe3f27f-14ff-4853-bf71-1f1cea33155c.jpg|bc5b186c-d55d-44da-9ad1-e5c918f384d7.jpg|c6a6b446-faf9-484c-9663-271ac85b01e2.jpg	Songbird Productions
 lynx blast		75db42af-e489-48e5-8b68-8eb3e4a63797.png	fc55091f-1d6c-411e-b3ed-e985668d7497.png	lynxdev.atari.org
 lynx casino		cb6508f4-18a0-4d9e-8ff9-725bee411033.png	047181a2-2810-468b-8015-312be6cdb291.jpg|157a99b5-7977-4753-bb70-3290e2010633.jpg|1d59e288-221b-4869-ae56-3b3c22dea7f8.jpg	Atari
@@ -90,7 +90,7 @@ marlboro go	470b5571-9aa3-498d-86da-cc9c1edd96ee.png	3ba8e678-3ce8-4432-b016-152
 megapak 1		7389fa55-8a01-4065-b7b6-113de96fb4b8.png	40b77859-6c74-4a09-9a22-b6b17b8db902.png|53b4b48b-788c-4a2f-9c63-e24313b48c69.png|8ec0dfee-6745-43c4-871b-ce34cf13c6a4.png	Songbird Productions
 megapak vol 1		7389fa55-8a01-4065-b7b6-113de96fb4b8.png	40b77859-6c74-4a09-9a22-b6b17b8db902.png|53b4b48b-788c-4a2f-9c63-e24313b48c69.png|8ec0dfee-6745-43c4-871b-ce34cf13c6a4.png	Songbird Productions
 monster demolition			0c1d6889-e5d9-42db-ba9b-2613af342452.png	
-ms pac man		26c02dfc-6893-412c-a178-39c4ef64bf8f.png	034184fc-da19-47c8-9de2-51567fbe13de.jpg|35a84ae9-7a74-47b2-aa87-caa653848eb2.jpg|47d4d806-8d66-4b0b-8d96-e0762e69a542.jpg	Atari
+ms pac man	2e62172e-623c-47d8-ab40-089915a4bc43.jpg	26c02dfc-6893-412c-a178-39c4ef64bf8f.png	034184fc-da19-47c8-9de2-51567fbe13de.jpg|35a84ae9-7a74-47b2-aa87-caa653848eb2.jpg|47d4d806-8d66-4b0b-8d96-e0762e69a542.jpg	Atari
 naughty		e6791709-47e6-40e8-b303-35953813b441.png	383632fd-1f39-437a-9876-7aa0d6bdd991.png|80abe58e-1ff5-4586-ba6a-9ede680f1970.png|a9eae4a2-1535-4351-b100-98b12fa5e03c.png	Karri Kaksonen
 nfl football		1d7f535c-f8a0-4de6-9277-f698d77ec20e.png	09b13f43-4e7a-463b-8713-f349036f9142.jpg|49c8f31c-7eef-432e-9411-e31bcb09ec3e.jpg|a3a2df51-0a88-4164-aece-0513b11d636b.jpg	Atari
 ninja gaiden	03866915-0561-4fa7-b3e8-f0883328dd06.jpg	6dacfabe-422e-492d-81e4-88689ca03ae3.png	222d2a3d-6b20-4aa5-a849-608085d1408a.jpg|59c415cd-1582-4498-97a2-52750939f4ab.jpg|909f0e76-f7cf-42bf-a5ae-0fa8695f4eba.jpg	Atari
@@ -115,7 +115,7 @@ power factor	29aa3c21-ec77-4793-9535-ed6dcb420499.png	5f18d843-ea7c-4590-9eba-e1
 puzzler 2000		6d554d5c-ff08-4d80-a801-12d67342d55b.png	ba2bb45b-bfab-48e6-abc8-068afc24d69b.png|d30572fb-e9b9-4ec2-8cb8-9bd02e3d8ae6.png	Markus Wuehl
 qix	a054e82e-52c7-4446-a0f4-c0eeb6f04488.jpg	6a358262-7995-433a-9e93-52b7c448c2d7.png	0d7ab06b-1088-4157-906d-d4466568deaf.png|96f84aab-da48-48c8-ac27-ca857614db55.png	Telegames
 raid on tricity second wave			1f0400c6-d624-414a-95a1-ec3461fb3aa5.png	Yastuna Games
-raiden		99bdd524-044b-44fd-9942-973d62ab9de3.png	342184ed-690f-41c1-8ed9-8a6f6313ac43.png	Telegames
+raiden	99f3d229-4466-43d3-8579-95e02b66f028.jpg	99bdd524-044b-44fd-9942-973d62ab9de3.png	342184ed-690f-41c1-8ed9-8a6f6313ac43.png	Telegames
 rampage	r2_e19a2085-828a-4215-9d16-3c03b7dd9e9b.jpg	42385ffd-0692-44eb-963d-184734e41e30.png	e6a9c237-f6d2-4306-a8db-813374e033ef.png	Atari
 rampart	r2_74a503ac-f938-4e15-81b6-52cd3f62d195.jpg	f5b35b36-ec9e-401a-aa78-2471216a367e.png	1ea081c6-4133-43d6-8a6d-f5a98a3f0346.png|aa751d09-7679-4927-9eb2-d4b80df66589.png|f1c85952-6ea9-44d2-a20e-73a97c80ed8a.png	Tengen
 remnant planar wars 3d		5b10c724-4ab6-4bfd-8012-8334a9b414fb.png	3ea2ff7e-960f-4dad-99f9-6d7f26cdeb68.png|dfb6708e-5586-411b-967b-08901eb0fc79.png	Songbird Productions
@@ -147,7 +147,7 @@ steel talons	f1b0d4e4-f798-4b03-93f5-12862a045489.png	a74bd3e6-b9cd-4384-8866-13
 stinger		d6c5eaeb-c0b3-4036-8a8e-7f2023cc3db0.png	695d44a7-bb5b-49a0-abdf-645d6f0f65ee.png	
 sudoku			6204ebf7-5f9b-4d04-9a31-177d4ad5d95d.png	
 super asteroids and missile command	4d09b25d-e7b0-4ed4-a2f3-ebbd7c53a76c.png	80dab431-0789-4f85-8d94-78acecb9b8c4.png	7a9ed112-7ff3-4ad2-8fa6-f32ab05fb250.png|eb3f433c-295c-49a5-af7c-67bf856068d3.png	Atari
-super off road		d3f117fd-4e6a-42ca-a5d1-89e7991c4624.png	02a8ea77-95cb-4f68-b9b7-149081086495.png	Telegames
+super off road	95b31951-651b-4ca0-8ee6-503f30b802ff.png	d3f117fd-4e6a-42ca-a5d1-89e7991c4624.png	02a8ea77-95cb-4f68-b9b7-149081086495.png	Telegames
 super skweek	c06ac180-1420-486e-a67d-ab559c212e8f.png	955cc9db-fc49-417c-9001-a4a7cbc4faa0.png	45d7c9d2-6d7a-4cd9-96e3-07dba83f8d28.png	Atari
 switchblade ii	20fb31ca-9625-4957-9bfd-d468ad4bb6fc.png	aa20eb24-3c3a-46aa-8668-b17fa3105af8.png	f97a5fea-83da-400d-8a75-972b7840a660.png	Atari
 t tris	r2_758c5afd-ec96-4e95-9625-9b405cb55de2.jpg	adb3c83f-91fe-468c-9180-fa0f28c3507a.png	396ffee2-53d1-4600-915e-dd5b870219bc.png|9c459e12-3f92-479b-9f6e-a4d3c182b0c5.png	Telegames
@@ -163,7 +163,7 @@ verbix		13e782f1-430e-4ac4-ba1a-a7727002c292.png	a975da48-8a71-4358-b410-7e83860
 viking child		bfcaf237-eacc-47da-8c92-ab687573cb32.png	5a63292b-9058-44be-822b-4b2f4d88784b.png	Atari
 vikings saga protect the love			7bee8281-7ed9-47fd-b629-b1d416c76ddc.png	Yastuna Games
 vikings saga save the love			f438664e-e580-408d-8136-2f0bb8a2debc.png	Yastuna Games
-vindicators			3ec0edbd-3a5d-4a19-81ae-3b1ec549e3ca.png	
+vindicators	r2_cdeca9dd-8bca-423d-96a8-987412cfbe29.jpg		3ec0edbd-3a5d-4a19-81ae-3b1ec549e3ca.png	
 warbirds	r2_48136c09-e678-41e8-86d3-5037aed0aecc.jpg	5f5b86b6-9636-46db-bd65-0bb89679d7d2.png	e856410b-ff55-48a1-8d4d-00cf6b54ac1d.png	Atari
 wee ninja	3eca679c-72b2-4494-9e7f-6fb47ca66032.jpg	657495d0-a5ce-4037-a618-6debb95c5565.png	e1902dec-5b7e-441e-8766-a4f236ec8cbc.png	Songbird Productions
 world class soccer		2eaeff97-40d0-4cb2-bd57-556550723acb.png	6a730a6f-4585-443d-81ed-6b372a24e228.png	Atari

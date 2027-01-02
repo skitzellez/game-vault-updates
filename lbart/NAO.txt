@@ -7,7 +7,7 @@ arcade	33032992-cf4c-4436-9cb9-5bdbf37c628c.jpg	585c1d44-53a2-48e6-9a4e-db2d0545
 asian dynamite	72206ffb-61e6-490a-a913-7f9e83982914.jpg	r2_851f9095-ffa1-41bd-9684-a281f12fc826.png	3c6011c9-9f7c-4ece-8ca5-175affaedb0b.png|6dc406db-2a2d-4ea3-8a66-503372858fae.png|r2_9b328d8c-fe67-4596-aaed-eebdfa46118c.png	Sega
 azumanga daioh puzzle bobble	d9f1df02-9c82-458a-adb1-4fee1a485d11.jpg	r2_ccd3a014-a86b-497e-bf50-e372f2f03b31.png	e500692e-5421-4d90-b9bf-51902be44614.png	Taito
 beach spikers		fd746bad-6901-4e2e-9889-da4cf2f22142.png	c2c509eb-7c83-4e16-b505-f6c7298f9e92.jpg	Sega
-border down		c4456b43-d97b-4013-9192-8297246771e0.png	8029cace-a136-4380-940f-37c2d8db2a42.png|dd318bdd-4455-4b46-8ae8-d3fe89a1aba4.jpg	G.Rev
+border down	r2_59c9e327-2a63-463e-af7c-fda90ed2c971.jpg	c4456b43-d97b-4013-9192-8297246771e0.png	8029cace-a136-4380-940f-37c2d8db2a42.png|dd318bdd-4455-4b46-8ae8-d3fe89a1aba4.jpg	G.Rev
 cannon spike	3ca027f6-2081-4598-93cb-3c26c3c07c5f.jpg	73625bad-0682-4d33-95da-3174e2214a77.png	1790ba0b-3619-466e-9123-8078e59a6e88.png|8277e9ac-e344-44a6-bf1d-be4cb0637a2a.png|b45789d7-c5e3-4a52-b408-f6f94e6d6996.png	Psikyo
 capcom vs snk 2 mark of the millennium 2001	fdf86902-171d-4335-82df-90e79d063746.png	bae85d5d-8670-4649-ba1d-ed048845606c.png	3805d4d6-158e-452f-895b-d31fd1b43ec1.jpg|a4769d3c-3aca-4680-865f-b7222d8984ef.jpg	Capcom
 capcom vs snk 2 millionaire fighting 2001	fdf86902-171d-4335-82df-90e79d063746.png	bae85d5d-8670-4649-ba1d-ed048845606c.png	3805d4d6-158e-452f-895b-d31fd1b43ec1.jpg|a4769d3c-3aca-4680-865f-b7222d8984ef.jpg	Capcom
@@ -21,7 +21,7 @@ club kart european session	8443a671-c498-4276-bc1a-9d9a83a3c760.jpg	4208c84b-1b3
 club kart prize		e4381a86-520b-4a69-83d5-9dc87922ce87.png	8be7ada4-913e-435b-bafa-8e55f95b40ba.png	Sega
 club kart prize version b		e4381a86-520b-4a69-83d5-9dc87922ce87.png	8be7ada4-913e-435b-bafa-8e55f95b40ba.png	Sega
 confidential mission	bba283a6-9a94-46d4-bf6f-4b4bc9535664.png	02348520-ef8b-4987-9881-e400b432b195.png	a80e858f-757f-42bb-b476-a70e587e5dfd.jpg	Sega
-cosmic smash		d09f2cee-17dd-4829-9700-e2055e9ad787.png	fab92400-6b2e-4f05-9384-7c24806dd68e.png	Sega
+cosmic smash	2460c5f7-27ed-4e96-b9d8-6e8ffbd7caa4.jpg	d09f2cee-17dd-4829-9700-e2055e9ad787.png	fab92400-6b2e-4f05-9384-7c24806dd68e.png	Sega
 crackin dj		059bb63c-fbd7-46b3-b6b0-d646c1dd3f5c.png	45016371-4941-4b80-a515-c1ff998c2e2a.jpg|6fe2efdf-5575-4241-a75f-3f92a20683d0.jpg	Sega
 crackin dj part 2		fde99758-e91e-42d3-990e-15cb54be041e.png	fc217ebb-d1c8-4709-a634-ad81a8ce8a13.png	Sega
 crazy taxi	9116dba1-2096-44bf-9f00-a775530886de.png	41906da0-65aa-41e7-b8f2-8f9cf67c78d5.png	1270c027-ab31-4d30-a78e-f11c860649a9.jpg|c36e4429-1fd0-44f8-9f62-9b6628354527.png|3b2df46e-5895-4fdb-be74-ef5014abb52e.png	Sega Enterprises
@@ -59,14 +59,14 @@ giant gram 2000	9ad31672-6296-484b-bbd0-00fcc6b94465.png	7a42bc39-330c-4e24-ae1c
 giant gram all japan pro wrestling 2		77947943-7454-44a0-9862-7cd8f8408eaa.png	3981ec4c-3e0a-4746-9eed-38d931d8d9e7.png	Sega
 giant gram zen pro wrestle 2		77947943-7454-44a0-9862-7cd8f8408eaa.png	3981ec4c-3e0a-4746-9eed-38d931d8d9e7.png	Sega
 giga wing 2	a7642eac-75cc-4ec0-b0f7-c32359ba1c29.jpg	63e601ad-9061-4f7d-b848-40a04b1b8dcc.png	8daf4e80-2d5e-4f5d-a52f-6a6369746953.png	Takumi
-guilty gear x		r2_cd63fe89-b938-45eb-a16d-9a6de7573d0b.png	8f5d92f6-a615-4872-afff-6d7ab96ca286.jpg|c9f9f821-2b56-4d52-8f03-aac06c774f5a.png	Sammy
-guilty gear xx		f1b234f1-57b6-4dd3-b39a-58b3f19791e8.png	042f9472-81aa-424c-8bd1-1523804d754a.png	Sammy
+guilty gear x	a251ea59-67e5-4983-a4b0-179afa811b3d.jpg	r2_cd63fe89-b938-45eb-a16d-9a6de7573d0b.png	8f5d92f6-a615-4872-afff-6d7ab96ca286.jpg|c9f9f821-2b56-4d52-8f03-aac06c774f5a.png	Sammy
+guilty gear xx	10532672-f9b8-42ff-9d47-cecdf7a1b2c6.jpg	f1b234f1-57b6-4dd3-b39a-58b3f19791e8.png	042f9472-81aa-424c-8bd1-1523804d754a.png	Sammy
 guilty gear xx accent core	501a7db9-bbb6-4539-8249-1580419f783d.png	75a49e0d-3af7-45a6-bf80-af6d6a34e366.png	6e83f483-e803-4f9c-a009-cd72ba599770.png	Arc System Works
-guilty gear xx reload		c15236af-c216-472c-ab34-c9ed53595380.png	0f59367b-a183-4563-bc54-b0472b8a2fc2.png|efe7950b-8c48-4fc6-80e2-df9c0f79dfd8.png	Sega
+guilty gear xx reload	6338fda7-47b8-4d4a-9e13-fabd1e47c537.jpg	c15236af-c216-472c-ab34-c9ed53595380.png	0f59367b-a183-4563-bc54-b0472b8a2fc2.png|efe7950b-8c48-4fc6-80e2-df9c0f79dfd8.png	Sega
 guilty gear xx slash	f22ec1bc-8c3f-4215-862d-a703f4ee671f.jpg	842d9845-29f2-41b1-9631-52e395df3171.png	9b19df66-008a-4778-bf31-faf3f6432fb6.png	Sega
 guilty gear xx slash the midnight carnival	f22ec1bc-8c3f-4215-862d-a703f4ee671f.jpg	842d9845-29f2-41b1-9631-52e395df3171.png	9b19df66-008a-4778-bf31-faf3f6432fb6.png	Sega
-guilty gear xx the midnight carnival		f1b234f1-57b6-4dd3-b39a-58b3f19791e8.png	042f9472-81aa-424c-8bd1-1523804d754a.png	Sammy
-guilty gear xx the midnight carnival reload		c15236af-c216-472c-ab34-c9ed53595380.png	0f59367b-a183-4563-bc54-b0472b8a2fc2.png|efe7950b-8c48-4fc6-80e2-df9c0f79dfd8.png	Sega
+guilty gear xx the midnight carnival	10532672-f9b8-42ff-9d47-cecdf7a1b2c6.jpg	f1b234f1-57b6-4dd3-b39a-58b3f19791e8.png	042f9472-81aa-424c-8bd1-1523804d754a.png	Sammy
+guilty gear xx the midnight carnival reload	6338fda7-47b8-4d4a-9e13-fabd1e47c537.jpg	c15236af-c216-472c-ab34-c9ed53595380.png	0f59367b-a183-4563-bc54-b0472b8a2fc2.png|efe7950b-8c48-4fc6-80e2-df9c0f79dfd8.png	Sega
 gun survivor 2 biohazard code veronica	afc33765-b7a6-4185-8393-067424aa1ca3.jpg	c93d3096-7551-4283-9284-f929ad132f13.png	1f9be91d-e1ec-46b2-9f12-908b5bbb080d.jpg	Capcom
 gunspike	3ca027f6-2081-4598-93cb-3c26c3c07c5f.jpg	73625bad-0682-4d33-95da-3174e2214a77.png	1790ba0b-3619-466e-9123-8078e59a6e88.png|8277e9ac-e344-44a6-bf1d-be4cb0637a2a.png|b45789d7-c5e3-4a52-b408-f6f94e6d6996.png	Psikyo
 heavy metal geomatrix	5606829e-8884-4d4f-9d13-a93868f9c4ac.png	1553cdc9-ca7b-48a3-b3eb-9ea64378ad02.png	a47e98b9-39c8-42de-b3f1-1c4fa72e87fa.png	Capcom
@@ -91,7 +91,7 @@ jambo safari		605468c6-d97e-402e-b631-5d8b85981d14.png	6d5b5d1e-b94e-4f25-8a0a-f
 jingi storm the arcade	33032992-cf4c-4436-9cb9-5bdbf37c628c.jpg	585c1d44-53a2-48e6-9a4e-db2d0545f97d.png	d7a9bfaf-2bb1-4518-8112-c2438db00232.png	Atrativa Japan
 kaisen channel mars tv		7ac21f2e-025e-4fd1-a35f-5cf87c051dbb.png	7dc5cb47-2b29-4e04-a436-910d2a7b6f92.png|r2_4ab4589a-feba-4fc8-ac39-6a9594e447de.jpg|r2_fdbdc916-ddb0-4e36-bcc8-3988a0f83b20.jpg	Sega
 kaizen channel mars tv		7ac21f2e-025e-4fd1-a35f-5cf87c051dbb.png	7dc5cb47-2b29-4e04-a436-910d2a7b6f92.png|r2_4ab4589a-feba-4fc8-ac39-6a9594e447de.jpg|r2_fdbdc916-ddb0-4e36-bcc8-3988a0f83b20.jpg	Sega
-kameleon		bb83ee3b-a4cb-4ba6-925a-f809ce25983f.png	3fc14edb-ed65-4b6f-99f9-c70fc579546e.png	Able
+kameleon	r2_fe17a6b9-72e6-496d-ae6e-7caba9614fc7.png	bb83ee3b-a4cb-4ba6-925a-f809ce25983f.png	3fc14edb-ed65-4b6f-99f9-c70fc579546e.png	Able
 karous	00254d85-49ed-4881-aafb-3c75ce5f3051.jpg	e6bf05f1-2879-4165-8806-e3d99c701e18.png	b802d7d1-2c22-4302-9f27-e3b24d1f716c.png	Sega
 kasei channel mars tv		7ac21f2e-025e-4fd1-a35f-5cf87c051dbb.png	7dc5cb47-2b29-4e04-a436-910d2a7b6f92.png|r2_4ab4589a-feba-4fc8-ac39-6a9594e447de.jpg|r2_fdbdc916-ddb0-4e36-bcc8-3988a0f83b20.jpg	Sega
 keyboard la		3763037a-772f-4031-99df-e4dde48d4806.png		Sega
@@ -99,7 +99,7 @@ kick 4 cash		f2f9cfdc-dc76-4a9d-8a55-30304c9dd3ec.png	r2_6f5e006c-2556-4632-a8af
 kidou senshi gundam renpou vs zeon dx	c0f40afe-fe9d-494d-bc95-1bea207b5fa6.png	05d751af-25c0-428c-ab32-6f2a440998a4.png	04d7b071-77dd-4b54-b029-8254125ed074.png|7f892fcf-e6df-447c-a3de-81de5422f0af.png	Bandai
 king of route 66	r2_5c9fde10-4add-42df-917c-cb330723d347.jpg	r2_2b9aa47b-764b-4dca-9f63-5ac03d5ba6ee.png	r2_37688ed1-bc3d-40fb-81b4-1682b831616a.jpg	Sega
 kuru kuru chameleon		bb83ee3b-a4cb-4ba6-925a-f809ce25983f.png	3fc14edb-ed65-4b6f-99f9-c70fc579546e.png	Able
-kurukuru chameleon		bb83ee3b-a4cb-4ba6-925a-f809ce25983f.png	3fc14edb-ed65-4b6f-99f9-c70fc579546e.png	Able
+kurukuru chameleon	r2_fe17a6b9-72e6-496d-ae6e-7caba9614fc7.png	bb83ee3b-a4cb-4ba6-925a-f809ce25983f.png	3fc14edb-ed65-4b6f-99f9-c70fc579546e.png	Able
 la keyboard		3763037a-772f-4031-99df-e4dde48d4806.png		Sega
 lupin the 3rd the shooting		33097066-0413-457e-95ae-ee245622b8a7.png	25d6187e-372b-4a65-8a98-ffe643738683.png|596a4ec9-f64a-465d-80fe-c449a89b8b18.jpg	Sega
 lupin the third the shooting		33097066-0413-457e-95ae-ee245622b8a7.png	25d6187e-372b-4a65-8a98-ffe643738683.png|596a4ec9-f64a-465d-80fe-c449a89b8b18.jpg	Sega
@@ -149,7 +149,7 @@ psyvariar 2 the will to fabricate	7f61dc24-b10d-462e-88ec-f9c332cb70d8.png	aaeb7
 puyo pop fever	26e2334c-68cc-48dd-bc85-2c86f84dd30f.png	3de12d4e-ed1c-4a45-8010-e72f4027884c.png		Sega
 puyo puyo da		0aa8c76d-f73f-4587-bad5-56df61583e41.png	ffc9f61e-d83c-4c1a-9971-4be7ae383b0e.jpg	Sega
 puyo puyo fever	26e2334c-68cc-48dd-bc85-2c86f84dd30f.png	3de12d4e-ed1c-4a45-8010-e72f4027884c.png		Sega
-quiz aa megami sama tatakau tsubasa to tomoni		802771d6-4b60-4fcb-89a5-2b1371f12218.png	e9048eb3-f506-4731-9836-04ebeee6790e.png	Sega
+quiz aa megami sama tatakau tsubasa to tomoni	r2_a8c0a3a6-fc32-456d-a98e-5e2a31652906.jpg	802771d6-4b60-4fcb-89a5-2b1371f12218.png	e9048eb3-f506-4731-9836-04ebeee6790e.png	Sega
 quiz ah megamisama		802771d6-4b60-4fcb-89a5-2b1371f12218.png	e9048eb3-f506-4731-9836-04ebeee6790e.png	Sega
 quiz ah my goddess		802771d6-4b60-4fcb-89a5-2b1371f12218.png	e9048eb3-f506-4731-9836-04ebeee6790e.png	Sega
 quiz keitai q mode		bb5b690b-964f-4c7d-8868-4c423fac6ad3.png	479b10a7-5aae-4a12-8068-31fea83222da.png	Taito
@@ -157,9 +157,9 @@ radirgy	45224517-d42b-494d-8c04-53f0cba873f8.jpg	842b8331-2618-4f53-af07-0604961
 radirgy noa	5fc4093d-641e-4d31-a3e4-041cc6f5fbea.jpg	92c4bc0d-0036-4e64-bbe7-da0d0e98f09b.png	3dcfc3b5-2ef9-4fa8-884d-da25b97aec48.png	Milestone
 radirgynoa	5fc4093d-641e-4d31-a3e4-041cc6f5fbea.jpg	92c4bc0d-0036-4e64-bbe7-da0d0e98f09b.png	3dcfc3b5-2ef9-4fa8-884d-da25b97aec48.png	Milestone
 resident evil survivor 2 code veronica	afc33765-b7a6-4185-8393-067424aa1ca3.jpg	c93d3096-7551-4283-9284-f929ad132f13.png	1f9be91d-e1ec-46b2-9f12-908b5bbb080d.jpg	Capcom
-rhythm heaven		2de11499-ec7a-4db6-b7ff-62c9a3b359c8.png	1a22884c-606e-49bb-b071-8fa8d5209a77.jpg	Sega
+rhythm heaven	4060591a-d697-413b-988f-843c5cf6ece0.png	2de11499-ec7a-4db6-b7ff-62c9a3b359c8.png	1a22884c-606e-49bb-b071-8fa8d5209a77.jpg	Sega
 rhythm paradise		2de11499-ec7a-4db6-b7ff-62c9a3b359c8.png	1a22884c-606e-49bb-b071-8fa8d5209a77.jpg	Sega
-rhythm tengoku		2de11499-ec7a-4db6-b7ff-62c9a3b359c8.png	1a22884c-606e-49bb-b071-8fa8d5209a77.jpg	Sega
+rhythm tengoku	4060591a-d697-413b-988f-843c5cf6ece0.png	2de11499-ec7a-4db6-b7ff-62c9a3b359c8.png	1a22884c-606e-49bb-b071-8fa8d5209a77.jpg	Sega
 ring out 4x4		2af9791c-84a8-48d1-a726-c746e7c35fe5.png		Sega
 samba de amigo	55c9d6be-884c-4b4c-874f-98f1fe44ea71.jpg	r2_455df1a3-8b1f-431c-b1a1-8fa909978836.png		Sega
 samba de amigo ver 2000	0c686fcb-97ad-40ca-a3a4-8404a9814520.jpg	84bd89e5-14f9-4a18-827d-65b439988412.png		Sega
@@ -207,23 +207,23 @@ super major league		2f4174b5-20ae-463d-b22a-c99619e292af.png	010301b6-b314-4dfc-
 super major league 99		r2_44932709-6a94-400e-a212-4766353feb56.png		Sega
 super shanghai 2005		4ce4f09f-d5f7-44d8-abfa-17f133723f26.png		Starfish
 tetris kiwamemichi	9d466aa1-31ae-4357-85d5-0b6a2cb0b640.png	b26324a1-3d2e-46a1-831f-bd4ca160e6a3.png	3f400a86-83be-46bd-8786-3847ee7c4b2a.png	Sega
-tokyo bus guide		0ef5c28a-9551-442b-b196-9a0188065a2f.png	c55f9a07-a6bc-4d56-acab-4277be52920f.jpg	Fortyfive
+tokyo bus guide	r2_2d5e8c40-cd09-49d3-8e8b-a7e5187fad98.jpg	0ef5c28a-9551-442b-b196-9a0188065a2f.png	c55f9a07-a6bc-4d56-acab-4277be52920f.jpg	Fortyfive
 touch de uno		246c278e-0c9d-4256-88fa-f99644b99525.png		Sega
 touch de uno 2		be04721a-b518-4e96-904f-9c7bfca926b9.png		Sega
 touch de uno 2 kondo ha futari de touch siyo		be04721a-b518-4e96-904f-9c7bfca926b9.png		Sega
 touch de uno unou nouryoku check machine		246c278e-0c9d-4256-88fa-f99644b99525.png		Sega
 touch de zunou		f293f856-1f4f-4cbd-ba52-3c4ea5da3973.png	40bc3a58-3094-46cf-8da8-8bf5b2068250.png	Sega
 toy fighter	6e7c127b-bc3b-4671-b7c9-f6f5dd7aa008.jpg	4746633e-0e8d-451a-bbe0-d2a2a357d543.png	c27ad6f7-e787-4a97-87e8-a86a18545610.png	Sega
-triggerheart exelica		b3c296b1-e919-4ac0-993f-b85d181896c8.png	cdcbc8e3-bc85-45e4-b45b-c4bb5221954d.png|b09a66ea-3beb-4da5-829f-8f24ae07bdfa.jpg	Warashi
+triggerheart exelica	e9d8f40e-5b81-4ab2-9e8e-8548f234b9b2.jpg	b3c296b1-e919-4ac0-993f-b85d181896c8.png	cdcbc8e3-bc85-45e4-b45b-c4bb5221954d.png|b09a66ea-3beb-4da5-829f-8f24ae07bdfa.jpg	Warashi
 trizeal		36a29724-e66e-430f-8db1-d9032215f2e5.png	2c34da91-f056-4038-8942-793837f31b11.png	Taito
-typing of the dead		64f13913-fdcf-4f3a-94e4-02298d605129.png	773db78b-de76-4ee7-8ec5-a56693ff1d48.png	Sega Enterprises
+typing of the dead	r2_1fff249a-6a4c-42e6-8f39-7c0b10ecf69e.png	64f13913-fdcf-4f3a-94e4-02298d605129.png	773db78b-de76-4ee7-8ec5-a56693ff1d48.png	Sega Enterprises
 under defeat	f31ed809-0a62-4e5c-87b9-a4a4ae0a3ec0.png	02d070b6-56c7-4d0d-8550-95b8478f7ba5.png	r2_260be3c0-6bc2-464c-8252-d57509799fd2.png	G.Rev
 usagi yamashiro mahjong hen		57d9c788-55f5-40e1-86e1-7de26c63d2f2.png	6787b1bb-c0c5-466c-88a7-87585d0a8c31.png	Warashi
 usagui yamashiro mahjong hen		57d9c788-55f5-40e1-86e1-7de26c63d2f2.png	6787b1bb-c0c5-466c-88a7-87585d0a8c31.png	Warashi
 virtua athlete	2dd70226-4492-4cf3-b155-a14e6d1dfdad.jpg	067ab008-6094-4515-a9ef-1afa7ad6d3bd.png	bcea3672-ee1b-41ea-9805-dbc554398dbe.png	Sega
 virtua athletics	2dd70226-4492-4cf3-b155-a14e6d1dfdad.jpg	067ab008-6094-4515-a9ef-1afa7ad6d3bd.png	bcea3672-ee1b-41ea-9805-dbc554398dbe.png	Sega
-virtua fighter 4		r2_e2c3507a-be3e-4250-b2ed-4420aa633d61.png	3c78c3f4-59c3-4ef3-bb6b-0fcc38c10622.jpg	Sega
-virtua fighter 4 evolution		d356ccb3-a839-4fe6-9748-deae8e30a9e0.png	78f0bb14-717c-45df-a8b4-e64fa4462f49.png|983eb803-8dda-4c0b-a55e-fdd3dc9e1f62.png	Sega
+virtua fighter 4	07673ada-98f3-4a39-96b6-6c0bc0584ce9.jpg	r2_e2c3507a-be3e-4250-b2ed-4420aa633d61.png	3c78c3f4-59c3-4ef3-bb6b-0fcc38c10622.jpg	Sega
+virtua fighter 4 evolution	48c1f741-0e4c-4c98-89dc-325c328a9fb2.jpg	d356ccb3-a839-4fe6-9748-deae8e30a9e0.png	78f0bb14-717c-45df-a8b4-e64fa4462f49.png|983eb803-8dda-4c0b-a55e-fdd3dc9e1f62.png	Sega
 virtua fighter 4 final tuned	r2_77f8a6d1-1f45-4c45-977f-aab9d1a35796.jpg	8a77e293-9b54-4dd2-89c4-f4ff9ded4962.png	f1e74146-d2c9-4623-b37a-5be3a6bc70d1.png	Sega
 virtua fighter 4 version c		r2_e2c3507a-be3e-4250-b2ed-4420aa633d61.png	3c78c3f4-59c3-4ef3-bb6b-0fcc38c10622.jpg	Sega
 virtua golf		144b8afe-5c94-4ac7-9e4a-607220be024b.png	r2_610d99c8-d744-464c-8a50-99587d7c5b89.png|dda67137-5903-4fd8-a3de-b3478d422b8d.png	Sega
@@ -231,7 +231,7 @@ virtua nba		b469a699-f758-43cc-9252-11aea10e296f.png	5728bdd4-f6b9-467e-9f93-649
 virtua striker 2 2000		f2307191-1bc0-4140-8241-22bb4f1c99fd.png	f2e1ad59-e7f9-467e-90b8-e96dd166f4fc.png	Sega
 virtua striker 2 ver 2000		f2307191-1bc0-4140-8241-22bb4f1c99fd.png	f2e1ad59-e7f9-467e-90b8-e96dd166f4fc.png	Sega
 virtua striker 3	3192f80d-5ea3-4e65-8e1a-1fa05cd82a63.jpg	99c0d484-463a-4e0f-9f9e-5ff9a4a8f34e.png	r2_aeea71e5-7855-4cdf-a166-d63dcf4565b9.jpg|r2_b403426b-6b95-4573-a746-e1deeacdc7f0.png	Sega
-virtua tennis		d1306af7-a904-43fe-b979-e63cb0a8ab33.png	d32a0fdf-be9c-4598-964f-24dd859471de.jpg	Sega
+virtua tennis	00e22927-cd47-4000-bc17-1978bdce675e.jpg	d1306af7-a904-43fe-b979-e63cb0a8ab33.png	d32a0fdf-be9c-4598-964f-24dd859471de.jpg	Sega
 virtua tennis 2	r2_52dc8653-059a-49d4-a890-2ba2952e8f10.jpg	34b2dd33-06bb-46f1-a3ef-d0b43c508dd7.png	481d027c-4144-4341-a6eb-96da13b3a7a1.png|3ec60363-6745-4fe1-bf73-66506b679f74.jpg	Sega
 virtua tennis 2 power smash 2	r2_52dc8653-059a-49d4-a890-2ba2952e8f10.jpg	34b2dd33-06bb-46f1-a3ef-d0b43c508dd7.png	481d027c-4144-4341-a6eb-96da13b3a7a1.png|3ec60363-6745-4fe1-bf73-66506b679f74.jpg	Sega
 virtua tennis power smash		d1306af7-a904-43fe-b979-e63cb0a8ab33.png	d32a0fdf-be9c-4598-964f-24dd859471de.jpg	Sega

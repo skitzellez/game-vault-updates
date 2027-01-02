@@ -17,7 +17,7 @@ crush roller	r2_a12239ed-0188-422b-baea-5f015547a4bc.jpg	e08c302a-ee3a-403d-bd76
 dark arms beast buster 1999	35eec158-5651-4995-8d9d-0e13c825bd81.jpg	adc01f58-7363-447f-bfef-56ca6ebc9d23.png	ca00829a-ce15-4827-97a6-5fe216231e9f.png|c9894f29-10ac-4c67-9dbd-dc07afa3aecf.png	SNK
 delta warp	r2_c75eedc1-00ea-4f87-8bb1-8527f986c169.jpg	2b3670ed-9edc-41ac-aabf-cb15ab363cc9.png	10fa5aee-2e72-4dbc-93f8-7782ef07917b.png	Iosys
 densetsu no ogre battle gaiden zenobia no ouji	r2_5a0c21f8-5ca9-4547-bac4-aafaf7107746.jpg	f21ef481-deb1-40f3-b982-46cbe481c75b.png	46984f1d-36a6-4ee3-ad42-058aca614291.png|fadf1ead-b0d2-48b4-b47d-b79324a6494b.png	SNK
-densha de go 2		e137573a-cc3f-4248-b4be-769fc421d255.png	8b7e40e5-2e8f-4f20-91ab-98a572075375.png	SNK
+densha de go 2	793fdacb-69ce-43bc-b8f2-e2dc4fc907eb.png	e137573a-cc3f-4248-b4be-769fc421d255.png	8b7e40e5-2e8f-4f20-91ab-98a572075375.png	SNK
 densha de go 2 on neo geo pocket		e137573a-cc3f-4248-b4be-769fc421d255.png	8b7e40e5-2e8f-4f20-91ab-98a572075375.png	SNK
 diamond run			785e37be-8c53-4b59-8f7b-e262aab33944.png	
 dive alert becky s version	r2_feff7442-cf24-4cec-813d-04e6e0089898.jpg	3ebff3c0-4d5e-43ac-9f76-e903ba274b9f.png	20d42fb0-182e-4078-9ec3-4f273e082d6f.png	SNK

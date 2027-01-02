@@ -6,7 +6,7 @@
 3 d bomberman			b176871d-40ca-4a87-84ab-ada4641012d5.png	Hudson Soft
 3 d golf simulation			304a6b8b-8390-43ec-90ae-57382c91bb9f.png	T&E Soft
 4th unit		r2_5b1e2cb9-afbc-4433-ae79-81638fd51b75.png	618f0e69-df8f-47c8-9e43-f66e3afca267.png	Data West
-a ressha de ikou			0c3ffe43-7076-43bc-bd94-c8f74a56e6b5.png	ArtDink
+a ressha de ikou	5df2a614-d653-4c8f-8e09-e2c7a7116027.jpg		0c3ffe43-7076-43bc-bd94-c8f74a56e6b5.png	ArtDink
 advanced fantasian quest for lost sanctuary			32f4961c-d485-44f2-b638-f1ccfa02f0c7.png|e2b43bb9-8cdd-4b1e-a147-9f4d2b64292a.png	XTALSOFT
 albatross			98ec791c-6125-4a26-a3d3-82a95885c3a3.png	Telenet Japan
 alice in wonderland			bddfb9f2-abc0-4c7c-95a6-f64d12c858f5.png	Micro Cabin
@@ -26,20 +26,20 @@ asteka ii taiyou no shinden			9e14a8de-49f0-4dfc-a041-dbdee01bcc3b.png	Nihon Fal
 aztec x			5a4ce062-e86e-43fb-9ee2-f298e2e16e9c.png	Comptiq
 b ry gojira			7b0db4c7-34c9-48af-9efa-f46ed579685f.jpg	Bandai
 bakudan otoko			9338ff67-6e21-4209-8207-90f287bdd75d.png	Hudson Soft
-balloon fight		2170a7d0-5c10-4d3c-86ff-e47fec377938.png	95629483-5ccd-4cd7-bd71-271f73308e54.png|a94e8a16-d98c-4e32-9544-1b62bcd68610.png	Hudson Soft
+balloon fight	20f749e8-d7a3-4546-a074-90c48a25699c.jpg	2170a7d0-5c10-4d3c-86ff-e47fec377938.png	95629483-5ccd-4cd7-bd71-271f73308e54.png|a94e8a16-d98c-4e32-9544-1b62bcd68610.png	Hudson Soft
 bastard special			ace251a8-ea2e-4fa0-9576-64942bc433f8.png	XAIN
 batten tanuki no daibouken			22ecb781-2334-40d8-905b-8ed0cf01fc74.png	Tecno Soft
-battle city		e5f2055a-418b-4829-8738-5dd43ebd0a7c.png	bf430c20-392f-4112-bcd7-e79ba4c8ebff.png	Dempa Shimbunsha
-battlecity		e5f2055a-418b-4829-8738-5dd43ebd0a7c.png	bf430c20-392f-4112-bcd7-e79ba4c8ebff.png	Dempa Shimbunsha
+battle city	21e4ad91-0b35-49e1-9c2f-ea6d12e89add.jpg	e5f2055a-418b-4829-8738-5dd43ebd0a7c.png	bf430c20-392f-4112-bcd7-e79ba4c8ebff.png	Dempa Shimbunsha
+battlecity	21e4ad91-0b35-49e1-9c2f-ea6d12e89add.jpg	e5f2055a-418b-4829-8738-5dd43ebd0a7c.png	bf430c20-392f-4112-bcd7-e79ba4c8ebff.png	Dempa Shimbunsha
 black onyx			4b2fb501-1467-48c7-94a3-984bc6086000.png	Bullet-Proof Software
 bokosuka wars		438f55a7-979c-4a12-86e7-da15405453e5.png	02803a8b-c33e-4264-be00-49d58e497eb8.png	ASCII
-bomber man			9338ff67-6e21-4209-8207-90f287bdd75d.png	Hudson Soft
+bomber man	r2_39fd1cf7-5fc8-4bb9-8983-5082a707d081.jpg		9338ff67-6e21-4209-8207-90f287bdd75d.png	Hudson Soft
 bosconian		dfbfd5ae-77f2-4e44-9e6c-9f010130d05c.png	2ad9b634-351f-44fd-8dd1-5ea4d4340238.png	Dempa Shimbunsha
 bouryuu godzilla			7b0db4c7-34c9-48af-9efa-f46ed579685f.jpg	Bandai
 brain breaker		afd0b74a-d854-4fa5-9074-a4f9ac421a8a.png	c5f4343a-c2d6-49ed-995f-40a4a2128920.png|fda8db69-6c6c-4ed2-a506-dd4e22c9be2c.png	Enix
 bu u ma			a62cc8d7-a58c-4f25-9f11-04ad2a33cf7b.png	Mukau
-burger time			bb574870-dae2-4362-97bc-34b33303e56c.png	Dempa Shimbunsha
-burgertime			bb574870-dae2-4362-97bc-34b33303e56c.png	Dempa Shimbunsha
+burger time	5b6d0aad-810a-4d70-b0a0-1c9751899f58.jpg		bb574870-dae2-4362-97bc-34b33303e56c.png	Dempa Shimbunsha
+burgertime	ff91e719-3b9a-4167-b45b-878aed5f09e8.jpg		bb574870-dae2-4362-97bc-34b33303e56c.png	Dempa Shimbunsha
 byakuya monogatari winchester ke no matsuei		r2_d5c05f27-b75c-47be-8234-aee30fb603f4.png	49edb608-be20-494e-b7d0-6d1f73a765b3.png	East Cube
 cannonball 2			d828df39-6adb-4fb0-832c-762705add838.png|e43f4ed8-2705-4197-b846-69ed6fc6312c.png	Pony Canyon
 cannonball run 2			d828df39-6adb-4fb0-832c-762705add838.png|e43f4ed8-2705-4197-b846-69ed6fc6312c.png	Pony Canyon
@@ -48,14 +48,14 @@ carmine x1			89db4d54-a6c9-42f9-8325-3972c70506cb.png|8fa192ed-65a6-4d17-9f4b-76
 casablanca ni ai o satsujinsha wa jik o koete			22d22ea7-c44a-4f5f-ad57-ca37dff5ee75.png|96116d4e-b9f3-43d8-811f-ca1deb33e1f4.png	Thinking Rabbit
 casablanca ni ai o satsujinsha wa jikuu o koete			22d22ea7-c44a-4f5f-ad57-ca37dff5ee75.png|96116d4e-b9f3-43d8-811f-ca1deb33e1f4.png	Thinking Rabbit
 castle			3fff39ff-b0db-4d69-bf25-04ab5217176d.png|e0bd56fe-504c-4bed-84c9-ba7a3844ced3.png	ASCII
-castle excellent			0ff77e27-5d45-4932-ac57-1378457d41e2.png|923606c5-c76b-497c-8728-c39ac3b215c2.png	ASCII
+castle excellent	r2_fd57057a-0cf9-496a-b6dc-ec3687181da5.png		0ff77e27-5d45-4932-ac57-1378457d41e2.png|923606c5-c76b-497c-8728-c39ac3b215c2.png	ASCII
 chack n pop		6cdada54-334b-4e9b-b013-4d166828539e.png	26dd1efd-6c75-4bdb-9adb-f48bad50424a.png|8c491538-45b3-4573-a5b1-ddad05653a18.png	Nidecom Soft
 champion prowres special			aaf52eb4-a7a1-4169-89cd-c91aca8e9be2.png	Micronet
 changer			877fdf6e-e1fd-4c98-8412-8325e71b06f5.png	Random House
 checkers in tantan tanuki			33d9fdf1-0942-41dc-8a54-cbf541a10545.png	Pony Canyon
-choplifter		ce935bb0-1beb-4d73-a3e6-5ba1abafe483.png	164b7519-79c6-4673-a298-5119bb18a629.png|2507737c-7b57-4b3b-ad1d-9bd221b55026.png	Soft Pro International
+choplifter	3951cd98-6c1b-4fe0-ba7b-741140993fc6.jpg	ce935bb0-1beb-4d73-a3e6-5ba1abafe483.png	164b7519-79c6-4673-a298-5119bb18a629.png|2507737c-7b57-4b3b-ad1d-9bd221b55026.png	Soft Pro International
 cloud kingdom		5ca60b05-05ce-40d7-914b-a72fc7e6a129.png	47e64194-156c-4b15-b21f-0a9e008e3ea1.png	Unison World
-cockpit			9357c143-ee7d-43db-b83c-b90e9563729e.png	Compac
+cockpit	71ff4910-d444-43e6-b87a-458e46296d8c.jpg		9357c143-ee7d-43db-b83c-b90e9563729e.png	Compac
 coron			31b975ec-5121-471d-a4a1-d8541b71936d.png	ASCII
 courageous perseus			3dcc1067-67eb-4c01-aac4-70ba50b1a2da.png	Cosmos Computer
 crazy spy			445e38dc-73c4-4a90-ae91-26e36d7230a3.png|4febd255-3314-4b88-ac39-0d961b4ce11e.png	Hudson Soft
@@ -78,12 +78,12 @@ diablo			76ecd197-fb8a-463c-a52b-99c3170a0d6f.png|99a9676d-bfed-4e32-b840-e2d9f4
 dialide			73dff2a0-80db-4bbe-8bd4-9bcfd43bb102.jpg|c90f7278-830c-4b64-bf5d-969671cca4b2.jpg	Catsoft
 diamond adventure			ef04d91f-28c3-43fc-9316-ce9bbfee6416.png	Micro Cabin
 dig dug	fee52893-a618-4356-8866-0d5fa46a10b2.png	ecbde6ae-715c-4cf0-abc2-cef428d960e7.png	ade41356-46d7-471e-8112-642368a3fb68.png|ae153dd4-dd3f-40c9-8f68-49abb2940dd7.png	Dempa Shimbunsha
-digital devil monogatari megami tensei			01279abc-bd87-411a-a43f-3a4ff2018aff.png|2c6dca64-61de-4806-a19c-04de9e97ed85.png	Telenet Japan
+digital devil monogatari megami tensei	8458ab46-b45c-49bf-a280-0ccb9f271070.png		01279abc-bd87-411a-a43f-3a4ff2018aff.png|2c6dca64-61de-4806-a19c-04de9e97ed85.png	Telenet Japan
 dione			4d1c5bfc-4c2d-4abf-a1aa-2f8fee0fbbe4.png	Hudson Soft
 dokuron no yakata			0024e613-e0e5-4568-9f61-8776ea18d2ec.png	Enix
 donkey kong 3 dai gyakushuu		93672cd2-8799-4db2-8972-6f4e99d3ceee.png	6622e86e-e62e-47d0-954f-4a09ec7a60a0.png	Hudson Soft
-door door			92d536ff-f054-4f83-aff3-58d18f67a2dc.png	Enix
-dragon buster			0d417391-826c-4491-b61e-c1674e923f41.png	Dempa Shimbunsha
+door door	r2_74c8078d-7f79-43e6-96c6-85b8c54e0a08.jpg		92d536ff-f054-4f83-aff3-58d18f67a2dc.png	Enix
+dragon buster	r2_27e92e7d-9f94-4c66-b908-e17a5347126c.jpg		0d417391-826c-4491-b61e-c1674e923f41.png	Dempa Shimbunsha
 dragon slayer			295c0077-982c-4278-a229-2692d977f168.png|2b849d66-1e4a-4467-b0a5-bd99236edc2d.png	Nihon Falcom
 dstuka			74dbe09a-7550-4bbd-a269-0a8350f145a6.png	Micronet
 eggy		71e9b173-8619-402f-9809-757d835d6ac7.png	0ee62dfc-cfc5-42f1-b0ac-e54453b0d0a8.png	Bothtec
@@ -100,12 +100,12 @@ exoa ii warroid			a9a6c80b-3d4f-4543-b548-b4aef422b076.png	ASCII
 extra pinball			81ff3b41-ce1c-49a3-810e-ed5468d00a42.png	ASCII
 f2 grand prix			9ea448a0-2b2c-47d5-a5fd-490e31cf83d8.png	Carry Soft
 fantasian			2d361663-57be-4a21-bd27-4c270b883433.png	XTALSOFT
-final zone wolf		r2_2fe84e2a-41db-499d-957d-74921c0a9c4f.png		Telenet Japan
+final zone wolf	ebe90a47-a729-42e2-8e4c-4c3fe04f8a6f.png	r2_2fe84e2a-41db-499d-957d-74921c0a9c4f.png		Telenet Japan
 fire crystal		852efbd9-ca1e-44a0-9c19-82bad201380d.png	0fdb4ac0-bd33-493c-8522-1e9721e28537.png	Bullet-Proof Software
-flappy		525dcc37-c1fa-4396-bd93-833f38ce25db.png	877f2585-9a5d-4e2c-816b-e1c56e148ed9.png|f90bf5d5-ce2f-445b-b52b-39da6cdad4cd.png	dB-Soft
-flicky			f5f4d328-87c9-4eb1-8338-26b71e278515.png	Micronet
+flappy	57ebd9a8-0624-4a39-aecc-1ed83c4d6588.png	525dcc37-c1fa-4396-bd93-833f38ce25db.png	877f2585-9a5d-4e2c-816b-e1c56e148ed9.png|f90bf5d5-ce2f-445b-b52b-39da6cdad4cd.png	dB-Soft
+flicky	64a1867a-34b4-4e6f-9620-ba610a9c80fe.jpg		f5f4d328-87c9-4eb1-8338-26b71e278515.png	Micronet
 formation z			21872924-d5ff-4d4d-a5cb-5888c73df307.png	Nippon Dexter
-front line			21513b78-456b-4ab8-b093-1398d54910dc.png|b3c3d754-e7db-400e-8654-614b41ac06e4.png	Nidecom Soft
+front line	r2_58da27fd-38c6-4796-b611-17422f9eddb1.jpg		21513b78-456b-4ab8-b093-1398d54910dc.png|b3c3d754-e7db-400e-8654-614b41ac06e4.png	Nidecom Soft
 fushigi no kuni no alice			bddfb9f2-abc0-4c7c-95a6-f64d12c858f5.png	Micro Cabin
 gaia no monshou			757acb90-2e10-4117-81f8-a2dd9b4d43b3.png	NCS
 gaiflame			7bdd9419-11f9-4588-9e78-b794da1ee898.png|e0baeecd-7e9a-4428-b848-a24a86fee6aa.png	NCS
@@ -122,7 +122,7 @@ ginkou goutou machinegun joe vs the mafia			50e596b0-6cc8-422c-be80-846b689ee275
 golf island special			068d9401-6980-4025-b85f-75e0ada9e8c1.png|f5fb14c9-cdf8-4116-8007-03329d4e6cf6.png	Tecno Soft
 golf kyou			bd07ab6d-b6c4-4163-b2db-d8356c7fa96b.png	Hudson Soft
 golques			dab36a91-1419-412e-856e-4fc4c307ddbc.png	Data West
-goonies			7b742da2-76d6-4aaa-812a-0ca6fe6c8864.png|df81a2c5-3a2b-477a-be58-9e7daa5f2e54.png	Konami Industry
+goonies	r2_98cd6e19-9123-4c0c-9162-ac7373831639.jpg		7b742da2-76d6-4aaa-812a-0ca6fe6c8864.png|df81a2c5-3a2b-477a-be58-9e7daa5f2e54.png	Konami Industry
 gootsn			8ef94840-d1b4-4aed-8878-dbcb41fb5767.png	Enix
 gradius	a39effdd-2afb-4cd4-b6ce-379ccb2b106e.png		1e81bc80-d19b-4c40-be8e-d659d4c237e3.png|ba6c2676-6147-4b9e-b568-23b81e08bbc9.png|bd886849-b9eb-41dc-82cc-7fc7367bf35f.png	Konami Industry
 great strategy			0ed433ef-07c4-445d-98f9-161d9f647802.png	SystemSoft
@@ -130,7 +130,7 @@ grobda			9e0ec396-1c1c-447f-b9d5-98207c57bf8d.png	Dempa Shimbunsha
 gruppe			02783c9d-7d1f-4900-a2a5-1c5432100f93.png|0d89ea3a-527f-4fa0-b1b9-91b6cca9b9f0.png	SPS
 gunman			c87feb0b-670f-4c31-a29f-647350ee11d3.png	Hudson Soft
 gyrodine		eb44bf80-3a07-44b5-aa2e-7846f54a009b.png	ce9cd420-fee1-4612-a021-d524c6cadc07.png	Nidecom Soft
-haja no fuuin		128515d1-ad38-4412-98cd-0ae0f89bf9cb.png	9c154f64-141b-4c89-88a4-826d72ab0b53.png	Kogado Software Products
+haja no fuuin	886e3f2a-fa6b-4121-b49d-da99bbc6a157.png	128515d1-ad38-4412-98cd-0ae0f89bf9cb.png	9c154f64-141b-4c89-88a4-826d72ab0b53.png	Kogado Software Products
 hamburger			bb574870-dae2-4362-97bc-34b33303e56c.png	Dempa Shimbunsha
 hang on	af64013e-f4c5-4b50-8f5d-eda91c750e5b.png		3f5730ca-23ca-4989-a8bf-7885f7d10a78.png|dfff2a56-58f1-4484-83ab-0da34a37832e.png	
 happy fret			5c1da3ad-8b3a-4f2f-97c5-b69bc8ffdc39.png	Micro Cabin
@@ -149,7 +149,7 @@ hover attack			5e81191c-11b9-4b7f-b511-68172eee3c21.png|e6e70e11-4d80-418a-b20c-
 hydlide	r2_f5bb095b-bb6c-4069-8a62-6764fcf6fce7.png	0a4e8d4b-50da-478b-87dd-a0ebccf93935.png	46c47d0e-ad0a-4549-b2d9-198c207d22bf.png|9150b5bf-6b5a-467f-b9de-d3b615e1a4e9.png	T&E Soft
 hydlide 3 the space memories	r2_80f2d43d-847c-486d-8630-0dec2c8b341c.png		51abd1fd-e830-4390-8d0f-e03f01cfbb7c.png|71e3782f-bd27-4890-851c-54c560e3ee82.png	T&E Soft
 hydlide ii shine of darkness	r2_e460d51c-274e-4618-bbd2-cf450b5e419c.png		c203df09-f7fb-4c25-a076-b4835d399e36.png	T&E Soft
-hyper olympic 84			f1fbd63c-9323-4c16-abd6-6422b3a45687.png	dB-Soft
+hyper olympic 84	5d851f52-1cf6-4857-9245-09bd9cfba07b.jpg		f1fbd63c-9323-4c16-abd6-6422b3a45687.png	dB-Soft
 hyper olympic 84 1			f1fbd63c-9323-4c16-abd6-6422b3a45687.png	dB-Soft
 ice block			42d41826-003b-4239-b8c7-c6f0acec1fcb.png	dB-Soft
 ice climber			27c2e1c2-19b2-49ba-bcb0-566840d491e4.png	Hudson Soft
@@ -161,7 +161,7 @@ jelda			aa5bf1cd-c196-4110-8197-359fa6df8f24.png	Carry Soft
 jelda ii			68d956fe-0dbb-4c48-b0bb-43459bb13ff3.png	Carry Soft
 jesus			38ad0582-32e1-4475-bb17-bc597eafa272.png|7e197a5a-03e7-43fd-8a71-5f784994b65d.png|e4ca3365-394e-4a7b-8c0e-a09ec52c6236.png	Enix
 ju87a dstuka			74dbe09a-7550-4bbd-a269-0a8350f145a6.png	Micronet
-kage no densetsu			22408238-68a1-4701-b95a-a48a054f86d9.png	Nidecom Soft
+kage no densetsu	8282dc8a-6fd8-45ed-91b1-551ecb68b562.jpg		22408238-68a1-4701-b95a-a48a054f86d9.png	Nidecom Soft
 kagiri naki tatakai		3425a4ad-ba80-472d-be0e-6f75c4a62b86.png	cc0b774f-4fea-47ef-9e74-224615381186.png|e5b91fe1-64b9-4a59-9812-7bfde674a906.png	Enix
 kagirinaki tatakai		3425a4ad-ba80-472d-be0e-6f75c4a62b86.png	cc0b774f-4fea-47ef-9e74-224615381186.png|e5b91fe1-64b9-4a59-9812-7bfde674a906.png	Enix
 kaleidoscope			aac332c0-814d-4548-a422-6a7fb4f3a413.png|d155756b-4ff1-41c4-a0ec-286f8fb991e7.png	Hot-B
@@ -184,14 +184,14 @@ laptick			01460c86-20b6-45f9-a482-ac2f8d6296a9.png|656eb7b7-e4f8-4b36-9c42-4521b
 las vegas			5e4d709f-6f47-4655-aa7a-cc677d076c3e.png|5f2a200f-fc7f-4586-a3b6-1f799e5cf0ec.png|a55aa6df-c29b-46e1-9f33-975cdbde9a24.png	StarCraft
 last armageddon		66ee2c9d-10eb-45ac-815b-2f1144e103b0.png	98e56ef8-375a-4a15-b077-cb07faf04b87.png|f2dfb17a-2337-47e8-9b69-b81d8521f1fc.png	BrainGrey
 last war			21cd56d8-6cc0-4c3c-9304-f3f18863038e.png|3dadf161-c872-4b44-9f6c-39e544f39d8f.png|51adc76b-adf9-4e1d-8748-5f1a4a47f3f4.png	Leven Pro
-legend of kage			22408238-68a1-4701-b95a-a48a054f86d9.png	Nidecom Soft
+legend of kage	r2_4d2230ce-bcb2-44b5-a247-976698db97f4.jpg		22408238-68a1-4701-b95a-a48a054f86d9.png	Nidecom Soft
 lizard			67088a37-dbe1-4488-bf77-2470ebe35272.png|f880417e-c5f5-4a28-ba36-0c7b77ebc953.png	XTALSOFT
 lode runner	d6d29df6-953d-46ac-88b8-ae25310c99f5.jpg		464eaece-0a66-4f0d-9708-8ea6fa85426b.png|dac229dd-4be5-4a6d-8cf0-67d814c8a334.png	Soft Pro
 lost power			c33d27e8-317e-4a7d-aaea-82095ae740df.png	Winky Soft
 lunar city sos			7fff8d50-13b7-4737-a4c8-3a7cf9dc0b8a.png	Compac
-lupin the third cagliostro no shiro			a5b63941-20ee-4a8e-aaf0-82c48f2abf59.png	Toho
+lupin the third cagliostro no shiro	58904ef6-8de9-4788-b328-358c4df44c9b.png		a5b63941-20ee-4a8e-aaf0-82c48f2abf59.png	Toho
 luxsor nights over egypt			4114a7a2-9d92-4848-8782-cc4f5cea6664.png|730c505c-efb9-4056-ba7c-dc0925ed94bc.png|98243748-172a-45ea-b34a-cc7999b1cb63.png	Telenet Japan
-m u l e			4033b8b4-3bf9-47a0-a9b3-bae11142d808.png	Bullet-Proof Software
+m u l e	r2_d2cc2e9e-8a8c-4892-bd66-348fb2a718cd.jpg		4033b8b4-3bf9-47a0-a9b3-bae11142d808.png	Bullet-Proof Software
 mabel s mansion			f611ccc3-bc98-49de-85ee-b891b62b48d4.png	Comptiq
 mahjong kyou jidai special			e7aa6931-cb8a-4106-bb81-45bef97a5d0a.png	Micronet
 mahou no tenshi creamy mami			3dfb56c0-a882-4d83-9c92-d44d58b9d888.png|bb4b1d84-4689-4e8f-8d50-d60bd4fb7f91.png|f9abd054-f9b7-4025-89f2-d3ede814c9cd.png	Technopolis Soft
@@ -202,8 +202,8 @@ maison ikkoku omoide no photograph	60a58c5b-b265-4cd8-aa36-754c498beb49.png		61b
 majaventure negi mahjong			0d7a2a3b-e3dc-4a97-850b-dc2b424e9092.png	Technopolis Soft
 makai fukkatsu			26dd4c06-4a5b-4102-95b1-2e73aee7d893.png	Soft Studio Wing
 manhattan requiem angels flying in the dark		9cf88fd1-99d6-4032-82ca-dcc2943ecd4c.png	be4ab62f-1b99-43e9-9adc-9c2ad36a1062.png	Riverhill Soft
-mappy		r2_a5e7b670-0099-4dc8-937c-8a015fc08dc2.png	c46ef133-7fdf-476c-90ff-090bf772f111.png	Dempa Shimbunsha
-mario bros special			a27c2521-00f9-41f1-bdeb-bf4b1f473183.png	Hudson Soft
+mappy	9b1a7072-623c-4b38-954c-96b1b831260f.jpg	r2_a5e7b670-0099-4dc8-937c-8a015fc08dc2.png	c46ef133-7fdf-476c-90ff-090bf772f111.png	Dempa Shimbunsha
+mario bros special	fa35b97e-fdcd-443e-8f1d-25a33cb39b32.jpg		a27c2521-00f9-41f1-bdeb-bf4b1f473183.png	Hudson Soft
 might and magic book one secret of the inner sanctum		a0d0e0d1-ade1-417f-9f0c-76d6356c2deb.png	dc6d9ce0-6c14-4f81-9520-bd2c09650638.jpg	StarCraft
 milky way			929be498-b679-499e-b295-ab266f4653cd.png|adda7de3-e91a-4d5c-89c4-36e85fd36f78.png	Micronet
 minami taiheiyou adventure			0ff89123-434e-4890-aef2-d4acc3b61454.png	dB-Soft
@@ -214,7 +214,7 @@ mole mole			1d328f11-abed-4d7b-be40-def62e570ab8.png	Cross Media Soft
 morita kazurou no shougi			2aac90b4-65ce-4755-9d17-399ac7a6400c.png	Enix
 mr pac			137ff5d8-b5d2-403a-b7b0-cefce3e50e45.png	Task Forts Kochi
 mugen no shinzou ii			5ef8f0ce-d0f6-4d8d-b212-3beb59b07a98.png	XTALSOFT
-mugen senshi valis		f0ece603-bdb7-4652-92a6-865889de47eb.png	64d37114-5293-4c01-9e28-656768e18127.png|d464368c-b82c-4897-bbd8-c64b114e3bad.png|daf7280f-3bf0-480e-a2ce-742adbda776c.png	Telenet Japan
+mugen senshi valis	ab6e2616-f4b5-42ee-bf22-b8cfbef96ff9.png	f0ece603-bdb7-4652-92a6-865889de47eb.png	64d37114-5293-4c01-9e28-656768e18127.png|d464368c-b82c-4897-bbd8-c64b114e3bad.png|daf7280f-3bf0-480e-a2ce-742adbda776c.png	Telenet Japan
 murder club			6e1e8ea3-b34d-4ed5-945a-0481e73966cc.png|94526093-2f9d-402b-92e6-d18090f265bf.png	Riverhill Soft
 nankai no hyouteki			8e8823ec-f5fa-4422-bee3-1971fa1346c6.png	Bear's
 newtron			bad171ea-e3be-484f-8ec7-50b8c9a5ac02.png	Enix
@@ -235,7 +235,7 @@ poibos part 1			63457366-2f25-429d-aa5e-51c1680d09ad.png	Zat Soft
 polar star ii			7e42442b-9709-497b-8aee-9a237f797824.png	SPS
 pop balloon			5ac78466-8b4d-438e-8b87-219f4871e3c9.png|d2a6fc6b-dd41-4ce0-bb3d-d8cb30153070.png	Compac
 popins			d823b1fd-44e8-45e3-ad32-9dd187e52999.png	Dempa Shimbunsha
-portopia renzoku satsujin jiken			8629801c-ea03-4ea1-a060-e7ae069b3c78.png	Enix
+portopia renzoku satsujin jiken	e7bb77bc-263b-4d05-b827-3e327f8aad72.png		8629801c-ea03-4ea1-a060-e7ae069b3c78.png	Enix
 produce			0a8064fe-4eb3-4fe7-afc2-497816f4c6c7.png|84478dd4-faf1-49b4-b877-94ef4d726aa1.png	dB-Soft
 psy o blade			957a843a-913e-4a4f-a547-15e0b75983ec.png|9b7d1a00-87fb-4d74-9547-0bfba7bb2bf4.png	T&E Soft
 punch ball mario bros			bc227e96-dadb-48a6-aa93-03494f3c3319.png|d64b1711-c214-4c09-bda6-99b0f4a7f6ea.png	Hudson Soft
@@ -275,18 +275,18 @@ soukoban			3be606eb-578b-489d-89ab-a28c9fa9f062.png	Thinking Rabbit
 space hamburger			e7bdd588-cf9d-4c63-a8b0-f2ce0c1099e9.png	Hudson Soft
 space harrier	cce6000b-9625-405a-85d7-72702e40cb9d.jpg	882ab1fb-5a18-4fb3-8c0e-4a1d4220824a.png	55d5cb70-d0ab-4fed-b2b6-2ea2fbe55d91.png|93f90ed9-fcac-4dbe-9d73-47b0eddb02e6.png	Dempa Shimbunsha
 spare change			67df5ac1-da52-4904-b881-b374c23812f0.png	Soft Pro International
-spy vs spy			f13851c5-d6e6-475f-80c0-2ccf9f403131.png	Hot-B
+spy vs spy	b576edb8-2f2d-4bf5-83da-727b03f422a5.jpg		f13851c5-d6e6-475f-80c0-2ccf9f403131.png	Hot-B
 star arthur densetsu i wakusei mephius			35a8b67b-c883-4c26-b795-6dc200e0e5cc.png	T&E Soft
 star cruiser			a163a418-bcd2-4fc9-9f8d-80b5632661a9.png	Arsys Software
 star destroyer bosconian		dfbfd5ae-77f2-4e44-9e6c-9f010130d05c.png	2ad9b634-351f-44fd-8dd1-5ea4d4340238.png	Dempa Shimbunsha
 star fleet			3be12e65-e6cb-4255-ba8c-b91811b82285.png|506a0979-27dd-4c64-80e8-de5a56295109.png	Tecno Soft
 star stream			7a2f56ac-b591-4632-aee5-226e230efcff.png	Hudson Soft
 star world 2			050a2366-ae1a-4824-97ab-2ad45545d6dc.png	Tecno Soft
-suikoden tenmei no chikai			2690933d-89e6-49a0-9c95-ac85ea87e670.png|ee687870-d3dd-4a98-ade3-8d845c29b52a.png	Koei
+suikoden tenmei no chikai	e69a8215-eca4-4049-b78f-ee4cd6f9fbaf.png		2690933d-89e6-49a0-9c95-ac85ea87e670.png|ee687870-d3dd-4a98-ade3-8d845c29b52a.png	Koei
 super buggon			37179282-4e8f-495b-8924-34c56d7c256a.png	dB-Soft
 super golf			b0081774-ecba-4d95-846b-2717987e5808.png	Hudson Soft
 super laydock		3b2d10b6-afa3-4dbd-92f2-ba6a93242fec.png	4825a023-25a8-4496-a242-931ab06fdff7.png|8367443d-b0d6-48fe-9f76-2c4099993f7d.png|8b2df1fb-49b6-4611-9308-6c43b8a55347.png	T&E Soft
-super mario bros special		c7a30dc2-496c-479e-99e2-30dc5a99c0b7.png	7e7cda7c-c03e-40cb-af62-bad7b6da9938.png|8799ef9e-6b51-4aed-ab1b-9f88b8b33187.png	Hudson Soft
+super mario bros special	641c54c3-0200-4956-b4ed-a707d0a6e795.jpg	c7a30dc2-496c-479e-99e2-30dc5a99c0b7.png	7e7cda7c-c03e-40cb-af62-bad7b6da9938.png|8799ef9e-6b51-4aed-ab1b-9f88b8b33187.png	Hudson Soft
 super rambo	aa815cc6-84db-4f1c-b37e-1e339a5ff470.jpg		f2246b1d-edc9-4d2b-b12b-a0d92d6d458a.png	Pack-In-Video
 swarm			0f4ce778-985e-4cc0-9ff5-f45d3d14f276.png	Enix
 t g i f		6ecf0aa5-2b86-4a7e-8b69-458c01ad9486.png		Kiya Overseas Industry
@@ -294,7 +294,7 @@ taiyou no shinden asteka ii			9e14a8de-49f0-4dfc-a041-dbdee01bcc3b.png	Nihon Fal
 templo del sol asteka ii			9e14a8de-49f0-4dfc-a041-dbdee01bcc3b.png	Nihon Falcom
 tennis freak			25ed4285-15ff-4dd4-a116-6a8d3fd71832.png	Winky Soft
 tenshi tachi no gogo			14a395b2-f9ac-4b58-b8d4-37685ccdf9a9.png	Jast
-tetris			d1748227-cda7-409a-9f27-cedfe3500229.png|efdb98b0-0a29-4c6f-aa53-a39deccce45f.png	Bullet-Proof Software
+tetris	45d48b60-a8b7-4c06-90e8-3a5295145410.jpg		d1748227-cda7-409a-9f27-cedfe3500229.png|efdb98b0-0a29-4c6f-aa53-a39deccce45f.png	Bullet-Proof Software
 thexder			b4d63047-7300-410e-816f-40734e034b77.png|cd847154-b5b2-4e15-b37a-18e3781f053b.png	Square
 thunder force		r2_d078c295-1cef-4a8f-a8c7-66be9437f24d.png	b237e3b0-33f5-41fa-88b9-80d5ecdb07ab.png|cf566aaa-54f7-4ba7-90b1-621abe0dccab.png	Tecno Soft
 time secret			920e3924-4dfa-44c0-85b6-a29ecbfa415a.png	Bond Soft
@@ -307,20 +307,20 @@ topple zip		0ea5b381-3353-422d-a578-7a7467cb38fa.png	76fe1de0-d5de-4266-95e1-cda
 touch down			affe216f-a1de-4320-aee0-954915125ee2.png	Winky Soft
 touchdown			affe216f-a1de-4320-aee0-954915125ee2.png	Winky Soft
 toward 8			0bc9cfda-7394-4a94-ac0b-293f9170c2ed.png	Enix
-tower of druaga			bc6e70b8-25c4-436c-8b6b-2f90e187f983.png|ea1134a2-54f4-4a8c-a7bb-eeed109b6300.png	Dempa Shimbunsha
+tower of druaga	77254d72-4084-4ba9-aee6-7c9db85fa499.png		bc6e70b8-25c4-436c-8b6b-2f90e187f983.png|ea1134a2-54f4-4a8c-a7bb-eeed109b6300.png	Dempa Shimbunsha
 toy pop			2b74a0f0-9724-4e75-85ec-57df0f8d0cdb.png|827e6d2b-fee0-4430-8773-605897b12c93.png	Dempa Shimbunsha
 tritorn	r2_c1a97357-aa37-487e-91fa-fd8bc87653f7.png	76154c72-4555-44c8-8425-13e53cf4cd55.png	0efa93b2-9ef5-431a-930e-398c8a9a7215.png|b811edeb-1c27-4e01-8330-db097fed45fc.png	Sein-Soft
 trump kyou			b9fba5a7-5843-4533-919a-53aed3197029.png	Hudson Soft
-ultima iv quest of the avatar			0697c30c-556e-4f77-9689-e250e09e1e3e.jpg|d0e00d47-72ae-463e-91e6-15b78a79916d.png|dda5fd66-4cbb-4032-8f5c-e988f82c7892.png	Pony Canyon
+ultima iv quest of the avatar	5c21a020-53c7-4eaf-95a9-749769045f74.png		0697c30c-556e-4f77-9689-e250e09e1e3e.jpg|d0e00d47-72ae-463e-91e6-15b78a79916d.png|dda5fd66-4cbb-4032-8f5c-e988f82c7892.png	Pony Canyon
 ultra yonin mahjong			ac9c1dff-fe17-4fda-9a00-6adcaa22aff2.png	Tsukumo
 uootoy			41058318-3703-400f-87a6-bfb2b8c86ddd.png	Compac
-urusei yatsura koi no survival birthday			8b766603-1f00-44fe-b332-bd69f3340e23.png	Micro Cabin
-valis the fantasm soldier		f0ece603-bdb7-4652-92a6-865889de47eb.png	64d37114-5293-4c01-9e28-656768e18127.png|d464368c-b82c-4897-bbd8-c64b114e3bad.png|daf7280f-3bf0-480e-a2ce-742adbda776c.png	Telenet Japan
+urusei yatsura koi no survival birthday	0962aaf6-0c55-4b89-b1e7-ffb05c2f9345.jpg		8b766603-1f00-44fe-b332-bd69f3340e23.png	Micro Cabin
+valis the fantasm soldier	ab6e2616-f4b5-42ee-bf22-b8cfbef96ff9.png	f0ece603-bdb7-4652-92a6-865889de47eb.png	64d37114-5293-4c01-9e28-656768e18127.png|d464368c-b82c-4897-bbd8-c64b114e3bad.png|daf7280f-3bf0-480e-a2ce-742adbda776c.png	Telenet Japan
 victorious nine			db1df22c-15c1-4bc1-9c1e-a3d90cb899f0.png	Nidecom Soft
 volguard			d9273166-a48a-495e-a487-03aa55ba32eb.png|f8f2335d-7ac3-487e-b9a4-53fdc3ea9d69.png	dB-Soft
 wibarm		efaa7726-bad3-4dfc-9642-c0ac7a80c0d2.png	4b6b22e0-a8fa-427a-b9f7-5b4c4a518a1f.png|71993666-d0f3-48dc-ba77-c7feb40a6e7b.png|910eb328-316d-415f-bf24-fe705d723d68.png	Arsys Software
 will the death trap ii			7dfffc45-3d65-4be2-a8c6-b8d619d74218.png|f9105172-6576-42fa-9eec-5093aa127cd5.png	Square
-wingman			c87f305e-9bf9-48e0-a7d9-a99bb6fd0a93.png	Enix
+wingman	r2_c2a6416a-a41e-4ad8-8ba4-a3e9b7d8708a.jpg		c87f305e-9bf9-48e0-a7d9-a99bb6fd0a93.png	Enix
 wingman 2			4b9aa777-33f9-4e3d-a8cb-f08f83780a9f.png|89a2d18c-3ae4-404e-9129-7c808828a095.png	Enix
 wizardry legacy of llylgamyn			5c507204-4df4-45c9-a23a-f0fdf4e7552b.png	
 wizardry the return of werdna			950fe54a-cca0-4899-9785-f5d7edf3232c.png	ASCII
@@ -328,7 +328,7 @@ woody poco			206c6ed8-1f47-49f4-9f97-a32467a2143e.png|3af59af8-d674-4705-a172-c7
 world golf			92327a1d-5392-4a1a-80e0-892cd2520e9d.png	Enix
 world golf ii			066d7eea-07f9-48e1-b2fd-99f82339f862.png	Enix
 worry			43436877-dd61-4489-ae01-ed01fda0fd33.png	Micro Cabin
-xanadu dragon slayer ii		f2fa895c-5c74-483a-99ee-9236cc35d11e.png	99533053-5485-4834-8d8a-88056f49797c.png|c1deb466-478f-4ccd-980f-1e5a8c8ffe3c.png|e99406f7-66ab-4c7f-bd41-035bc6244443.png	Nihon Falcom
+xanadu dragon slayer ii	045703a9-4838-4788-a0ef-cbe1308bcb29.png	f2fa895c-5c74-483a-99ee-9236cc35d11e.png	99533053-5485-4834-8d8a-88056f49797c.png|c1deb466-478f-4ccd-980f-1e5a8c8ffe3c.png|e99406f7-66ab-4c7f-bd41-035bc6244443.png	Nihon Falcom
 xanadu scenario ii			9793268e-5a08-4f6d-bd9a-4af42d7b8e24.png	Nihon Falcom
 xevious		ee642c6f-6c36-4b8d-a01e-9d86ed4a2c92.png	325f710e-d405-464c-a4fc-d9eafd2f0aab.png|3ba046d4-cfca-4b47-a772-260763eb28e3.png|64ccd3b8-8e63-4373-a718-b9976d10d97d.png	Dempa Shimbunsha
 y kai tantei chima chima			7b211d81-811d-45cc-9ce7-5b71c9aedc80.png	Bothtec
@@ -336,8 +336,8 @@ yakyuu kyou			c352e4bc-d20c-476d-b5fd-3ec3f0590856.png	Hudson Soft
 yellow cab			b237ebc2-1fdf-403a-919e-ca7b8a0326a6.png	dB-Soft
 yokai tantei chima chima			7b211d81-811d-45cc-9ce7-5b71c9aedc80.png	Bothtec
 youkai tantei chima chima			7b211d81-811d-45cc-9ce7-5b71c9aedc80.png	Bothtec
-ys ancient ys vanished			3012134b-1aac-47b7-a988-cb16a3a3432b.png|7901816f-a6be-4ab2-81ef-810d76eb0a61.png	Nihon Falcom
-ys ii ancient ys vanished the final chapter			3aa07dfb-6e17-4988-936f-e34102d5bf0d.png|99cc402e-58a9-42fb-8395-4218929c6ed5.png|bfc722ad-c098-40e7-a32e-421144ba1b86.png	Nihon Falcom
+ys ancient ys vanished	1571fc46-cb7f-43a0-a4d1-778241eae129.jpg		3012134b-1aac-47b7-a988-cb16a3a3432b.png|7901816f-a6be-4ab2-81ef-810d76eb0a61.png	Nihon Falcom
+ys ii ancient ys vanished the final chapter	01c78247-04fe-49c2-8f28-e96397e02960.jpg		3aa07dfb-6e17-4988-936f-e34102d5bf0d.png|99cc402e-58a9-42fb-8395-4218929c6ed5.png|bfc722ad-c098-40e7-a32e-421144ba1b86.png	Nihon Falcom
 zeliard		a3608668-46a8-4a25-9ea0-720d114bd2b5.png	3263a7cb-3b59-4bba-a0dc-7139037e0b8b.png|3adfdfd4-998d-4768-951e-57ef9c5757d2.png	Game Arts
 zexas kousoku 2000 kounen			2e2123d9-813c-41e5-9b4e-20ed26ea7b45.png|617d58d4-0bdd-4ce7-81a8-df8ed6fa8055.png|6d36612e-3000-42ee-9090-65ab6794d68f.png	dB-Soft
 zombi panic			b6508d28-945e-4bd5-b1c6-3762f0415c79.png	Hudson Soft

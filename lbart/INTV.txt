@@ -25,7 +25,7 @@ backgammon american backgammon players association		e6f7a22a-724e-44eb-a56a-6da8
 batalha espacial	r2_a075422a-598c-41e9-a178-649e9efdf4d6.jpg	238ae939-3445-4937-9cf0-fbee53f1391e.png	126f4cec-3080-4f05-9fb7-ac5c708d8d8a.png|d35573d7-2f65-492f-ba2a-db6498d8a56c.png	Mattel Electronics
 beamrider	r2_f30eede9-4b66-47b6-8cd0-1918abaed8e5.jpg	db72fa34-4e47-4794-b0e8-67f77397ea20.png	54eafd36-7910-43cd-a301-282df9566ab1.png|f9cbff7b-1508-4531-8a2c-9aea7d34525f.png	Activision
 beauty and the beast	r2_976588c6-a1d1-45c0-a7f7-100cda971f60.jpg	0401278a-f35d-4354-bb11-17422cd335cf.png	3947de75-f58f-4240-93fe-6e0953c034b9.png	Imagic
-blockade runner		add4e62d-3467-4a31-9a4a-c68b46ec6389.png	f0544bbd-1720-4bca-8711-05248bcbf78f.png	Interphase Technologies
+blockade runner	313fa356-9f0b-4c51-912b-54e06ecbfb88.png	add4e62d-3467-4a31-9a4a-c68b46ec6389.png	f0544bbd-1720-4bca-8711-05248bcbf78f.png	Interphase Technologies
 blow out		39f310cd-16e9-42bc-af24-e6c689b5b862.png		
 body slam super pro wrestling		301ad1ff-4c5b-4cc9-8c7e-f6e250ca744d.png	173c8d2a-eae3-4c27-b79b-587df05ac143.png|38432b54-7873-41c4-8d86-ac4c9d40782c.png|aa87b830-246b-4fa5-a9e3-6e262c7a175e.png	INTV
 bomb squad		939ae171-bd82-4a22-a563-9b7a20aa7aab.png	2494d20f-352a-4ece-9b22-c289f3e3dbc8.png|8f203576-79d3-45c2-92f4-be4cef93bb3d.png	Mattel Electronics
@@ -36,7 +36,7 @@ brickout		8775abf9-8077-47da-ab1e-62b110e613cc.png	5f3362ea-4b96-4fc6-8fa5-30fff
 bump n jump	4482048c-8b88-4ce7-96d5-b055f630490d.png	2c381fc3-b251-4ae9-856c-602faf54c6c4.png	039b6dd3-c1b5-4b14-94f7-9dac5fa73487.png|174d59ad-3f43-447c-9787-51c64aab4d63.png|96db9e4e-fdef-4082-bd0c-7204fc46c391.png	Mattel Electronics
 burgertime	d47e7619-5ae1-47c2-87f5-55513ec75587.jpg	4ddd6a08-3230-4daa-bd0e-d0cdc7161e4d.png	3d7cb9cd-d202-4b94-ac1c-755a25735841.png	Mattel Electronics
 buzz bombers		c41eacab-be83-42aa-ae0f-25d7630e0e19.png	283535e5-3b3f-48b1-9e27-56c85b3f470f.png	Mattel Electronics
-carnival		d25873a5-5f47-482d-8a96-d7e8fb5e1f82.png	af7e5860-5766-4d0c-835b-06fb3a0cc7f7.png	Coleco Industries
+carnival	r2_7035968b-d187-43fb-998a-aabf9804612f.jpg	d25873a5-5f47-482d-8a96-d7e8fb5e1f82.png	af7e5860-5766-4d0c-835b-06fb3a0cc7f7.png	Coleco Industries
 centipede	65180056-c58a-4943-a39c-e3943470f546.jpg	bca19757-f4e9-4a07-aab2-4d456be409bf.png	cf468760-6e8f-4645-82cf-4653be0f5f13.png	Atarisoft
 championship tennis		a173a4d4-bd67-4e78-983e-2dbeed9b8fa9.png	4fcbbefb-2a84-4667-8ab8-ba9c5073a13f.png	INTV
 checkers		d2a598d7-38ee-4fef-bbc8-168098bb56b0.png	982cde5e-9bc3-4fdc-bdc6-2ea9a3c34f7a.png	Mattel Electronics
@@ -60,17 +60,17 @@ donkey kong jr	f06b59fa-fc44-405d-85b0-7ad53050baf1.jpg	14e832f4-d81f-4617-a697-
 donkey kong junior	f06b59fa-fc44-405d-85b0-7ad53050baf1.jpg	14e832f4-d81f-4617-a697-7b54fbab6ec4.png	088f01c2-b306-461f-a990-1dbaacc8062c.png	CBS Electronics
 dracula	r2_08c2f7a0-990d-48ed-90bc-386f0488009b.png	36562530-50f0-41c4-86f1-8c2a19726311.png	r2_ca6d8095-2574-4ad5-bf18-24c9e16961b9.png	Imagic
 dragonfire	r2_fb964cc3-e399-461f-83c1-9e75755c09c6.jpg	e9e98a21-615e-4e39-8548-dfcfa713014f.png	4142ee92-0b81-4e2d-b557-841434fda260.png	Imagic
-dreadnaught factor		0d965477-43af-427f-a4e0-4e0c93aaaf1c.png	2498881e-c205-47c8-8794-273c2e8d1f44.png	Activision
+dreadnaught factor	r2_414b0ccb-fb60-4dd0-8a97-65ed5871548f.jpg	0d965477-43af-427f-a4e0-4e0c93aaaf1c.png	2498881e-c205-47c8-8794-273c2e8d1f44.png	Activision
 duncan s thin ice	r2_4db72270-ebbd-4838-84c6-9ab1bf30d53b.jpg	20054a0d-1e0d-450d-9c51-204dc95e31fd.png	5365a765-d333-4ce0-a057-6b36b4e4ba9e.png	INTV
 easter eggs		10396b18-7804-439f-be0e-f1fae464e0f9.png	9bffa1eb-eac4-46ad-932a-c5b2a26e8390.png	
 electric company math fun		cc5ebcea-f0ec-4d23-ac63-a081082cbae1.png	4574b37f-00c2-4620-8f7a-38fa02337b2b.png	Mattel Electronics
 electric company word fun		7d905df2-6572-434a-bdd2-55e1fde93d0d.png	ca718e30-41b3-477e-9866-72f6abb0f8e8.png	Mattel Electronics
-fathom		a5d7d843-3518-474f-bddf-cad9b6bf6914.png	555ec418-d180-4ace-a2fd-c4edfe7e5226.png	Imagic
+fathom	r2_ca968f98-303a-4928-b68c-3c1e18fa1bcb.jpg	a5d7d843-3518-474f-bddf-cad9b6bf6914.png	555ec418-d180-4ace-a2fd-c4edfe7e5226.png	Imagic
 flapee bird			21df129b-52a9-4d98-b753-f7d18afe78fb.png	Collectorvision Games
 flintstones keyboard fun		4be397c5-c8ae-4285-a636-12c620aa1b60.png		
 frog bog		8d73351e-e240-4ca9-b701-a539ce2c0034.png	bd429f91-3c3e-4e6a-92e3-870662496246.png|d2c27c4f-5594-4c1c-a683-ebada1a5e358.png	Mattel Electronics
 frogger	0742a7d7-d9ea-4045-b481-56fb354572c5.jpg	6f1c6744-701e-40c1-8da9-193d89e23e3a.png	e86950b8-b4b5-438c-8b44-302d2b6fd2ab.png	Parker Brothers
-frogs and flies		8d73351e-e240-4ca9-b701-a539ce2c0034.png	bd429f91-3c3e-4e6a-92e3-870662496246.png|d2c27c4f-5594-4c1c-a683-ebada1a5e358.png	Mattel Electronics
+frogs and flies	r2_885f2433-9e1e-4712-9e5f-fcf8182c294b.jpg	8d73351e-e240-4ca9-b701-a539ce2c0034.png	bd429f91-3c3e-4e6a-92e3-870662496246.png|d2c27c4f-5594-4c1c-a683-ebada1a5e358.png	Mattel Electronics
 futebol		0d804efd-0f7f-4476-85e7-3ae06ba701ee.png	793a30ca-18fc-469b-acdf-4d5f614ba132.png	Mattel Electronics
 game factory		462f2ef6-d269-4b3c-b5b0-c5916eb0a81f.png	87d50e96-4ad0-4618-b5dc-5317688cb996.png	Intellivision Productions
 go for the gold		f3066404-19ee-4f58-bd3a-861aa7de1c16.png		Intellivision Productions
@@ -84,7 +84,7 @@ horse racing		cc2f9f15-04c9-428e-bd48-37f856f5c63d.png	b941bb9b-cb34-45b4-9c40-3
 hover force		7746f2ec-0434-4776-8d28-b69c3134ed3d.png	5a9cfd1b-45b4-45d3-9e8e-a7ee7ac40788.png	INTV
 hypnotic lights		7217838c-c14b-497e-85d2-d5c0c0981890.png	157ab9d4-8faa-4c2e-9d3c-ca6bb9bf3d5d.png	
 ice trek		80ebcfdf-b799-48cd-a96d-426fd46d64c9.png	4167ed29-fb97-4c67-b042-38918dd12a4b.png	Imagic
-illusions		9ca820f4-e82e-414c-8b9e-d1215fe2a43a.png	739efdfc-0336-4b8c-b937-9c1400e7d733.jpg	
+illusions	r2_9cf35b73-2dab-408e-b807-49a5d7488108.jpg	9ca820f4-e82e-414c-8b9e-d1215fe2a43a.png	739efdfc-0336-4b8c-b937-9c1400e7d733.jpg	
 intellivania	10832041-74b5-4a75-9ce1-57732eb82336.jpg	66174137-8e2f-4cce-b3c2-c8bb78417f2f.png	4b48e7ba-717d-4832-98bc-ae55ea222d37.jpg	
 istar		dc8ef4c4-7d19-45b3-8619-9f5a3792d570.png	7a883419-dab2-4948-940d-815420c0e29a.jpg	Intelligentvision
 jetsons ways with words		923bba29-c6cf-4357-96e2-1c035f1e91c9.png	a40bbc64-83f7-48e6-a13a-9332e82c2422.png	Mattel Electronics
@@ -92,7 +92,7 @@ king of the mountain		f7794cfd-c77d-4027-bde4-e4e7fa71b2eb.png	4b72fadf-04f9-4ed
 kool aid man		9cd505f1-5631-4d9f-91f4-26fc9eda95a1.png	f53b8f81-9410-44c5-a7f4-d8880c4b7b2f.png	Mattel Electronics
 la boxe		197ec799-99a4-4fa6-8e61-f52711de3ce8.png	0b807e00-410a-430c-9028-eaa726afc376.png|6426b064-7615-4029-854a-87ca1019e136.png	Mattel Electronics
 labirintos e drag es	0e13ac00-2196-4b18-9f18-a499da6ffd00.jpg	efd725e6-871d-49cb-abfe-d46c49ec7fc8.png	abdc94ec-0f44-4890-9274-e23affa84771.png|caa81f6e-c86d-40d6-a0a1-50da369f50ea.jpg	Mattel Electronics
-lady bug		9df64ab8-d214-4807-88b5-60d32f74b7c1.png	6c1afe44-25bb-407e-b381-ee07096e4ba4.png|8c853168-551b-470f-8907-d659b5a32b88.png|8f82faf7-54a7-4de8-9c7e-c23d701b6524.png	Coleco Industries
+lady bug	r2_7d9a6dd0-0ad5-4820-a3e5-53ebb07a6e24.jpg	9df64ab8-d214-4807-88b5-60d32f74b7c1.png	6c1afe44-25bb-407e-b381-ee07096e4ba4.png|8c853168-551b-470f-8907-d659b5a32b88.png|8f82faf7-54a7-4de8-9c7e-c23d701b6524.png	Coleco Industries
 land battle		42b42c84-fea6-4827-9b39-7bd79f8bf71f.png	0c31c627-7d99-440d-888d-0c7647f0ec65.png	Intellivision Productions
 las vegas blackjack and poker		d29c4410-b301-438e-b85a-472076232ea1.png	c13dfd3c-7880-4e43-9c00-29a784ef2ece.png	Mattel Electronics
 las vegas poker and blackjack		d29c4410-b301-438e-b85a-472076232ea1.png	c13dfd3c-7880-4e43-9c00-29a784ef2ece.png	Mattel Electronics
@@ -120,7 +120,7 @@ minotaur treasure of tarmin	r2_07fbce36-3b43-47b0-a83e-278e4728c6f3.jpg	1c1afd1d
 mission x	r2_15d4c5c7-526d-49ef-875a-07274609727e.jpg	a3f0979b-79d6-4863-89a9-2c3240301c50.png	87abb3cb-2f81-419e-addb-d8ef1e5f68a7.png	Mattel Electronics
 motocross		0f047f5f-3963-4c66-9f56-fd08af2c18eb.png	aef20200-5d11-4522-b4fc-c0cfeaa7f3b1.png	Mattel Electronics
 mountain madness super pro skiing		fb99277a-3980-4281-ba37-affb4d9eef24.png	b75b7b97-94a6-4d47-8d14-85fc1004f7e3.png	INTV
-mouse trap		cc03c0f7-647e-4dcd-9dcc-50dc19e78203.png	f389ed30-ffc3-441d-b1d5-7368b74ba760.png	CBS Electronics
+mouse trap	565d78b8-1a09-4328-8196-9545f29448b8.jpg	cc03c0f7-647e-4dcd-9dcc-50dc19e78203.png	f389ed30-ffc3-441d-b1d5-7368b74ba760.png	CBS Electronics
 mr basic meets bits n bytes		75d1814a-bbe9-4417-85bc-41edbb38e6db.png	ac9058a8-a1be-4ce9-8ef1-1ee4237b7d3a.png	Mattel Electronics
 ms pac man		31cecf21-4c53-496a-9067-89ee8c0a11b6.png	265a7086-2e95-4b6f-a7d4-04796e1759b1.png	Intelligentvision
 mystic castle	r2_329075ee-68ad-40c8-b83b-7049a9aaf299.jpg	1deeed7a-f9dc-4f07-9d77-8c53415852b6.png	46dd9798-b9cf-4727-b677-5f833a93485e.png	INTV
@@ -142,9 +142,9 @@ persegui o noturna	r2_cb5f0061-946d-488e-a8d8-236a2695e73b.jpg	7fd818b3-b9e4-4fc
 pga golf		28aaa430-bea7-482a-88f3-0d5b4f69ec9c.png	7872862d-a59d-4448-9200-674793188f96.png	Mattel Electronics
 pinball		8b09a6ac-a340-444a-8683-bab93a2c0875.png	51679650-33cc-427a-8865-e632aa41d111.png|8492a0c9-71ee-4cdb-a1d6-15e616e42dd3.png	Mattel Electronics
 pitfall	r2_ff64c725-4f5a-49bb-b713-283b0da00192.png	c05f2017-0fd7-46a3-b4a1-4af26cdb4a7a.png	6a0df2cf-4fb2-449d-858c-51020fe344f6.png|6d2e1017-67ca-461b-9ed5-1e434b5d5d25.png|ce403792-2d03-4c8f-bc95-ee34b4dd8584.png	Activision
-pole position		e1d1a840-dd08-4008-95fb-a6c62297df81.png	ef8a0890-c28c-4562-a7de-2849d399c790.png	INTV
+pole position	061f76df-de76-4b28-943e-73d64ddf73fb.jpg	e1d1a840-dd08-4008-95fb-a6c62297df81.png	ef8a0890-c28c-4562-a7de-2849d399c790.png	INTV
 popeye	c7434ab4-ee41-4599-8dc0-9b3048eeacc5.jpg	d5b1385e-e85d-4735-b765-e70369f2406a.png	541039c6-c7b4-4b6c-b9d0-37410bf398f9.png	Parker Brothers
-princess quest			7feb8f01-408a-47f1-a60d-daac379c0cca.png	Collectorvision Games
+princess quest	r2_a9e3add8-e36f-4a52-a8df-4e3f44ca90a5.jpg		7feb8f01-408a-47f1-a60d-daac379c0cca.png	Collectorvision Games
 pumpkin attack			be2351ea-d5e3-49bf-a91a-dcae89b48672.png	
 q bert	76bfe9bd-873f-495c-848f-ce63582eb3c4.jpg	1906c258-e1ce-4d4e-9c54-2767681ff0ee.png	d2a2f6f4-521d-4efe-97f4-a2466af51df8.png	Parker Brothers
 reversi		1d63dc8a-e1ad-4602-9a64-23fb5a06a379.png	57e89e29-a1bc-484b-80b4-82e58ee6234b.png|efa3f384-8a85-4609-bcf2-ba6ebe728b71.png	Mattel Electronics
@@ -177,7 +177,7 @@ space spartans		8f1f19bf-be41-4936-bd2b-0a206520398f.png	917facaf-2712-4207-ad4a
 spiker super pro volleyball		dddc813c-358c-44e9-9f33-fea5fd1d083f.png	00d05c0e-5f74-4c5b-ac1f-28cde9cead47.png	INTV
 spina the bee		6ce3c5b9-5907-4eb2-af53-6b31d2786155.png	03816212-6728-4770-a350-9ca4577a4245.png|ef078045-71de-4c07-b00c-f47b17268a89.png	Intelligentvision
 stadium mud buggies		6bf3fd98-e5e9-4e3c-b587-70ae22dfc1b0.png	8bf636e6-d42b-4d03-aea3-3b24d4403c91.png	INTV
-stampede		473cdb70-a42a-4177-85da-9764d59fa640.png	75973e57-c874-41f3-b01e-1176d43dbd79.png	Activision
+stampede	r2_33f513e6-0edc-4669-8b44-c97eba2b8f03.jpg	473cdb70-a42a-4177-85da-9764d59fa640.png	75973e57-c874-41f3-b01e-1176d43dbd79.png	Activision
 star strike	r2_bc18a6db-11e7-491f-aead-9532efb5a29d.jpg	cc19f93f-f126-4ff2-8ec6-3b8c793ed226.png	6797b6d9-385f-4625-b54d-04738b9d3780.png	Mattel Electronics
 star wars the empire strikes back	r2_7d8c4f5f-f20b-47d2-a372-94def97e138f.jpg	2a560eb0-f56e-458f-b486-8351466232bb.png	f6f72a02-05fc-4c5e-bb5e-38872b132911.png	Parker Brothers
 stonix		e1c4d900-1686-4030-978b-8c6920f63781.png	707dee00-a39b-4e8d-8b78-da2a6b032065.png	Intelligentvision
@@ -227,6 +227,6 @@ world cup soccer		43c1b2a7-bae2-4f19-bf85-8c6cbf25005d.png	ba4fbe3c-2d46-4f0e-b5
 world series major league baseball		8763f77c-8978-4c88-854f-b671fdfb3cf2.png	57144778-1b0f-4210-a9e0-e50f56dbd466.png	Mattel Electronics
 worm whomper		6556fbe6-75cb-4d93-88c9-949052dc8894.png	1091369f-d83b-4d5d-89ce-53206754acc1.png|1b7db812-bf67-40a2-a207-80a6c5ae8872.png|2f7aa75d-6640-48a3-b735-6c9773a1ce61.png	Activision
 yogi s frustration		0f18472a-9012-4184-8b67-a5430ee543c5.png	fdd659ca-1c4d-4b42-b32e-39cc9edbb543.png	
-zaxxon		696cb071-734d-4919-8771-24717b4446a0.png	64749ae2-5327-4b12-b94c-0cf8e5b4c9fc.png	Coleco Industries
+zaxxon	r2_fe77ac0d-d04d-41c5-a684-9edb3df58230.jpg	696cb071-734d-4919-8771-24717b4446a0.png	64749ae2-5327-4b12-b94c-0cf8e5b4c9fc.png	Coleco Industries
 zzzz		6ce3c5b9-5907-4eb2-af53-6b31d2786155.png	03816212-6728-4770-a350-9ca4577a4245.png|ef078045-71de-4c07-b00c-f47b17268a89.png	Intelligentvision
 zzzz spina the bee		6ce3c5b9-5907-4eb2-af53-6b31d2786155.png	03816212-6728-4770-a350-9ca4577a4245.png|ef078045-71de-4c07-b00c-f47b17268a89.png	Intelligentvision

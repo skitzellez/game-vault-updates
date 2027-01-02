@@ -71,7 +71,7 @@ rockaroids remix third rock		r2_5c788a8a-b91b-43ca-b336-43e3eb9054f0.png	8d09636
 rocket sledge		241a9e68-6f54-46a3-8399-1221afefcd8f.png		
 ronen s game cart		r2_2d4e174f-93d1-42eb-8857-770a7b40977d.png	5b49ebb8-7710-42a3-9bf0-7034e38436b8.jpg|76a7c719-21f6-411d-a4c9-a57dc25a3fbe.jpg	Classic Game Creations
 royal 21		r2_42a4849a-d666-460f-b36f-01998c1aa071.png		FURY
-scramble		c36d9f9e-a819-4f64-bd26-a8b615896b45.png	2759ce0e-938e-4262-a915-e66961139a0c.png	General Consumer Electronics
+scramble	r2_f694e2d9-8bb8-4bb5-bf60-ceaaf100026d.jpg	c36d9f9e-a819-4f64-bd26-a8b615896b45.png	2759ce0e-938e-4262-a915-e66961139a0c.png	General Consumer Electronics
 sea pup			f8631dd9-65c1-415d-8052-246072d55a4c.png	
 sledge 3d		241a9e68-6f54-46a3-8399-1221afefcd8f.png		
 soccer football		ed328c0d-b069-4550-80e0-670deff0beda.png	66f51311-4bdb-403d-95ca-351fd1fbf37f.png	GCE
@@ -84,7 +84,7 @@ spike hoppin		r2_936f2a7f-da51-4902-8874-1ae146e5c5de.png	a0f0d571-58d5-49c9-ab0
 spike s water balloons		r2_8d8d1593-d92b-4932-8b25-e2ac2f31271e.png	6b72252d-f05d-428c-841e-447235ebe8c3.jpg	Packrat Video Games
 spikes water balloons analog		r2_8d8d1593-d92b-4932-8b25-e2ac2f31271e.png	6b72252d-f05d-428c-841e-447235ebe8c3.jpg	Packrat Video Games
 spinball		dc9a3efe-3de0-4d50-9827-07c912d39c57.png	be35b60d-4b35-4143-95fa-0366d2858957.png	General Consumer Electronics
-star castle		f5d01235-f3a2-455f-8842-8263fae6ab58.png	68aae813-f4cd-47ba-9e8b-6e5356cca45b.png	Cinematronics
+star castle	r2_e5760bb8-8d2e-495c-904f-0f6cd844c7b9.jpg	f5d01235-f3a2-455f-8842-8263fae6ab58.png	68aae813-f4cd-47ba-9e8b-6e5356cca45b.png	Cinematronics
 star fire		4a25d5d5-f8d3-4807-83e9-5d084fa06ac3.png	85389317-8116-4446-8246-d6476f33c396.png	Packrat Video Games
 star fire spirits		4a25d5d5-f8d3-4807-83e9-5d084fa06ac3.png	85389317-8116-4446-8246-d6476f33c396.png	Packrat Video Games
 star hawk		9d6c2a5e-3e15-44a5-a7d6-804fecd6d54a.png	50ede763-175e-48bf-9935-d55f98c6ec27.png	General Consumer Electronics

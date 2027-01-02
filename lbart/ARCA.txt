@@ -15,14 +15,14 @@ breakaway	r2_11fee40b-b16a-49d5-b218-0da095a0489a.jpg	e45ea5a5-b315-45b0-90ca-bb
 capture		bd8196e2-f0cd-430c-8624-f77cfdf8fd1f.png	0d44aa48-fc59-4b8c-b943-f6046e0741b9.png	Emerson Radio
 cat trax	r2_e0ea1496-f299-4ae3-be34-449364505b7f.jpg	c71a2bf1-30d4-4560-931c-00e10266c88b.png	e305bd47-e4a4-426f-adc9-9813325ab980.png	Emerson Radio
 ch jik y sai macross		f3da186e-25c1-43ce-9857-67081ca59d6f.png	6472b2fe-6872-450d-99b6-1d96e4e0c9f6.jpg	Bandai
-choujikuu yousai macross		f3da186e-25c1-43ce-9857-67081ca59d6f.png	6472b2fe-6872-450d-99b6-1d96e4e0c9f6.jpg	Bandai
+choujikuu yousai macross	r2_a7887a93-cac5-4e51-b496-f140a4e4c658.png	f3da186e-25c1-43ce-9857-67081ca59d6f.png	6472b2fe-6872-450d-99b6-1d96e4e0c9f6.jpg	Bandai
 circus		996fa9c4-8f02-4cd5-82cc-1acb79827740.png	d94b4b3b-6aee-4c36-9c52-7f19a53a5c33.png	Emerson Radio
 combat		47fc1a94-d771-4ec4-ab9d-dd2e5fe4a1ee.png	b5d4c06a-2a2b-4cb2-b288-c9841563f479.png	Emerson Radio
-crazy climber		03042196-f4c0-4fff-b452-913980ecc44e.png	98173ce3-8a87-4c17-a474-3cc1667894a7.png	Grandstand Leisure
+crazy climber	41784660-206f-4b51-91cb-47bca8fc260c.jpg	03042196-f4c0-4fff-b452-913980ecc44e.png	98173ce3-8a87-4c17-a474-3cc1667894a7.png	Grandstand Leisure
 crazy gobbler		5947a233-8292-4b3e-8b39-71e40d6b74d6.png	810c0886-1673-4c88-aac8-abc05a1e212d.png	Emerson Radio
 doraemon	0f683d80-f1be-4314-a9b1-6e399d11fa11.png	3123b831-cd69-45b6-9960-f929cf9a3991.png	74843919-58d3-4fc5-a20d-e841fc93534e.jpg	Bandai
 dr slump		f0a1c1f8-b8b0-4de9-8026-1854c7087c28.png	266a8e56-74b7-406d-af08-ff4f90c56c57.png|5052fa03-c138-4a04-88fe-7c02030657df.png	Bandai
-end		b26c7cc5-e908-4637-9466-782f3ab20dc5.png	c7877d64-6d2a-4f81-8f1d-6d1ddbd8d70c.png	Bandai
+end	r2_2e495b73-a15f-4c32-8fcc-1210df3037aa.jpg	b26c7cc5-e908-4637-9466-782f3ab20dc5.png	c7877d64-6d2a-4f81-8f1d-6d1ddbd8d70c.png	Bandai
 escape	r2_badafbf0-2d08-42d3-8b95-fe3cc80e9ef3.jpg	604fa28f-6ec3-4f5d-8b87-5a32ddd451fe.png	7cbe9bba-7b77-4a15-ab89-00ccbf83a8d8.png	Emerson Radio
 frogger	5071e5d8-511d-411c-8f07-710dc9a057c9.png	5a9b350f-c879-4239-8fb1-09755a165f58.png	68353b14-9de6-443d-91a7-a4c624bb4a5e.jpg	Amigan Software
 funky fish	r2_eb0b61ef-eaf5-4cac-9d92-1e31b897134f.jpg	1be2c96e-403c-423d-8e62-130d81bf1e57.png	ab08c078-c79f-46b7-ae34-084fe81e2937.png	Emerson Radio
@@ -58,7 +58,7 @@ space vultures	r2_e3f1ddba-0c1d-4e2a-b995-55beea9fa67e.jpg	ed27738d-cdc7-4023-a0
 spiders	r2_afa9ed0c-a890-4533-8443-4cd5383d5589.jpg	cd0d543f-62ca-4ec5-ab81-af731daf91b7.png	a72c8a2d-d095-49b9-8ab5-c5005ebb2835.png	Emerson Radio
 star chess		840abb43-386d-438d-87eb-0055011e5c19.png	ebe55296-245f-4945-abae-d1ea98340e8d.png	Emerson Radio
 super bug		25daee85-4704-4c42-a1d1-876de10db1cb.png	40738839-82af-4dbc-8094-2234fb3eed92.jpg	Emerson Radio
-super dimension fortress macross		f3da186e-25c1-43ce-9857-67081ca59d6f.png	6472b2fe-6872-450d-99b6-1d96e4e0c9f6.jpg	Bandai
+super dimension fortress macross	r2_a7887a93-cac5-4e51-b496-f140a4e4c658.png	f3da186e-25c1-43ce-9857-67081ca59d6f.png	6472b2fe-6872-450d-99b6-1d96e4e0c9f6.jpg	Bandai
 super gobbler		af1251be-604a-4914-b1c2-2d62be65f588.png	7c961cc7-81f1-4fda-8b7a-47aa52cdfa39.png	Emerson Radio
 tanks a lot	r2_5e3d4391-0da8-4b9e-abfc-11099a76fc58.jpg	36c3b29f-3b1e-4c91-82c6-825daf5ac8df.png	0f7441f5-c3ec-40eb-a30e-57a7f4b1675e.png	Emerson Radio
 tetris		aa55a579-ee99-4613-8dc2-4d09872f5722.png	0fb58ea8-1523-453d-a214-d027c84314d9.jpg	

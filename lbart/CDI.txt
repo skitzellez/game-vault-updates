@@ -1,5 +1,5 @@
 3rd degree		70de4cbd-e5f2-4ac4-a1ff-24a7cf86e532.png		Philips Interactive Media
-7th guest		3d61625b-c743-4a41-8350-bac64a33951d.png		Philips Interactive Media
+7th guest	2f21a068-53a4-43c7-b0a6-a6d0aeac5979.jpg	3d61625b-c743-4a41-8350-bac64a33951d.png		Philips Interactive Media
 a great day at the races		e84b2158-684d-4d5b-bd6d-4c5f30fc0f63.png	dbba206f-dad2-4483-b88a-1764a8b569cd.png	Philips Interactive Media
 a visit to sesame street letters			82e55a63-876b-4e61-859e-82dde5f390da.png	Philips Interactive Media
 abc sports presents power hitter		cf854b21-af8c-4cdf-b5f7-09bfb782a813.png		Philips Interactive Media
@@ -120,7 +120,7 @@ la machine remonter le temps		93e3fe3c-81ce-4b4d-afc7-9d5427e6c14f.png		Philips 
 labyrinth of crete		691ca0d4-343e-4ee5-ad5d-3b48c93815f3.png	r2_0ca22e03-852c-4154-bac6-0ce5c59c2101.png|r2_13f8410f-62b9-4cdc-ae9c-89ea867699b9.png|r2_4e4d3362-fdb4-4307-9dc7-97eecb7a8875.png	Philips Interactive Media
 labyrinth von kreta		691ca0d4-343e-4ee5-ad5d-3b48c93815f3.png	r2_0ca22e03-852c-4154-bac6-0ce5c59c2101.png|r2_13f8410f-62b9-4cdc-ae9c-89ea867699b9.png|r2_4e4d3362-fdb4-4307-9dc7-97eecb7a8875.png	Philips Interactive Media
 laser lords		4154a686-6cf3-46cd-88d0-976348d9c87e.png	4b13f160-c893-40b1-840e-4f9ec3570f60.png|7bef982f-decb-450d-bd08-a38ccb15eafa.png|c859f3f0-96b6-4fa7-84da-061f5d6c65d5.png	Philips Interactive Media
-last bounty hunter		5bdf374f-2ab1-4edb-98c7-0350b56a3e4e.png		Philips Interactive Media
+last bounty hunter	r2_440ac363-cddd-4be4-9fef-1e8d458075d9.jpg	5bdf374f-2ab1-4edb-98c7-0350b56a3e4e.png		Philips Interactive Media
 le aventure di sandy al circo			6f71a5d0-27da-4a87-9727-d5e78af24079.png	Philips Interactive Media
 lemmings	r2_da76f468-f060-4c9a-9f29-594035ebd149.jpg	d0e4c8ce-795c-4d7f-a782-7609b9656a7f.png	8cb5d2b2-962d-458a-8822-a82a5d92157b.jpg	Philips Interactive Media
 les aventures de sandy au cirque			6f71a5d0-27da-4a87-9727-d5e78af24079.png	Philips Interactive Media
@@ -136,7 +136,7 @@ louis armstrong an american songbook	c99c721c-ac75-498d-853d-1c8b6a18c43a.jpg	66
 lucky luke the video game		2ee4fb9a-cbd9-4cf4-9526-a7228abb1405.png		Philips Interactive Media
 mad dog 2 le tresor perdu		545da413-6dc4-4ce2-a94e-8c147df912c0.png		Philips Interactive Media
 mad dog ii the lost gold		545da413-6dc4-4ce2-a94e-8c147df912c0.png		Philips Interactive Media
-mad dog mccree		170fedc3-3f61-4fac-874e-665cb9d77d45.png	b14e05f0-3887-45b9-879c-76cc123fa4da.jpg	Philips Interactive Media
+mad dog mccree	r2_f652cdc2-721f-4907-869c-bf7bcd093a42.jpg	170fedc3-3f61-4fac-874e-665cb9d77d45.png	b14e05f0-3887-45b9-879c-76cc123fa4da.jpg	Philips Interactive Media
 magic eraser		0ade55af-abd8-43a8-ae68-7d9eaba53edb.png		ZYX Music
 making the grade		8c348e51-b1a9-4eb4-b26a-9208f79fc00e.png		3T Productions
 marco polo		deb00bed-1253-456b-8e53-47c07738d7b8.png		Philips Interactive Media
@@ -173,7 +173,7 @@ shadoan		4c49b18b-7183-46c0-afcf-c964894a24bb.png		Philips Interactive Media
 shaolin s road		b2d5bfea-0a4c-4e2a-b77c-407a8d31081e.png		Philips Interactive Media
 shipwreck		r2_0d051d4d-7dee-438f-a584-ad84f987ea81.png		Philips Interactive Media
 solar crusade		r2_1bbea064-1e32-4168-8676-2284238adee4.png		Infogrames
-space ace		716ff0b3-041d-4ea8-a9de-55a8d9b118ad.png		Philips Interactive Media
+space ace	afc01850-4fd1-4a20-b1ad-4c49c4d4f835.jpg	716ff0b3-041d-4ea8-a9de-55a8d9b118ad.png		Philips Interactive Media
 space ranger return to earth		a64f6696-b56a-467d-aed1-ed6047084126.png		OlderGames
 sport freaks		098fad37-0bd1-4c09-a2c1-84182a6d707f.png		Philips Interactive Media
 steel machine		c837f98f-5d69-4262-8f11-cae59dc6c7ba.png		Philips Interactive Media

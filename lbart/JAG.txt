@@ -32,7 +32,7 @@ brutal sports football	e67906c9-c0e8-40b5-b95a-b8217a117769.jpg	639c774b-bec8-49
 bubsy in fractured furry tales	f5fca604-1e97-4396-8c04-63b72fdb7602.jpg	d422003a-d472-4c4f-999c-aedd9f68bfc5.png	b0561a57-05f7-42d9-b50c-f2c9413344a6.png|b3dd5cc3-533c-4e0b-9337-5c1e4418c48a.png	Atari
 burn out	r2_3ce53337-4784-4e75-9d4b-d9d16be5d054.jpg	3ab67511-13d8-4182-9de1-ee27cfb81e36.png	3cecc0cd-1a25-48e5-b83d-493bfe59bbf1.jpg|87036b57-d9f1-46ab-835c-e16db93980c8.jpg	Atari
 cannon fodder	00d26aa5-784d-4826-bc74-2ad9debbb349.jpg	c3693ef1-7023-47e9-90ac-7dcf92136ca1.png	5948a0ca-00c1-4f70-9eb0-2b3bacdfc474.png	Virgin Interactive Entertainment
-checkered flag		r2_04498d90-8ca6-487e-b2ac-e8ecd9b73414.png	8f879b73-a57d-4672-8d6e-18ffec0bd3b3.png|9931d8ff-f9cc-488a-9060-b011b495fe5e.png	Atari
+checkered flag	r2_c93a3d4d-8bca-4071-be8a-628ab008e774.jpg	r2_04498d90-8ca6-487e-b2ac-e8ecd9b73414.png	8f879b73-a57d-4672-8d6e-18ffec0bd3b3.png|9931d8ff-f9cc-488a-9060-b011b495fe5e.png	Atari
 classic kong	r2_f5b62f77-abdd-4311-93b1-98b4b44c0035.jpg	r2_06f934ab-25f1-4a5b-8b6f-f80941ec1e8a.png	cb6920fc-800c-41cb-a2af-0f655d0280ff.png|db6a05e9-6a5d-4e29-b491-235455a19afd.png	Swapd0
 club drive	r2_beec22a8-58fe-404c-8506-4f495d9fdf08.jpg	de018b12-28eb-4c4a-8723-84b5b6a5036a.png	0b407fd4-efec-4d27-bfbf-08727dc3ecca.jpg|fc3f21b0-6054-429e-8643-fa5cab440c48.jpg	Atari
 custodian		4e41bc9c-c217-4c17-9973-5148e27d202f.png	6a11c0ef-4b59-458f-88d4-60c4bf124f1c.png	Piko Interactive
@@ -138,8 +138,8 @@ skyhammer		38f4f459-debd-4079-8d57-9d251892e204.png	909436c7-9d4f-482a-b2a5-83b5
 slam racer		95d27d24-2f05-4810-a691-ab4e1de6aaf8.png	01d6f9f7-dcf1-4226-9ab3-eac20459c491.png	
 soccer kid	r2_a6d97ccb-3680-4a43-9cff-b94daaa9bf73.jpg	3486a909-2c83-45f9-b2c2-700d83357430.png	4371cf60-fe88-4a68-8f14-6f210fb01516.png	Songbird Productions
 soccer kid and frog feast	r2_ff819ece-1825-49b4-b9ed-c38e0b4c3d5d.jpg		144cb1ca-7604-43e9-9a4d-d56f0e51b3fc.png|529bb727-ab12-4e92-822c-197125857b3b.png	Songbird Productions
-soulstar		2d8773f3-a59b-4823-9a7e-d14186d31fcc.png	50d4fd66-37c6-4faa-8e2c-c910af84f50b.png	
-space ace		1fd44da9-c6ff-4b1b-9a0f-ba44e208aa5e.png	dc71c027-cecf-495c-8c47-e35b8f06e256.png	ReadySoft
+soulstar	r2_21cc5493-1c94-4789-a828-cdcc4deedb5b.png	2d8773f3-a59b-4823-9a7e-d14186d31fcc.png	50d4fd66-37c6-4faa-8e2c-c910af84f50b.png	
+space ace	afc01850-4fd1-4a20-b1ad-4c49c4d4f835.jpg	1fd44da9-c6ff-4b1b-9a0f-ba44e208aa5e.png	dc71c027-cecf-495c-8c47-e35b8f06e256.png	ReadySoft
 space war 2000		22583b7a-b85e-46d1-8eab-b5302c784349.png	3529c4b5-d8d3-448c-9d0f-72a825a76645.png|522f05b5-f02a-4133-97b7-ff252ca7abc0.jpg	B&C Computervisions
 speedball 2	8549b2a4-c1a8-41cb-928a-47963a236dd7.jpg	50239e30-e6fd-440b-b3e4-3c3e76733fd5.png	0ac7c7e5-8921-483b-aa13-8145ecade83d.png	AtariAge
 speedball 2 brutal deluxe	8549b2a4-c1a8-41cb-928a-47963a236dd7.jpg	50239e30-e6fd-440b-b3e4-3c3e76733fd5.png	0ac7c7e5-8921-483b-aa13-8145ecade83d.png	AtariAge
@@ -150,7 +150,7 @@ super burnout	r2_3ce53337-4784-4e75-9d4b-d9d16be5d054.jpg	3ab67511-13d8-4182-9de
 supercross 3d		aa3ed877-9c7d-4ce2-9668-bb587a719779.png	fa0d922a-315d-4708-b717-138294f2803c.jpg	Atari
 superfly dx		de226344-bcc2-4190-8196-155cf71fa372.png	af6684b2-748f-4fda-af22-cf370822ea5b.jpg	Reboot
 switchblade		1248b89c-811a-47fd-b288-daf094c69f60.png	b06b0299-34de-424b-8c02-8babc20c83ef.png	Piko Interactive
-syndicate		19e7c54f-8531-4209-849a-165880fc78d1.png	c98f9b5e-71a2-4453-8102-c07eca1bbae2.png	Ocean Software
+syndicate	2c48728a-80aa-4949-a457-178c247a0c42.jpg	19e7c54f-8531-4209-849a-165880fc78d1.png	c98f9b5e-71a2-4453-8102-c07eca1bbae2.png	Ocean Software
 teenage mutant hero turtles the coin up	r2_5df6b850-c8ad-40a1-9ebc-24e08e49cbf6.jpg	688ff590-f5fd-42fa-a064-4641e26af7e4.png	9752a338-898f-4a69-bb55-3c51f0bb4f84.png	AtariAge
 tempest 2000	r2_476fc17c-3474-452a-97a3-e3efddb25d80.jpg	892ecf0c-4cc4-43ea-afb6-949d7509735a.png	df48deaa-b460-45a6-89f8-02fadede6a58.png	Atari
 thea realm fighters		961a0dac-de52-44ea-9894-3b4d5dce0595.png	cbba8b49-e7ef-43b8-a415-838447e2ca5d.png	

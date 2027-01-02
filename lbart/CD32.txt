@@ -18,7 +18,7 @@ alien breed saga		6353b7da-5dac-4089-ba45-bfacfcc9ed73.png		RGCD
 alien breed spacial edition quak		1bba4529-1266-42d2-af23-cecdffb4ff36.png	122c0e8e-e0c7-4ca6-af37-6876c26e6859.png|8fbabefa-e65b-4c82-b8d0-7582e9189038.png	Team17 Software
 alien breed special edition and qwak		1bba4529-1266-42d2-af23-cecdffb4ff36.png	122c0e8e-e0c7-4ca6-af37-6876c26e6859.png|8fbabefa-e65b-4c82-b8d0-7582e9189038.png	Team17 Software
 alien breed special edition quak		1bba4529-1266-42d2-af23-cecdffb4ff36.png	122c0e8e-e0c7-4ca6-af37-6876c26e6859.png|8fbabefa-e65b-4c82-b8d0-7582e9189038.png	Team17 Software
-alien breed tower assault		f90b3b98-5cdb-4dca-a29d-e29b3e85431b.png	11894eef-3db6-4205-aaad-38967c3b8dae.png|bac6756f-9e2b-47c3-803c-dab4fe1ff0f4.png	Team17 Software
+alien breed tower assault	fbe952de-7e5b-4974-b3c0-de7d83261c33.jpg	f90b3b98-5cdb-4dca-a29d-e29b3e85431b.png	11894eef-3db6-4205-aaad-38967c3b8dae.png|bac6756f-9e2b-47c3-803c-dab4fe1ff0f4.png	Team17 Software
 amiga addict issue 24			9b531c4b-438b-4b4e-bd62-9fe8f6923d8a.jpg|feb8cb44-8d3c-45bc-82f2-6d79961f72f2.jpg	Amiga Addict
 amiga cd football		9c6d5fab-bdbf-4da2-965e-cfd042f4b522.png	5d455181-bbc4-44b2-9f15-bf125868f01e.png|c0c0d898-fafa-4037-9b0c-1bfc4a4116bf.png	Commodore
 amiga cd issue no 1			7777567c-a77d-4e03-bcd6-df428a4bcb31.png	AUI
@@ -110,7 +110,7 @@ battle squadron cd32 remix			2d9dd011-3e41-44d5-ae8a-fa9e86bcd3cc.jpg	Public Com
 battletoads	8d8128c7-f383-4355-a9c5-2f10d03822c2.jpg	6b5dff28-1200-46bf-a6ca-4426486a8082.png	1a6c2ac9-65c1-4aca-8cce-be15743a9770.png|79c31709-4258-4d9f-a9cf-0f7465dc79f7.png	Mindscape International
 beavers		39aac428-8615-45ef-bce8-03e682f91966.png	30047289-e61a-4464-9888-619944be9fbf.png|561f0806-25e9-40f5-9242-bb53b79de0f1.png	Unique Entertainment
 beneath a steel sky	185b0cd6-d10c-4880-8dab-a0e289cf9fab.jpg	114fc347-0d12-4bce-849a-bf89d31f107c.png	0a341573-9061-404c-aa9e-ae4defb433bd.png|78341b80-39c3-421e-85df-dd7f2cc6f03c.png	Virgin Interactive Entertainment (Europe)
-benefactor		46ac1fd2-fe75-461b-8a88-be7ee145e5c1.png	1f5a7eff-77e9-4896-bdf9-170bbb501424.png|7709dd36-957f-4326-8f6e-1249ee374cfe.png	Psygnosis
+benefactor	ee6723cf-3e71-4625-b8b3-5d1e05bfde5b.jpg	46ac1fd2-fe75-461b-8a88-be7ee145e5c1.png	1f5a7eff-77e9-4896-bdf9-170bbb501424.png|7709dd36-957f-4326-8f6e-1249ee374cfe.png	Psygnosis
 berusky			c8df0b61-8d9c-4902-a196-511207d3cd00.jpg|f0b93cd9-3103-408b-a5f5-aa66aa316aaa.jpg	
 big 6	r2_2ca0b347-6db4-4ba9-b190-c2d7d630892c.png	d3ea63b0-22e9-4d0b-8057-cf134ce56412.png	391cdba3-4d0c-4112-abbb-203936f7edb8.png|7f5bfa03-5996-4fb3-833c-ef82cb0a9773.png|cacf22f5-0e46-4eb9-a511-705449c64774.png	Codemasters Software
 bitmap brothers collection		r2_86fb0938-28cc-4c24-8820-e24ca67c701c.png	50ebac86-638c-48e8-8021-b2c5e4ccf289.jpg	AmigaJay
@@ -144,7 +144,7 @@ cedric	5ed87584-2f75-4632-8b28-afc3834e562a.jpg	347e23bc-a1e4-4fd3-9937-3e8fc49e
 cedric and the lost sceptre	5ed87584-2f75-4632-8b28-afc3834e562a.jpg	347e23bc-a1e4-4fd3-9937-3e8fc49e763e.png	0b3dc12c-6b42-473d-859f-9b23ff71c6f1.png|1cea4986-5360-415a-ab69-f547c0a34974.png|43426146-7f3c-49c4-9689-10ccd1a39990.png	Neo Software Produktions
 chambers of shaolin	r2_3f6e101c-866f-4885-b0dc-04eaa38d734f.jpg	caef4468-bf02-449e-bffc-f29f9e948b4d.png	357087f4-5803-4bfe-a23b-589f02b06e7b.png|4a01106c-8edd-4938-b3bc-324a2c22d63b.png	Grandslam Entertainments
 chaos engine	f1dac098-1747-4616-b55b-e105681bcde7.png	45ece59c-20e4-455c-b49e-c69abd00498e.png	2baacd9a-e4d9-4e21-94ce-e03650fc5a8a.png|31ce6ce4-268d-4df5-a31c-7bb27cc2ab7f.png|b6ce656b-d7dd-44a8-a98d-d42825d3cfb7.jpg	Renegade Software
-chuck rock		5403a058-a3e5-4b5e-9486-aa1701e97107.png	03ca6aa4-404f-465e-86e3-cae996b05f6d.png|46c32dd6-7480-484a-9196-05b65a6a06f6.png|e25ff320-b79f-4f81-8212-98bf4cd49fb7.png	Corkers
+chuck rock	r2_31739823-a12e-4245-9db1-368bc6cabbef.jpg	5403a058-a3e5-4b5e-9486-aa1701e97107.png	03ca6aa4-404f-465e-86e3-cae996b05f6d.png|46c32dd6-7480-484a-9196-05b65a6a06f6.png|e25ff320-b79f-4f81-8212-98bf4cd49fb7.png	Corkers
 chuck rock ii son of chuck	58edd08d-3878-4760-aaed-10689bf33606.jpg	dd034075-ce2d-4916-869d-6bcc9e417201.png	43c20fe2-ef64-4110-91ea-894ca7273be1.png|5204926e-8b2c-4e56-9655-21c41fdffd8d.png|cc3865f7-b2a6-431f-96eb-9ad56d8d6da0.png	Core Design
 cinemaware anthology			36b7e632-7f52-458a-b053-d92702edc008.jpg	AmigaJay
 classic lotus trilogy	r2_e0568154-27fe-42ac-90d6-a7b2b67fba58.jpg	r2_a75cc2f2-4c28-4193-97e9-8b25633a7cea.png	2604aef9-178b-44a1-b474-724c3d834251.png|5356109b-36fb-42ab-8fe6-44d377e97995.png	Gremlin Graphics Software
@@ -156,7 +156,7 @@ cybernoid cd32 compilation		0b814ec8-1b6a-4222-8f46-9cc44b6f7ac3.png
 cyberpunks 2			2e2db6ce-57d4-44a8-a99f-6d0f979f647b.jpg	Mutation Software
 cyberpunks 2 next generation			2e2db6ce-57d4-44a8-a99f-6d0f979f647b.jpg	Mutation Software
 cyberzerk			50e23cb6-8320-44d3-9f44-276b04b2feb4.jpg	Boeder Software
-d generation		84a5b4db-945b-4287-839d-4ae1da6bc4a2.png	1874ff19-83ec-4e08-9b7a-a32da39f022d.png|ca15a8cd-07c4-4dd3-96de-e1388a216d8c.png	Mindscape
+d generation	r2_8180f120-a16d-4c35-ae4d-a4727717c296.jpg	84a5b4db-945b-4287-839d-4ae1da6bc4a2.png	1874ff19-83ec-4e08-9b7a-a32da39f022d.png|ca15a8cd-07c4-4dd3-96de-e1388a216d8c.png	Mindscape
 dangerous streets	a0ae5622-3a82-428c-b6ae-4ae5b266a766.jpg	76a3d1e1-95dc-4155-96c0-3402c6bc5b64.png	0afbdabd-800d-477b-8d23-f452cef16e31.jpg|ca755817-c43e-407a-932a-37c477b84381.jpg|f0bfaf75-a092-4aa4-9382-c702ceb6312e.jpg	Flair Software
 dangerous streets and wing commander		3e468a25-227b-4936-bdf8-805bd8cba02c.png	2b447fa1-fe90-4c86-bc6e-68822da88353.png|738dadcd-0e85-42b5-bc28-850bde31f823.png|b1c48eeb-d686-428b-8979-b23ada6434dc.png	Mindscape
 dark seed	05c74547-360e-47cc-a9b3-569acae08ce4.jpg	ee6aad21-c675-45ca-bf2b-170e4d30eb12.png	08cab60b-0893-4c7c-a9ec-22dd49b6e667.jpg|1b915628-eda6-4af0-a079-8b989ecdfcbb.jpg|5177b419-69c7-4545-8257-338da0fb2c78.jpg	Cyberdreams
@@ -186,7 +186,7 @@ el dorado			0d69205a-a66a-4af4-83d7-d29ea7712cbd.jpg|b4a3fadc-f35c-4879-8296-5dc
 emerald mines		e56ddda0-4623-406d-94bb-2838bb67088b.png	d0863184-9e7f-4bfb-a8f2-f2339e8da4a4.png	Almathera Systems
 enciclopedia elettronica multimediale grolier			b64cad05-73a4-4249-9059-75cf10244c6e.jpg	Grolier Interactive
 enciclopedia elettronica multimediale grolier edizione 1994			b64cad05-73a4-4249-9059-75cf10244c6e.jpg	Grolier Interactive
-erben der erde die gro e suche		7fdb3670-d15d-43a5-82b1-ce9433a01563.png	46846d7e-95eb-4f0a-9985-192ae4ebdd79.png|af48bde6-a399-437c-95fd-b50054d9b515.png	Softgold
+erben der erde die gro e suche	ad66103c-464a-4e42-ab1c-7272e1179285.jpg	7fdb3670-d15d-43a5-82b1-ce9433a01563.png	46846d7e-95eb-4f0a-9985-192ae4ebdd79.png|af48bde6-a399-437c-95fd-b50054d9b515.png	Softgold
 erben der erde die grosse suche		7fdb3670-d15d-43a5-82b1-ce9433a01563.png	46846d7e-95eb-4f0a-9985-192ae4ebdd79.png|af48bde6-a399-437c-95fd-b50054d9b515.png	Softgold
 exile		e8c1bbfa-7167-4f0d-b1e5-90988959e39a.png	r2_08daaedd-7562-41f2-b904-1473d195b4da.png|fda3250f-2227-4f79-ae7d-8c56ce430711.jpg	Audiogenic Software
 extractors the hanging worlds of zarg			45d47524-e7d4-44a8-bf9c-83c45607693d.jpg|d0b3e0e0-198b-499a-958f-5c2587d1c3d2.jpg	Millennium
@@ -210,13 +210,13 @@ follix			f8cbe6a2-ac87-43b2-8281-ccc80e6fbf8c.jpg	Retream
 football fever			a8a7cebd-fc65-4039-b875-d162bf51d62c.jpg	AmigaJay
 foundation			46defe28-60d9-4bb8-b985-4c7071a86708.jpg	Sadeness Software
 frontier elite ii	r2_c9802b48-325c-4d0f-9c2e-e7acfa954a78.jpg	b619b4db-fcf2-4097-ad37-f5a9ff779fe0.png	4a4217ea-48ff-4ce7-8852-df605720d43e.png|f2211f2f-b690-4762-9a44-6b2de573f279.jpg	GameTek
-fury of the furries		b2d13bcd-61d7-4c51-a416-787ab2ae1886.png	54378830-e6ed-4acc-bb02-6fee8444f9b9.png|75f6c752-742c-43a3-a24f-26b553b0ca5d.png	Kalisto
+fury of the furries	1171f9ed-5000-451a-87c7-a057439e3698.jpg	b2d13bcd-61d7-4c51-a416-787ab2ae1886.png	54378830-e6ed-4acc-bb02-6fee8444f9b9.png|75f6c752-742c-43a3-a24f-26b553b0ca5d.png	Kalisto
 gamers delight		8508f686-4b9c-43eb-94eb-70f7ac4af222.png	cb8248ac-a145-4813-aa9d-b753526c6628.png	Stefan Ossowski's Schatztruhe
 gemdalus			42f326fd-88e8-4c8d-8dbf-69f5baf6d20f.jpg	Retream
 genetic species			f3db7cc3-2821-489d-af95-ff5a26e5e8d2.jpg	Faces Of Mars
 ghosts n goblins	r2_09b646e7-8af3-4cfd-87c0-76eeef457880.jpg	d49d2467-cc5d-423d-8cad-d86603c1c9a0.png	aacd91ce-b091-44af-aec8-c16db4b24231.png|ffa50bb4-6e94-4db9-a472-ab24c2c3e0ab.png	jotd666
 giana sisters cd32 collection			fc56e6b8-93c3-4653-a351-fc84564ea89b.jpg	
-giana sisters special edition		fbbd9b82-b18c-4ee7-bc08-755d9f445879.png	1660effa-71e9-4f98-969d-808bf6d8e115.png	PixelGlass Games
+giana sisters special edition	r2_68bd023a-8b1b-4fcd-9918-0a59cff6a77c.jpg	fbbd9b82-b18c-4ee7-bc08-755d9f445879.png	1660effa-71e9-4f98-969d-808bf6d8e115.png	PixelGlass Games
 global effect		3f11501d-36cd-414e-9e1c-f83f8edfcfc6.png	832d6f93-acfd-44c0-8e81-1718a0a0d4e2.png	Millennium Interactive
 gloom	r2_f2cc8bfc-cc3e-4a19-9d4c-89efcd7de8e2.png	f1fbc060-b6ab-4375-9835-11fc162a1abb.png	659b2b12-7ea1-42d7-ba6a-af32099c10c6.png|978a6285-71f8-4115-b7bb-3429d4b26667.png	Guildhall Leisure Services
 gods	r2_45f0a40e-a12d-43ae-b3af-6825fa8a9962.jpg	511444f2-de17-47e6-9318-297b6154f85d.png	17f7c7e9-1f3e-4980-ba44-273e3d72aae6.png	JOTD
@@ -250,7 +250,7 @@ inferno			1cb33f58-a04e-470c-b8c7-1cacd70d87c3.png|3f755dca-1a63-4bb8-b125-c1053
 international karate	r2_07e11de8-dbc6-4646-88b0-017b7db49b55.jpg	b13f38d6-b425-426b-85ba-8ceb65c44794.png	2723c051-819f-4bbd-a91c-e8e30dcfd492.png	System 3 Software
 international open golf championship		6be481ac-d1ca-4217-af07-324baa83ccf0.png	71506c16-4bc7-4ca6-bd7d-784615302413.png	Ocean Software
 international sensible soccer world champions		5c547caf-bf08-4551-ae49-3bfe9ef74524.png	05a33f06-2f5b-4b76-92a2-59b0c43fe15e.png	Renegade Software
-inviyya			3fe25b57-a035-4dde-a82b-e6ca148d6b93.jpg	poly.play
+inviyya	r2_5a1fca67-13b2-4fc5-8ddc-8e5f81dbf44d.jpg		3fe25b57-a035-4dde-a82b-e6ca148d6b93.jpg	poly.play
 isometric racer collection			939dd0eb-1b11-4ed0-b52b-c7c309ecfd28.jpg	AmigaJay
 jaguar xj220		r2_7c1b55f0-82d1-4bed-9975-899e4254446f.png	94cf4e68-4b61-4458-b9a6-cd15209353eb.jpg	
 james pond 2 codename robocod	r2_419f9de1-4736-42db-9ca1-80f51e1606f2.jpg	3a27d4f8-5225-4358-adba-0e87a82ee62c.png	56e08b65-104b-40fb-9161-b8770e712969.png|9cd4ead3-3db1-4284-8064-8318aef3a2a6.png|cf003cca-7e38-4a41-afed-50b4ead70d31.png	Millennium Interactive
@@ -273,7 +273,7 @@ lamborghini american challenge	r2_f1cac0a8-1a06-4be2-82e9-87de59e3d5b2.jpg	r2_1c
 land of genesis		c84e5570-0e7e-4398-b07e-12c0e30af46e.png	3adcbda4-5c28-442c-8c23-5355b7f6e7d0.jpg|94ef4360-6cc4-4831-be36-860ac70e800c.jpg|9ad6d2d3-434a-4e53-8724-06e09641ddc6.jpg	ClearWater Interactive
 last ninja 3	52d38bbd-de92-4ce2-b8e2-5fb70ef60f94.jpg	c0032604-22e2-4736-92be-b81d703a60ab.png	b9189dda-6fd7-4b14-9c2e-fe8bcbccaaac.png|baaa74ba-9515-4516-8ed6-6bf78a2e9af7.jpg	System 3 Software
 leading lap mpv			6f720074-b216-4925-b903-e4fbbf380f23.jpg	Black Legend
-legends		8723a57c-9d39-4e62-b28b-e72cf4eeb496.png	d2cae2b4-2e75-4f8f-941d-95103b7b633c.png	Guildhall Leisure Services
+legends	r2_1b395eff-4697-4128-814f-edae87e77f88.png	8723a57c-9d39-4e62-b28b-e72cf4eeb496.png	d2cae2b4-2e75-4f8f-941d-95103b7b633c.png	Guildhall Leisure Services
 lemmings	r2_c19decb4-f5ee-480e-bb74-61a5020437c3.jpg	7faadf46-6894-4bd0-846d-54c03e23c85a.png	a21618f8-e226-4199-a7b7-ba73d079b177.png	Psygnosis
 liberation captive ii	r2_a1508dcf-d685-4caf-b27b-8af24ae2c0fb.png	547579c0-f8c5-4296-819e-433bfbfa4912.png	b08a66f4-e579-410e-a0f5-e2a946616155.png	Mindscape
 liquid kids			c8bb2846-e2a0-48e9-b987-2c04e3e27a73.jpg	Ocean Software
@@ -282,7 +282,7 @@ litil divil	731a379a-b674-432d-8ba7-62cc6f0e49f9.png	8a72a56c-0da8-4e24-86a9-27f
 lost vikings	1a406d36-ac14-4479-a0f0-067dfd2d3782.png	8c4010d7-02bb-4edb-ad21-324f392cd5ab.png	59d6fd0f-7bed-42c4-8af8-092262f36c54.jpg|7cbc3023-cea9-4b6c-bad7-51643857c951.jpg|badd10d0-acc0-42d2-bdf8-81baf3310335.jpg	Interplay Entertainment
 lotus esprit turbo challenge	r2_aa29cf67-7cdd-4e59-93fb-5bc19f069879.png	r2_44eac47c-5d6e-4c10-bcf7-55173dae507a.png	dfe73632-6970-446d-876c-ba2dd98cbe57.jpg	Gremlin Graphics Software
 lotus trilogy	r2_e0568154-27fe-42ac-90d6-a7b2b67fba58.jpg	r2_a75cc2f2-4c28-4193-97e9-8b25633a7cea.png	2604aef9-178b-44a1-b474-724c3d834251.png|5356109b-36fb-42ab-8fe6-44d377e97995.png	Gremlin Graphics Software
-lotus turbo challenge 2		r2_93ff02b4-5436-43f0-9c41-56d32c57337c.png	64eb7116-1077-4942-86fa-dff6c1bc2f69.jpg	Gremlin Graphics Software
+lotus turbo challenge 2	r2_60f6c0bd-f4f2-44b5-8630-cee1adba37a6.png	r2_93ff02b4-5436-43f0-9c41-56d32c57337c.png	64eb7116-1077-4942-86fa-dff6c1bc2f69.jpg	Gremlin Graphics Software
 lucky five			4351ed72-8f1c-4d6a-bce0-7a071c8c8b38.jpg|682f38ea-c9cf-46ca-82d4-7c09f47a8a3d.jpg	CD Express
 lunar c		r2_05e8e8a0-a9f7-4fba-9fa9-e8199724064a.png	0ee91f18-86ac-4160-ac2f-052bce3f0cd3.png|a4089bd1-753d-4ae7-8ce7-581d3c758c02.png	Mindscape
 mag		9c7c90c0-f8dc-44a5-a6c3-5eebe4990a03.png	36274484-f8df-46ce-a1ba-d350ba8dc19b.png|47044fb6-ccd2-4163-821a-f98eab6e7bab.png|6a1f73b4-b0f7-4af5-80a2-2fd0110bf721.png	Greenwood Entertainment
@@ -295,11 +295,11 @@ magnetic fields the complete amiga works			ce0ba910-49d8-4e5d-b168-c06806a0dd42.
 manchester united premier league champions		75b47740-8ab8-49bb-b155-c06c48a01fa6.png	2f6c652f-ef55-4255-a648-1b5f952a65cc.png	Krisalis Software
 marble madness			c3d65944-d030-4f6e-8129-e6ac694e0f93.jpg	JOTD
 maria renard s revenge	r2_5b6fbd55-b6e1-44f1-ac4c-b19d41a272d3.png	r2_bbed3e55-ff39-4744-b939-8c173080d1f1.png	r2_41737f9a-5fce-4b17-882e-00afb4f4e86c.png|29008648-d9bb-4478-bd51-30f3c1e9e3bd.jpg	Z-team
-marvin s marvellous adventure		de74ba8e-0a21-46f7-944e-79f944e5d1d3.png	5fc56a08-e334-4d24-8f0c-6a07b5046bc8.png	21st Century Entertainment
+marvin s marvellous adventure	r2_9de2083b-4a6a-4022-89a7-019ecf2a0a8a.jpg	de74ba8e-0a21-46f7-944e-79f944e5d1d3.png	5fc56a08-e334-4d24-8f0c-6a07b5046bc8.png	21st Century Entertainment
 mathematik leicht gemacht			411d4a80-0f78-4a7b-a47d-732c4b2c6c21.jpg	Amigacenter Duesseldorf
 mean arenas	r2_5035978e-5793-4a3b-b9a2-11aa4fd6cb6f.png	b606a9b4-9b6a-4f6f-b3b8-38506d000822.png	8ce3d177-efd5-4b1c-a272-a295c911b021.png|0a241499-bafd-4cd6-a459-66143b24afea.png|7ab62c80-dcb8-4b61-8025-0593dff7ee9a.jpg	International Computer Entertainment
 megadrive classic collection			46cf6751-02ec-41bd-b22f-781b81f24bb8.jpg	AmigaJay
-megarace			8e1aff7e-e875-4e8a-a6d1-ef6824b339bc.jpg	Mindscape
+megarace	bd926cdb-0c97-4c6f-95b0-892d01b6e0c5.jpg		8e1aff7e-e875-4e8a-a6d1-ef6824b339bc.jpg	Mindscape
 memo			7bd288cb-610c-4bc1-8105-7ebd00b28d36.jpg	Retream
 microcosm	54d829ab-2acd-4df9-a484-78dac66505c3.jpg	5c8a2a17-e509-4710-afac-6bf328c279a2.png	0051bc59-4ece-4564-bcd4-3416510fc943.png	Psygnosis
 misadventures of flink	995dfe82-e90c-41c0-82ed-6bb1d79b4b79.jpg	d8100040-3b38-4539-858f-4106e5849346.png	2adaeb5c-3f3c-445d-a592-7e5337385286.jpg|460f6017-a818-4bad-a24c-dc9525092d3f.jpg|54c0bbe5-a565-4f5e-a9a1-b2c60b8635e4.jpg	Psygnosis
@@ -308,7 +308,7 @@ moonstone		r2_db972e79-8825-4740-bfeb-df3092996a73.png
 more lemmings		692e5bac-e793-43b6-a845-d571e7593817.png	81775ee5-76b2-42ea-aeef-d9b1c58ffb32.png	
 morph	r2_86408962-b138-49a1-92ad-074ae2ed258f.png	954a60f7-7d78-4781-88be-2b7e9a73e72d.png	d5b769c9-f3cb-489d-8c11-104deef74c82.jpg|e91dbd8b-2a48-47c3-9162-979f47df0d2c.jpg|e993ada3-6f22-4d4b-ae1b-e24e43cb940a.jpg	Millennium Interactive
 myth history in the making		r2_3599676f-e3c8-446e-bc97-53f873b94818.png	307642c4-5dbb-4c4e-aa92-3e0418094fe4.png	System 3 Software
-naughty ones		d514f229-c887-4cb4-a1ba-114e095a77a6.png	0ed2f559-98bb-48de-a503-cc17d1c876bb.png|a68bf43d-09c7-488d-b08e-5c207ede0208.jpg	Interactivision
+naughty ones	r2_7c8c0feb-c896-4888-98ff-17063fcde654.jpg	d514f229-c887-4cb4-a1ba-114e095a77a6.png	0ed2f559-98bb-48de-a503-cc17d1c876bb.png|a68bf43d-09c7-488d-b08e-5c207ede0208.jpg	Interactivision
 neo the complete amiga works			64f72b94-4235-4e23-8540-8c67bd6f8be6.jpg	AmigaJay
 nick faldo		r2_99761bdd-0997-42a2-a001-b138fdfc74f7.png	55f9f126-39c0-4d67-a1de-7efcb254f871.png|e92e4fa8-812d-4a6d-9d09-b0cc833de2f0.jpg	Grandslam Video
 nick faldo s championshp golf		r2_99761bdd-0997-42a2-a001-b138fdfc74f7.png	55f9f126-39c0-4d67-a1de-7efcb254f871.png|e92e4fa8-812d-4a6d-9d09-b0cc833de2f0.jpg	Grandslam Video
@@ -324,14 +324,14 @@ phoenix fighters		r2_af4b777f-cb08-4392-8ff6-1746894e28fc.png	0a4c387c-7d2d-4b06
 phoenix fighters cd32		r2_af4b777f-cb08-4392-8ff6-1746894e28fc.png	0a4c387c-7d2d-4b06-a602-b83ac057a607.jpg	RGCD
 pierre le chef is out to lunch	7658e9ee-671f-4014-992d-8134a0a7c007.jpg	083d9a9f-b724-4b72-883c-26feb4636c17.png	48e0b404-c94c-41a9-a86d-8085678f6600.jpg|e0c39834-c682-44fe-ac2f-76362357632d.jpg	Mindscape
 pinball fantasies	3367e534-2075-485b-9df8-09275648fb0f.jpg	c20d2b9a-2ebe-4c04-b1ce-97d6739eed77.png	089dbaa4-d50e-4adc-ab22-beb339f9df34.jpg|9a6930ec-0cc2-4416-a0c3-b1693ccb8335.jpg|f857aed6-a5e0-4947-a494-d2cb92c5411d.png	21st Century Entertainment
-pinball illusions		4e439ad8-c82c-4e20-a61d-370a1750bd65.png	13767b34-fe64-4ee5-9e3c-a6732ff8f568.png|48f1f1fb-b949-47e3-b8b2-9a783b9fc690.png|5ce40a46-de18-4c83-87b8-ab873ff8a2d7.png	21st Century Entertainment
+pinball illusions	r2_778884d4-14d6-4bc4-8a21-29b3b3eff14e.jpg	4e439ad8-c82c-4e20-a61d-370a1750bd65.png	13767b34-fe64-4ee5-9e3c-a6732ff8f568.png|48f1f1fb-b949-47e3-b8b2-9a783b9fc690.png|5ce40a46-de18-4c83-87b8-ab873ff8a2d7.png	21st Century Entertainment
 pinball prelude		ad8139a5-696a-493e-9d4e-c7af3ff1d2fb.png	ba77ee3a-07a5-4959-8bf8-fa9ed4940621.png	Effigy
 pinocchio		d2b8a13f-dfb3-4bbb-8a3e-877f5bcb67c3.png	db4df37d-14dc-4645-97ee-56553656a0d2.png	Giunti
 pirates gold	80f97ae7-8d7d-4ac7-9680-03153d43bcf8.jpg	2a01d60d-f564-4a0d-8a64-f6491dbbe23e.png	8e6266dc-de5b-46fe-aef2-2059b8bb6d30.png	MicroProse Software
 pong 4k		036a7378-b4ef-4a22-bc3f-56115ad34258.png	76ca2811-b50f-4c44-aede-7ef6b30423df.jpg|ff352adf-d0ab-46e7-8339-e4cab2fed8b5.jpg	Amiga.net.pl
 power drive	e10d265e-2f56-415e-adb3-593fa03eb2d6.jpg	49649c23-a175-4f73-ad2d-27f96e86ea39.png	8f054523-fda4-4d3c-b07f-46c96555a745.png	U.S. Gold
 power games		36875782-acb2-4b1a-8d69-fabeafbdddb0.png	d38f5eb1-4eb9-43e1-a242-9c39bffb7457.png	Media Team GbR
-premiere		224bbefd-68d3-48fa-b714-1f587cb7e77e.png	e912d05c-c38c-4750-b19c-a4f2f0e2978e.jpg	Corkers
+premiere	8701dead-9093-4de4-b48e-c93b380b652b.jpg	224bbefd-68d3-48fa-b714-1f587cb7e77e.png	e912d05c-c38c-4750-b19c-a4f2f0e2978e.jpg	Corkers
 prey an alien encounter		bb27311f-ff07-47d1-b5cd-cdeaff988c7c.png	bf1c6239-bd78-4c60-a046-c2c39d1e9e3a.png	Almathera Systems
 project quest chapter i iv			2dd7ed10-7461-4685-9518-171e821b681a.jpg|866ef1ad-dfb2-4f3a-990a-009dd2a832f6.jpg	Electric Black Sheep
 project x and f17 challenge		d211b9e7-8923-4776-abbd-30847e3d8af9.png	385c6c2b-392c-4234-b228-214bb584ece0.png|54de2dba-fb73-4b29-a0dd-5941af5fc7da.png|cf631ad4-d0e6-4040-a4f6-9d5236fc28a5.png	Team17 Software
@@ -342,12 +342,12 @@ project x special edition and f17 challenge		d211b9e7-8923-4776-abbd-30847e3d8af
 projekt lila		0a58c105-3f52-409e-88aa-8ac2f9a3202e.png	6d3658a4-ea84-4fd6-9df8-56e7b566b070.jpg|773f13da-9a86-440e-b306-44ee44e0df8b.jpg|7b46a2ff-781f-47dd-b52a-2fcbe75960dd.jpg	AMIworx
 psygnosis collection			44a82bac-049f-40b9-9f83-db356f96af99.jpg	AmigaJay
 puzzle collection			805357d9-18f3-47b3-8d8e-aca14c6660a3.jpg	AmigaJay
-puzznic			64b4a150-3dfb-4c27-8a63-11df929d783f.jpg	Ocean
+puzznic	aebf5fcc-1699-41aa-ad3b-a961a3ed3436.jpg		64b4a150-3dfb-4c27-8a63-11df929d783f.jpg	Ocean
 quasar wars			c86b3624-9446-40e8-96c3-2eaa672a5420.jpg	Light Designs
 quik		3413c061-06d2-4017-92d2-bb6e89b236aa.png	7955ef7b-5bef-4b9e-a403-21b58ecb34b3.jpg	Titus Software
 quik the thunder rabbit		3413c061-06d2-4017-92d2-bb6e89b236aa.png	7955ef7b-5bef-4b9e-a403-21b58ecb34b3.jpg	Titus Software
 qwak		c8d45bef-2af6-4bee-8c47-33c5c85cea57.png	c5b98543-1665-427c-9667-c7e6f58e0e82.png	Team17 Software
-rally championships		d4f3d8e7-5315-4dfd-b7e1-bd802cf15a82.png	1abf60ae-8bdd-4237-8b24-063cf7c51ebb.jpg|4e2beab7-e427-4609-a4db-8aacb7a36368.jpg|9843d7df-d6cd-4aa2-9501-52a36dd49b99.jpg	Flair Software
+rally championships	r2_74235746-e1f5-48eb-b994-a364c893d8c8.png	d4f3d8e7-5315-4dfd-b7e1-bd802cf15a82.png	1abf60ae-8bdd-4237-8b24-063cf7c51ebb.jpg|4e2beab7-e427-4609-a4db-8aacb7a36368.jpg|9843d7df-d6cd-4aa2-9501-52a36dd49b99.jpg	Flair Software
 readysoft cartoon collection			76752fbe-a479-4964-a436-efd255db1df3.jpg	AmigaJay
 reunion			9725542c-93b7-428b-ae23-e36696aa6d22.jpg|a573eaf2-2208-4a0d-8fb4-8ccd62e8d5af.jpg	Grandslam Video
 rgcd arcade vol 1			1034c9b9-2b89-4c7e-b4ed-b0b934e2dd7f.jpg	
@@ -368,7 +368,7 @@ santa run		f6b5bcb7-5973-454a-979e-4acd4b33f900.png	00bae167-7a00-4870-b146-91ab
 screech			6646ef58-d9da-407e-b175-30bf3b19f448.jpg|b38187a8-e9b4-4882-ba2d-217e538b8a85.jpg	17 Bit Software
 seek and destroy	d8bcdcaf-3af5-4f24-bd3d-29fc3d406d0d.jpg	c044995a-0bd7-4ba4-8788-a005935a3df8.png	824695e6-c567-4a99-8167-06870b6772b3.png|a87e171c-27f3-4ca1-95ee-7dce45cf3c09.jpg|e5eff023-eb08-41b3-b7c0-8c090402afec.png	Mindscape International
 sensible soccer european champions		r2_e328ca97-0aef-4a1f-9161-39344781606a.png	3306fc75-2b53-4aed-a948-4914a4d642cf.png	Renegade Software
-sensible soccer international edition		5c547caf-bf08-4551-ae49-3bfe9ef74524.png	05a33f06-2f5b-4b76-92a2-59b0c43fe15e.png	Renegade Software
+sensible soccer international edition	77ed581c-a40e-42b2-aa64-570cc488c1f8.jpg	5c547caf-bf08-4551-ae49-3bfe9ef74524.png	05a33f06-2f5b-4b76-92a2-59b0c43fe15e.png	Renegade Software
 sensible software collection			987afdb2-6550-4fca-8067-e2423f6627d2.jpg	AmigaJay
 sensible software collection the complete amiga works			987afdb2-6550-4fca-8067-e2423f6627d2.jpg	AmigaJay
 seven gates of jambala		adca1df1-f057-4d1d-b97e-e0c6203a9039.png	f0e1a915-c61a-410f-a35f-927949fb9e62.png	Unique
@@ -377,7 +377,7 @@ shadow fighter	8e4bdbaa-2064-4c71-96ff-99fd76f385a7.png	c4a901a0-71f0-4ab6-86c5-
 sheer delight		r2_fbbac1ec-fdc2-40be-b30c-6c91e6ac621e.png		Better Concepts
 silkworm		d0fd82b9-7162-4e43-8add-250ddce735c4.png	98012c3f-773e-4a6e-af5a-fdc81aa8dc6b.png	JOTD
 simon the sorcerer		3c0096f6-813f-4d40-a108-7a1d46cbf891.png	269de809-03e6-4446-9044-6041b3ca487a.png|918b3bf3-2c6f-46eb-bf5b-0ea567139157.png	Adventuresoft
-skeleton krew		86804201-45d8-4004-a437-98a3815bfb62.png	709c87fe-9f3a-4914-9afa-4bdbfd95475f.png|877fc6f7-a9f8-493b-9344-469ce1ce3814.png|a291f371-ee34-445f-b0a6-923a221ad2a6.png	Core Design
+skeleton krew	4740773b-6125-4d25-b2d4-7ecdcd5bfb2d.jpg	86804201-45d8-4004-a437-98a3815bfb62.png	709c87fe-9f3a-4914-9afa-4bdbfd95475f.png|877fc6f7-a9f8-493b-9344-469ce1ce3814.png|a291f371-ee34-445f-b0a6-923a221ad2a6.png	Core Design
 skillgrid			e8d2d854-dbf8-4786-bd91-2ed3f2459e72.jpg	Retream
 slam tilt		2239cc08-d5c8-407c-8a8e-993618ff738b.png		
 sleepwalker		d6e49392-e0cf-43cb-9114-83c356532da1.png	3936de15-d07b-4659-ac36-782719cb3853.png	Ocean Software
@@ -396,7 +396,7 @@ star wars trilogy		r2_215ae88e-8dba-470e-a7c8-1e87923b2e53.png	e579b2f0-e571-43a
 stepfive			r2_c5616dbf-75c7-4f3f-ac56-4a1a5e989c39.jpg	Nightlight
 stock classic amiga scene 2016			1ff3cf5e-eea2-4617-984e-74701b5bc7b2.jpg	
 stock classic amiga scene 2017			d0eac4d1-95e7-46f0-895e-e991fb91cf90.jpg	
-striker		62f3f5b1-6517-4730-9701-ba0ffdadcde7.png	c2ba07e7-58c7-4846-9e84-a2773530c334.png	Gremlin Graphics Software
+striker	r2_485687d8-19ea-4f94-8c19-09a8894228d2.jpg	62f3f5b1-6517-4730-9701-ba0ffdadcde7.png	c2ba07e7-58c7-4846-9e84-a2773530c334.png	Gremlin Graphics Software
 strip pot		8471cf89-3564-4fb0-9cc5-e356b3dde7e8.png	9288bd65-ef8a-4359-86b1-314ed7a1a8fc.png|abd903f6-4214-4eab-809c-af1121c80688.png	Fin Soft
 stunt car racer	r2_3a37bf2c-a701-4884-9ba3-7fd1c7f596c0.jpg		13e03cc2-9962-4fef-8fd7-6ce669c15d12.jpg	
 subwar 2050 the underwater combat simulation		03aee604-9785-45c2-8cc9-d1f0bf5b3e28.png	657b7d6e-1aa6-4e7a-b1f2-08c9b09271d6.jpg|82114e16-0c07-4a18-967e-6605e224c07c.jpg	MicroProse Software
@@ -429,7 +429,7 @@ toki		r2_8c62629e-b9f0-46b9-901f-4a3ec2b05919.png	fbcc589b-b409-4a9b-9d06-b55596
 top 100 games		bc80f961-24bd-4e51-b34e-6023e020d315.png		U.S. Dreams
 top 100 games cd32		bc80f961-24bd-4e51-b34e-6023e020d315.png		U.S. Dreams
 top gear 2	b410908f-2254-48b0-b9d3-51c442448bd5.jpg	eeb1b6b4-4f50-4996-9434-3e2bc166b2eb.png	483f3c98-3d4d-43b2-b785-7a42cf13fa24.jpg|c46e970d-2dd7-4550-9d9b-c92e731f9683.jpg|e34d8f18-16cc-4626-933e-2ddb85456e8c.jpg	Gremlin Interactive
-total carnage		6a4abefb-fa8a-49a4-9033-037272cd6b71.png	67b02fdb-0cbe-4953-bb4e-30602ee1616e.jpg|884cbb6a-4fba-4999-993d-7a414d4846d6.jpg|c7b426c0-58c5-4deb-ad48-94a7ceaacfe8.png	ICE
+total carnage	r2_0ecb3b9b-2ec9-4c82-af02-c8249112b445.png	6a4abefb-fa8a-49a4-9033-037272cd6b71.png	67b02fdb-0cbe-4953-bb4e-30602ee1616e.jpg|884cbb6a-4fba-4999-993d-7a414d4846d6.jpg|c7b426c0-58c5-4deb-ad48-94a7ceaacfe8.png	ICE
 treasure island dizzy		r2_946d757e-5553-408a-9c23-f0661da33e66.png	55394295-dfd8-41b0-9305-3d4c905d1105.jpg	Codemasters
 trivial pursuit the cd32 edition		e4ab509f-d118-4b93-992b-22f3b3f4ef69.png	5dd7f695-7ba3-4f81-81f7-ebd8d1d1e5ef.png	Domark
 trolls		7703de19-56c2-4de1-b9c8-26aea2db2b43.png	71871fe8-cb7e-4192-83d5-75a133ab77ba.jpg|e677d3e8-4430-4c6d-b310-f2f70e969498.jpg|0b67a7bb-4272-4ec7-a8f9-c5e1627a8ff2.png	Flair Software
@@ -438,12 +438,12 @@ turbo trax			030b671c-ab6c-4831-a161-c5ff261fdaa2.jpg
 turrican anthology	8965b16a-d047-43ce-9791-6d89131c6a3c.jpg	0b49a280-86ab-49d6-9a01-bbe950d1cd4e.png	d6d896a0-8c43-4545-b31f-542c0766cb6b.jpg	Earok
 turrican collection		r2_09941920-83ef-4ccc-914f-064ef6e86aad.png		RGCD
 turrican trilogy	8965b16a-d047-43ce-9791-6d89131c6a3c.jpg	0b49a280-86ab-49d6-9a01-bbe950d1cd4e.png	d6d896a0-8c43-4545-b31f-542c0766cb6b.jpg	Earok
-ufo enemy unknown		076f47be-4265-4eb6-8997-e59ddf149c91.png	0bb0244c-60ce-4bde-96e8-29cb28607d2c.png|4483775d-eecd-45e8-bee6-4f8c855659e4.jpg	MicroProse Software
+ufo enemy unknown	022252fe-cdcd-4173-a738-470b60e8d910.jpg	076f47be-4265-4eb6-8997-e59ddf149c91.png	0bb0244c-60ce-4bde-96e8-29cb28607d2c.png|4483775d-eecd-45e8-bee6-4f8c855659e4.jpg	MicroProse Software
 ultimate amiga dizzy collection			b4110957-0a83-44ac-83a5-28421182e7e3.jpg	AmigaJay
 ultimate body blows	9af2dc82-f0d9-4fe2-b31a-8c73588b55f5.jpg	52127383-45b8-4054-9da6-1b9dfd6dc80d.png	62d2fd9a-5622-42fd-bf96-98a913c710f2.jpg|5e4e1802-fa28-44fc-97e3-2ef00b03e5ef.jpg|f022ee10-66d6-469c-a1c2-662e847e21d1.png	Team17 Software
 ultimate lemmings collection	r2_95cfbe27-57ac-45bc-ad39-18fa9d6fdba1.png	r2_e5eebd9a-9149-4e7b-b945-01a65fd7ae51.png	4094dd81-b279-4215-9a96-9d47d5a7f417.jpg	AmigaJay
 ultimate super skidmarks		6edc0f86-59c1-4fcd-a187-2a4f223c8c3a.png	2b4b20b5-54ff-41e8-8b8b-efab4e5a0ae5.png	Acid Software
-universe		25e24c2b-4988-40d2-93e8-94482c8fabe0.png	79e43983-2a62-4750-b6d5-66e6909a7d80.png|8e2bca70-9361-430a-a7ca-7e945a736c7f.png	Core Design
+universe	3105dbed-c940-4306-9608-0f1d63ce5c33.jpg	25e24c2b-4988-40d2-93e8-94482c8fabe0.png	79e43983-2a62-4750-b6d5-66e6909a7d80.png|8e2bca70-9361-430a-a7ca-7e945a736c7f.png	Core Design
 unreleased amiga game collection cd32			1ac18396-7387-4813-92ae-26ff164603d4.jpg	AmigaJay
 unreleased game collection			1ac18396-7387-4813-92ae-26ff164603d4.jpg	AmigaJay
 vertical seu collection			4afd6cb9-247a-4501-9f28-61f7e4c8be01.jpg	
@@ -459,17 +459,17 @@ watchtower cd32			1b336596-a842-4996-80b4-178102f9448f.jpg	RGCD
 wembley international soccer		313e468d-7d63-4456-a638-48a02485318e.png	6b3001ed-7df9-4728-8040-e1cd86af793b.png	Audiogenic Software
 wendetta 2175		c632b54d-a80f-4845-a631-d429f62bd546.png	8bf973e1-5427-42d1-b64b-ee6b201453da.png	Skills
 whale s voyage		7b2e0228-a909-4cd4-ac65-a8b2a800b58d.png	cfe09ed6-9d66-4c30-847f-51e5b044c122.png	Flair Software
-whizz		2b28ff8a-0c7f-471b-8c27-8cfecbd3ae8d.png	4a2240c4-c737-4446-8984-396779156b7a.png	Flair Software
+whizz	5e66b716-b5a6-450c-8720-715d9757e474.jpg	2b28ff8a-0c7f-471b-8c27-8cfecbd3ae8d.png	4a2240c4-c737-4446-8984-396779156b7a.png	Flair Software
 wild cup soccer		1b785896-1bee-4548-9597-4c423a82ed8e.png	0d6fe93b-d647-44c5-8c89-15c9d106d566.png	Millennium Interactive
 will bridge initiation junior		011fac3f-425d-4cda-8ce9-4d07aa2b921f.png	cdbd1638-d26a-43cc-9176-475e440368f9.png	Loridim
-wing commander		r2_86a9bdbd-4d4c-46ac-9fe0-f953f4681add.png	2531d4b9-d38f-4b61-bcfd-cabd31b64a63.jpg|8b0e89de-a0f3-4e69-9223-8002b8d19278.jpg	Origin Systems
+wing commander	37f3ad59-b1f1-42fd-b279-5e10f978caa6.jpg	r2_86a9bdbd-4d4c-46ac-9fe0-f953f4681add.png	2531d4b9-d38f-4b61-bcfd-cabd31b64a63.jpg|8b0e89de-a0f3-4e69-9223-8002b8d19278.jpg	Origin Systems
 wiz quest for the magic lantern			f3155063-c657-4064-b78f-67d54fde0858.jpg	Mutation Software
 wonder dog		c96e958f-ea80-4a18-9036-d61d0c14fa88.png	df014d7f-d77c-4b9d-b0f8-7202c5470881.png	JOTD
 wonder dog cd32		c96e958f-ea80-4a18-9036-d61d0c14fa88.png	df014d7f-d77c-4b9d-b0f8-7202c5470881.png	JOTD
 wonderboy		r2_cc27994d-8b65-48cd-be36-a735dc0ea1fc.png	44e32761-2315-4afa-b396-a0fc40c23b69.jpg	Acidbottle
 worms	e4766ce8-0088-47b1-84ac-8fb61f1589bd.jpg	bb17d884-a031-486f-9711-a71461994ee4.png		Ocean Software
 wrong way back			47bd5efc-eb0d-40a4-9122-1f4a1c639ad2.png|998d6f32-a84b-4793-91c1-4a81cb43fd9f.jpg	
-xenon 2 megablast		r2_e5ac6fa1-5c51-4f7b-95ca-1801b90d6a98.png	r2_1c0b1c14-25ef-49d2-b9f9-f43fc6e0c08d.jpg|r2_1fbef676-2cfc-493c-a6e4-24ed36b8f407.jpg|r2_753b782f-5fee-467a-ab5e-82fb649556d6.jpg	Mirrorsoft
+xenon 2 megablast	bdfd9886-438e-4ab5-82be-16af16a958f5.jpg	r2_e5ac6fa1-5c51-4f7b-95ca-1801b90d6a98.png	r2_1c0b1c14-25ef-49d2-b9f9-f43fc6e0c08d.jpg|r2_1fbef676-2cfc-493c-a6e4-24ed36b8f407.jpg|r2_753b782f-5fee-467a-ab5e-82fb649556d6.jpg	Mirrorsoft
 ye olde pirate collection			9b914afa-456b-4bc9-bc7e-dddab69df70e.jpg	AmigaJay
 yoomp		r2_2010b2cb-4064-4651-a7ed-713e9659edf9.png	a24429b4-f447-4d6b-8c98-37a40e83006a.jpg	zr-games
 your privacy assured			8e716498-e0a5-4c73-be25-52b6e1aa7f80.png|9c365173-8579-449f-ac38-444f50348ba1.jpg	Dark Unicorn Productions
