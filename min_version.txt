@@ -1,6 +1,6 @@
 Game Vault data by Skitzelles.
 min=0.16.1.169
-latest=0.16.1.4383
+latest=0.16.1.4387
 latest_xemu=0.9.1018.194
 latest_retroarch=1.22.2.162
 latest_retroarch_s=1.22.2.171
@@ -114,9 +114,9 @@ xenia_top_url=https://github.com/skitzellez/Xenia-GameVault/releases/download/gv
 xenia_top_size=16624640
 xenia_top_sha256=851d16ec93f7d5f7e36197f015d221ce6739215a09d7e6c7aac7896fbacb148d
 xenia_top_sig=e35aeef32da1e8df68eb47af6c6e257820a3c0573afa918b944f564c8b490ce76ea6599548f12154e01d192687754992a50b54f861fff7c1949a25b4c27813d2
-top=0.16.1.4383
+top=0.16.1.4387
 top_base=2
-top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.4383/GameVaultTop-0.16.1.4383.bin
-top_size=37474816
-top_sha256=b216d77048f1cc298e104f83de7fe97054aa35ca67f171152e50b1b34fdf75d4
-top_sig=3b3ae6839976afadc6ce8dc7ab5cfa56a384e353f65ab024b25782e3c405d0e353a9a43e3ac73c8aae993ece92c6413c51d68c9e397b9bdd5f85b2fe3211248f
+top_url=https://github.com/skitzellez/xbox-game-vault/releases/download/v0.16.1.4387/GameVaultTop-0.16.1.4387.bin
+top_size=37511680
+top_sha256=2a213c3ffddafc1eb147d887673d9eb33bfcb547a1e341bfdc979703071e4f71
+top_sig=0b16a4e274c79abb78d6c45746f62447c6c1a099c7a7d32367f50ef3daa6734d653e58f103096fa4a8f0816d18a966831cf5bb8088d09def9dc0527596739920
